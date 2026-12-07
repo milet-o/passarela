@@ -1,0 +1,368 @@
+{
+  "id": "uniao-de-marica-2027",
+  "status": "anotado",
+  "compositores_full": "Moacyr Luz, Rafael Gigante, Wanderley Monteiro, Babby do Cavaco, Vinicius Ferreira, Marcelinho Moreira, Jefferson Oliveira e Hélio Porto",
+  "subtitulo_editorial": "As 'peles e mudas' de Darcy Ribeiro na estreia da União de Maricá na Passarela que leva seu nome.",
+  "resumo_curto": "Campeã da Série Ouro em 2026, a União de Maricá estreia no Grupo Especial celebrando Darcy Ribeiro (1922–1997). O samba da parceria de Moacyr Luz percorre os Kadiwéu, os Urubu-Kaapor, o exílio, a UnB, os CIEPs, o Monumento a Zumbi e a casa de Cordeirinho onde nasceu 'O povo brasileiro'.",
+  "narrador": "Voz coral que acompanha em terceira e primeira pessoa as 'mudas de pele' de Darcy Ribeiro, culminando na fala da comunidade maricaense e da periferia.",
+  "tese_ensaio": [
+    "Estrear no Grupo Especial cantando o homem que dá nome à própria Passarela do Samba confere à União de Maricá um simbolismo raro em 2027. A partir da epígrafe de 'Confissões' em que Darcy Ribeiro (1922–1997) compara suas reinvenções às mudas de pele das cobras, o enredo concebido por Washington Quaquá e desenvolvido pelo carnavalesco Edson Pereira (com pesquisa de Mauro Cordeiro) evita a biografia linear e organiza a vida do intelectual mineiro em torno da ideia de 'fazimento': cada urgência do país exigiu dele uma nova pele.",
+    "Do menino que observava o Brasil passar pela janela do cartório do avô em Montes Claros e sonhava ser imperador na Festa do Divino, a narrativa acompanha o abandono da medicina pelo mergulho etnológico entre os Kadiwéu e os Urubu-Kaapor no Serviço de Proteção ao Índio (SPI). Ali, Darcy formulou o conceito de transfiguração étnica e ajudou a criar o Museu do Índio e o Parque do Xingu, antes de assumir a pele de educador e formulador de Estado — primeiro reitor da Universidade de Brasília (UnB) e ministro de João Goulart, interrompido pelo golpe de 1964.",
+    "O retorno do exílio sela o encontro definitivo entre Darcy, o Rio de Janeiro e Maricá. Ao lado de Leonel Brizola e Oscar Niemeyer, ergueu os CIEPs, concebeu o Sambódromo como 'Escolódromo' e idealizou o Monumento a Zumbi na Praça Onze. Foi também na praia de Cordeirinho, em Maricá — em residência projetada por Niemeyer — que escreveu 'O povo brasileiro', definindo o país como um 'moinho de gastar gente' sem jamais abdicar da utopia popular que agora devolve sua herança aos professores, povos da floresta e sambistas."
+  ],
+  "bastidores": "Fundada em 26 de maio de 2015 nas cores vermelho, ouro e branco e tendo o prefeito Washington Quaquá como presidente de honra e autor do enredo, a União de Maricá conquistou o título inédito da Série Ouro em 2026 ('Berenguendéns e Balangandãs'), garantindo acesso à elite em 2027. A escola manteve o intérprete Zé Paulo Sierra e entregou o projeto ao carnavalesco Edson Pereira. Na final de samba-enredo realizada em 19 de setembro de 2026, o Samba 7 — liderado por Moacyr Luz — saiu vencedor. Escalada para abrir os desfiles do Grupo Especial na noite de Domingo (1ª escola), a debutante teve apresentação elogiada na plástica inicial e nos refrões durante o minidesfile da Cidade do Samba em 27 de novembro de 2026 (4º lugar na 1ª noite, nota 8,7), com leve ressalva de analistas quanto à constância do canto.",
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Montes Claros e a Janela do Divino",
+      "resumo": "No norte de Minas, pelas portas e janelas do cartório do avô, o menino Darcy vê o Brasil como feira e procissão entre carros de boi, tropas de burros, violeiros e curandeiras, vivendo na Festa do Divino de agosto sua primeira utopia: o desejo de ser imperador do Brasil."
+    },
+    {
+      "numero": 2,
+      "titulo": "A Muda na Floresta: Kadiwéu, Urubu-Kaapor e Transfiguração",
+      "resumo": "Após abandonar a medicina em Belo Horizonte e formar-se antropólogo em São Paulo, troca o jaleco pela rede como etnólogo do SPI sob a batuta de Rondon. Entre os Kadiwéu e os Urubu-Kaapor, compreende a beleza como função das coisas, formula a transfiguração étnica e ergue o Museu do Índio e o Parque do Xingu."
+    },
+    {
+      "numero": 3,
+      "titulo": "Pele de Giz e Concreto: Educação e UnB",
+      "resumo": "Herdando da mãe, Dona Fininha, a certeza de que alfabetizar liberta e tomando de Anísio Teixeira a defesa da escola pública, dedica-se à escola de dia inteiro e cria no cerrado a Universidade de Brasília (UnB), sua 'filha' e primeiro reitorado."
+    },
+    {
+      "numero": 4,
+      "titulo": "Poder, Reformas de Base e Desterro",
+      "resumo": "Como ministro da Educação e chefe da Casa Civil de João Goulart, ajuda a formular as reformas de base (agrária, educacional, urbana, fiscal e eleitoral). Rasgado o projeto pelo golpe de 1964, compreende no exílio que sua utopia não era apenas brasileira, mas de toda a América Latina."
+    },
+    {
+      "numero": 5,
+      "titulo": "CIEPs, Escolódromo e Monumento a Zumbi",
+      "resumo": "De volta ao Brasil, ergue com Brizola e Niemeyer os Centros Integrados de Educação Pública (CIEPs), concebe a Passarela do Samba como 'Escolódromo' com salas de aula sob as arquibancadas e idealiza o Monumento a Zumbi na Praça Onze, território sagrado da Pequena África."
+    },
+    {
+      "numero": 6,
+      "titulo": "Cordeirinho, O Povo Brasileiro e o Kuarup da Utopia",
+      "resumo": "Imortal da ABL, escreve diante do mar na praia de Cordeirinho, em Maricá, 'O povo brasileiro', nomeando o Brasil como um 'moinho de gastar gente' sem perder a fé no futuro. Após o Kuarup no Alto Xingu que celebrou sua memória, a utopia muda de pele uma última vez e passa às mãos do povo."
+    }
+  ],
+  "analise_samba": "Na avaliação crítica do Sambario, Cláudio Carvalho e Carlos Fonseca (ambos com nota 9,8) ressaltaram o mérito de a obra privilegiar o pensamento e o legado político de Darcy Ribeiro em vez de se limitar a uma crônica biográfica convencional. Carlos Fonseca destacou a clareza de versos como 'Sua arma foi o livro / Permanece ainda vivo / Livre em cada educador', o refrão central ('Ao cortejo quilombola / Onde o samba faz escola / Avenida de Darcy') e o ápice do bis 'Tantas peles eu vesti / Pra que todo favelado vá sonhar como Darcy', além da condução de Zé Paulo Sierra. Em contrapartida, ambos os críticos apontaram como principal ponto frágil a repetição excessiva de rimas em '-il' e '-iu' no refrão principal ('gentil / Brasil / hostil / pariu') — embora o verso final entregue um forte recado social em prol da educação popular.",
+  "fontes": [
+    {
+      "label": "Sinopse oficial — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=sinopsemarica2027"
+    },
+    {
+      "label": "Letra e ficha — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=marica2027"
+    },
+    {
+      "label": "Minidesfiles Cidade do Samba — CARNAVALESCO / O Dia / Revista Carnaval",
+      "url": "https://www.carnavalesco.com.br/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Primeira Parte",
+      "linhas": [
+        "Desperta pra sonhar menino",
+        "Na janela do divino já raiou sua missão",
+        "Quando o império é desatino",
+        "Utopia no destino cai na indignação",
+        "Do sacrário verde, fez morada sob o céu",
+        "Um quase originário, kaapor e kadiwéu",
+        "Atrevido pensamento",
+        "Contra o aprisionamento",
+        "No exílio opressor",
+        "Sua arma foi o livro",
+        "Permanece ainda vivo",
+        "Livre em cada educador"
+      ]
+    },
+    {
+      "label": "Refrão Central",
+      "linhas": [
+        "Ergue a Zambi um monumento",
+        "Nessa praça um fazimento",
+        "Coroando rei Zumbi (rei Zumbi)",
+        "Ao cortejo quilombola ( bis )",
+        "Onde o samba faz escola",
+        "Avenida de Darcy"
+      ]
+    },
+    {
+      "label": "Segunda Parte",
+      "linhas": [
+        "Boêmio, sedutor, é luz na cegueira",
+        "Um brinde aos amigos de luta e trincheira",
+        "Se é perfeita a forma mais concreta",
+        "Integral, nada discreta, a esperança nos mantém",
+        "Vida, universidade",
+        "Pra afastar toda maldade de moer gente de bem!",
+        "Pra gente ser feliz, reforma o tal progresso",
+        "Fracasso é um sucesso quando fala o coração",
+        "Tantas peles eu vesti… ( bis )",
+        "Pra que todo favelado vá sonhar como Darcy"
+      ]
+    },
+    {
+      "label": "Refrão Principal",
+      "linhas": [
+        "Meu país é Maricá, utopia mãe gentil",
+        "Nunca pare de lutar pra mudar esse Brasil ( bis )",
+        "A vitória popular nessa pátria tão hostil",
+        "É educar um filho da mãe solo que pariu!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "janela-do-divino",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "janela do divino",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Montes Claros e a Festa do Divino na infância",
+      "texto": [
+        "Condensa a cena inicial da sinopse em Montes Claros (MG): pelas portas e janelas do cartório do avô, o menino Darcy via o Brasil em procissão e feira popular.",
+        "Em agosto, na Festa do Divino, meninos eram coroados imperadores e mesas fartas serviam a todos, despertando nele a primeira utopia: 'o meu desejo era ser imperador do Brasil'."
+      ],
+      "citacao_sinopse": "O menino aprendeu a olhar pelas portas e janelas escancaradas do cartório do avô e enxergou o Brasil feito uma procissão... Confessou, anos mais tarde, que no Divino viveu sua primeira utopia: 'o meu desejo era ser imperador do Brasil'."
+    },
+    {
+      "id": "sacrario-verde",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "sacrário verde",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O mergulho etnológico na floresta",
+      "texto": [
+        "Metáfora da mata como templo vivo onde Darcy trocou o jaleco médico pela rede de campo no Serviço de Proteção ao Índio (SPI), sob orientação de Rondon.",
+        "Dessa convivência nasceram dois marcos institucionais de sua atuação indigenista: o Museu do Índio (1953) e a concepção do Parque Indígena do Xingu."
+      ],
+      "citacao_sinopse": "Trocou o jaleco pela rede de quem dorme onde estuda. Embrenhou-se no país que queria entender como um etnólogo-indigenista de campo, por mais de uma década, no Serviço de Proteção ao Índio (SPI)."
+    },
+    {
+      "id": "kaapor-maranhao",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "kaapor",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Os Urubu-Kaapor e a arte plumária",
+      "texto": [
+        "Povo indígena de língua tupi-guarani do Maranhão com quem Darcy Ribeiro realizou expedições entre 1949 e 1951.",
+        "Os estudos sobre sua cultura material e arte plumária, desenvolvidos com a antropóloga Berta Gleizer Ribeiro, geraram obras clássicas e os 'Diários índios: os Urubus-Kaapor'."
+      ],
+      "glossario_id": "kaapor"
+    },
+    {
+      "id": "kadiweu-pantanal",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "kadiwéu",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Os Kadiwéu e a beleza como função",
+      "texto": [
+        "Povo guaicuru do Pantanal sul-mato-grossense estudado por Darcy entre 1947 e 1948, célebre pelos grafismos corporais e pela cerâmica.",
+        "Entre os Kadiwéu e os Kaapor, como sublinha a sinopse, ele reparou que 'tudo era feito mais belo do que o uso exigia' e que 'a beleza, ali, era a função das coisas'."
+      ],
+      "glossario_id": "kadiweu",
+      "citacao_sinopse": "Sobretudo entre os Kadiwéu e os Urubu-Kaapor, reparou que tudo era feito mais belo do que o uso exigia."
+    },
+    {
+      "id": "exilio-opressor",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "exílio opressor",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O golpe de 1964 e a descoberta da América Latina",
+      "texto": [
+        "Após exercer os cargos de ministro da Educação e chefe da Casa Civil do presidente João Goulart na articulação das Reformas de Base, Darcy teve os direitos cassados pelo golpe militar de 1964.",
+        "Exilado no Uruguai, Chile, Peru e Venezuela, transformou o desterro em 'ponto de vista', concebendo reformas universitárias continentais e a obra 'América Latina: a pátria grande'."
+      ],
+      "citacao_sinopse": "Foi no exílio que a derrota virou ponto de vista; foi na pele do proscrito que ele acabou compreendendo que a sua utopia jamais fora apenas brasileira, era continental."
+    },
+    {
+      "id": "arma-foi-o-livro",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "arma foi o livro",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A palavra escrita como trincheira",
+      "texto": [
+        "Em oposição ao aprisionamento da ditadura, a estrofe opõe o livro e o trabalho cotidiano dos professores como armas permanentes da liberdade.",
+        "Na sinopse, esse legado ecoa também no ingresso de Darcy na Academia Brasileira de Letras (ABL), levando à casa de Machado a convocação de que o Brasil é tarefa de todos."
+      ]
+    },
+    {
+      "id": "ergue-a-zambi",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Zambi",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Invocação banta ao Criador supremo",
+      "texto": [
+        "Zambi (de Nzambi / Nzambi Mpungu nas línguas quicongo e quimbundo) é o Deus criador supremo das tradições centro-africanas, da Nação Angola e da Umbanda.",
+        "O verso aproxima foneticamente 'Zambi' (o sagrado criador) de 'Zumbi' (o líder quilombola coroado dois versos abaixo)."
+      ],
+      "glossario_id": "zambi"
+    },
+    {
+      "id": "fazimento-praca",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "fazimento",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "A utopia convertida em obra concreta",
+      "texto": [
+        "Vocábulo característico de Darcy Ribeiro em 'Confissões' e eixo estruturante da sinopse para designar obras práticas que tiram a utopia do papel.",
+        "O 'fazimento' na praça refere-se diretamente à construção do Monumento a Zumbi dos Palmares na Praça Onze."
+      ],
+      "glossario_id": "fazimento",
+      "citacao_sinopse": "Cada pele que vestiu nasceu de uma urgência concreta, e cada urgência virou fazimento de uma forma de Brasil possível."
+    },
+    {
+      "id": "coroando-rei-zumbi",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "rei Zumbi",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O Monumento a Zumbi na Praça Onze (1986)",
+      "texto": [
+        "Inaugurado em 9 de novembro de 1986 durante o governo Brizola, o Monumento a Zumbi dos Palmares foi idealizado por Darcy Ribeiro e projetado pelo arquiteto João Filgueiras Lima (Lelé).",
+        "À falta de retrato de Zumbi, Darcy sugeriu ampliar em bronze uma antiga escultura de um rei do Benim (século XII), fincando o símbolo quilombola em plena Praça Onze, coração histórico da Pequena África."
+      ],
+      "glossario_id": "quilombo",
+      "citacao_sinopse": "Participou da idealização do monumento a Zumbi, erguendo-o altivo em plena Praça Onze, território sagrado da experiência negra na cidade, a mítica Pequena África."
+    },
+    {
+      "id": "avenida-de-darcy",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "Avenida de Darcy",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A Passarela Professor Darcy Ribeiro",
+      "texto": [
+        "O Sambódromo da Marquês de Sapucaí — oficialmente Passarela do Samba Professor Darcy Ribeiro — foi concebido por Darcy e Oscar Niemeyer como um 'Escolódromo', abrigando salas de aula sob as arquibancadas.",
+        "Para a União de Maricá, estrear na elite justamente na avenida projetada pelo homenageado transforma o cortejo quilombola em encontro direto com o patrono do espaço."
+      ],
+      "citacao_sinopse": "Ele havia concebido, na verdade, um Escolódromo, com salas de aula sob as arquibancadas, de modo que a festa repousasse sobre o saber."
+    },
+    {
+      "id": "boemio-sedutor",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Boêmio, sedutor",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O temperamento apaixonado do pensador",
+      "texto": [
+        "Retrata o lado humano e afetivo de Darcy Ribeiro, conhecido pela verve boêmia, humor mordaz, magnetismo oratório e convivência intensa com escritores, sambistas e companheiros de militância."
+      ]
+    },
+    {
+      "id": "escola-integral",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "Integral",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Os CIEPs e a escola de dia inteiro",
+      "texto": [
+        "Alusão aos Centros Integrados de Educação Pública (CIEPs), projeto de educação em tempo integral erguido nos governos de Leonel Brizola com arquitetura de Oscar Niemeyer.",
+        "A ideia combinava a lição materna de Dona Fininha, o ideário de Anísio Teixeira e a 'forma mais concreta' da arquitetura modernista para acolher a criança pobre em jornada completa."
+      ],
+      "citacao_sinopse": "Ergueu então, ao lado de Brizola e de Niemeyer, as sonhadas escolas de dia inteiro, os Centros Integrados de Educação Pública (CIEPs)."
+    },
+    {
+      "id": "vida-universidade",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "universidade",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A Universidade de Brasília no cerrado",
+      "texto": [
+        "Refere-se à criação da Universidade de Brasília (UnB), inaugurada em 1962 sob idealização e primeiro reitorado de Darcy Ribeiro.",
+        "Na sinopse, a UnB é lembrada como sua 'filha', uma 'catedral de saber que floresceu em pleno cerrado seco'."
+      ],
+      "citacao_sinopse": "Ergueu a sua obra mais alta, a Universidade de Brasília, que chamava de filha e da qual foi o primeiro reitor."
+    },
+    {
+      "id": "moer-gente",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "moer gente",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O Brasil como 'moinho de gastar gente'",
+      "texto": [
+        "Evocação direta da fórmula de 'O povo brasileiro' (1995), na qual Darcy não suaviza o choque violento entre invasor português, indígenas e africanos escravizados.",
+        "A universidade e o conhecimento aparecem no verso como antídotos para interromper essa engrenagem histórica de exploração."
+      ],
+      "citacao_sinopse": "Não embelezou a ferida da formação, não a cobriu de véus piedosos, antes a nomeou com a coragem dos que olham o horror de frente: o Brasil é um moinho de gastar gente."
+    },
+    {
+      "id": "fracasso-e-sucesso",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "Fracasso é um sucesso",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Os fracassos que valem mais que as vitórias",
+      "texto": [
+        "Dialoga com a célebre declaração de Darcy Ribeiro ao fazer o balanço de suas causas: 'Fracassei em tudo o que tentei na vida... Mas os fracassos são minhas vitórias. Eu detestaria estar no lugar de quem me venceu'.",
+        "Na poética do samba, a derrota imposta pelos golpes históricos converte-se em grandeza moral."
+      ]
+    },
+    {
+      "id": "tantas-peles-vesti",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Tantas peles eu vesti…",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "As mudas de pele e a transfiguração",
+      "texto": [
+        "Verso-síntese inspirado na epígrafe de 'Confissões' que abre a sinopse, comparando as múltiplas vidas de Darcy (etnólogo, reitor, ministro, exilado, vice-governador, romancista) às mudas de uma cobra.",
+        "O motivo dialoga ainda com a teoria darcyana da transfiguração étnica e com o Kuarup do Alto Xingu que imortalizou sua memória após sua partida."
+      ],
+      "glossario_id": "transfiguracao",
+      "citacao_sinopse": "Às vezes me comparo com as cobras, não por serpentário ou venenoso, mas tão só porque, eu e elas, mudamos de pele de vez em quando."
+    },
+    {
+      "id": "meu-pais-marica",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Meu país é Maricá",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Cordeirinho, Maricá e a estreia na elite",
+      "texto": [
+        "Auto-citação da debutante do Grupo Especial (fundada em 26 de maio de 2015, campeã da Série Ouro 2026) que celebra o elo íntimo do homenageado com o município fluminense.",
+        "Foi na praia de Cordeirinho, em Maricá — numa casa projetada por Oscar Niemeyer, hoje transformada no Museu Casa Darcy Ribeiro — que Darcy terminou 'O povo brasileiro' antes de morrer."
+      ],
+      "citacao_sinopse": "Escreveu, diante do mar, na praia de Cordeirinho, em Maricá, o livro que considerou o desafio maior da existência, O povo brasileiro."
+    },
+    {
+      "id": "educar-filho-mae-solo",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "educar um filho da mãe solo",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A utopia no chão da favela e das famílias populares",
+      "texto": [
+        "Fecha o refrão principal atualizando a obsessão de Darcy pela escola pública de tempo integral para a realidade das periferias e das mães solo brasileiras.",
+        "Em continuidade com o verso 'Pra que todo favelado vá sonhar como Darcy', a vitória popular é definida como o direito concreto à educação libertadora."
+      ]
+    }
+  ]
+}

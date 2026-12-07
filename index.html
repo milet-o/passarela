@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>passarela. — O carnaval carioca em números, palavras e previsão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <button type="button" id="brandHomeBtn" class="brand-name-btn" aria-label="Voltar para a página inicial">
+          <span class="brand-name">passarela<span class="brand-dot">.</span></span>
+        </button>
+        <p class="subtitle">O carnaval carioca em números, palavras e previsão.</p>
+      </div>
+
+      <div class="header-right-tools">
+        <div class="global-search-wrap">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="globalProfileSearch" class="global-search-input" placeholder="Buscar escola, enredo ou integrante (Portela, Torto Arado, Ciça…)" autocomplete="off">
+          <div id="globalSearchResults" class="global-search-dropdown hidden"></div>
+        </div>
+        <div class="header-meta" id="headerMeta">
+          <span class="meta-pill" id="metaCorpusPill">Carregando acervo…</span>
+          <span class="meta-pill meta-pill-muted" id="metaSourcesPill">Galeria do Samba + Sambario</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-bar" aria-label="Seções principais">
+    <div class="container">
+      <div class="tabs-nav" role="tablist">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="inicio">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5Z"/><path d="M9 21V12h6v9"/></svg>
+          Início
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="forecast2027">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+          Previsão 2027
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="simulator">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20v-6M6 20V10M18 20V4"/><circle cx="12" cy="10" r="2"/><circle cx="6" cy="6" r="2"/></svg>
+          Simulador
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="profiles">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Perfis
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="palavras">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h14"/></svg>
+          Palavras
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="decades">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          Décadas
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="method">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+          Metodologia
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTROLES DO RECORTE LEXICAL (VISÍVEL EM PALAVRAS E DÉCADAS) -->
+  <section id="lexicalControlsBand" class="controls-bar hidden" aria-label="Filtros de recorte e regras de contagem">
+    <div class="container">
+      <div class="filters-grid">
+        <div class="filter-field filter-overall">
+          <button type="button" id="btnOverall" class="btn-overall active" title="Limpar todos os filtros e exibir toda a base">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            Overall (Geral)
+          </button>
+        </div>
+
+        <div class="filter-field filter-school">
+          <label for="filterSchool">Escola de Samba</label>
+          <select id="filterSchool">
+            <option value="">Todas as escolas</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="filterDecade">Década</label>
+          <select id="filterDecade">
+            <option value="">Todas</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="filterYear">Ano</label>
+          <select id="filterYear">
+            <option value="">Todos</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="filterGrupo">Divisão / Grupo</label>
+          <select id="filterGrupo">
+            <option value="">Todos os grupos</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="filterResultado">Resultado</label>
+          <select id="filterResultado">
+            <option value="">Todos os resultados</option>
+            <option value="campea">Apenas Campeãs (1º lugar)</option>
+            <option value="podio">Pódio (Top 3)</option>
+            <option value="tophalf">Metade superior (Score ≥ 50)</option>
+            <option value="bottom">Parte de baixo (últimas 2)</option>
+            <option value="ranked">Somente com colocação oficial</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="filterSource">Fonte</label>
+          <select id="filterSource">
+            <option value="">Todas as fontes</option>
+            <option value="Galeria do Samba">Galeria do Samba</option>
+            <option value="Sambario">Sambario</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="options-row">
+        <div class="toggles-group">
+          <label class="toggle-chip">
+            <input type="checkbox" id="optStopwords" checked>
+            <span>Ignorar stopwords (artigos, preposições…)</span>
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="optMarkers" checked>
+            <span>Ignorar marcações <code>(bis)</code>, <code>(2x)</code>, <code>(refrão)</code></span>
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="optStripAccents">
+            <span>Agrupar sem acento</span>
+          </label>
+          <label class="minlen-chip">
+            <span>Tam. mín.:</span>
+            <select id="optMinLen" aria-label="Tamanho mínimo de palavra">
+              <option value="1">1+ letra</option>
+              <option value="2" selected>2+ letras</option>
+              <option value="3">3+ letras</option>
+              <option value="4">4+ letras</option>
+            </select>
+          </label>
+          <button type="button" id="btnOpenStopwords" class="btn-link">Ver/editar stopwords</button>
+        </div>
+
+        <div class="active-slice-badge" id="activeSliceBadge">
+          Recorte ativo: <strong>Overall (1932–2026)</strong>
+        </div>
+      </div>
+
+      <div class="kpi-strip" aria-label="Resumo quantitativo do recorte">
+        <div class="kpi-item">
+          <span class="kpi-label">Sambas no recorte</span>
+          <strong class="kpi-val" id="kpiSambas">—</strong>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-label">Escolas distintas</span>
+          <strong class="kpi-val" id="kpiSchools">—</strong>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-label">Ocorrências contadas</span>
+          <strong class="kpi-val" id="kpiTokens">—</strong>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-label">Vocabulário único</span>
+          <strong class="kpi-val" id="kpiVocab">—</strong>
+        </div>
+        <div class="kpi-item kpi-rare">
+          <span class="kpi-label">Palavras únicas (= 1×)</span>
+          <strong class="kpi-val" id="kpiHapax">—</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <div id="loadErrorBanner" class="error-banner hidden" role="alert"></div>
+
+    <!-- TAB: INÍCIO -->
+    <section id="tab-inicio" class="tab-panel active" role="tabpanel"></section>
+
+    <!-- TAB: PREVISÃO 2027 & MONEYBALL -->
+    <section id="tab-forecast2027" class="tab-panel" role="tabpanel"></section>
+
+    <!-- TAB: SIMULADOR 2027 -->
+    <section id="tab-simulator" class="tab-panel" role="tabpanel"></section>
+
+    <!-- TAB: PERFIS (ESCOLAS & INTEGRANTES) -->
+    <section id="tab-profiles" class="tab-panel" role="tabpanel"></section>
+
+    <!-- TAB: PALAVRAS (FREQUÊNCIA · RANKING & VITÓRIAS · ACERVO) -->
+    <section id="tab-palavras" class="tab-panel" role="tabpanel">
+      <div class="sub-tabs" id="palavrasSubTabs" role="tablist" aria-label="Visões lexicais">
+        <button type="button" class="sub-tab active" data-sub="freq">Frequência</button>
+        <button type="button" class="sub-tab" data-sub="ranking">Ranking &amp; Vitórias</button>
+        <button type="button" class="sub-tab" data-sub="lyrics">Acervo de Letras</button>
+      </div>
+
+      <!-- SUB-PAINEL: FREQUÊNCIA -->
+      <div id="sub-freq" class="sub-panel active">
+        <div class="word-audit-bar">
+          <div class="audit-input-wrap">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="exactWordInput" placeholder="Auditar uma palavra exata no recorte (ex.: mangueira, liberdade, zumbi, sapucaí)…" autocomplete="off">
+            <button type="button" id="btnAuditExactWord" class="btn-primary">Auditar palavra</button>
+          </div>
+          <div id="exactWordResult" class="exact-word-feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="dual-panels">
+          <article class="data-panel">
+            <header class="panel-header">
+              <div>
+                <h2>Palavras que Mais se Repetem</h2>
+                <p class="panel-desc">Clique em qualquer palavra para inspecionar contexto, desempenho no ranking e fontes.</p>
+              </div>
+              <div class="panel-controls">
+                <label class="inline-select">
+                  <span>Exibir</span>
+                  <select id="mostLimit">
+                    <option value="25">Top 25</option>
+                    <option value="50" selected>Top 50</option>
+                    <option value="100">Top 100</option>
+                    <option value="250">Top 250</option>
+                    <option value="500">Top 500</option>
+                  </select>
+                </label>
+                <label class="inline-select">
+                  <span>Ordenar</span>
+                  <select id="mostSort">
+                    <option value="count">Total de repetições</option>
+                    <option value="docs">Nº de sambas</option>
+                  </select>
+                </label>
+              </div>
+            </header>
+            <div class="panel-search">
+              <input type="search" id="mostSearch" placeholder="Filtrar na lista de mais repetidas…" autocomplete="off">
+            </div>
+            <div class="table-scroll">
+              <table class="freq-table" id="mostTable">
+                <thead>
+                  <tr>
+                    <th class="col-rank">#</th>
+                    <th>Palavra</th>
+                    <th class="col-bar">Proporção</th>
+                    <th class="col-num">Repetições</th>
+                    <th class="col-num">Sambas</th>
+                  </tr>
+                </thead>
+                <tbody id="mostTableBody"></tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="data-panel">
+            <header class="panel-header">
+              <div>
+                <h2>Palavras que Menos se Repetem</h2>
+                <p class="panel-desc">Termos raros e ocorrências únicas no recorte selecionado.</p>
+              </div>
+              <div class="panel-controls">
+                <label class="inline-select">
+                  <span>Frequência</span>
+                  <select id="leastMode">
+                    <option value="eq1" selected>Exatamente 1× (únicas)</option>
+                    <option value="lte2">1× ou 2×</option>
+                    <option value="lte5">Até 5×</option>
+                    <option value="all_asc">Todas (menor → maior)</option>
+                  </select>
+                </label>
+                <label class="inline-select">
+                  <span>Ordem</span>
+                  <select id="leastSort">
+                    <option value="asc_az">Menor freq. · A–Z</option>
+                    <option value="asc_za">Menor freq. · Z–A</option>
+                    <option value="len_desc">Menor freq. · Mais longas</option>
+                  </select>
+                </label>
+              </div>
+            </header>
+            <div class="panel-search">
+              <input type="search" id="leastSearch" placeholder="Filtrar nas menos repetidas…" autocomplete="off">
+            </div>
+            <div class="table-scroll">
+              <table class="freq-table" id="leastTable">
+                <thead>
+                  <tr>
+                    <th class="col-rank">#</th>
+                    <th>Palavra</th>
+                    <th class="col-num">Repetições</th>
+                    <th class="col-num">Sambas</th>
+                    <th>Ocorrência (quando 1 samba)</th>
+                  </tr>
+                </thead>
+                <tbody id="leastTableBody"></tbody>
+              </table>
+            </div>
+            <footer class="pagination-bar" id="leastPagination"></footer>
+          </article>
+        </div>
+      </div>
+
+      <!-- SUB-PAINEL: RANKING & VITÓRIAS -->
+      <div id="sub-ranking" class="sub-panel">
+        <div class="ranking-controls-bar">
+          <div class="ranking-controls-row">
+            <label class="inline-select">
+              <span>Mín. de sambas distintos (anti-viés):</span>
+              <select id="rankMinDocs">
+                <option value="5">≥ 5 sambas</option>
+                <option value="10">≥ 10 sambas</option>
+                <option value="15" selected>≥ 15 sambas (recomendado)</option>
+                <option value="25">≥ 25 sambas</option>
+                <option value="50">≥ 50 sambas</option>
+                <option value="100">≥ 100 sambas</option>
+              </select>
+            </label>
+
+            <label class="inline-select">
+              <span>Critério de ordenação:</span>
+              <select id="rankSortCriterion">
+                <option value="bayes_score" selected>Score Ponderado de Ranking (Bayesiano)</option>
+                <option value="raw_score">Score Médio Bruto (0–100)</option>
+                <option value="bayes_win">Índice de Vitória (Campeãs % — Bayesiano)</option>
+                <option value="bayes_pod">Taxa de Pódio (Top 3 % — Bayesiano)</option>
+                <option value="lift">Lift de Vitória (× vs. média do recorte)</option>
+              </select>
+            </label>
+
+            <label class="toggle-chip">
+              <input type="checkbox" id="rankHideSchools">
+              <span>Ocultar nomes/bairros de escolas (isolar temas)</span>
+            </label>
+
+            <span class="effective-floor-pill" id="rankEffectiveFloorNote"></span>
+          </div>
+          <p class="formula-note">
+            <strong>Metodologia anti-viés:</strong> cada desfile recebe <code>Score = (N − pos)/(N − 1) × 100</code> (100 = 1º lugar; 0 = último). Para evitar que palavras raras com 1–2 aparições distorçam o topo, aplicamos piso mínimo de sambas distintos e suavização Bayesiana <code>(d·média + 15·base)/(d + 15)</code>.
+          </p>
+        </div>
+
+        <section class="kpi-strip kpi-strip-rank" aria-label="Resumo de resultados no recorte">
+          <div class="kpi-item">
+            <span class="kpi-label">Sambas ranqueados</span>
+            <strong class="kpi-val" id="rkKpiRanked">—</strong>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Campeãs (1º lugar)</span>
+            <strong class="kpi-val" id="rkKpiChamps">—</strong>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Pódios (Top 3)</span>
+            <strong class="kpi-val" id="rkKpiPods">—</strong>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Palavras elegíveis</span>
+            <strong class="kpi-val" id="rkKpiEligible">—</strong>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-label">Média palavras (Campeãs × Base)</span>
+            <strong class="kpi-val" id="rkKpiAvgWords">—</strong>
+          </div>
+        </section>
+
+        <div class="dual-panels">
+          <article class="data-panel">
+            <header class="panel-header">
+              <div>
+                <h2>Palavras "Pé-Quente" (Maior Desempenho)</h2>
+                <p class="panel-desc">Palavras recorrentes associadas às melhores colocações e títulos.</p>
+              </div>
+              <div class="panel-controls">
+                <label class="inline-select">
+                  <span>Exibir</span>
+                  <select id="rankTopLimit">
+                    <option value="25" selected>Top 25</option>
+                    <option value="50">Top 50</option>
+                    <option value="100">Top 100</option>
+                  </select>
+                </label>
+              </div>
+            </header>
+            <div class="panel-search">
+              <input type="search" id="rankHotSearch" placeholder="Filtrar palavras pé-quente…" autocomplete="off">
+            </div>
+            <div class="table-scroll">
+              <table class="freq-table rank-table" id="rankHotTable">
+                <thead>
+                  <tr>
+                    <th class="col-rank">#</th>
+                    <th>Palavra</th>
+                    <th class="col-num" title="Sambas distintos">Sambas</th>
+                    <th class="col-num" title="Score Bayesiano Ponderado (0-100)">Pond.</th>
+                    <th class="col-num" title="Score Médio Bruto (0-100)">Bruto</th>
+                    <th class="col-num" title="Posição Média">Pos.</th>
+                    <th class="col-num">Campeãs</th>
+                    <th class="col-num">Pódio</th>
+                    <th class="col-num">Lift</th>
+                  </tr>
+                </thead>
+                <tbody id="rankHotBody"></tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="data-panel">
+            <header class="panel-header">
+              <div>
+                <h2>Palavras "Zicadas" (Menor Desempenho)</h2>
+                <p class="panel-desc">Palavras recorrentes associadas a posições mais baixas no mesmo piso mínimo.</p>
+              </div>
+            </header>
+            <div class="panel-search">
+              <input type="search" id="rankColdSearch" placeholder="Filtrar palavras de menor desempenho…" autocomplete="off">
+            </div>
+            <div class="table-scroll">
+              <table class="freq-table rank-table" id="rankColdTable">
+                <thead>
+                  <tr>
+                    <th class="col-rank">#</th>
+                    <th>Palavra</th>
+                    <th class="col-num" title="Sambas distintos">Sambas</th>
+                    <th class="col-num" title="Score Bayesiano Ponderado (0-100)">Pond.</th>
+                    <th class="col-num" title="Score Médio Bruto (0-100)">Bruto</th>
+                    <th class="col-num" title="Posição Média">Pos.</th>
+                    <th class="col-num">Campeãs</th>
+                    <th class="col-num">Pódio</th>
+                    <th class="col-num">Lift</th>
+                  </tr>
+                </thead>
+                <tbody id="rankColdBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+
+        <div class="stack-panels" style="margin-top: 18px;">
+          <article class="data-panel">
+            <header class="panel-header">
+              <div>
+                <h2>Dispersão: Frequência (nº de sambas) × Score Médio de Ranking</h2>
+                <p class="panel-desc">Cada ponto é uma palavra elegível (≥ piso mínimo). Passe o mouse para detalhes e clique para auditar todas as ocorrências.</p>
+              </div>
+            </header>
+            <div class="scatter-wrap" id="rankScatterWrap"></div>
+          </article>
+
+          <article class="data-panel">
+            <header class="panel-header">
+              <div>
+                <h2>Raio-X Estatístico: O DNA dos Sambas Campeões vs. Demais Faixas</h2>
+                <p class="panel-desc">Comparação estrutural entre letras campeãs, pódio, meio de tabela e parte de baixo.</p>
+              </div>
+            </header>
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Faixa de Resultado</th>
+                    <th class="col-num">Sambas</th>
+                    <th class="col-num">Média palavras</th>
+                    <th class="col-num">Vocab. único médio</th>
+                    <th class="col-num">Índice de repetição</th>
+                    <th class="col-num">Auto-citação da escola</th>
+                  </tr>
+                </thead>
+                <tbody id="rankDnaBody"></tbody>
+              </table>
+            </div>
+            <div class="lift-chips-section">
+              <h3>Vocabulário com Maior Lift de Vitória (excesso relativo em Campeãs)</h3>
+              <div id="rankLiftChips" class="lift-chips-wrap"></div>
+            </div>
+          </article>
+
+          <article class="data-panel">
+            <header class="panel-header">
+              <div>
+                <h2>Desempenho Histórico das Escolas no Recorte</h2>
+                <p class="panel-desc">Títulos, pódios, posição média e a palavra mais "pé-quente" (≥ 3 desfiles) de cada agremiação.</p>
+              </div>
+              <div class="panel-controls">
+                <input type="search" id="rankSchoolsSearch" class="compact-search" placeholder="Buscar escola…" autocomplete="off">
+              </div>
+            </header>
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th class="col-rank">#</th>
+                    <th>Escola</th>
+                    <th class="col-num">Ranqueados</th>
+                    <th class="col-num">Títulos (1º)</th>
+                    <th class="col-num">Pódios (Top 3)</th>
+                    <th class="col-num">Pos. Média</th>
+                    <th class="col-num">Score Médio</th>
+                    <th>Palavra mais "pé-quente" da escola</th>
+                  </tr>
+                </thead>
+                <tbody id="rankSchoolsBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- SUB-PAINEL: ACERVO DE LETRAS -->
+      <div id="sub-lyrics" class="sub-panel">
+        <article class="data-panel">
+          <header class="panel-header">
+            <div>
+              <h2>Acervo Completo de Letras</h2>
+              <p class="panel-desc">Clique em qualquer samba para expandir a letra integral, ver o ranking interno de palavras e acessar o link da fonte.</p>
+            </div>
+            <div class="panel-controls">
+              <input type="search" id="lyricsSearch" class="wide-search" placeholder="Buscar por trecho da letra, enredo, compositor ou escola…" autocomplete="off">
+              <select id="lyricsSort" aria-label="Ordenar acervo">
+                <option value="year_desc">Ano (mais recente)</option>
+                <option value="year_asc">Ano (mais antigo)</option>
+                <option value="best_rank">Melhor colocação</option>
+                <option value="worst_rank">Pior colocação</option>
+                <option value="school_asc">Escola (A–Z)</option>
+                <option value="words_desc">Mais palavras</option>
+                <option value="words_asc">Menos palavras</option>
+              </select>
+            </div>
+          </header>
+          <div class="table-scroll">
+            <table class="data-table lyrics-table">
+              <thead>
+                <tr>
+                  <th class="col-num">Ano</th>
+                  <th>Escola</th>
+                  <th>Enredo</th>
+                  <th>Grupo</th>
+                  <th>Posição</th>
+                  <th class="col-num">Palavras</th>
+                  <th>Fonte</th>
+                </tr>
+              </thead>
+              <tbody id="lyricsTableBody"></tbody>
+            </table>
+          </div>
+          <footer class="pagination-bar" id="lyricsPagination"></footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB: DÉCADAS & ESCOLAS -->
+    <section id="tab-decades" class="tab-panel" role="tabpanel">
+      <div class="stack-panels">
+        <article class="data-panel">
+          <header class="panel-header">
+            <div>
+              <h2>Distribuição por Década (1930s–2020s)</h2>
+              <p class="panel-desc">Clique em uma barra ou década para filtrar; clique em qualquer palavra do Top 5 para auditá-la.</p>
+            </div>
+          </header>
+          <div id="decadesChartWrap" class="chart-wrap"></div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Década</th>
+                  <th class="col-num">Sambas</th>
+                  <th class="col-num">Escolas</th>
+                  <th class="col-num">Média palavras/samba</th>
+                  <th class="col-num">Vocabulário</th>
+                  <th>Top 5 palavras da década</th>
+                </tr>
+              </thead>
+              <tbody id="decadesTableBody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="data-panel">
+          <header class="panel-header">
+            <div>
+              <h2>Escolas no Recorte Ativo</h2>
+              <p class="panel-desc">Clique em uma escola para abrir seu perfil completo.</p>
+            </div>
+            <div class="panel-controls">
+              <input type="search" id="schoolsRankSearch" class="compact-search" placeholder="Buscar escola…" autocomplete="off">
+            </div>
+          </header>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th class="col-rank">#</th>
+                  <th>Escola</th>
+                  <th class="col-num">Sambas</th>
+                  <th>Período</th>
+                  <th class="col-num">Total palavras</th>
+                  <th class="col-num">Média/samba</th>
+                </tr>
+              </thead>
+              <tbody id="schoolsRankBody"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB: METODOLOGIA & EXPORTAÇÃO -->
+    <section id="tab-method" class="tab-panel" role="tabpanel">
+      <div class="method-grid">
+        <article class="data-panel pad-panel">
+          <h2>Metodologia de Coleta, Ranking e Previsão</h2>
+          <div id="methodStats" class="method-prose"></div>
+
+          <h3>Regras de Tokenização e Correlação com Ranking</h3>
+          <ul class="method-list">
+            <li><strong>Extração lexical:</strong> todas as letras são normalizadas para Unicode NFC em minúsculas, extraindo sequências alfabéticas em português (<code>/[a-zà-öø-ÿ]+/gi</code>).</li>
+            <li><strong>Marcações musicais:</strong> anotações de repetição como <code>(bis)</code>, <code>(2x)</code>, <code>(refrão)</code>, <code>(coro)</code> e <code>) BIS</code> são removidas por padrão para não inflar artificialmente a contagem.</li>
+            <li><strong>Normalização de posição:</strong> como o nº de escolas por divisão varia (5 em 1932 até 18+ em alguns anos), cada desfile recebe <code>Score = (N − pos)/(N − 1) × 100</code>, onde <code>100</code> = Campeã e <code>0</code> = última colocada.</li>
+            <li><strong>Proteção anti-viés:</strong> palavras que aparecem em apenas 1 samba campeão teriam 100% de vitória ingênua. Por isso o Ranking aplica piso mínimo de sambas distintos (padrão <code>≥ 15</code>) e média Bayesiana <code>(d·média + 15·base)/(d + 15)</code>.</li>
+            <li><strong>Verificabilidade direta:</strong> cada registro guarda <code>source_url</code> (letra) e <code>resultado_source_url</code> (tabela oficial da classificação).</li>
+          </ul>
+
+          <div class="method-divider"></div>
+
+          <h2>Como funciona a Previsão 2027 (Weighted Ridge V2)</h2>
+          <p class="panel-desc" style="margin-bottom:10px;">Explicação objetiva do modelo estatístico e das simulações de Monte Carlo.</p>
+          <div class="method-prose">
+            <h3>O que o modelo faz</h3>
+            <p>O modelo estima a probabilidade de cada escola ser campeã, chegar ao Top 6 (Sábado das Campeãs) ou ser rebaixada no Carnaval de 2027. Ele calcula projeções baseadas em padrões históricos oficiais da LIESA de 1990 a 2026.</p>
+
+            <h3>De onde vêm os dados</h3>
+            <ul class="method-list">
+              <li><strong>Resultados oficiais</strong> (Galeria do Samba + Sambario): posição final, pontuação e notas por quesito (bateria, samba-enredo, enredo, harmonia, evolução, alegorias, fantasias, comissão de frente, mestre-sala e porta-bandeira).</li>
+              <li><strong>Equipe e continuidade</strong>: carnavalesco, intérprete, compositores, direção de bateria e 1º casal de MS/PB.</li>
+              <li><strong>Crítica pré-desfile</strong>: notas de Cláudio Carvalho e Carlos Fonseca (Sambario), padronizadas por z-score dentro de cada ano.</li>
+              <li><strong>Minidesfiles na Cidade do Samba (27–29/11/2026)</strong>: consenso editorial de 3+ veículos por noite (<em>CARNAVALESCO</em>, <em>O Dia</em>, <em>Revista Carnaval</em>, <em>SRzd</em>, <em>Veja Rio</em>, <em>Band</em>, <em>Mundo do Carnaval</em> e <em>Roteiros Cariocas</em>), calibrado com <strong>peso modesto</strong> (<code>±1,44 pts/DP</code>, ~20% do peso da crítica Sambario) para ajustar disputas apertadas sem distorcer a força estrutural.</li>
+              <li><strong>Sinopse e letra</strong>: sobreposição lexical entre a sinopse oficial e a letra do samba, além de densidade lexical afro e auto-citação.</li>
+              <li><strong>Ordem de desfile</strong>: dia e posição na noite (efeito de abrir a noite, noite de domingo e era de 3 noites).</li>
+            </ul>
+
+            <h3>Dois métodos disponíveis: Weighted Ridge V2 e Plackett-Luce</h3>
+            <p>O pipeline combina regressão regularizada (<em>Weighted Ridge V2</em>, treinada em pontuação/rank) e modelo listwise de permutação (<em>Plackett-Luce</em>, focado diretamente na ordem 1º–12º), ambos com validação <em>Walk-Forward</em> estritamente causal e modelos individuais para os 9 quesitos. Além da projeção atual e do comparativo direto entre os dois métodos, o gráfico <strong>Posição × Tempo (Mai → Dez/2026)</strong> reexecuta cada modelo em 6 marcos reais conforme entram Sorteio da Ordem, Equipes, Sambas, Crítica e Minidesfiles. A pontuação projetada alimenta <strong>20.000 simulações de Monte Carlo</strong> com matriz de covariância encolhida entre quesitos, caudas pesadas Student-t (<code>df = 4</code>), choque comum de ano, risco operacional de pista (5,5% de chance de problema em alegorias/evolução) e piso uniforme mínimo (<code>5%</code>) para que surpresas históricas continuem possíveis.</p>
+
+            <h3>Precisão auditada</h3>
+            <div id="methodForecastStats"></div>
+          </div>
+
+          <div class="export-actions">
+            <h3>Exportar Dados do Recorte Ativo</h3>
+            <div class="btn-row">
+              <button type="button" id="btnExportFreqCsv" class="btn-primary">Baixar Frequência (.CSV)</button>
+              <button type="button" id="btnExportRankCsv" class="btn-primary">Baixar Ranking de Palavras (.CSV)</button>
+              <button type="button" id="btnExportSambasCsv" class="btn-secondary">Baixar Sambas Filtrados (.CSV)</button>
+              <button type="button" id="btnExportSambasJson" class="btn-secondary">Baixar Sambas Filtrados (.JSON)</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="data-panel pad-panel">
+          <header class="panel-header-plain">
+            <div>
+              <h2>Lista de Stopwords Ativa</h2>
+              <p class="panel-desc">Edite palavras separadas por espaço ou vírgula e aplique para recalcular na hora.</p>
+            </div>
+          </header>
+          <textarea id="stopwordsEditor" class="stopwords-textarea" rows="12" aria-label="Editor de stopwords"></textarea>
+          <div class="btn-row" style="margin-top: 12px;">
+            <button type="button" id="btnSaveStopwords" class="btn-primary">Aplicar stopwords</button>
+            <button type="button" id="btnResetStopwords" class="btn-secondary">Restaurar padrão</button>
+          </div>
+          <p id="stopwordsFeedback" class="inline-feedback" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- DRAWER DE VERIFICAÇÃO DE PALAVRA -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+  <aside id="wordDrawer" class="word-drawer hidden" role="dialog" aria-modal="true" aria-labelledby="drawerWordTitle">
+    <div class="drawer-header">
+      <div>
+        <h2 id="drawerWordTitle">Palavra</h2>
+        <p id="drawerWordStats" class="drawer-stats"></p>
+      </div>
+      <button type="button" id="btnCloseDrawer" class="btn-icon" aria-label="Fechar painel de verificação">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="drawer-analytics" id="drawerAnalytics"></div>
+      <div class="drawer-toolbar">
+        <input type="search" id="drawerOccurrenceSearch" placeholder="Filtrar ocorrências por escola, ano ou trecho…" autocomplete="off">
+        <span id="drawerShowingCount" class="drawer-count-label"></span>
+      </div>
+      <div id="drawerOccurrencesList" class="occurrences-list"></div>
+      <div id="drawerMoreWrap" class="drawer-more-wrap"></div>
+    </div>
+  </aside>
+
+  <script src="data/sambas.js"></script>
+  <script src="data/forecast_2027.js"></script>
+  <script src="data/school_logos.js"></script>
+  <script src="data/enredos_index.js"></script>
+  <script src="app.js"></script>
+  <script src="moneyball.js"></script>
+  <script src="enredos.js"></script>
+  <script src="profiles.js"></script>
+</body>
+</html>

@@ -1,0 +1,987 @@
+{
+  "meta": {
+    "generated_at": "2026-12-03T00:00:53-03:00",
+    "elapsed_seconds": 302.39,
+    "overall_verdict": "PASS COM RESSALVAS (Ranking válido; calibração probabilística precisa de ajustes)",
+    "status_counts": {
+      "PASS": 5,
+      "WARN": 3,
+      "FAIL": 0
+    }
+  },
+  "pillars": {
+    "p1": {
+      "pillar": "Pilar 1 — Integridade de Dados & Paridade",
+      "status": "WARN",
+      "checks": [
+        {
+          "name": "sambas.json GE patched validation",
+          "status": "WARN",
+          "detail": "GE rows=487 (1990-2026), warnings=['1998: duplicate positions [1]', '2002: 14 rows but expected 15', '2011: 10 rows but expected 12', '2011: duplicate positions [2]', '2017: duplicate positions [1]']"
+        },
+        {
+          "name": "sambas.json GE raw vs patched (2011 & ties)",
+          "status": "WARN",
+          "detail": "Raw GE=486 vs Patched GE=487; 2011 raw GE=9/14 vs patched=10; raw_val_warns=['1998: duplicate positions [1]', '2002: 14 rows but expected 15', '2011: 9 rows but expected 12', '2017: duplicate positions [1]']; clean_warns=0; run_blind_test aplica clean_ge_positions=True"
+        },
+        {
+          "name": "forecast_2027.json schema & NaN check",
+          "status": "PASS",
+          "detail": "schools=12, missing_or_nan=[]"
+        },
+        {
+          "name": "Sincronismo forecast_2027.json vs blind_test_10y.json",
+          "status": "PASS",
+          "detail": "forecast_2027=2026-12-02T23:50:38-03:00 vs blind_test_10y=2026-12-02T23:54:31-03:00 (dossiê 10 anos desatualizado=False)"
+        }
+      ],
+      "raw_ge_count": 486,
+      "patched_ge_count": 487,
+      "forecast_generated_at": "2026-12-02T23:50:38-03:00",
+      "blind_test_generated_at": "2026-12-02T23:54:31-03:00"
+    },
+    "p2": {
+      "pillar": "Pilar 2 — Zero-Leakage & Causalidade",
+      "status": "WARN",
+      "checks": [
+        {
+          "name": "Teste de envenenamento futuro (2020 e 2025) no pipeline cego",
+          "status": "PASS",
+          "detail": "[{'year': 2020, 'passed': True, 'hyperparams_match': True, 'max_diff_blended': 0.0, 'max_diff_main': 0.0, 'max_diff_quesitos': 0.0}, {'year': 2025, 'passed': True, 'hyperparams_match': True, 'max_diff_blended': 0.0, 'max_diff_main': 0.0, 'max_diff_quesitos': 0.0}]"
+        },
+        {
+          "name": "Causalidade do backtest interno (train_forecast_2027.run_walk_forward_backtest_v2)",
+          "status": "WARN",
+          "detail": "usa_LOYO_calibracao=True, usa_q_weights_global=True. O backtest embutido em forecast_2027.json usa q_weights (2015-2026) e calibração LOYO com anos futuros; apenas o Time-Machine Blind Test (Pilar 3) é 100% causal."
+        }
+      ],
+      "poison_tests": [
+        {
+          "year": 2020,
+          "passed": true,
+          "hyperparams_match": true,
+          "max_diff_blended": 0.0,
+          "max_diff_main": 0.0,
+          "max_diff_quesitos": 0.0
+        },
+        {
+          "year": 2025,
+          "passed": true,
+          "hyperparams_match": true,
+          "max_diff_blended": 0.0,
+          "max_diff_main": 0.0,
+          "max_diff_quesitos": 0.0
+        }
+      ]
+    },
+    "p3": {
+      "pillar": "Pilar 3 — Blind Test 10 Anos Atualizado (2016–2026)",
+      "status": "PASS",
+      "beats_all_baselines_rank": true,
+      "bss_win_negative": false,
+      "summary": {
+        "v2_critic": {
+          "years": 10,
+          "total_parades": 124,
+          "mae_pos_year_avg": 1.95,
+          "mae_pos_global": 1.97,
+          "spearman_avg": 0.691,
+          "years_spearman_ge_05": 7,
+          "years_spearman_ge_07": 6,
+          "top6_hits_avg": 4.6,
+          "top6_accuracy_pct": 76.7,
+          "champ_exact_count": 2,
+          "champ_top3_count": 7,
+          "champ_top5_count": 7,
+          "reb_bottom3_count": 10,
+          "reb_exact_count": 9,
+          "err_eq_0_pct": 22.6,
+          "err_le_1_pct": 58.9,
+          "err_le_2_pct": 71.0,
+          "err_le_3_pct": 82.3,
+          "brier_win": 0.0644,
+          "brier_top6": 0.1538,
+          "brier_reb": 0.0171,
+          "bss_win_pct": 13.1,
+          "bss_top6_pct": 38.3,
+          "bss_reb_pct": 76.9,
+          "ic80_cov_pct": 86.3,
+          "avg_ic80_width": 6.43,
+          "kendall_tau_avg": 0.568
+        },
+        "v2_pure": {
+          "years": 10,
+          "total_parades": 124,
+          "mae_pos_year_avg": 2.22,
+          "mae_pos_global": 2.24,
+          "spearman_avg": 0.604,
+          "years_spearman_ge_05": 7,
+          "years_spearman_ge_07": 4,
+          "top6_hits_avg": 4.2,
+          "top6_accuracy_pct": 70.0,
+          "champ_exact_count": 3,
+          "champ_top3_count": 6,
+          "champ_top5_count": 6,
+          "reb_bottom3_count": 10,
+          "reb_exact_count": 8,
+          "err_eq_0_pct": 23.4,
+          "err_le_1_pct": 50.8,
+          "err_le_2_pct": 66.1,
+          "err_le_3_pct": 78.2,
+          "brier_win": 0.0664,
+          "brier_top6": 0.1809,
+          "brier_reb": 0.026,
+          "bss_win_pct": 10.4,
+          "bss_top6_pct": 27.4,
+          "bss_reb_pct": 64.9,
+          "ic80_cov_pct": 83.9,
+          "avg_ic80_width": 6.5,
+          "kendall_tau_avg": 0.475
+        },
+        "baseline_inertia": {
+          "years": 10,
+          "total_parades": 124,
+          "mae_pos_year_avg": 2.6,
+          "mae_pos_global": 2.63,
+          "spearman_avg": 0.515,
+          "years_spearman_ge_05": 4,
+          "years_spearman_ge_07": 3,
+          "top6_hits_avg": 4.2,
+          "top6_accuracy_pct": 70.0,
+          "champ_exact_count": 0,
+          "champ_top3_count": 4,
+          "champ_top5_count": 6,
+          "reb_bottom3_count": 9,
+          "reb_exact_count": 7,
+          "err_eq_0_pct": 16.9,
+          "err_le_1_pct": 39.5,
+          "err_le_2_pct": 59.7,
+          "err_le_3_pct": 75.0
+        },
+        "baseline_critic_only": {
+          "years": 10,
+          "total_parades": 124,
+          "mae_pos_year_avg": 2.57,
+          "mae_pos_global": 2.56,
+          "spearman_avg": 0.571,
+          "years_spearman_ge_05": 7,
+          "years_spearman_ge_07": 2,
+          "top6_hits_avg": 4.3,
+          "top6_accuracy_pct": 71.7,
+          "champ_exact_count": 2,
+          "champ_top3_count": 4,
+          "champ_top5_count": 9,
+          "reb_bottom3_count": 5,
+          "reb_exact_count": 3,
+          "err_eq_0_pct": 13.7,
+          "err_le_1_pct": 39.5,
+          "err_le_2_pct": 54.8,
+          "err_le_3_pct": 69.4
+        },
+        "baseline_random": {
+          "mae_pos_year_avg": 4.11,
+          "spearman_avg": -0.0,
+          "top6_hits_avg": 2.91,
+          "champ_top1_pct": 8.1,
+          "champ_top3_pct": 24.1,
+          "reb_bottom3_pct": 24.3,
+          "err_le_2_pct": 36.5
+        }
+      },
+      "vs_stale_2026_11_27": {
+        "old_mae": 1.95,
+        "new_mae": 1.95,
+        "old_spearman": 0.691,
+        "new_spearman": 0.691,
+        "old_top6": 4.6,
+        "new_top6": 4.6,
+        "old_bss_win_pct": 13.1,
+        "new_bss_win_pct": 13.1,
+        "old_bss_top6_pct": 38.3,
+        "new_bss_top6_pct": 38.3,
+        "old_bss_reb_pct": 76.9,
+        "new_bss_reb_pct": 76.9,
+        "old_ic80_cov_pct": 86.3,
+        "new_ic80_cov_pct": 86.3
+      },
+      "by_year": [
+        {
+          "year": 2016,
+          "n_schools": 12,
+          "champs_real": [
+            "Estação Primeira de Mangueira"
+          ],
+          "mae_v2": 1.33,
+          "spearman_v2": 0.811,
+          "kendall_v2": 0.697,
+          "top6_v2": 5,
+          "champ_pred_rank": 7,
+          "reb_bottom3": 1,
+          "ic80_cov_pct": 91.7,
+          "cal_scale": 0.5,
+          "mae_inertia": 2.67,
+          "mae_critic_only": 1.83
+        },
+        {
+          "year": 2017,
+          "n_schools": 12,
+          "champs_real": [
+            "Portela"
+          ],
+          "mae_v2": 2.5,
+          "spearman_v2": 0.448,
+          "kendall_v2": 0.394,
+          "top6_v2": 5,
+          "champ_pred_rank": 3,
+          "reb_bottom3": 1,
+          "ic80_cov_pct": 83.3,
+          "cal_scale": 0.45,
+          "mae_inertia": 2.67,
+          "mae_critic_only": 2.5
+        },
+        {
+          "year": 2018,
+          "n_schools": 13,
+          "champs_real": [
+            "Beija-Flor de Nilópolis"
+          ],
+          "mae_v2": 1.69,
+          "spearman_v2": 0.769,
+          "kendall_v2": 0.641,
+          "top6_v2": 4,
+          "champ_pred_rank": 1,
+          "reb_bottom3": 1,
+          "ic80_cov_pct": 76.9,
+          "cal_scale": 0.4,
+          "mae_inertia": 3.08,
+          "mae_critic_only": 2.0
+        },
+        {
+          "year": 2019,
+          "n_schools": 14,
+          "champs_real": [
+            "Estação Primeira de Mangueira"
+          ],
+          "mae_v2": 2.86,
+          "spearman_v2": 0.451,
+          "kendall_v2": 0.407,
+          "top6_v2": 4,
+          "champ_pred_rank": 2,
+          "reb_bottom3": 1,
+          "ic80_cov_pct": 71.4,
+          "cal_scale": 0.5,
+          "mae_inertia": 3.57,
+          "mae_critic_only": 2.43
+        },
+        {
+          "year": 2020,
+          "n_schools": 13,
+          "champs_real": [
+            "Unidos do Viradouro"
+          ],
+          "mae_v2": 3.08,
+          "spearman_v2": 0.527,
+          "kendall_v2": 0.359,
+          "top6_v2": 4,
+          "champ_pred_rank": 9,
+          "reb_bottom3": 1,
+          "ic80_cov_pct": 84.6,
+          "cal_scale": 0.5,
+          "mae_inertia": 3.23,
+          "mae_critic_only": 2.15
+        },
+        {
+          "year": 2022,
+          "n_schools": 12,
+          "champs_real": [
+            "Acadêmicos do Grande Rio"
+          ],
+          "mae_v2": 1.33,
+          "spearman_v2": 0.867,
+          "kendall_v2": 0.697,
+          "top6_v2": 4,
+          "champ_pred_rank": 2,
+          "reb_bottom3": 1,
+          "ic80_cov_pct": 100.0,
+          "cal_scale": 0.45,
+          "mae_inertia": 1.83,
+          "mae_critic_only": 3.17
+        },
+        {
+          "year": 2023,
+          "n_schools": 12,
+          "champs_real": [
+            "Imperatriz Leopoldinense"
+          ],
+          "mae_v2": 2.83,
+          "spearman_v2": 0.483,
+          "kendall_v2": 0.333,
+          "top6_v2": 5,
+          "champ_pred_rank": 6,
+          "reb_bottom3": 1,
+          "ic80_cov_pct": 75.0,
+          "cal_scale": 0.4,
+          "mae_inertia": 2.67,
+          "mae_critic_only": 3.67
+        },
+        {
+          "year": 2024,
+          "n_schools": 12,
+          "champs_real": [
+            "Unidos do Viradouro"
+          ],
+          "mae_v2": 1.5,
+          "spearman_v2": 0.797,
+          "kendall_v2": 0.636,
+          "top6_v2": 5,
+          "champ_pred_rank": 1,
+          "reb_bottom3": 1,
+          "ic80_cov_pct": 91.7,
+          "cal_scale": 0.45,
+          "mae_inertia": 2.17,
+          "mae_critic_only": 3.33
+        },
+        {
+          "year": 2025,
+          "n_schools": 12,
+          "champs_real": [
+            "Beija-Flor de Nilópolis"
+          ],
+          "mae_v2": 1.0,
+          "spearman_v2": 0.93,
+          "kendall_v2": 0.818,
+          "top6_v2": 5,
+          "champ_pred_rank": 2,
+          "reb_bottom3": 1,
+          "ic80_cov_pct": 100.0,
+          "cal_scale": 0.4,
+          "mae_inertia": 1.83,
+          "mae_critic_only": 2.5
+        },
+        {
+          "year": 2026,
+          "n_schools": 12,
+          "champs_real": [
+            "Unidos do Viradouro"
+          ],
+          "mae_v2": 1.33,
+          "spearman_v2": 0.825,
+          "kendall_v2": 0.697,
+          "top6_v2": 5,
+          "champ_pred_rank": 2,
+          "reb_bottom3": 1,
+          "ic80_cov_pct": 91.7,
+          "cal_scale": 0.35,
+          "mae_inertia": 2.33,
+          "mae_critic_only": 2.17
+        }
+      ]
+    },
+    "p4": {
+      "pillar": "Pilar 4 — Significância Estatística (Bootstrap & Permutação)",
+      "status": "PASS",
+      "parade_level_124": {
+        "v2_vs_inertia_err": {
+          "n": 124,
+          "mean_diff": 0.6613,
+          "ci95_low": 0.2903,
+          "ci95_high": 1.0242,
+          "p_value_one_sided": 0.0002
+        },
+        "v2_vs_critic_only_err": {
+          "n": 124,
+          "mean_diff": 0.5968,
+          "ci95_low": 0.1371,
+          "ci95_high": 1.0484,
+          "p_value_one_sided": 0.006
+        },
+        "v2_vs_v2_pure_err": {
+          "n": 124,
+          "mean_diff": 0.2742,
+          "ci95_low": 0.0321,
+          "ci95_high": 0.5323,
+          "p_value_one_sided": 0.0153
+        }
+      },
+      "year_level_10": {
+        "v2_vs_random_mae": {
+          "n": 10,
+          "mean_diff": 2.1636,
+          "ci95_low": 1.7496,
+          "ci95_high": 2.5455,
+          "p_value_one_sided": 0.0,
+          "perm_p": 0.0009
+        },
+        "v2_vs_inertia_mae": {
+          "n": 10,
+          "mean_diff": 0.6586,
+          "ci95_low": 0.3522,
+          "ci95_high": 0.9535,
+          "p_value_one_sided": 0.0,
+          "perm_p": 0.0044
+        },
+        "v2_vs_critic_only_mae": {
+          "n": 10,
+          "mean_diff": 0.6289,
+          "ci95_low": 0.0668,
+          "ci95_high": 1.1718,
+          "p_value_one_sided": 0.0149,
+          "perm_p": 0.0421
+        },
+        "v2_vs_v2_pure_mae": {
+          "n": 10,
+          "mean_diff": 0.2784,
+          "ci95_low": 0.0965,
+          "ci95_high": 0.4756,
+          "p_value_one_sided": 0.0001,
+          "perm_p": 0.0134
+        },
+        "v2_vs_random_spearman": {
+          "n": 10,
+          "mean_diff": 0.691,
+          "ci95_low": 0.5763,
+          "ci95_high": 0.8006,
+          "p_value_one_sided": 0.0,
+          "perm_p": 0.001
+        },
+        "v2_vs_inertia_spearman": {
+          "n": 10,
+          "mean_diff": 0.1761,
+          "ci95_low": 0.1049,
+          "ci95_high": 0.2528,
+          "p_value_one_sided": 0.0,
+          "perm_p": 0.0014
+        },
+        "v2_vs_critic_only_spearman": {
+          "n": 10,
+          "mean_diff": 0.1199,
+          "ci95_low": -0.0278,
+          "ci95_high": 0.2699,
+          "p_value_one_sided": 0.0595,
+          "perm_p": 0.0849
+        },
+        "v2_vs_v2_pure_spearman": {
+          "n": 10,
+          "mean_diff": 0.0867,
+          "ci95_low": 0.0461,
+          "ci95_high": 0.1293,
+          "p_value_one_sided": 0.0001,
+          "perm_p": 0.0039
+        }
+      }
+    },
+    "p5": {
+      "pillar": "Pilar 5 — Calibração Probabilística & Sensibilidade floor_lambda",
+      "status": "WARN",
+      "current_v2_calibration": {
+        "floor_lambda": 0.05,
+        "t_df": 4.0,
+        "mae": 1.95,
+        "spearman": 0.691,
+        "ic80_cov_pct": 86.3,
+        "ic80_width": 6.48,
+        "title": {
+          "brier": 0.0642,
+          "brier_unif": 0.0741,
+          "bss_pct": 13.4,
+          "logloss": 0.2449,
+          "logloss_unif": 0.2802,
+          "ll_skill_pct": 12.6,
+          "ece": 0.0093,
+          "bins": [
+            {
+              "bin": "0.0-0.2",
+              "n": 106,
+              "mean_pred_pct": 4.04,
+              "emp_freq_pct": 3.77
+            },
+            {
+              "bin": "0.2-0.4",
+              "n": 15,
+              "mean_pred_pct": 28.65,
+              "emp_freq_pct": 26.67
+            },
+            {
+              "bin": "0.4-0.6",
+              "n": 3,
+              "mean_pred_pct": 47.46,
+              "emp_freq_pct": 66.67
+            },
+            {
+              "bin": "0.6-0.8",
+              "n": 0,
+              "mean_pred_pct": null,
+              "emp_freq_pct": null
+            },
+            {
+              "bin": "0.8-1.0",
+              "n": 0,
+              "mean_pred_pct": null,
+              "emp_freq_pct": null
+            }
+          ]
+        },
+        "top3": {
+          "brier": 0.1663,
+          "brier_unif": 0.1832,
+          "bss_pct": 9.2,
+          "logloss": 0.5243,
+          "logloss_unif": 0.5529,
+          "ll_skill_pct": 5.2,
+          "ece": 0.1098,
+          "bins": [
+            {
+              "bin": "0.0-0.2",
+              "n": 72,
+              "mean_pred_pct": 5.82,
+              "emp_freq_pct": 15.28
+            },
+            {
+              "bin": "0.2-0.4",
+              "n": 21,
+              "mean_pred_pct": 32.01,
+              "emp_freq_pct": 9.52
+            },
+            {
+              "bin": "0.4-0.6",
+              "n": 15,
+              "mean_pred_pct": 52.14,
+              "emp_freq_pct": 46.67
+            },
+            {
+              "bin": "0.6-0.8",
+              "n": 13,
+              "mean_pred_pct": 67.22,
+              "emp_freq_pct": 61.54
+            },
+            {
+              "bin": "0.8-1.0",
+              "n": 3,
+              "mean_pred_pct": 84.21,
+              "emp_freq_pct": 66.67
+            }
+          ]
+        },
+        "top6": {
+          "brier": 0.1534,
+          "brier_unif": 0.2491,
+          "bss_pct": 38.4,
+          "logloss": 0.4648,
+          "logloss_unif": 0.6914,
+          "ll_skill_pct": 32.8,
+          "ece": 0.0488,
+          "bins": [
+            {
+              "bin": "0.0-0.2",
+              "n": 39,
+              "mean_pred_pct": 8.4,
+              "emp_freq_pct": 10.26
+            },
+            {
+              "bin": "0.2-0.4",
+              "n": 17,
+              "mean_pred_pct": 30.0,
+              "emp_freq_pct": 35.29
+            },
+            {
+              "bin": "0.4-0.6",
+              "n": 12,
+              "mean_pred_pct": 46.64,
+              "emp_freq_pct": 58.33
+            },
+            {
+              "bin": "0.6-0.8",
+              "n": 18,
+              "mean_pred_pct": 69.76,
+              "emp_freq_pct": 55.56
+            },
+            {
+              "bin": "0.8-1.0",
+              "n": 38,
+              "mean_pred_pct": 88.08,
+              "emp_freq_pct": 86.84
+            }
+          ]
+        },
+        "relegation": {
+          "brier": 0.0168,
+          "brier_unif": 0.0741,
+          "bss_pct": 77.3,
+          "logloss": 0.0711,
+          "logloss_unif": 0.2802,
+          "ll_skill_pct": 74.6,
+          "ece": 0.0317,
+          "bins": [
+            {
+              "bin": "0.0-0.2",
+              "n": 114,
+              "mean_pred_pct": 2.6,
+              "emp_freq_pct": 0.88
+            },
+            {
+              "bin": "0.2-0.4",
+              "n": 0,
+              "mean_pred_pct": null,
+              "emp_freq_pct": null
+            },
+            {
+              "bin": "0.4-0.6",
+              "n": 0,
+              "mean_pred_pct": null,
+              "emp_freq_pct": null
+            },
+            {
+              "bin": "0.6-0.8",
+              "n": 10,
+              "mean_pred_pct": 70.38,
+              "emp_freq_pct": 90.0
+            },
+            {
+              "bin": "0.8-1.0",
+              "n": 0,
+              "mean_pred_pct": null,
+              "emp_freq_pct": null
+            }
+          ]
+        }
+      },
+      "cal_scale_by_year": {
+        "2016": 0.5,
+        "2017": 0.45,
+        "2018": 0.4,
+        "2019": 0.5,
+        "2020": 0.5,
+        "2022": 0.45,
+        "2023": 0.4,
+        "2024": 0.45,
+        "2025": 0.4,
+        "2026": 0.35
+      },
+      "cal_scale_2027": 0.35,
+      "cal_scale_boundary_hits": [
+        2026,
+        2027
+      ],
+      "sensitivity_sweep": [
+        {
+          "floor_lambda": 0.0,
+          "t_df": 4.0,
+          "mae": 1.95,
+          "spearman": 0.691,
+          "ic80_cov_pct": 84.7,
+          "bss_win_pct": 13.7,
+          "bss_top3_pct": 8.1,
+          "bss_top6_pct": 38.0,
+          "bss_reb_pct": 78.6,
+          "ll_win": 0.2499,
+          "ll_top6": 0.4678,
+          "ll_reb": 0.0655,
+          "ll_skill_win_pct": 10.8,
+          "ll_skill_top6_pct": 32.3,
+          "ll_skill_reb_pct": 76.6
+        },
+        {
+          "floor_lambda": 0.05,
+          "t_df": 4.0,
+          "mae": 1.95,
+          "spearman": 0.691,
+          "ic80_cov_pct": 86.3,
+          "bss_win_pct": 14.0,
+          "bss_top3_pct": 9.4,
+          "bss_top6_pct": 38.4,
+          "bss_reb_pct": 77.2,
+          "ll_win": 0.2436,
+          "ll_top6": 0.465,
+          "ll_reb": 0.071,
+          "ll_skill_win_pct": 13.1,
+          "ll_skill_top6_pct": 32.7,
+          "ll_skill_reb_pct": 74.7
+        },
+        {
+          "floor_lambda": 0.1,
+          "t_df": 4.0,
+          "mae": 1.95,
+          "spearman": 0.691,
+          "ic80_cov_pct": 88.7,
+          "bss_win_pct": 14.1,
+          "bss_top3_pct": 10.6,
+          "bss_top6_pct": 38.6,
+          "bss_reb_pct": 75.6,
+          "ll_win": 0.2396,
+          "ll_top6": 0.4658,
+          "ll_reb": 0.0767,
+          "ll_skill_win_pct": 14.5,
+          "ll_skill_top6_pct": 32.6,
+          "ll_skill_reb_pct": 72.6
+        },
+        {
+          "floor_lambda": 0.15,
+          "t_df": 4.0,
+          "mae": 1.95,
+          "spearman": 0.691,
+          "ic80_cov_pct": 88.7,
+          "bss_win_pct": 14.2,
+          "bss_top3_pct": 11.5,
+          "bss_top6_pct": 38.6,
+          "bss_reb_pct": 73.7,
+          "ll_win": 0.2371,
+          "ll_top6": 0.4687,
+          "ll_reb": 0.0827,
+          "ll_skill_win_pct": 15.4,
+          "ll_skill_top6_pct": 32.2,
+          "ll_skill_reb_pct": 70.5
+        },
+        {
+          "floor_lambda": 0.25,
+          "t_df": 4.0,
+          "mae": 1.95,
+          "spearman": 0.691,
+          "ic80_cov_pct": 89.5,
+          "bss_win_pct": 14.0,
+          "bss_top3_pct": 12.9,
+          "bss_top6_pct": 37.7,
+          "bss_reb_pct": 69.1,
+          "ll_win": 0.2348,
+          "ll_top6": 0.4794,
+          "ll_reb": 0.0954,
+          "ll_skill_win_pct": 16.2,
+          "ll_skill_top6_pct": 30.7,
+          "ll_skill_reb_pct": 66.0
+        },
+        {
+          "floor_lambda": 0.4,
+          "t_df": 4.0,
+          "mae": 1.95,
+          "spearman": 0.691,
+          "ic80_cov_pct": 91.9,
+          "bss_win_pct": 13.0,
+          "bss_top3_pct": 13.6,
+          "bss_top6_pct": 34.6,
+          "bss_reb_pct": 60.1,
+          "ll_win": 0.2356,
+          "ll_top6": 0.5045,
+          "ll_reb": 0.1167,
+          "ll_skill_win_pct": 15.9,
+          "ll_skill_top6_pct": 27.0,
+          "ll_skill_reb_pct": 58.3
+        },
+        {
+          "floor_lambda": 0.05,
+          "t_df": 8.0,
+          "mae": 1.95,
+          "spearman": 0.691,
+          "ic80_cov_pct": 84.7,
+          "bss_win_pct": 13.4,
+          "bss_top3_pct": 8.1,
+          "bss_top6_pct": 38.1,
+          "bss_reb_pct": 78.4,
+          "ll_win": 0.2509,
+          "ll_top6": 0.4678,
+          "ll_reb": 0.0669,
+          "ll_skill_win_pct": 10.5,
+          "ll_skill_top6_pct": 32.3,
+          "ll_skill_reb_pct": 76.1
+        },
+        {
+          "floor_lambda": 0.05,
+          "t_df": 30.0,
+          "mae": 1.95,
+          "spearman": 0.691,
+          "ic80_cov_pct": 83.9,
+          "bss_win_pct": 14.0,
+          "bss_top3_pct": 7.4,
+          "bss_top6_pct": 37.5,
+          "bss_reb_pct": 79.1,
+          "ll_win": 0.2531,
+          "ll_top6": 0.4732,
+          "ll_reb": 0.0637,
+          "ll_skill_win_pct": 9.7,
+          "ll_skill_top6_pct": 31.6,
+          "ll_skill_reb_pct": 77.3
+        },
+        {
+          "floor_lambda": 0.4,
+          "t_df": 8.0,
+          "mae": 1.95,
+          "spearman": 0.691,
+          "ic80_cov_pct": 91.9,
+          "bss_win_pct": 12.9,
+          "bss_top3_pct": 13.3,
+          "bss_top6_pct": 35.2,
+          "bss_reb_pct": 61.8,
+          "ll_win": 0.2365,
+          "ll_top6": 0.5007,
+          "ll_reb": 0.1132,
+          "ll_skill_win_pct": 15.6,
+          "ll_skill_top6_pct": 27.6,
+          "ll_skill_reb_pct": 59.6
+        },
+        {
+          "floor_lambda": 0.4,
+          "t_df": 30.0,
+          "mae": 1.95,
+          "spearman": 0.691,
+          "ic80_cov_pct": 91.9,
+          "bss_win_pct": 13.4,
+          "bss_top3_pct": 13.3,
+          "bss_top6_pct": 35.4,
+          "bss_reb_pct": 63.1,
+          "ll_win": 0.2355,
+          "ll_top6": 0.4994,
+          "ll_reb": 0.1104,
+          "ll_skill_win_pct": 16.0,
+          "ll_skill_top6_pct": 27.8,
+          "ll_skill_reb_pct": 60.6
+        }
+      ]
+    },
+    "p6": {
+      "pillar": "Pilar 6 — Invariantes Monte Carlo, Coerência & Estabilidade de Seed (2027)",
+      "status": "PASS",
+      "conservation": {
+        "ok": true,
+        "sum_prob_campea": 100.01,
+        "sum_prob_podio": 299.99,
+        "sum_prob_top6": 599.99,
+        "sum_prob_rebaixamento": 100.01,
+        "dist_sum_issues": []
+      },
+      "ic80_vs_pos_distribution_mismatches": [],
+      "rank_inversions_in_forecast_2027": [],
+      "seed_stability_5x20k": {
+        "seeds": [
+          2027,
+          2028,
+          2029,
+          2030,
+          2031
+        ],
+        "max_prob_campea_range_pp": 0.81,
+        "max_prob_top6_range_pp": 0.89,
+        "schools_with_rank_swaps": {}
+      }
+    },
+    "p7": {
+      "pillar": "Pilar 7 — Diagnóstico de Features, Multicolinearidade & Ablação",
+      "status": "PASS",
+      "n_train_rows": 487,
+      "n_features": 17,
+      "min_corr_eigenvalue": 0.04106446,
+      "condition_number_std": 9.64,
+      "high_correlations_ge_070": [
+        {
+          "f1": "Força recente da escola (3 anos)",
+          "f2": "Tradição da escola (10 anos)",
+          "r": 0.954
+        }
+      ],
+      "ablation_baseline": {
+        "mae": 2.027,
+        "spearman": 0.664,
+        "top6": 4.5
+      },
+      "ablation_results": [
+        {
+          "variant": "Sem Crítica Pré-Desfile",
+          "mae": 2.289,
+          "delta_mae": 0.262,
+          "spearman": 0.578,
+          "delta_spearman": -0.086,
+          "top6": 4.3
+        },
+        {
+          "variant": "Sem Histórico da Escola (3a/10a/q_hist)",
+          "mae": 2.201,
+          "delta_mae": 0.174,
+          "spearman": 0.692,
+          "delta_spearman": 0.028,
+          "top6": 4.6
+        },
+        {
+          "variant": "Sem Carnavalesco",
+          "mae": 2.127,
+          "delta_mae": 0.1,
+          "spearman": 0.651,
+          "delta_spearman": -0.013,
+          "top6": 4.6
+        },
+        {
+          "variant": "Sem Intérprete + Compositores",
+          "mae": 2.027,
+          "delta_mae": 0.0,
+          "spearman": 0.667,
+          "delta_spearman": 0.003,
+          "top6": 4.5
+        },
+        {
+          "variant": "Sem Ordem/Noite de Desfile",
+          "mae": 2.138,
+          "delta_mae": 0.111,
+          "spearman": 0.645,
+          "delta_spearman": -0.019,
+          "top6": 4.5
+        },
+        {
+          "variant": "Sem Flag Recém-Promovida (subiu)",
+          "mae": 2.027,
+          "delta_mae": 0.0,
+          "spearman": 0.665,
+          "delta_spearman": 0.001,
+          "top6": 4.5
+        },
+        {
+          "variant": "Sem Letra/Afro/Sinopse",
+          "mae": 2.043,
+          "delta_mae": 0.016,
+          "spearman": 0.664,
+          "delta_spearman": 0.0,
+          "top6": 4.5
+        },
+        {
+          "variant": "Sem Blend por Quesito (blend_q=0)",
+          "mae": 1.978,
+          "delta_mae": -0.049,
+          "spearman": 0.681,
+          "delta_spearman": 0.017,
+          "top6": 4.6
+        }
+      ]
+    },
+    "p8": {
+      "pillar": "Pilar 8 — Estresse, Contrafactuais & Sub-Períodos",
+      "status": "PASS",
+      "counterfactuals": [
+        {
+          "name": "Queda de -0.30 na crítica da Beija-Flor",
+          "passed": true,
+          "score": "69.37 -> 59.19",
+          "prob_campea": "24.57% -> 1.56%"
+        },
+        {
+          "name": "Mover Beija-Flor para 1ª de Domingo (abertura)",
+          "passed": true,
+          "score": "69.37 -> 62.08"
+        },
+        {
+          "name": "Remoção de crítica da Beija-Flor (fallback gracioso)",
+          "passed": true,
+          "detail": "critic_z=0.0 e nenhum NaN na predição"
+        }
+      ],
+      "subperiods": {
+        "era_2_noites_2016_2024": {
+          "years": 8,
+          "mae": 2.14,
+          "spearman": 0.644,
+          "top6_hits": 4.5
+        },
+        "era_3_noites_2025_2026": {
+          "years": 2,
+          "mae": 1.17,
+          "spearman": 0.878,
+          "top6_hits": 5.0
+        }
+      }
+    }
+  }
+}

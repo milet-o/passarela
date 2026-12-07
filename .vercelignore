@@ -1,0 +1,11 @@
+# Arquivos que não precisam ir para o bundle estático da Vercel
+.git/
+scraper_cache/
+scripts/
+**/__pycache__/
+data/sambas.json
+data/sambas.csv
+data/forecast_2027.json
+data/blind_test_10y.json
+data/validation_report.json
+*.md

@@ -1,0 +1,877 @@
+{
+  "acaca": {
+    "termo": "Acaçá",
+    "origem": "Iorubá (Àkàṣà)",
+    "categoria": "religiosidade",
+    "resumo": "Iguaria ritual de milho branco cozido envolto em folha de bananeira, símbolo de paz e purificação.",
+    "definicao": "Oferenda fundamental no candomblé (associada especialmente a Oxalá e à firmeza do Ori), utilizada também para limpar o corpo físico ou ritualístico de impurezas e cargas negativas."
+  },
+  "adaro": {
+    "termo": "Adaró (Daró)",
+    "origem": "Iorubá / Candomblé",
+    "categoria": "religiosidade",
+    "resumo": "Toque rápido e vigoroso de atabaque consagrado a Oyá/Iansã, também chamado \"quebra-pratos\".",
+    "definicao": "Ritmo litúrgico do Candomblé executado pelos alabês especificamente para Oyá, marcado pela cadência acelerada e cortante que acompanha a dança guerreira e os giros tempestuosos da orixá."
+  },
+  "adinkra": {
+    "termo": "Adinkra",
+    "origem": "Akan (Gana)",
+    "categoria": "glossario",
+    "resumo": "Conjunto de ideogramas tradicionais akan que expressam provérbios, valores éticos e sabedorias ancestrais.",
+    "definicao": "Sistema de símbolos gráficos criados pelos povos akan para estampar tecidos funerários, cerâmicas e fachadas. Cada ideograma condensa um aforismo ou conceito filosófico — como o Sankofa, símbolo do aprendizado com o passado."
+  },
+  "agbe": {
+    "termo": "Agbê (Agbe)",
+    "origem": "Tabon / Iorubá-Gã",
+    "categoria": "glossario",
+    "resumo": "Música, dança e expressão ritual emblemática da identidade da comunidade Tabon em Gana.",
+    "definicao": "Tradição musical e coreográfica preservada pelos descendentes de afro-brasileiros em Acra, acompanhada pelo tambor malinwo e pelo agogô, com cantos responsoriais em iorubá. Também designa o instrumento de cabaça revestida de contas (xequerê/agbê) presente em ritos afro-atlânticos."
+  },
+  "ago": {
+    "termo": "Agô",
+    "origem": "Iorubá (àgò)",
+    "categoria": "religiosidade",
+    "resumo": "Pedido respeitoso de licença para entrar, passar ou iniciar um rito sagrado.",
+    "definicao": "Expressão litúrgica do candomblé e de outras tradições afro-brasileiras que significa 'com licença' ou 'dê passagem'. Pronunciada antes de adentrar um terreiro, saudar os orixás ou tomar a palavra em cerimônias, expressa humildade e respeito à ancestralidade."
+  },
+  "aguaguara": {
+    "termo": "Aguaguara",
+    "origem": "Pajelança Marajoara / Raiz Tupi",
+    "categoria": "religiosidade",
+    "resumo": "Entidade caruana primordial ligada à origem das cores e à pigmentação vermelha da ave guará.",
+    "definicao": "Na tradição oral marajoara transmitida por Zeneida Lima, Aguaguara foi a energia primordial que desceu à Terra para colorir tudo o que existe, batizada em referência à coloração escarlate que deu ao guará, ave emblemática das águas do Marajó."
+  },
+  "aguere": {
+    "termo": "Agueré (Aguerê)",
+    "origem": "Iorubá / Candomblé Ketu",
+    "categoria": "religiosidade",
+    "resumo": "Toque de atabaque e dança sagrada dedicados a Oxóssi no candomblé Ketu.",
+    "definicao": "Ritmo ágil e cadenciado executado pelos ogãs nos atabaques rum, rumpi e lê para acompanhar a dança de Oxóssi nos barracões de candomblé. A coreografia mimetiza os passos espreitadores do caçador na mata, o retesar do arco e o disparo do ofá."
+  },
+  "aguia-portela": {
+    "termo": "Águia da Portela",
+    "origem": "Heráldica e Memória Portelense",
+    "categoria": "escola",
+    "resumo": "Símbolo maior da Portela, ave altaneira associada à majestade e ao Espírito Santo.",
+    "definicao": "Adotada desde as primeiras décadas da escola de Oswaldo Cruz e Madureira, a Águia personifica a altivez da Portela nos abre-alas da Sapucaí e dialoga com a tradição devocional de que a agremiação nasceu sob a graça do Espírito Santo."
+  },
+  "ajere": {
+    "termo": "Ajerê",
+    "origem": "Iorubá / Candomblé",
+    "categoria": "religiosidade",
+    "resumo": "Ritual e tacho com fogo equilibrado na cabeça por Oyá em festejos ligados a Xangô.",
+    "definicao": "Cerimônia presente em festas dedicadas a Xangô na qual Oyá dança em volta da fogueira carregando na cabeça um recipiente perfurado com brasas acesas — demonstrando domínio sobre o fogo sem se queimar. O termo também nomeia o próprio tacho ritual."
+  },
+  "akan": {
+    "termo": "Akan",
+    "origem": "África Ocidental (Gana / Costa do Marfim)",
+    "categoria": "historia",
+    "resumo": "Grupo étnico-linguístico majoritário em Gana, que inclui povos como os ashanti e os fanti.",
+    "definicao": "Conjunto de povos da África Ocidental que compartilham raízes linguísticas, organização social matrilinear e um rico patrimônio filosófico e artístico, incluindo os tecidos kente e a simbologia adinkra. Entre seus subgrupos destacam-se os ashanti e os fanti, fundamentais na acolhida aos retornados brasileiros na Costa do Ouro."
+  },
+  "akara": {
+    "termo": "Akará",
+    "origem": "Iorubá (Àkàrà)",
+    "categoria": "religiosidade",
+    "resumo": "Termo iorubá que significa \"bola de fogo\" e dá nome ao acarajé ofertado a Oyá.",
+    "definicao": "Na língua iorubá e nos mitos de Oyá e Xangô, akará designa a bola de fogo que a orixá ingere e expele pela boca em sinal de paixão e poder. Na culinária sagrada afro-brasileira, origina o acarajé (bolinho de feijão-fradinho frito no dendê)."
+  },
+  "alafia": {
+    "termo": "Alafiá",
+    "origem": "Iorubá (Àláfíà)",
+    "categoria": "religiosidade",
+    "resumo": "Palavra iorubá que significa paz, bem-estar, saúde e plena abertura nos oráculos.",
+    "definicao": "Termo iorubá associado à tranquilidade, prosperidade e harmonia. Nos jogos divinatórios tradicionais (como a queda do obì ou os búzios), alafiá indica resposta aberta e plenamente favorável."
+  },
+  "america-invertida": {
+    "termo": "América Invertida",
+    "origem": "Uruguai (Joaquín Torres García, 1943)",
+    "categoria": "historia",
+    "resumo": "Desenho-manifesto de Joaquín Torres García que coloca o Sul no topo do mapa.",
+    "definicao": "Célebre desenho a nanquim de 1943 do artista uruguaio Joaquín Torres García (1874–1949), ligado ao manifesto da Escuela del Sur ('Nuestro norte es el Sur'). Ao virar o continente sul-americano de cabeça para baixo, questiona a cartografia eurocêntrica e afirma a autonomia estética e política latino-americana."
+  },
+  "ananse": {
+    "termo": "Ananse (Kwaku Ananse)",
+    "origem": "Akan / Ashanti (Gana)",
+    "categoria": "religiosidade",
+    "resumo": "Ser divino meio humano e meio aranha do povo Ashanti, conquistador das histórias do universo.",
+    "definicao": "Segundo a mitologia akan, Ananse teceu uma teia de prata até o céu do deus supremo Nyame e venceu quatro provas (capturar o leopardo Osebo, a serpente Onini, os marimbondos Mmbooro e a feiticeira Mootia) para obter a cabaça das histórias. Ao descer, o recipiente se partiu e os contos se espalharam pelo mundo, tornando a teia de Ananse símbolo de coesão social e narrativa."
+  },
+  "anhanga": {
+    "termo": "Anhanga",
+    "origem": "Tupi (Anhangá)",
+    "categoria": "religiosidade",
+    "resumo": "Força ancestral protetora da floresta e dos animais que pune quem desrespeita seus mistérios.",
+    "definicao": "Entidade antiga da cosmologia tupi e amazônica; guarda a biodiversidade e cobra rigorosamente dos humanos o respeito às matas e aos chamados espirituais, podendo manifestar sua advertência por meio de provações ou marcas físicas ('flecha de Anhanga')."
+  },
+  "antropofagia": {
+    "termo": "Antropofagia (Manifesto Antropofágico)",
+    "origem": "Modernismo brasileiro (Oswald de Andrade, 1928)",
+    "categoria": "historia",
+    "resumo": "Conceito cultural de devoração crítica da cultura estrangeira para recriar identidade própria.",
+    "definicao": "Formulado por Oswald de Andrade no Manifesto Antropófago (1928) — 'Tupi or not tupi, that is the question' — a partir do episódio histórico de 1556 em que os indígenas Caetés devoraram o bispo português Dom Pero Fernandes Sardinha. Propõe assimilar e transformar criticamente as referências do colonizador em força autônoma."
+  },
+  "apontador": {
+    "termo": "Apontador",
+    "origem": "Português brasileiro / Cultura popular carioca",
+    "categoria": "glossario",
+    "resumo": "Anotador das apostas do jogo do bicho nas esquinas e bancas urbanas.",
+    "definicao": "Figura típica da economia informal do Rio de Janeiro desde o fim do século XIX, responsável por registrar no papel os palpites dos apostadores do jogo do bicho — prática criada pelo Barão de Drummond em 1892 no Jardim Zoológico e logo difundida pelas ruas do Centro."
+  },
+  "arraia": {
+    "termo": "Arraiá",
+    "origem": "Português brasileiro (de arraial)",
+    "categoria": "glossario",
+    "resumo": "Festa popular junina com bandeirinhas, quadrilhas, fogueira e comidas típicas.",
+    "definicao": "Variação popular de \"arraial\" usada para designar os festejos de junho dedicados a Santo Antônio, São João e São Pedro, marcados por música de sanfona, balões, barraquinhas e devoção comunitária."
+  },
+  "atabaque": {
+    "termo": "Atabaque",
+    "origem": "Árabe-ibérico / Tradição Afro-brasileira",
+    "categoria": "glossario",
+    "resumo": "Tambor sagrado de percussão manual ou com varetas usado para invocar orixás e guias nos terreiros.",
+    "definicao": "Instrumento membranofone cônico de madeira e couro utilizado nos rituais de Candomblé, Umbanda e batuques. No Candomblé de tradição ketu, organiza-se em trio — rum (grave), rumpi (médio) e lê (agudo) —, conduzindo os toques litúrgicos e o transe."
+  },
+  "aui": {
+    "termo": "Auí",
+    "origem": "Mitologia Marajoara (Zeneida Lima)",
+    "categoria": "religiosidade",
+    "resumo": "Ser primordial incumbido pelo Girador de povoar as águas, cuja desobediência originou os caruanas.",
+    "definicao": "Segundo a narrativa mítica recolhida por Zeneida Lima em 'O Mundo Místico dos Caruanas da Ilha do Marajó', Auí recebeu autoridade sobre o mundo aquático sob a condição de nunca olhar diretamente para o redemoinho do Girador. Movido pela ambição de igualar seu poder, mergulhou nele: seu corpo gerou os reinos da natureza e seu povo transformou-se nos encantados caruanas."
+  },
+  "axe": {
+    "termo": "Axé",
+    "origem": "Iorubá (Àṣẹ)",
+    "categoria": "religiosidade",
+    "resumo": "Força vital, energia sagrada e poder de realização que anima os orixás, a natureza e o terreiro.",
+    "definicao": "Conceito central da cosmologia iorubá e afro-brasileira que designa a energia dinâmica indispensável à existência e à eficácia dos ritos. Também funciona como saudação de bênção e nomeação coletiva das religiões de matriz africana (\"povo de axé\")."
+  },
+  "axexe": {
+    "termo": "Axexê",
+    "origem": "Iorubá (Àṣẹṣẹ̀)",
+    "categoria": "religiosidade",
+    "resumo": "Ritual fúnebre do Candomblé para encaminhamento dos ancestrais ao Orun.",
+    "definicao": "Cerimônia solene realizada após o falecimento de iniciados do Candomblé para desligar o espírito do plano terreno e guiá-lo em paz ao Orun. Por seu domínio sobre os eguns, Oyá ocupa papel central nesse rito com o eruexim e folhas de peregun."
+  },
+  "aye": {
+    "termo": "Ayê (Àiyé)",
+    "origem": "Iorubá (Àiyé)",
+    "categoria": "religiosidade",
+    "resumo": "O mundo material, terreno e visível habitado pelos seres vivos.",
+    "definicao": "Contraponto complementar do Òrun na filosofia iorubá; é o espaço concreto onde a humanidade celebra, trabalha e acolhe a descida ritual dos orixás e ancestrais."
+  },
+  "baiao": {
+    "termo": "Baião",
+    "origem": "Português brasileiro (de baiano)",
+    "categoria": "glossario",
+    "resumo": "Gênero musical e dança nordestina consagrados nacionalmente por Luiz Gonzaga.",
+    "definicao": "Ritmo estruturado sobre o diálogo de sanfona, zabumba e triângulo, nascido das tradições rurais do Nordeste e projetado pelo país a partir da década de 1940 em parceria com compositores como Humberto Teixeira."
+  },
+  "baoba": {
+    "termo": "Baobá",
+    "origem": "África Subsaariana (Adansonia)",
+    "categoria": "glossario",
+    "resumo": "Árvore sagrada e milenar da savana africana, símbolo de ancestralidade, abrigo e sabedoria.",
+    "definicao": "De tronco colossal e vida que ultrapassa séculos, o baobá funciona tradicionalmente como ponto de encontro comunitário em aldeias da África Ocidental, onde os mais velhos e os griôs reúnem jovens para transmitir histórias e ensinamentos."
+  },
+  "baque-virado": {
+    "termo": "Baque Virado",
+    "origem": "Pernambuco",
+    "categoria": "glossario",
+    "resumo": "Toque percussivo característico dos maracatus-nação urbanos do Recife, marcado por alfaias, taróis e gonguê.",
+    "definicao": "Ritmo sincopado e denso executado pelas nações tradicionais de maracatu (como Elefante e Porto Rico), distinguindo-se do baque solto da Zona da Mata por sua vinculação aos terreiros afro-religiosos e à corte real."
+  },
+  "bota-abaixo": {
+    "termo": "Bota-Abaixo",
+    "origem": "Histórico-carioca (1902–1906)",
+    "categoria": "historia",
+    "resumo": "Reforma urbana de Pereira Passos que demoliu cortiços e remodelou o Centro do Rio.",
+    "definicao": "Apelido popular das intervenções urbanas conduzidas pelo prefeito Francisco Pereira Passos durante o governo Rodrigues Alves para criar uma 'Paris Tropical' na capital republicana. A abertura de avenidas demoliu cortiços e moradias populares, empurrando a população negra e pobre para os morros e subúrbios e alimentando tensões como a Revolta da Vacina (1904)."
+  },
+  "brejo": {
+    "termo": "Brejo",
+    "origem": "Português / Geografia Nordestina",
+    "categoria": "glossario",
+    "resumo": "Área úmida, alagadiça ou microclima fértil em contraste com a caatinga seca.",
+    "definicao": "No Nordeste brasileiro, além de designar terrenos pantanosos ou ribeirinhos, nomeia regiões serranas ou vales úmidos de solo fértil onde prosperam pequenas lavouras e moradias rurais."
+  },
+  "calunga": {
+    "termo": "Calunga",
+    "origem": "Quimbundo / Quicongo (Kalunga) / Maracatu",
+    "categoria": "religiosidade",
+    "resumo": "Boneca sagrada carregada à frente do maracatu-nação que abriga a força protetora dos ancestrais.",
+    "definicao": "Originária do conceito centro-africano de Kalunga (o grande mar, a imensidão e a fronteira entre vivos e mortos), materializa-se no maracatu pernambucano como estatueta feminina ricamente vestida e consagrada no terreiro, guardiã espiritual da nação."
+  },
+  "carua": {
+    "termo": "Caruá",
+    "origem": "Tupi / Tradição Amazônica e Nordestina",
+    "categoria": "religiosidade",
+    "resumo": "Fibra vegetal resistente usada em amarrações e, na encantaria marajoara, referência a seres ligados às águas salgadas.",
+    "definicao": "Na flora brasileira, caroá/caruá nomeia uma bromélia fibrosa célebre pela resistência de seus fios para cordas e nós. Na pajelança relatada por Zeneida Lima, o termo dialoga ainda com os caruás (encantados associados às águas salgadas/mar), dando à expressão 'dar o nó em caruá' sentido duplo de destreza manual e firmeza espiritual."
+  },
+  "caruana": {
+    "termo": "Caruana",
+    "origem": "Pajelança Marajoara (Pará)",
+    "categoria": "religiosidade",
+    "resumo": "Entidade encantada protetora das águas doces, das florestas e dos pajés na Ilha do Marajó.",
+    "definicao": "Na cosmologia marajoara descrita por Zeneida Lima, os caruanas compõem o mundo místico dos seres invisíveis que guiam, curam e protegem quem nasce destinado à pajelança — destacando-se o caruana Beija-Flor e o guardião Norato Antônio, que aparece sob a forma de cobra."
+  },
+  "caruru": {
+    "termo": "Caruru",
+    "origem": "Iorubá / Tupi (Culinária Afro-baiana)",
+    "categoria": "glossario",
+    "resumo": "Iguaria ritual de quiabo, azeite de dendê e camarão seco oferecida em festas sagradas.",
+    "definicao": "Prato tradicional da Bahia associado às obrigações de Ibeji, Cosme e Damião, Santa Bárbara e aos festejos do jarê. Em comunidades rurais e terreiros, é comumente servido em tigelas comunitárias e compartilhado com as mãos."
+  },
+  "cavaquinho": {
+    "termo": "Cavaquinho (Cavaco)",
+    "origem": "Português (do Minho ao Brasil)",
+    "categoria": "glossario",
+    "resumo": "Instrumento de quatro cordas dedilhadas, base harmônica e rítmica do samba e do choro.",
+    "definicao": "Adaptado no Brasil desde o século XIX, o cavaquinho — ou cavaco — tornou-se indispensável nas rodas de partido-alto, nos sambas de quadra e na cozinha harmônica das escolas de samba."
+  },
+  "curador": {
+    "termo": "Curador",
+    "origem": "Português / Tradição do Jarê",
+    "categoria": "religiosidade",
+    "resumo": "Líder espiritual e rezador encarregado de conduzir as curas e os ritos no jarê.",
+    "definicao": "No sertão baiano e na Chapada Diamantina, o curador domina o conhecimento de ervas, rezas e da incorporação de encantados, atuando como referência religiosa, terapêutica e comunitária."
+  },
+  "dama-do-paco": {
+    "termo": "Dama do Paço",
+    "origem": "Maracatu-Nação (Pernambuco)",
+    "categoria": "religiosidade",
+    "resumo": "Personagem central do cortejo do maracatu que conduz e dança com a calunga sagrada.",
+    "definicao": "Vestida com trajes reais, a Dama do Paço vai à frente do rei e da rainha sustentando a calunga em movimento giratório, atuando como guardiã visível da ponte com os mundos invisíveis."
+  },
+  "dende": {
+    "termo": "Dendê",
+    "origem": "Kimbundu / Português afro-brasileiro",
+    "categoria": "glossario",
+    "resumo": "Azeite extraído do fruto do dendezeiro, base culinária e ritual afro-brasileira.",
+    "definicao": "Óleo avermelhado obtido da polpa do fruto da palmeira Elaeis guineensis, trazida da África Ocidental e Central para a Bahia. Elemento indispensável em pratos como acarajé, caruru e omolokum, carrega também forte simbolismo ritual ligado ao calor, ao movimento e à energia vital (axé)."
+  },
+  "e-kaale": {
+    "termo": "Ẹ káale",
+    "origem": "Iorubá (Ẹ káalẹ́)",
+    "categoria": "glossario",
+    "resumo": "Saudação respeitosa em iorubá que significa 'Boa noite'.",
+    "definicao": "Cumprimento utilizado após o anoitecer, trazendo o pronome honorífico 'Ẹ' em sinal de cortesia e respeito aos mais velhos e à assembleia reunida."
+  },
+  "ebo": {
+    "termo": "Ebó",
+    "origem": "Iorubá (Ẹbọ)",
+    "categoria": "religiosidade",
+    "resumo": "Oferenda ritual destinada a limpar caminhos, restaurar o equilíbrio ou propiciar os orixás.",
+    "definicao": "Prática litúrgica central do Candomblé e da Umbanda que reúne alimentos, folhas, pós e elementos simbólicos para afastar negatividades (despacho), agradecer graças ou restabelecer a harmonia entre o consulente e o mundo espiritual."
+  },
+  "egun": {
+    "termo": "Egun",
+    "origem": "Iorubá (Egúngún)",
+    "categoria": "religiosidade",
+    "resumo": "Espírito de um ancestral desencarnado cultuado na tradição iorubá e afro-brasileira.",
+    "definicao": "Diferencia-se dos orixás por representar mortos ilustres, fundadores ou matriarcas da comunidade cujo espírito permanece zelando pelos descendentes quando devidamente assentado e alimentado segundo os preceitos."
+  },
+  "ekome-feemo": {
+    "termo": "Ekome feemo (Ekome feemó)",
+    "origem": "Gã (Acra, Gana)",
+    "categoria": "glossario",
+    "resumo": "Saudação tradicional da comunidade Tabon que significa \"Estejamos reunidos\".",
+    "definicao": "Expressão em língua gã (ekome feemɔ, unidade/união) adotada como saudação de abertura nas reuniões e cerimônias da comunidade afro-brasileira Tabon em Acra. Invoca a coesão coletiva antes dos ritos e deliberações comunitárias."
+  },
+  "encantaria": {
+    "termo": "Encantaria",
+    "origem": "Tradição Amazônica e Nordestina",
+    "categoria": "religiosidade",
+    "resumo": "Sistema religioso brasileiro centrado nos Encantados — seres que transitam entre a natureza e o mundo espiritual.",
+    "definicao": "Presente com força na Amazônia (Marajó, Pará) e no Meio-Norte/Nordeste, reúne saberes indígenas, africanos e ibéricos em torno de entidades que vivem em reinos subaquáticos, matas e praias ('encantes'), manifestando-se por meio de pajés, curadores e ritos de cura."
+  },
+  "eparrey": {
+    "termo": "Eparrey (Epahey)",
+    "origem": "Iorubá / Candomblé",
+    "categoria": "religiosidade",
+    "resumo": "Brado ritual de saudação a Oyá/Iansã.",
+    "definicao": "Exclamação litúrgica usada nos terreiros de Candomblé e Umbanda para saudar, invocar e reverenciar a força dos ventos, raios e tempestades de Oyá."
+  },
+  "ere": {
+    "termo": "Erê",
+    "origem": "Iorubá (Irè / Ere)",
+    "categoria": "religiosidade",
+    "resumo": "Entidade espiritual infantil que atua como mensageira e estado intermediário no transe.",
+    "definicao": "Nas religiões de matriz africana no Brasil, o erê manifesta-se com traços infantis — brincalhão, franco e guloso por doces e caruru — funcionando no candomblé como estado intermediário entre o orixá e o iniciado, e na umbanda como falange espiritual ligada à pureza e à alegria, frequentemente associada a Cosme e Damião."
+  },
+  "estrela-negra": {
+    "termo": "Estrela Negra (Black Star)",
+    "origem": "Pan-africanismo / Gana (1957)",
+    "categoria": "historia",
+    "resumo": "Estrela de cinco pontas no centro da bandeira de Gana, símbolo da liberdade e da unidade africana.",
+    "definicao": "Emblema desenhado por Theodosia Okoh para a bandeira da independência de Gana em 6 de março de 1957, sob a liderança do presidente Kwame Nkrumah. Inspirada na Black Star Line fundada por Marcus Garvey em 1919, tornou-se conhecida como a estrela guia da emancipação e do pan-africanismo."
+  },
+  "exu": {
+    "termo": "Exu",
+    "origem": "Iorubá (Èṣù)",
+    "categoria": "religiosidade",
+    "resumo": "Orixá mensageiro da comunicação, das encruzilhadas, do movimento e da abertura de caminhos.",
+    "definicao": "Divindade fundamental da cosmologia iorubá e das religiões afro-brasileiras, responsável por mediar a comunicação entre o mundo humano (Àiyé) e o espiritual (Òrun). Senhor das encruzilhadas e da transformação dinâmica, é sempre o primeiro a ser saudado para abrir qualquer rito ou caminho."
+  },
+  "fazimento": {
+    "termo": "Fazimento",
+    "origem": "Português brasileiro / Vocabulário de Darcy Ribeiro",
+    "categoria": "glossario",
+    "resumo": "Ato de materializar ideias em obras concretas; termo-chave da práxis de Darcy Ribeiro.",
+    "definicao": "Substantivo de sabor popular e literário adotado por Darcy Ribeiro (especialmente em 'Confissões') para nomear suas realizações práticas — como o Museu do Índio, o Parque do Xingu, a UnB e os CIEPs — em recusa à teoria desligada da transformação social."
+  },
+  "gira": {
+    "termo": "Gira",
+    "origem": "Kimbundu / Afro-brasileira",
+    "categoria": "religiosidade",
+    "resumo": "Roda e rito litúrgico em que cantos e toques conduzem a incorporação espiritual.",
+    "definicao": "Na umbanda, no candomblé de caboclo e no jarê, designa o movimento circular no terreiro e o próprio trabalho espiritual em que entidades baixam nos médiuns para benzer, curar e dar passes."
+  },
+  "girador": {
+    "termo": "Girador",
+    "origem": "Cosmologia Marajoara (Zeneida Lima)",
+    "categoria": "religiosidade",
+    "resumo": "Princípio criador cósmico que governa o equilíbrio dos reinos da natureza no mito dos Caruanas.",
+    "definicao": "Descrito na tradição narrada por Zeneida Lima como um grande redemoinho ou pote cósmico de barro em movimento perpétuo que originou a criação e harmoniza os reinos vegetal, animal e mineral."
+  },
+  "gonga": {
+    "termo": "Gongá (Congá)",
+    "origem": "Banto (Kimbundu)",
+    "categoria": "religiosidade",
+    "resumo": "Altar sagrado dos terreiros de Umbanda onde se concentram imagens, guias e firmezas espirituais.",
+    "definicao": "Vocábulo de raiz banto que nomeia o santuário ou altar central de um terreiro de Umbanda. Nele se dispõem imagens de orixás, santos sincréticos, entidades, velas, água e elementos consagrados para os trabalhos espirituais."
+  },
+  "grilhao": {
+    "termo": "Grilhão",
+    "origem": "Português / Memória da Escravidão",
+    "categoria": "glossario",
+    "resumo": "Corrente de ferro usada para aprisionar escravizados; símbolo de opressão histórica.",
+    "definicao": "Instrumento metálico de contenção imposto a pessoas escravizadas. Na poética dos enredos pós-abolição, simboliza tanto o cativeiro colonial quanto as amarras sociais e fundiárias que persistem no campo e na cidade."
+  },
+  "grio": {
+    "termo": "Griô",
+    "origem": "Francês (griot) / Tradição da África Ocidental (djéli)",
+    "categoria": "historia",
+    "resumo": "Guardião da memória, músico, poeta e contador de histórias responsável por preservar e transmitir oralmente saberes, genealogias e tradições.",
+    "definicao": "Entre os mandingas do antigo Império do Mali, essa função cabia à casta dos djéli — famílias de poetas, músicos e conselheiros reais ligados pelos 'laços de sangue' da memória. Segundo linguistas citados na sinopse da Viradouro (2027), o termo 'griô' derivou da forma como colonizadores franceses ouviram a palavra portuguesa 'criado', estendendo-se depois a diversos mestres da oralidade na África Atlântica e na diáspora."
+  },
+  "igba": {
+    "termo": "Igbá",
+    "origem": "Iorubá (igbá)",
+    "categoria": "religiosidade",
+    "resumo": "Cabaça ou receptáculo sagrado onde se assenta a energia de um orixá.",
+    "definicao": "Literalmente 'cabaça' em iorubá, o termo designa o recipiente consagrado (em louça, barro, madeira ou cabaça) que guarda os objetos rituais e a força vital de uma divindade no terreiro. Nos enredos afro-brasileiros, aparece tanto nos preceitos de assentamento quanto em diálogo simbólico com a cabaça de Ananse."
+  },
+  "ile": {
+    "termo": "Ilê",
+    "origem": "Iorubá (Ilé)",
+    "categoria": "religiosidade",
+    "resumo": "Casa, lar ou terreiro de candomblé.",
+    "definicao": "Designa o espaço físico e comunitário consagrado ao culto dos orixás e ancestrais ('ilê axé', casa de força vital), servindo como território de preservação cultural e acolhimento."
+  },
+  "ile-axe": {
+    "termo": "Ilê Axé",
+    "origem": "Iorubá (Ilé Àṣẹ)",
+    "categoria": "religiosidade",
+    "resumo": "Casa de santo ou terreiro onde se cultuam os orixás no Candomblé.",
+    "definicao": "Expressão iorubá que significa literalmente \"casa da força sagrada\". Designa o espaço físico e comunitário do terreiro de Candomblé, onde vivem os assentamentos dos orixás e se preservam os ritos ancestrais."
+  },
+  "iroko": {
+    "termo": "Iroko",
+    "origem": "Iorubá (Ìrókò)",
+    "categoria": "religiosidade",
+    "resumo": "Orixá da árvore sagrada que rege o tempo, a longevidade e a eternidade.",
+    "definicao": "Cultuado na África Ocidental na árvore iroko e no Brasil na gameleira-branca, é o Senhor do Tempo que testemunha o passar das eras e sustenta a continuidade entre passado, presente e futuro ('Iroko Issó! Iroko Kisselé!')."
+  },
+  "iya-mesan-orun": {
+    "termo": "Iyá Mesan Orun",
+    "origem": "Iorubá (Ìyá Mẹ̀sàn Ọ̀run)",
+    "categoria": "religiosidade",
+    "resumo": "Título de Oyá que significa \"Mãe dos nove céus\" e origina o nome Iansã.",
+    "definicao": "Epíteto sagrado que reconhece Oyá como regente dos nove planos espirituais (oruns) e condutora dos eguns (espíritos ancestrais). A contração e adaptação fonética dessa expressão no Brasil deu origem ao nome Iansã."
+  },
+  "jare": {
+    "termo": "Jarê",
+    "origem": "Afro-brasileira (Chapada Diamantina, BA)",
+    "categoria": "religiosidade",
+    "resumo": "Religião de matriz africana exclusiva da Chapada Diamantina que une raízes nagôs, bantas, caboclos e catolicismo popular.",
+    "definicao": "Surgido no século XIX entre garimpeiros e trabalhadores libertos em cidades como Lençóis e Andaraí (BA), o jarê é estruturado em torno de curadores, atabaques, carurus e da incorporação de encantados, caboclos e orixás."
+  },
+  "jongo": {
+    "termo": "Jongo",
+    "origem": "Banto (Sudeste do Brasil)",
+    "categoria": "glossario",
+    "resumo": "Dança e expressão poético-musical afro-brasileira guiada por tambores e 'pontos' enigmáticos.",
+    "definicao": "Também conhecido como caxambu, consolidou-se entre comunidades negras escravizadas e libertas nas fazendas do Sudeste (sobretudo no Vale do Paraíba e no Rio de Janeiro). Na roda de jongo, cantadores lançam 'pontos' metafóricos que funcionavam como código de resistência e saber ancestral."
+  },
+  "jurupari": {
+    "termo": "Jurupari",
+    "origem": "Tupi / Cosmologias amazônicas",
+    "categoria": "religiosidade",
+    "resumo": "Herói civilizador e legislador mítico indígena, demonizado pelos catequistas europeus.",
+    "definicao": "Figura ancestral de grande relevância entre povos indígenas amazônicos (como no Alto Rio Negro) e tradições tupi, associada ao Sol, às flautas sagradas e às leis morais e rituais comunitárias (Tecô-munhangaua). Missionários europeus converteram seu nome em sinônimo de diabo, apagando seu papel original de ordenador social."
+  },
+  "kaapor": {
+    "termo": "Urubu-Kaapor (Ka'apor)",
+    "origem": "Tupi-Guarani (Maranhão)",
+    "categoria": "historia",
+    "resumo": "Povo indígena amazônico do Maranhão célebre pela arte plumária e estudado por Darcy Ribeiro.",
+    "definicao": "Povo falante de língua tupi-guarani habitante da região amazônica do Maranhão (Terra Indígena Alto Turiaçu). Darcy Ribeiro conviveu com os Kaapor em expedições pelo SPI entre 1949 e 1951, registrando sua organização social e arte plumária ao lado de Berta Ribeiro e publicando 'Diários índios: os Urubus-Kaapor'."
+  },
+  "kadiweu": {
+    "termo": "Kadiwéu",
+    "origem": "Família linguística Guaicuru (Mato Grosso do Sul)",
+    "categoria": "historia",
+    "resumo": "Povo indígena do Pantanal sul-mato-grossense admirado pela arte gráfica corporal e cerâmica.",
+    "definicao": "Último grupo remanescente dos antigos Guaicuru ('índios cavaleiros') no Mato Grosso do Sul. Estudados por Darcy Ribeiro entre 1947 e 1948, inspiraram reflexões sobre a autonomia estética ('tudo era feito mais belo do que o uso exigia') em obras como 'Kadiwéu: Ensaios etnológicos sobre o saber, o azar e a beleza'."
+  },
+  "kente": {
+    "termo": "Kente",
+    "origem": "Akan / Ewe (Gana)",
+    "categoria": "glossario",
+    "resumo": "Tecido artesanal tradicional de Gana, confeccionado em tiras coloridas cheias de significado simbólico.",
+    "definicao": "Tecido emblemático dos povos ashanti (akan) e ewe na África Ocidental, produzido em teares estreitos com fios de seda e algodão em cores vibrantes e padrões geométricos. Historicamente associado à realeza e a ocasiões solenes, cada desenho carrega provérbios, memórias e valores comunitários."
+  },
+  "kora": {
+    "termo": "Korá",
+    "origem": "Mandinga (África Ocidental)",
+    "categoria": "glossario",
+    "resumo": "Instrumento sagrado de 21 cordas semelhante a um alaúde-harpa, tocado pelos griôs.",
+    "definicao": "Construído com uma grande meia cabaça recoberta de couro e um longo braço de madeira, o korá produz harmonias suaves e complexas. Ao lado do balafon, acompanha cantos épicos, casamentos e a memória genealógica transmitida pelos djéli."
+  },
+  "kouyate": {
+    "termo": "Kouyaté",
+    "origem": "Mandinga (Império do Mali)",
+    "categoria": "historia",
+    "resumo": "Uma das mais antigas e prestigiadas dinastias de griôs (djéli) da África Ocidental.",
+    "definicao": "Linhagem inaugurada por Bala Fasseké Kouyaté, conselheiro e contador de histórias que eternizou os feitos do mansa Sundiata Keita no século XIII. Até a contemporaneidade, seus descendentes mantêm o ofício na música, no teatro e na oralidade, como o ator e griô Sotigui Kouyaté."
+  },
+  "laroye": {
+    "termo": "Laroyê",
+    "origem": "Iorubá (Lárọ̀yé)",
+    "categoria": "religiosidade",
+    "resumo": "Saudação sagrada direcionada a Exu e às Pombas-Giras.",
+    "definicao": "Invocação ritual de respeito e pedido de licença dirigida a Exu e às entidades femininas de encruzilhada, associada ao sentido de \"salve o mensageiro\" ou \"salve aquele que fala e comunica\"."
+  },
+  "loa": {
+    "termo": "Loa",
+    "origem": "Português (louvor) / Maracatu Pernambucano",
+    "categoria": "glossario",
+    "resumo": "Canto ou toada tradicional entoada nos cortejos de maracatu-nação.",
+    "definicao": "Puxada pelo mestre ou tirador de loas e respondida pelo coro da nação, a loa narra histórias míticas, saúda orixás, reverencia antepassados e anuncia a passagem da corte."
+  },
+  "mainha": {
+    "termo": "Mainha",
+    "origem": "Português brasileiro (Nordeste)",
+    "categoria": "glossario",
+    "resumo": "Forma carinhosa e familiar de chamar a mãe no falar nordestino.",
+    "definicao": "Termo afetivo amplamente difundido na Bahia, no Ceará e em todo o Nordeste brasileiro para se referir à figura materna, carregando intimidade, respeito e vínculo familiar."
+  },
+  "males": {
+    "termo": "Malês",
+    "origem": "Iorubá (Imale) / Afro-baiano",
+    "categoria": "historia",
+    "resumo": "Africanos muçulmanos da Bahia que protagonizaram o Levante dos Malês em 1835.",
+    "definicao": "Designação dada na Bahia do século XIX aos africanos escravizados e libertos praticantes do Islã — em sua maioria iorubás (nagôs) e hauçás. Em janeiro de 1835, lideraram em Salvador a Revolta dos Malês; a repressão imperial levou à deportação de centenas de africanos de volta à costa oeste africana, impulsionando comunidades de retornados como os Tabons."
+  },
+  "mandinga": {
+    "termo": "Mandinga",
+    "origem": "África Ocidental (Mandinka)",
+    "categoria": "religiosidade",
+    "resumo": "Povo do antigo Império do Mali e, no Brasil, sinônimo de magia, proteção espiritual e astúcia.",
+    "definicao": "Originalmente refere-se ao povo Mandinka (ou Malinke), construtor do Império do Mali de Sundiata Keita, onde floresceram os djéli (griôs). Na diáspora brasileira, pela fama espiritual atribuída aos escravizados de origem mandinga (como as bolsas de mandinga), a palavra passou a designar feitiço, fundamento religioso e destreza protetora."
+  },
+  "manto-azul": {
+    "termo": "Manto Azul e Branco",
+    "origem": "Tradição Portelense (Oswaldo Cruz, RJ)",
+    "categoria": "escola",
+    "resumo": "Designação afetiva e devocional do pavilhão da Portela, inspirado em Nossa Senhora da Conceição.",
+    "definicao": "Na memória dos fundadores da Portela, o azul e o branco foram escolhidos por Antônio Caetano em homenagem ao manto de Nossa Senhora da Conceição, transformando a bandeira da escola em emblema simultaneamente carnavalesco e sagrado."
+  },
+  "maraca": {
+    "termo": "Maracá",
+    "origem": "Tupi (mbaraká)",
+    "categoria": "religiosidade",
+    "resumo": "Chocalho sagrado feito de cabaça e sementes/pedras usado por pajés para conduzir o rito.",
+    "definicao": "Instrumento musical e espiritual indispensável na pajelança: seu som contínuo marca a cadência do transe, afasta energias perturbadoras e estabelece a ponte entre o plano físico e o espiritual."
+  },
+  "marujada-e-carimbo": {
+    "termo": "Marujada e Carimbó",
+    "origem": "Pará (Bragança e tradição amazônica)",
+    "categoria": "glossario",
+    "resumo": "Duas expressões maiores do folclore paraense: o cortejo devocional de São Benedito e a roda amazônica de tambores.",
+    "definicao": "A Marujada de Bragança remonta a 1789 em louvor a São Benedito, com as marujas dançando o retumbão usando chapéus ornados de fitas coloridas e plumas. O carimbó (de 'curimbó', tambor escavado em tronco) mistura matrizes indígenas, africanas e ibéricas em dança de saias rodadas."
+  },
+  "marupa": {
+    "termo": "Marupá",
+    "origem": "Tupi / Amazônia (Simarouba amara)",
+    "categoria": "glossario",
+    "resumo": "Árvore amazônica de grande porte, tronco retilíneo e madeira clara muito presente no Pará.",
+    "definicao": "Nativa da floresta amazônica, destaca-se pela estatura imponente e versatilidade na marcenaria leve e em instrumentos. Simboliza altivez, raiz firme e abrigo duradouro."
+  },
+  "massemba": {
+    "termo": "Massemba",
+    "origem": "Kimbundu (plural de semba)",
+    "categoria": "glossario",
+    "resumo": "Dança de roda afro-atlântica marcada pela umbigada, matriz histórica do samba.",
+    "definicao": "Palavra de origem banta (kimbundu) que é o plural de semba ('umbigada'). Trazida por africanos centro-ocidentais para a Bahia e o Rio de Janeiro, a roda da massemba articulava canto responsorial, palmas, percussão e o choque de ventres (umbigada) como passagem do bastão da dança, estando na raiz do lundu e do samba."
+  },
+  "mojuba": {
+    "termo": "Mojubá",
+    "origem": "Iorubá (Mo júbà)",
+    "categoria": "religiosidade",
+    "resumo": "Saudação ritual de reverência que significa \"eu te apresento meus respeitos\".",
+    "definicao": "Composta por mo (eu) e júbà (homenagear, render respeito), é uma fórmula de reverência e reconhecimento de autoridade espiritual usada em preces, orikis e na saudação tradicional a Exu (\"Laroyê, Exu é mojubá\")."
+  },
+  "motumba": {
+    "termo": "Motumbá",
+    "origem": "Iorubá (Mo túbà)",
+    "categoria": "religiosidade",
+    "resumo": "Saudação tradicional de respeito e pedido de bênção no Candomblé.",
+    "definicao": "Cumprimento reverente trocado entre iniciados e dirigido aos mais velhos e aos orixás, significando \"eu vos saúdo\" ou \"peço a sua bênção\" — respondido tradicionalmente com \"Motumbá axé\"."
+  },
+  "muiraquita": {
+    "termo": "Muiraquitã",
+    "origem": "Tupi / Arqueologia Amazônica",
+    "categoria": "glossario",
+    "resumo": "Amuleto milenar amazônico esculpido em pedra verde, geralmente em forma de rã, símbolo de proteção.",
+    "definicao": "Ligado às narrativas do Baixo Amazonas e à lenda das guerreiras Icamiabas, o muiraquitã em nefrita ou jadeíta é tido como talismã sagrado de sorte, cura e identidade cultural da Amazônia."
+  },
+  "mungunza": {
+    "termo": "Mungunzá (Mugunzá)",
+    "origem": "Kimbundu (mukwenza) / Culinária Nordestina",
+    "categoria": "glossario",
+    "resumo": "Prato tradicional nordestino preparado com grãos de milho cozidos.",
+    "definicao": "Iguaria de origem afro-indígena muito presente nos festejos juninos do Nordeste: na versão doce leva leite de coco, açúcar, cravo e canela (equivalente à canjica do Sudeste); no Ceará também é famoso em versão salgada com carnes. Na grafia e pronúncia de matriz afro-baiana e dos terreiros, aparece também como mugunzá, associado às oferendas de Oxalá e às festas populares."
+  },
+  "nago": {
+    "termo": "Nagô",
+    "origem": "África Ocidental (Iorubá)",
+    "categoria": "religiosidade",
+    "resumo": "Designação dada no Brasil aos povos de língua e cultura iorubá e às suas tradições religiosas.",
+    "definicao": "Oriundos da região hoje correspondente à Nigéria e ao Benim, os nagôs moldaram profundamente o candomblé baiano, o Xangô pernambucano e o léxico litúrgico do maracatu, somando-se às matrizes banto já presentes no país."
+  },
+  "nana": {
+    "termo": "Nanã",
+    "origem": "Iorubá / Fon (Nanã Buruku)",
+    "categoria": "religiosidade",
+    "resumo": "Orixá anciã das águas paradas, da lama primordial e do barro que molda a existência.",
+    "definicao": "Divindade associada à sabedoria ancestral, à origem da vida e à memória da terra. Saudada com 'Saluba, Nanã!', forneceu o barro com que os seres humanos foram moldados — razão pela qual a sinopse da Viradouro a evoca como quem 'molda a memória no barro'."
+  },
+  "nyame": {
+    "termo": "Nyame",
+    "origem": "Akan (Gana)",
+    "categoria": "religiosidade",
+    "resumo": "Deus supremo, criador e senhor do céu na cosmologia tradicional dos povos akan.",
+    "definicao": "Na espiritualidade dos povos akan (como os ashanti e fanti), Nyame ou Onyame é a divindade suprema e criadora do universo, fonte de sabedoria, proteção e justiça, frequentemente associada ao céu e à luz."
+  },
+  "obirin": {
+    "termo": "Obirín",
+    "origem": "Iorubá (Obìnrin)",
+    "categoria": "glossario",
+    "resumo": "Palavra da língua iorubá que significa \"mulher\".",
+    "definicao": "Termo iorubá utilizado para designar a mulher e a potência feminina, frequentemente associado em cânticos e enredos à linhagem das yabás (orixás femininos) e ao matriarcado dos terreiros."
+  },
+  "ofa": {
+    "termo": "Ofá",
+    "origem": "Iorubá (Ọfà)",
+    "categoria": "glossario",
+    "resumo": "Arco e flecha ritual de Oxóssi, símbolo de mira, precisão e sustento.",
+    "definicao": "Instrumento sagrado em ferro ou metal que representa a seta e o arco de Oxóssi (Odé). Nos assentamentos, danças e letras de samba-enredo, o ofá simboliza direção certeira, conquista, defesa comunitária e o movimento do caçador que nunca desperdiça um disparo."
+  },
+  "oga": {
+    "termo": "Ogã",
+    "origem": "Iorubá (Ọ̀gá)",
+    "categoria": "religiosidade",
+    "resumo": "Sacerdote não-rodante do candomblé, guardião dos atabaques, cânticos e ritos.",
+    "definicao": "Título masculino conferido nos terreiros a homens confirmados que não entram em transe de incorporação. Entre suas funções centrais estão o toque dos atabaques sagrados (Alabê), o canto litúrgico, os sacrifícios rituais (Axogun) e a proteção civil e espiritual do terreiro."
+  },
+  "ogue": {
+    "termo": "Oguê",
+    "origem": "Iorubá / Candomblé",
+    "categoria": "religiosidade",
+    "resumo": "Par de chifres de búfalo utilizado nos assentamentos e rituais de Oyá e Xangô.",
+    "definicao": "Elemento ritual sagrado associado ao mito em que Oyá se transforma em búfalo (efọn). Nos ilê axés, os oguês compõem os assentamentos (igbás) da orixá ao lado de pedras consagradas (okutás) e instrumentos de metal."
+  },
+  "olorun": {
+    "termo": "Olorum",
+    "origem": "Iorubá (Ọlọ́run)",
+    "categoria": "religiosidade",
+    "resumo": "Entidade suprema e criadora na cosmologia iorubá, senhor do plano espiritual (Orum).",
+    "definicao": "Literalmente 'Senhor do Orum' (céu/plano espiritual) na língua iorubá. Também cultuado sob os nomes de Olodumare e Olofin, Olorum é o princípio criador supremo que originou o universo e os orixás, estando acima de cultos individuais específicos."
+  },
+  "oluafefe": {
+    "termo": "Olúafééfé (Oluafefé)",
+    "origem": "Iorubá (Olúafẹ́fẹ́)",
+    "categoria": "religiosidade",
+    "resumo": "Título ritual de Oyá que significa \"Senhora dos Ventos\".",
+    "definicao": "Epíteto tradicional presente nos orikis dedicados a Oyá, unindo olú (senhora/dona) e afẹ́fẹ́ (vento, brisa, vendaval), exaltando seu domínio absoluto sobre os ares e as tempestades."
+  },
+  "omolokum": {
+    "termo": "Omolokum",
+    "origem": "Iorubá (Ọmọlòkun)",
+    "categoria": "religiosidade",
+    "resumo": "Comida votiva sagrada oferecida a Oxum à base de feijão-fradinho, dendê e ovos.",
+    "definicao": "Iguaria ritual dedicada a Oxum nas casas de candomblé e umbanda, preparada com feijão-fradinho cozido e amassado, refogado com cebola, camarão seco e azeite de dendê (ou azeite doce), adornado com ovos inteiros cozidos que simbolizam a fertilidade e a gestação."
+  },
+  "ori": {
+    "termo": "Orí",
+    "origem": "Iorubá (Orí)",
+    "categoria": "religiosidade",
+    "resumo": "Cabeça física e espiritual na tradição iorubá, sede do destino individual.",
+    "definicao": "Na teologia iorubá, o Orí é o centro espiritual pessoal que escolhe e guarda o destino de cada ser humano antes do nascimento, sendo cuidado, alimentado ritualmente e regido pelos orixás."
+  },
+  "orun": {
+    "termo": "Òrun (Orun)",
+    "origem": "Iorubá (Ọ̀run)",
+    "categoria": "religiosidade",
+    "resumo": "O mundo espiritual e morada dos orixás e ancestrais na cosmologia iorubá.",
+    "definicao": "Na visão de mundo iorubá, o universo divide-se de forma complementar entre o Àiyé (mundo físico/terreno) e o Òrun (dimensão invisível, céu e plano espiritual habitado pelas divindades e pelos espíritos ancestrais, os eguns)."
+  },
+  "oxossi": {
+    "termo": "Oxóssi (Odé)",
+    "origem": "Iorubá (Ọ̀ṣọ́ọ̀sì / Ọdẹ)",
+    "categoria": "religiosidade",
+    "resumo": "Orixá caçador, senhor das matas, da fartura, do foco e do conhecimento.",
+    "definicao": "Divindade iorubá associada à caça, à abundância alimentar, à astúcia e à relação harmônica com a floresta. Na tradição Ketu, veste verde ou azul-turquesa, traz como ferramentas o ofá (arco e flecha) e o erukerê, e é saudado com 'Okê Arô!'."
+  },
+  "oxum": {
+    "termo": "Oxum",
+    "origem": "Iorubá (Òṣun)",
+    "categoria": "religiosidade",
+    "resumo": "Orixá das águas doces, da fertilidade, da beleza, do ouro e da diplomacia.",
+    "definicao": "Na tradição iorubá e no candomblé brasileiro, Oxum é a senhora dos rios, cachoeiras, da gestação, do ouro e da astúcia feminina. Seus símbolos incluem o abebé (leque espelhado dourado), com o qual contempla e ordena o mundo, e sua saudação ritual é 'Ora iê iê ô'."
+  },
+  "oya": {
+    "termo": "Oyá (Iansã)",
+    "origem": "Iorubá (Ọya)",
+    "categoria": "religiosidade",
+    "resumo": "Orixá dos ventos, das tempestades, dos raios e da condução dos espíritos (eguns).",
+    "definicao": "Divindade feminina guerreira das águas do rio Níger (Odò Ọya), senhora dos ventos, relâmpagos e transformações rápidas. No Brasil, é celebrada com a saudação 'Eparrey!' e recebe entre suas comidas votivas principais o acarajé frito no azeite de dendê."
+  },
+  "oya-igbale": {
+    "termo": "Oyá Igbalé (Oyá Balé)",
+    "origem": "Iorubá (Ọya Ìgbàlè)",
+    "categoria": "religiosidade",
+    "resumo": "Qualidade de Iansã que veste branco e governa os mistérios dos mortos e dos eguns.",
+    "definicao": "Associada a Ìgbàlè (o bosque ou recinto sagrado dos ancestrais), Oyá Igbalé transita entre a vida e a morte guiando os espíritos entre o Òrun e o Àiyé, sendo reverenciada em ritos fúnebres e no reencantamento da calunga Dona Júlia."
+  },
+  "pachamama": {
+    "termo": "Pachamama",
+    "origem": "Quéchua e Aimará (Pacha Mama)",
+    "categoria": "religiosidade",
+    "resumo": "Divindade andina da Mãe Terra, do tempo e da fertilidade cósmica.",
+    "definicao": "Entidade sagrada central das cosmovisões dos povos andinos (como quéchuas e aimarás no Peru, Bolívia, Equador, norte da Argentina e Chile). Composta por pacha (terra, mundo, tempo-espaço) e mama (mãe), encarna a natureza como ser vivo com o qual a humanidade deve manter reciprocidade, nunca mera exploração."
+  },
+  "padim-cico": {
+    "termo": "Padim Ciço",
+    "origem": "Catolicismo Popular Nordestino (CE)",
+    "categoria": "religiosidade",
+    "resumo": "Apelido devocional de Padre Cícero Romão Batista (1844–1934), de Juazeiro do Norte.",
+    "definicao": "Sacerdote cearense venerado como santo popular e conselheiro espiritual do sertão, cuja cidade de Juazeiro do Norte recebe milhões de romeiros nordestinos todos os anos."
+  },
+  "pajelanca-cabocla": {
+    "termo": "Pajelança Cabocla",
+    "origem": "Amazônia / Pará (Marajó)",
+    "categoria": "religiosidade",
+    "resumo": "Prática xamânica e espiritual amazônica que articula saberes indígenas da floresta, encantaria das águas e devoção popular.",
+    "definicao": "Na Ilha do Marajó, tem como figuras centrais os pajés ou sacacas iniciados no trato das ervas, das marés, dos animais e dos caruanas, utilizando maracás, defumações, banhos e cantos de cura, muitas vezes em convívio respeitoso com devoções católicas como Nossa Senhora de Nazaré."
+  },
+  "pajerama": {
+    "termo": "Pajerama",
+    "origem": "Tradição Marajoara / Tupi",
+    "categoria": "religiosidade",
+    "resumo": "Aquele ou aquela que nasce predestinado a tornar-se pajé.",
+    "definicao": "Designação aplicada desde a infância a pessoas que manifestam sinais singulares de ligação com a floresta e os encantados, anunciando o chamado inevitável da pajelança."
+  },
+  "panama": {
+    "termo": "Chapéu Panamá",
+    "origem": "Equador (palha toquilla) / Moda do Samba",
+    "categoria": "glossario",
+    "resumo": "Chapéu leve de palha clara trançada, ícone de elegância dos sambistas cariocas.",
+    "definicao": "Embora batizado pelo porto de trânsito no Panamá, é tecido artesanalmente no Equador com palha de toquilla. No Rio de Janeiro, associado ao terno de linho branco, consolidou-se como marca dos compositores tradicionais e da Velha Guarda."
+  },
+  "pequena-africa": {
+    "termo": "Pequena África",
+    "origem": "Histórico-carioca (cunhado por Heitor dos Prazeres)",
+    "categoria": "historia",
+    "resumo": "Território negro entre a zona portuária e a Praça Onze, berço do samba carioca.",
+    "definicao": "Expressão imortalizada pelo artista e sambista Heitor dos Prazeres para designar o circuito urbano que ia do Cais do Valongo, Saúde e Gamboa até a Cidade Nova e a Praça Onze. No pós-abolição, recebeu migrantes baianos e ex-escravizados, abrigando terreiros, ranchos carnavalescos e a casa de Tia Ciata."
+  },
+  "pindorama": {
+    "termo": "Pindorama",
+    "origem": "Tupi antigo (pindó-rama / pindó-retama)",
+    "categoria": "glossario",
+    "resumo": "Nome tupi atribuído ao território brasileiro, traduzido como 'terra das palmeiras'.",
+    "definicao": "Designação em língua tupi utilizada para nomear o território antes da chegada dos colonizadores portugueses, frequentemente associada ao significado de 'região ou terra das palmeiras'. Em sambas e manifestos decoloniais, simboliza a matriz originária e ecológica do Brasil."
+  },
+  "po-de-louro": {
+    "termo": "Pó de Louro",
+    "origem": "Tradição Mística de Zeneida Lima (Marajó)",
+    "categoria": "religiosidade",
+    "resumo": "Folha de louro triturada soprada ao vento para limpar energias pesadas, abrir caminhos e invocar abundância.",
+    "definicao": "Prática espiritual central difundida por Zeneida Lima: ao lançar partículas de louro na brisa com fé e intenção clara, busca-se afastar o negativo, clarear os pensamentos e restaurar o equilíbrio entre pessoa e natureza."
+  },
+  "pombagira": {
+    "termo": "Pomba-Gira (Pambunjila)",
+    "origem": "Banto (Kikongo / Kimbundu) -> Português brasileiro",
+    "categoria": "religiosidade",
+    "resumo": "Entidade espiritual feminina das encruzilhadas na Umbanda e Quimbanda, ligada à liberdade e à quebra de estigmas.",
+    "definicao": "Figura feminina da linha de esquerda nas religiões afro-brasileiras, associada à autonomia, à sensualidade não submissa, à força da rua e à abertura de caminhos. Seu nome deriva historicamente de Pambunjila (Mpambu Njila), inquice banto dos caminhos e das encruzilhadas equivalente a Exu."
+  },
+  "quilombo": {
+    "termo": "Quilombo",
+    "origem": "Kimbundu (kilombo)",
+    "categoria": "historia",
+    "resumo": "Comunidade autônoma de resistência negra no período escravista e metáfora contemporânea de aquilombamento.",
+    "definicao": "Do kimbundu kilombo (acampamento, união guerreira), designava no Brasil colonial e imperial os territórios livres formados por africanos e afrodescendentes fugidos da escravidão, tendo Palmares (liderado por Zumbi) como símbolo máximo. Hoje também nomeia escolas de samba, terreiros e espaços de solidariedade negra."
+  },
+  "rei-do-congo": {
+    "termo": "Rei do Congo",
+    "origem": "África Centro-Ocidental / Brasil Colonial",
+    "categoria": "historia",
+    "resumo": "Instituição afro-brasileira de coroação simbólica de soberanos negros inspirada no antigo Reino do Congo.",
+    "definicao": "Desde o período colonial, irmandades negras coroavam Reis e Rainhas do Congo no Brasil como forma de reorganização comunitária, prestígio e memória soberana — raiz histórica direta tanto dos maracatus pernambucanos quanto das congadas."
+  },
+  "ronco": {
+    "termo": "Roncó",
+    "origem": "Fon (Hunkpame / Hunko)",
+    "categoria": "religiosidade",
+    "resumo": "Quarto sagrado de clausura, silêncio e recolhimento onde ocorrem as iniciações no terreiro.",
+    "definicao": "Espaço restrito e protegido do ilê — também referido como peji ou camarinha em certas casas — em que iniciados e objetos sagrados cumprem dias de resguardo espiritual antes de se apresentarem ao público."
+  },
+  "rum": {
+    "termo": "Rum (Run)",
+    "origem": "Fon / Jeje-Nagô (Candomblé)",
+    "categoria": "glossario",
+    "resumo": "Maior e mais grave dos três atabaques do Candomblé, responsável por reger a dança dos orixás.",
+    "definicao": "Atabaque principal do trio litúrgico nos barracões de Candomblé (completado pelo rumpi e pelo lê). É tocado pelo alabê-chefe, que executa os solos e dobras rítmicas que dialogam diretamente com os passos e a incorporação da divindade."
+  },
+  "sankofa": {
+    "termo": "Sankofa",
+    "origem": "Twi (Akan)",
+    "categoria": "glossario",
+    "resumo": "Princípio filosófico e ideograma adinkra que significa \"volte e pegue\": aprender com o passado para construir o futuro.",
+    "definicao": "Termo composto na língua twi dos povos akan (san = voltar, ko = ir, fa = buscar) associado ao provérbio \"Se wo were fi na wosankofa a yenkyi\" (não é tabu voltar atrás e apanhar o que se esqueceu). É representado graficamente por um pássaro que caminha para a frente com a cabeça voltada para trás, segurando um ovo no bico, ou por um coração estilizado."
+  },
+  "santo-antonio": {
+    "termo": "Santo Antônio",
+    "origem": "Tradição Católica / Sincretismo Brasileiro",
+    "categoria": "religiosidade",
+    "resumo": "Santo português (1195–1231) celebrado em 13 de junho como padroeiro dos pobres e \"casamenteiro\".",
+    "definicao": "No catolicismo popular brasileiro, é alvo de trezenas juninas e simpatias amorosas (como colocá-lo de cabeça para baixo ou retirar o Menino Jesus de seus braços). No Ceará, inspira a história real da estátua inacabada de Caridade."
+  },
+  "sarava": {
+    "termo": "Saravá",
+    "origem": "Umbanda / Português-Banto",
+    "categoria": "religiosidade",
+    "resumo": "Saudação umbandista de respeito, bênção e reconhecimento de força espiritual.",
+    "definicao": "Expressão tradicional de cumprimento e reverência utilizada na Umbanda para saudar orixás, guias espirituais e irmãos de fé, frequentemente interpretada como \"salve\" ou voto de paz e força."
+  },
+  "sassanha": {
+    "termo": "Sassanha",
+    "origem": "Iorubá (Asà Òsányìn / Sassanyin)",
+    "categoria": "religiosidade",
+    "resumo": "Sequência de cantigas sagradas dedicadas a Ossain para despertar o axé das folhas.",
+    "definicao": "Sem o canto das sassanhas e a maceração ritual das ervas (como boldo e colônia), as plantas não liberam plenamente sua força espiritual para banhos, lavagens de cabeça e consagração de assentamentos."
+  },
+  "sertao": {
+    "termo": "Sertão",
+    "origem": "Português brasileiro",
+    "categoria": "glossario",
+    "resumo": "Interior semiárido e espaço simbólico central da cultura, fé e literatura brasileiras.",
+    "definicao": "Mais que uma zona climática do interior nordestino, o sertão constitui um território cultural marcado por romarias, literatura de cordel, vaquejadas e utopias messiânicas como a profecia de que \"o sertão vai virar mar\"."
+  },
+  "siria": {
+    "termo": "Siriá",
+    "origem": "Cametá (Pará)",
+    "categoria": "glossario",
+    "resumo": "Dança tradicional afro-paraense nascida em Cametá em agradecimento pela pesca farta de siris.",
+    "definicao": "Segundo a tradição oral, trabalhadores escravizados criaram a dança após encontrarem grande quantidade de siris nas praias da região. Começa cadenciada (fase do 'namoro') e acelera ao som de tambores, reco-reco, banjo e maracá."
+  },
+  "tabon": {
+    "termo": "Tabon (Tabom)",
+    "origem": "Português / Gã (Acra, Gana)",
+    "categoria": "historia",
+    "resumo": "Comunidade de afro-brasileiros retornados no século XIX para Acra, em Gana, cujo nome vem da expressão \"tá bom\".",
+    "definicao": "Grupo formado por ex-escravizados e libertos que deixaram o Brasil — sobretudo após a Revolta dos Malês (1835) — e se estabeleceram na antiga Costa do Ouro. Acolhidos pelo chefe gã Mantse Nii Ankrah no bairro de Otublohum, receberam o apelido de Tabom/Tabon por responderem frequentemente \"está bom\" ou \"tá bom\" em português às saudações locais."
+  },
+  "tambor-de-congo": {
+    "termo": "Tambor de Congo",
+    "origem": "Banto / Afro-brasileira",
+    "categoria": "glossario",
+    "resumo": "Tradição percussiva e festiva ligada aos cortejos de congos, congadas e louvação popular.",
+    "definicao": "Expressão das culturas negras de raiz centro-africana no Brasil que articula tambores, dança em cortejo e memória dos reis negros, integrando o repertório coletivo de oralidade ao lado dos jongos, repentes e sambas de roda."
+  },
+  "terreiro": {
+    "termo": "Terreiro",
+    "origem": "Português brasileiro / Matrizes afro-religiosas",
+    "categoria": "religiosidade",
+    "resumo": "Espaço sagrado de culto das religiões afro-brasileiras e metáfora da roda de samba.",
+    "definicao": "Designa originalmente o chão batido ou pátio aberto onde se realizavam ritos, toques e danças; por extensão, nomeia o templo e a comunidade de candomblé, umbanda ou tambor de mina. No universo das escolas de samba, simboliza também a quadra e a própria avenida consagrada pelo axé."
+  },
+  "tome-tenencia": {
+    "termo": "Tomar tenência",
+    "origem": "Português popular brasileiro",
+    "categoria": "glossario",
+    "resumo": "Expressão idiomática que significa ter juízo, cautela, atenção ou comedimento.",
+    "definicao": "Locução tradicional do português brasileiro equivalente a 'tomar tento', 'ter cuidado' ou 'sossegar'. Usada muitas vezes em tom de advertência firme — como em 'tome tenência e sossegue o facho' — para intimar alguém a recuar diante de um abuso."
+  },
+  "transfiguracao": {
+    "termo": "Transfiguração étnica",
+    "origem": "Antropologia brasileira (Darcy Ribeiro)",
+    "categoria": "historia",
+    "resumo": "Conceito de Darcy Ribeiro sobre a reinvenção e persistência dos povos indígenas após o contato.",
+    "definicao": "Categoria teórica formulada por Darcy Ribeiro nos estudos sobre o contato interétnico para refutar a tese da 'assimilação' inevitável. Demonstra que povos indígenas alteram língua, objetos e estratégias diante da violência colonial, mas mudam de pele sem abandonar sua autoidentificação étnica e memória coletiva."
+  },
+  "velha-guarda": {
+    "termo": "Velha Guarda",
+    "origem": "Tradição das Escolas de Samba",
+    "categoria": "escola",
+    "resumo": "Ala e conjunto dos baluartes mais antigos que guardam a memória, o canto e a tradição da escola.",
+    "definicao": "Formada por fundadores, ex-passistas, baianas e compositores veteranos, a Velha Guarda simboliza a continuidade histórica de uma escola de samba. Na Portela, ganhou projeção discográfica nacional sob a liderança de Monarco e Paulinho da Viola a partir do LP \"Passado de Glória\" (1970)."
+  },
+  "xamba": {
+    "termo": "Xambá",
+    "origem": "Tradição Afro-Pernambucana (Olinda/Recife)",
+    "categoria": "religiosidade",
+    "resumo": "Nação religiosa de matriz africana historicamente enraizada em Pernambuco, célebre pela resistência em Olinda.",
+    "definicao": "Com centro histórico no Terreiro Santa Bárbara / Portão do Gelo em Olinda e casas irmãs como o Ilê Axé Oyá Meguê, a Nação Xambá teve papel decisivo em 2013–2014 ao consultar os búzios e encaminhar a devolução da calunga Dona Júlia ao Maracatu Porto Rico."
+  },
+  "xango": {
+    "termo": "Xangô",
+    "origem": "Iorubá (Ṣàngó)",
+    "categoria": "religiosidade",
+    "resumo": "Orixá da justiça, dos raios, do trovão e do fogo, associado às pedreiras e ao antigo reino de Oyó.",
+    "definicao": "Divindade iorubá ligada ao poder real de Oyó (onde recebeu o título de Alafin), aos trovões, à justiça e às pedreiras. No Brasil e entre os retornados Tabons na Costa do Ouro — para onde seu culto foi levado da Bahia no século XIX —, é saudado ao som do alujá e associado ao fogo e ao dendê."
+  },
+  "xire": {
+    "termo": "Xirê",
+    "origem": "Iorubá (Ṣeré)",
+    "categoria": "religiosidade",
+    "resumo": "Sequência ritual de cantigas e danças em roda nos barracões para saudar os orixás.",
+    "definicao": "Abertura pública das festas de Candomblé, na qual os filhos de santo dançam em círculo ao som dos atabaques, entoando cantigas em ordem litúrgica específica para cada orixá até o momento das manifestações."
+  },
+  "yalode": {
+    "termo": "Yalodê (Iyalodê)",
+    "origem": "Iorubá (Ìyálòdè)",
+    "categoria": "religiosidade",
+    "resumo": "Título de alta liderança política e comunitária feminina entre os iorubás e nos terreiros.",
+    "definicao": "Composto por Ìyá ('mãe') e òde ('fora/espaço público'), designava nas cidades-estado iorubás a chefe e porta-voz das mulheres perante o rei e os conselhos, frequentemente ligada ao comércio e aos mercados. No Brasil, tornou-se título honorífico de matriarcas negras e de orixás femininas de prestígio como Oxum."
+  },
+  "yao": {
+    "termo": "Yaô (Iaô)",
+    "origem": "Iorubá (Ìyàwó)",
+    "categoria": "religiosidade",
+    "resumo": "Iniciado ou iniciada no candomblé durante o ciclo de formação sacerdotal.",
+    "definicao": "Termo que em iorubá significa literalmente 'esposa' (no sentido de consagrada ao orixá). No candomblé brasileiro, designa a pessoa recém-iniciada que já passou pelos preceitos de feitura de cabeça, antes de completar sete anos de iniciação (obrigação de Odu Ejé / Ebómi)."
+  },
+  "zambi": {
+    "termo": "Zambi (Nzambi)",
+    "origem": "Línguas bantas (Kikongo / Kimbundu)",
+    "categoria": "religiosidade",
+    "resumo": "Deus supremo criador do universo nas cosmologias centro-africanas e na Umbanda.",
+    "definicao": "Forma aportuguesada de Nzambi ou Nzambi Mpungu, designação do Criador supremo entre os povos bantos dos reinos do Congo e Angola. Preservado no Candomblé de Angola e consolidado na Umbanda brasileira como a divindade maior acima dos orixás e guias."
+  }
+}

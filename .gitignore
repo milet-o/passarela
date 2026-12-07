@@ -1,0 +1,20 @@
+# Cache do scraper e arquivos regeneráveis pesados
+scraper_cache/
+data/sambas.json
+data/sambas.csv
+
+# Python
+**/__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Ambiente e deploy local
+.env
+.env.*
+.vercel/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
