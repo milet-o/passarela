@@ -9,6 +9,7 @@ e content/enredos/*.json) em:
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -325,6 +326,19 @@ def main() -> int:
         "})();\n"
     )
     OUT_INDEX_JS.write_text(register_helper, encoding="utf-8")
+
+    # Bump version query param on index.html so CDN/browsers never serve stale data/enredos_index.js
+    index_html_path = BASE_DIR / "index.html"
+    if index_html_path.exists():
+        ver_tag = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+        html_txt = index_html_path.read_text(encoding="utf-8")
+        new_html = re.sub(
+            r'(src=["\']data/enredos_index\.js)(?:\?v=[^"\']*)?(["\'])',
+            rf"\g<1>?v={ver_tag}\g<2>",
+            html_txt,
+        )
+        if new_html != html_txt:
+            index_html_path.write_text(new_html, encoding="utf-8")
 
     # Remove stale year chunks if any
     expected_files = {f"{yr}.js" for yr in years_available}

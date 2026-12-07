@@ -74,12 +74,20 @@
     if (isYearLoaded(yr)) return Promise.resolve(true);
     if (loadingPromises.has(yr)) return loadingPromises.get(yr);
 
+    const ver = ed.generated_at ? `?v=${encodeURIComponent(ed.generated_at)}` : "";
     const p = new Promise((resolve) => {
       const script = document.createElement("script");
-      script.src = `data/enredos_anos/${yr}.js`;
+      script.src = `data/enredos_anos/${yr}.js${ver}`;
       script.async = true;
-      script.onload = () => resolve(Boolean(isYearLoaded(yr)));
-      script.onerror = () => resolve(false);
+      script.onload = () => {
+        const ok = Boolean(isYearLoaded(yr));
+        if (!ok) loadingPromises.delete(yr);
+        resolve(ok);
+      };
+      script.onerror = () => {
+        loadingPromises.delete(yr);
+        resolve(false);
+      };
       document.head.appendChild(script);
     });
     loadingPromises.set(yr, p);
@@ -334,13 +342,16 @@
         </div>`
       : "";
 
+    const overlapPct = rec.sinopse_overlap != null
+      ? (rec.sinopse_overlap <= 1 ? rec.sinopse_overlap * 100 : rec.sinopse_overlap)
+      : null;
     const raioxSection = `<section id="sec-raiox" class="data-panel pad-panel mb-section enredo-section">
       <h2>Raio-X do Samba</h2>
       ${doc.analise_samba ? `<p class="enredo-essay-lead">${api.escapeHtml(doc.analise_samba)}</p>` : ""}
       <div class="enredo-metrics-strip">
         ${rec.word_count ? `<div class="enredo-metric-pill"><span>Palavras na letra</span><strong>${api.formatNum(rec.word_count)}</strong></div>` : ""}
         ${rec.vocab_unico ? `<div class="enredo-metric-pill"><span>Vocabulário único</span><strong>${api.formatNum(rec.vocab_unico)}</strong></div>` : ""}
-        ${rec.sinopse_overlap != null ? `<div class="enredo-metric-pill"><span>Aderência à sinopse</span><strong>${api.formatDec(rec.sinopse_overlap * 100, 1)}%</strong></div>` : ""}
+        ${overlapPct != null ? `<div class="enredo-metric-pill"><span>Aderência à sinopse</span><strong>${api.formatDec(overlapPct, 1)}%</strong></div>` : ""}
         ${critBox}
       </div>
       ${miniBox}
