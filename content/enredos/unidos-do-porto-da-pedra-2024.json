@@ -1,0 +1,368 @@
+{
+  "id": "unidos-do-porto-da-pedra-2024",
+  "status": "anotado",
+  "compositores_full": "Guga Martins, Passos Júnior, Gustavo Clarão, Lucas Macedo, Leandro Gaúcho, Clairton Fonseca, Richard Valença, Gigi da Estiva, Abílio Jr., Marquinho Paloma, Cristiano Teles e Ailson Picanço",
+  "subtitulo_editorial": "Do almanaque quinhentista de Jerónimo Cortés à arte armorial de Ariano Suassuna e Antônio Nóbrega, a volta do Tigre à elite marcada por percalços na dispersão",
+  "resumo_curto": "Campeã da Série Ouro de 2023, a Unidos do Porto da Pedra abriu o domingo do Grupo Especial de 2024 com 'Lunário Perpétuo: A Profética do Saber Popular', de Mauro Quintaes e Diego Araújo, embalada pelo retorno de Wantuir. Apesar da premiação de Mestre Pablo no Estandarte de Ouro, graves falhas mecânicas na última alegoria abriram clarões na reta final e derrubaram o Tigre de volta ao 12º lugar, com 264,9 pontos.",
+  "narrador": "O próprio 'Lunário Perpétuo' personificado como 'conselheiro imortal' e oráculo do sertão, alternando a voz do almanaque quinhentista com a do brincante nordestino e da comunidade gonçalense.",
+  "tese_ensaio": [
+    "Em 'Lunário Perpétuo: A Profética do Saber Popular', o carnavalesco Mauro Quintaes e o enredista Diego Araújo elegem como eixo o tratado espanhol 'O Non Plus Ultra do Lunário, e Pronóstico Perpétuo, Geral e Particular para Todos os Reinos e Províncias', publicado originalmente em 1594 pelo astrônomo e naturalista Jerónimo Cortés. Traduzido por Antônio da Silva de Brito e trazido ao Brasil no século XVIII após atravessar censuras inquisitoriais, o livreto converteu-se, na definição célebre de Luís da Câmara Cascudo, no livro mais lido pelos sertões nordestinos durante dois séculos — uma enciclopédia portátil de astronomia, astrologia, agricultura, meteorologia e medicina popular.",
+    "A tese mostra como esse compêndio ibérico foi antropofagicamente assimilado pela oralidade e pelas matrizes indígenas e africanas do Brasil profundo. No sertão castigado pela seca, o livreto dialogou com os profetas populares da chuva atentos ao voo das abelhas na florada da jurema ou ao ninho do joão-de-barro, gerou variantes regionais como o almanaque 'Juízo do Ano' de Juazeiro do Norte (sob a bênção de Padre Cícero) e alimentou práticas de cura em pilões, garrafadas, banhos de ervas, parteiras e rezadeiras.",
+    "No terceiro movimento, o almanaque transfigura-se em matriz estética e cênica: inspira o Movimento Armorial idealizado por Ariano Suassuna — com suas xilogravuras, rabecas, cavalhadas e a mitologia d'A Pedra do Reino — e ganha encarnação contemporânea no espetáculo homônimo do multiartista pernambucano Antônio Nóbrega, em parceria com Bráulio Tavares e Wilson Freire. Ao fechar o ciclo com o Tigre de São Gonçalo, o enredo afirma a sabedoria popular como chave de libertação na Sapucaí."
+  ],
+  "bastidores": "Retornando ao Grupo Especial após doze carnavais (desde o rebaixamento de 2012), a Unidos do Porto da Pedra apostou no reencontro com o carnavalesco Mauro Quintaes, na chegada do coreógrafo Júnior Scapin e da porta-bandeira Denadir Garcia (ao lado de Rodrigo França), além do retorno simbólico do intérprete Wantuir após 26 anos longe de São Gonçalo. Na crítica do Sambario sobre a obra da numerosa parceria liderada por Guga Martins, Passos Júnior e Gustavo Clarão, o samba obteve notas expressivas e equilibradas — 9,6 de Bruno Malta, 9,7 de Cláudio Carvalho e 9,9 de Carlos Fonseca —, que ressaltaram a força narrativa e o canto vigoroso de Wantuir, ainda que apontando o excesso de densidade informativa e repetições de rimas.",
+  "na_avenida": [
+    "Encarregada de abrir a primeira noite do Grupo Especial no domingo, 11 de fevereiro de 2024, a Porto da Pedra causou impacto inicial com as ilusões visuais e hologramas da comissão de frente de Júnior Scapin, a grandiosidade do tigre no carro abre-alas e a firmeza vocal de Wantuir. Sob o comando de Mestre Pablo, a bateria executou bossas inspiradas em ritmos nordestinos que lhe renderam o troféu de Revelação no Estandarte de Ouro de 2024.",
+    "Nos setores finais, porém, problemas graves de pista comprometeram o cortejo: além de um adereço danificado no abre-alas diante de uma cabine dupla de jurados, a última alegoria apresentou falhas de locomoção, chegou a patinar e colidir com grades próximas à área de dispersão (atingindo levemente uma pessoa) e demorou a fluir, abrindo um enorme buraco na Avenida. Para encerrar o desfile em 69 minutos — um minuto abaixo do teto regulamentar —, a escola precisou acelerar bruscamente o passo, prejudicando Evolução, Harmonia e Alegorias; na apuração oficial, somou 264,9 pontos e acabou em 12º lugar, sendo rebaixada de volta à Série Ouro."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Alquimia dos Saberes",
+      "resumo": "Apresenta a gênese do 'Lunário Perpétuo' de Jerónimo Cortés (1594), perseguido pela censura inquisitorial e preservado entre o ocultismo, a ciência incipiente e a orientação cotidiana."
+    },
+    {
+      "numero": 2,
+      "titulo": "A Gênese do Saber Popular Brasileiro",
+      "resumo": "Atravessa o Atlântico até o Brasil colonial, fundindo o livreto europeu às memórias indígenas e africanas na resistência dos retirantes contra a seca e na leitura dos profetas da chuva."
+    },
+    {
+      "numero": 3,
+      "titulo": "Presságio dos Astros e Cordel",
+      "resumo": "O céu de Juazeiro do Norte, a tradição dos folhetos de 'Juízo do Ano' abençoados pelo Padim Ciço, os tacos de xilogravura esculpidos a buril, a quiromancia e os horóscopos de feira."
+    },
+    {
+      "numero": 4,
+      "titulo": "A Cura do Corpo e da Alma",
+      "resumo": "Celebra a medicina de quintal onde tarda a academia: erveiras, parteiras, benzedeiras, garrafadas, defumações e rezas para aliviar males físicos e espirituais."
+    },
+    {
+      "numero": 5,
+      "titulo": "Armorial e o Lunário de Um Brincante",
+      "resumo": "A consagração estética no Movimento Armorial de Ariano Suassuna e no espetáculo de Antônio Nóbrega, desaguando no retorno do Tigre de São Gonçalo à Marquês de Sapucaí."
+    }
+  ],
+  "analise_samba": "Com notas 9,6 (Bruno Malta), 9,7 (Cláudio Carvalho) e 9,9 (Carlos Fonseca) no Sambario, o samba assinado por Guga Martins, Passos Júnior, Gustavo Clarão e parceiros traduz a erudição do almanaque espanhol em linguagem sertaneja. Carlos Fonseca destacou a eficácia do jogo de pergunta e resposta no refrão central ('A viola perguntou para o santo do lugar: / Responda, meu sinhô! Será que é amor?') e a repetição marcante de 'Quem acendeu as lamparinas desse céu?', celebrando ainda a interpretação categórica de Wantuir em sua volta à escola.\n\nCláudio Carvalho elogiou o lirismo da segunda parte ('Tanta gente esperou por esse dia... / E lá do auto como a vida é um repente'), mas ponderou que a quantidade de informações do enredo e a sucessão de versos em cadência de cordel deixam a melodia por vezes arrastada. Bruno Malta completou destacando a simbiose entre a profecia popular e o padroeiro Oxóssi no encerramento ('Okê, caboclo! / Faltava o Tigre pro lunário completar!'), ressalvando apenas a concentração de rimas em '-ar' no trecho central.",
+  "fontes": [
+    {
+      "label": "Sinopse oficial — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=sinopseporto2024"
+    },
+    {
+      "label": "Letra e ficha — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=porto2024"
+    },
+    {
+      "label": "Apuração 2024 — Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2024"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Abertura — Céu e Sabedoria",
+      "linhas": [
+        "OLHE PRO CÉU ONDE A LUA VAGUEIA",
+        "AS ESTRELAS BRILHAM NO CHÃO",
+        "SABEDORIA É A LUZ QUE CLAREIA",
+        "PORTO DA PEDRA NO MEU CORAÇÃO"
+      ]
+    },
+    {
+      "label": "Primeira Parte — Almanaque, Sertão e Cura",
+      "linhas": [
+        "SOU SEU LUNÁRIO! CONSELHEIRO IMORTAL!",
+        "JÁ 'FOLHEANDO' CADA PONTO CARDEAL",
+        "ALQUIMIA DE ALMANAQUE (SOU EU, SOU EU)",
+        "CADA TOQUE NO ATABAQUE (SOU EU, SOU EU)",
+        "QUEM ACENDEU AS LAMPARINAS DESSE CÉU?",
+        "QUEM ACENDEU AS LAMPARINAS DESSE CÉU?",
+        "NO BRASIL OS RETIRANTES SÃO OS ASTROS DE CORDEL",
+        "O SERTÃO PROFETIZOU, CADA FLOR DO CARIRI",
+        "A 'CIÊNCIA' DESSE POVO, EU NÃO GUARDO SÓ PRA MIM",
+        "SEPAREI AS FOLHAS SECAS MISTURADAS NO PILÃO",
+        "CONFIEI À REZADEIRA UMA NOVA ORAÇÃO"
+      ]
+    },
+    {
+      "label": "Refrão Central — Navegação da Fé",
+      "linhas": [
+        "...SÓ PORQUE EU ESCOLHI, NAVEGAR POR ESSE MAR!",
+        "A VIOLA PERGUNTOU PARA O SANTO DO LUGAR: ( bis )",
+        "RESPONDA, 'MEU SINHÔ'! SERÁ QUE É AMOR?",
+        "MEU POVO VAI PASSAR!"
+      ]
+    },
+    {
+      "label": "Segunda Parte — Movimento Armorial e Antônio Nóbrega",
+      "linhas": [
+        "TANTA GENTE ESPEROU POR ESSE DIA...",
+        "O PINCEL, A CANTORIA... NUNCA FOI PONTO FINAL!",
+        "E LÁ DO 'AUTO' COMO A VIDA É UM REPENTE",
+        "O ESTANDARTE VAI NA FRENTE",
+        "MUITO MAIS QUE CARNAVAL!",
+        "VEM ANTÔNIO, VEM MENINO! SEU DESTINO É CIRANDAR",
+        "UM BRINCANTE NORDESTINO, A MISSÃO: PERPETUAR!"
+      ]
+    },
+    {
+      "label": "Refrão Principal — O Tigre no Lunário",
+      "linhas": [
+        "QUARTO MINGUANTE, A MORINGA QUASE SECA",
+        "MARÉ VIROU... VIROU LUAR!",
+        "TEM ALAMBIQUE PRA BEBER NA QUARTA-FEIRA",
+        "OKÊ, CABOCLO! TEMPO BOM VEM PRA FICAR!",
+        "QUARTO MINGUANTE, A MORINGA QUASE SECA",
+        "MARÉ VIROU... VIROU LUAR!",
+        "TEM ALAMBIQUE PRA BEBER NA QUARTA-FEIRA",
+        "FALTAVA O TIGRE PRO LUNÁRIO COMPLETAR!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "portodapedra24-lua",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "LUA VAGUEIA",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A observação dos astros como guia cotidiano",
+      "texto": [
+        "A abertura espelha o terceiro eixo da sinopse ('Presságio dos Astros'), lembrando que as fases lunares e constelações orientavam plantios, colheitas, marés e prognósticos no almanaque tradicional."
+      ],
+      "citacao_sinopse": "Vendo o homem simples olhar para o céu foi possível entender que nele existem outros ensinamentos."
+    },
+    {
+      "id": "portodapedra24-porto-da-pedra",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "PORTO DA PEDRA",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O retorno gonçalense à elite do Carnaval",
+      "texto": [
+        "Após conquistar a Série Ouro de 2023, a agremiação de São Gonçalo abriu o domingo de Grupo Especial em 2024 celebrando a sabedoria popular como 'chave da libertação'."
+      ]
+    },
+    {
+      "id": "portodapedra24-lunario",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "LUNÁRIO",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "O tratado quinhentista de Jerónimo Cortés",
+      "texto": [
+        "Publicado em Valência em 1594 por Jerónimo Cortés e traduzido para o português por Antônio da Silva de Brito no século XVIII, o 'Lunário Perpétuo' assumiu voz de conselheiro agrícola, médico e astrológico nos sertões.",
+        "Segundo Câmara Cascudo, foi durante dois séculos o livro mais lido no interior do Nordeste."
+      ],
+      "citacao_sinopse": "Câmara Cascudo (2001. p. 534) bem disse que ele 'foi durante dois séculos o livro mais lido nos sertões do nordeste, informador de ciências complicadas [...]. Não existia autoridade maior [...]'."
+    },
+    {
+      "id": "portodapedra24-alquimia",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "ALQUIMIA DE ALMANAQUE",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Entre ciência incipiente e censura inquisitorial",
+      "texto": [
+        "O livreto sobreviveu a perseguições e cortes do expurgatório da Santa Inquisição por mesclar astronomia e botânica com prognósticos astrológicos, quiromancia e segredos populares."
+      ],
+      "citacao_sinopse": "À luz da ciência, com um toque de ocultismo e feitiçaria. Conhecimento ou bruxaria? Na mítica popular, um pouco de tudo, do tangível e do sobrenatural."
+    },
+    {
+      "id": "portodapedra24-atabaque",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "ATABAQUE",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Saberes negros e originários na gênese do almanaque brasileiro",
+      "texto": [
+        "Ao desembarcar no Brasil, as páginas impressas do lunário europeu misturaram-se às memórias e ritos dos povos originários e dos africanos escravizados, simbolizados pelo toque do atabaque."
+      ],
+      "glossario_id": "atabaque",
+      "citacao_sinopse": "Páginas que se misturaram à memória dos saberes originários e dos pretos acorrentados por esta pátria-mãe, nem sempre gentil."
+    },
+    {
+      "id": "portodapedra24-astros-cordel",
+      "secao_idx": 1,
+      "linha_idx": 6,
+      "match": "ASTROS DE CORDEL",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Os almanaques de Juízo do Ano e os varais de cordel",
+      "texto": [
+        "Condensa a fusão entre oralidade, xilogravura a buril e poesia popular impressa em folhetos como o almanaque nordestino 'Juízo do Ano', que apregoava previsões climáticas e horóscopos nas feiras."
+      ],
+      "citacao_sinopse": "Foi aí que o céu de Juazeiro do Norte traçou destinos e o 'juízo do ano' foi apregoado em folhetos."
+    },
+    {
+      "id": "portodapedra24-sertao",
+      "secao_idx": 1,
+      "linha_idx": 7,
+      "match": "SERTÃO",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Os profetas da chuva e os sinais da natureza sertaneja",
+      "texto": [
+        "No semiárido nordestino, os 'profetas da chuva' leem presságios climáticos no comportamento dos bichos e plantas — como o pouso da abelha na florada da jurema ou a posição do ninho do joão-de-barro."
+      ],
+      "glossario_id": "sertao",
+      "citacao_sinopse": "Contemplação dos sinais! O doce beijo da abelha na florada da jurema e o joão-de-barro, passarinho, fazendo seu ninho."
+    },
+    {
+      "id": "portodapedra24-cariri",
+      "secao_idx": 1,
+      "linha_idx": 7,
+      "match": "CARIRI",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O Cariri cearense e a bênção de Padim Ciço",
+      "texto": [
+        "Região do sul do Ceará que abriga Juazeiro do Norte, berço de grande devoção popular e de circulação intensa dos almanaques e folhetos proféticos sob a proteção simbólica do Padre Cícero."
+      ],
+      "citacao_sinopse": "Tudo isso abençoado pelo Padim Ciço e os arcanos astrais."
+    },
+    {
+      "id": "portodapedra24-folhas-secas",
+      "secao_idx": 1,
+      "linha_idx": 9,
+      "match": "FOLHAS SECAS",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A medicina de quintal no pilão",
+      "texto": [
+        "Retrata o capítulo 'A Cura do Corpo e da Alma': folhas, raízes e sementes maceradas no pilão para produzir banhos de descarrego, defumações e garrafadas onde não chega o sistema médico oficial."
+      ],
+      "citacao_sinopse": "Semente que germina para virar banho, garrafada e defumação. Raiz forte e folha verde para curar onde dói."
+    },
+    {
+      "id": "portodapedra24-rezadeira",
+      "secao_idx": 1,
+      "linha_idx": 10,
+      "match": "REZADEIRA",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Rezadeiras, erveiras e parteiras do povo",
+      "texto": [
+        "Personagens femininas centrais da saúde e da fé popular nordestina, que conjugam orações católicas, ramos verdes e benzimentos para afastar pragas e quebrantos."
+      ],
+      "citacao_sinopse": "Tem benzedor, erveira, parteira. Tem jeito para tudo!"
+    },
+    {
+      "id": "portodapedra24-viola",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "VIOLA",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Da viola portuguesa ao romançal sertanejo",
+      "texto": [
+        "Simboliza a transição musical destacada na sinopse: a viola ibérica 'enluarada pela viola sertaneja', acompanhando ladainhas, cantadores de feira e festas de padroeiros."
+      ]
+    },
+    {
+      "id": "portodapedra24-meu-povo",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "MEU POVO VAI PASSAR!",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Diálogo pergunta-resposta e anúncio da comunidade",
+      "texto": [
+        "Verso-fecho do refrão central que converte o diálogo entre a viola e o santo sertanejo em proclamação de passagem da comunidade de Porto da Pedra pela Sapucaí.",
+        "Carlos Fonseca apontou esse efeito pergunta-resposta como um dos grandes momentos da composição."
+      ]
+    },
+    {
+      "id": "portodapedra24-esperou-dia",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "ESPEROU POR ESSE DIA",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Doze anos de espera pela volta ao Grupo Especial",
+      "texto": [
+        "Alusão explícita à longa ausência da Unidos do Porto da Pedra na elite do Carnaval carioca desde 2012, encerrada com o título da Série Ouro de 2023."
+      ]
+    },
+    {
+      "id": "portodapedra24-auto",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "AUTO",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ariano Suassuna e o Movimento Armorial",
+      "texto": [
+        "Remete tanto ao gênero teatral dos autos populares e ao clássico 'Auto da Compadecida' quanto à estética do Movimento Armorial fundado por Ariano Suassuna nos anos 1970, que uniu cordel, xilogravura, rabeca e folguedos sob a mítica da 'Pedra do Reino'."
+      ],
+      "citacao_sinopse": "Suassuna! É chegada a hora, Ariano! Do movimento se fazer armorial!"
+    },
+    {
+      "id": "portodapedra24-repente",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "REPENTE",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "A arte do improviso cantado em viola",
+      "texto": [
+        "Poesia cantada de improviso e desafio métrico típico dos cantadores e repentistas do Sertão, citada na sinopse por meio dos herdeiros de Louro do Pajeú."
+      ]
+    },
+    {
+      "id": "portodapedra24-antonio",
+      "secao_idx": 3,
+      "linha_idx": 5,
+      "match": "ANTÔNIO",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Antônio Nóbrega e o espetáculo 'Lunário Perpétuo'",
+      "texto": [
+        "Homenagem ao músico, ator e dançarino pernambucano Antônio Nóbrega, cujo espetáculo e álbum 'Lunário Perpétuo' (2002, com Bráulio Tavares e Wilson Freire) inspirou diretamente o enredo e contou com sua colaboração nos bastidores."
+      ],
+      "citacao_sinopse": "O G.R.E.S. Unidos do Porto da Pedra, através do carnavalesco Mauro Quintaes e do enredista Diego Araújo, agradecem a inestimável contribuição de Antônio Nóbrega para a construção deste enredo."
+    },
+    {
+      "id": "portodapedra24-brincante",
+      "secao_idx": 3,
+      "linha_idx": 6,
+      "match": "BRINCANTE",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "O artista popular guardião dos folguedos",
+      "texto": [
+        "Designa o dançador, músico e ator dos folguedos tradicionais brasileiros — como cavalo-marinho, bumba-meu-boi, maracatu rural, pastoril e frevo — encarnados em personagens de Antônio Nóbrega como Tonheta."
+      ]
+    },
+    {
+      "id": "portodapedra24-oke-caboclo",
+      "secao_idx": 4,
+      "linha_idx": 3,
+      "match": "OKÊ, CABOCLO!",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação a Oxóssi, padroeiro do Tigre",
+      "texto": [
+        "Invocação ritual de umbanda e candomblé dirigida a Oxóssi ('Okê Arô!' / 'Okê Caboclo!'), orixá caçador e padroeiro espiritual da Unidos do Porto da Pedra, saudando a esperança de tempo bom na Quarta-Feira de Cinzas."
+      ],
+      "glossario_id": "oxossi"
+    },
+    {
+      "id": "portodapedra24-tigre",
+      "secao_idx": 4,
+      "linha_idx": 7,
+      "match": "TIGRE",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O símbolo de São Gonçalo fecha a profecia",
+      "texto": [
+        "O verso final inscreve o Tigre, emblema maior da Unidos do Porto da Pedra, na tradição secular do almanaque de Cortés, cumprindo a profecia anunciada no desfecho da sinopse."
+      ],
+      "citacao_sinopse": "'Outra vez o tigre mostra as garras na avenida', e faz cumprir esta profecia, ao reconhecer o valor da sabedoria popular!"
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "id": "beija-flor-de-nilopolis-2026",
+  "status": "anotado",
+  "compositores_full": "Sidney de Pilares, Marquinhos BF, Chacal do Sax, Cláudio Gladiador, Marcelo Lepiane, João Conga, Júlio Assis, Diego Oliveira, Diogo Rosa, Manolo, Júlio Alves, Cláudio Russo e Léo do Piso",
+  "subtitulo_editorial": "O maior candomblé de rua do mundo atravessa a Sapucaí como ato político de ocupação e marca a estreia da nova voz nilopolitana",
+  "resumo_curto": "Vice-campeã de 2026 com 269,9 pontos, a Beija-Flor de João Vitor Araújo celebrou o Bembé do Mercado de Santo Amaro da Purificação — nascido em 13 de maio de 1889 por iniciativa de João de Obá. Primeiro desfile sem Neguinho da Beija-Flor em quase 50 anos, o samba uniu dois finalistas sob as vozes de Jéssica Martin e Nino do Milênio.",
+  "narrador": "O povo preto e de terreiro em primeira pessoa do plural ('nossa verdade', 'nossa liberdade', 'A rua ocupamos por direito') em comunhão direta com a comunidade de Nilópolis ('O meu Egbé faz valer o seu lugar').",
+  "tese_ensaio": [
+    "Assinado pelo carnavalesco João Vitor Araújo com pesquisa e texto de Vívian Pereira, Guilherme Niegro e Bruno Laurato, 'Bembé' formula uma tese política incisiva logo na abertura: num país que aboliu formalmente a escravidão 'com uma canetada, sem nenhuma reparação', ocupar a praça pública é ato de autorreparação, cidadania e memória. Ao erguer a cumeeira e plantar seu axé no Largo do Mercado Municipal de Santo Amaro da Purificação, na Bahia, desde 13 de maio de 1889, o povo de João de Obá transforma a rua em 'Casa de Exu, quem transforma interditos em passagens'.",
+    "A narrativa percorre a liturgia e a sociabilidade desse festejo centenário no Recôncavo Baiano: o despertar ao som dos primeiros atabaques, o cheiro de alfazema, arruda, manjericão e guiné entre as barracas de sarapatel, maniçoba e dendê, e o encontro das artes negras — Nego Fugido, Maculelê, samba de roda, capoeira, terno de reis, mandus, bombachos e caretas. À noite, sob a régia de Funfun e em defesa contra ataques, as nações do candomblé giram no xirê até o ápice do cortejo rumo à praia de Itapema (pelo rio Subaé), passando pela Igreja da Purificação, pelos terreiros mais antigos e pelas casas de matriarcas santo-amarenses como Tia Ciata, Dona Canô, Edith do Prato, Nicinha do Samba e Mãe Guiomar.",
+    "No desfecho, a entrega dos dois balaios — um azul para Yemanjá e outro dourado para Oxum — sela o pacto espiritual entre o Recôncavo e Nilópolis. Invocando o provérbio atribuído na sinopse a Cabana ('Ser de Nilópolis é a mesma coisa que ser da Bahia'), a Beija-Flor apresenta seu desfile como um rito-ebó de proteção e agradecimento que cruza a Marquês de Sapucaí."
+  ],
+  "bastidores": "O Carnaval de 2026 marcou a transição mais simbólica da história recente da Beija-Flor: após quase meio século sob a voz de Neguinho da Beija-Flor (1976–2025), a escola promoveu o concurso 'A Voz do Carnaval' e elegeu Jéssica Martin e Nino do Milênio para assumir o microfone principal. Na escolha do samba-enredo, a diretoria nilopolitana retomou uma estratégia clássica de Laíla ao promover a junção de duas obras finalistas: do Samba 1 vieram os refrães (repetindo o expediente do verso bisado na cabeça do refrão principal que funcionara em 2025), enquanto o Samba 39 forneceu as estrofes descritivas do Bembé. A obra alcançou excelente recepção no Sambario, com notas 9,9 (Carlos Fonseca), 10 (Cláudio Carvalho) e 10 (Marco Maciel).",
+  "na_avenida": [
+    "Segunda escola a desfilar na segunda-feira, 16 de fevereiro de 2026, defendendo o título conquistado no ano anterior, a Beija-Flor entrou na Sapucaí com Jéssica Martin fazendo história como a única mulher intérprete principal do Grupo Especial naquela edição, ao lado de Nino do Milênio. Embalados pela bateria 'Soberana' de Mestres Rodney e Plínio, pela rainha Lorena Raissa e pelo veterano primeiro casal Claudinho e Selminha Sorriso, escola e comunidade sustentaram um canto descrito pelos cronistas como 'rolo compressor', em sintonia com a plástica realista de João Vitor Araújo.",
+    "Na apuração oficial, a Azul e Branca somou 269,9 pontos, empatando com a Unidos de Vila Isabel na segunda colocação e conquistando o vice-campeonato no critério de desempate em Harmonia (30,0 contra 29,9). A escola gabaritou oito dos nove quesitos válidos — incluindo quatro notas 10 em Comissão de Frente, Bateria, Harmonia, Fantasias, Enredo, Evolução e Samba-enredo (além de um 9,9 descartado em Mestre-Sala e Porta-Bandeira) —, perdendo o único décimo decisivo em Alegorias e Adereços (29,9, com dois 9,9 atribuídos a falhas pontuais de iluminação e acabamento). No pós-desfile, Jéssica Martin venceu o prêmio de Revelação tanto no 54º Estandarte de Ouro quanto no Estrela do Carnaval 2026."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Ocupar o Largo do Mercado: O Chamado de João de Obá",
+      "resumo": "Retrata a criação do Bembé do Mercado em 13 de maio de 1889 por João de Obá em Santo Amaro da Purificação, afirmando a ocupação da rua como reparação e liberdade."
+    },
+    {
+      "numero": 2,
+      "titulo": "A Feira, as Folhas e as Artes do Recôncavo",
+      "resumo": "Transforma o Largo do Mercado em território de ervas aromáticas (alfazema, arruda, manjericão, guiné, pindoba, peregum), culinária e manifestações como Nego Fugido, Maculelê, capoeira e samba de roda."
+    },
+    {
+      "numero": 3,
+      "titulo": "O Xirê das Nações sob a Régia de Funfun",
+      "resumo": "As diferentes nações do candomblé cantam e dançam em praça pública sob a proteção de Oxalá/Funfun e dos ebós rituais que afastam ataques e intolerâncias."
+    },
+    {
+      "numero": 4,
+      "titulo": "Os Balaios às Yabás e o Cortejo até Itapema",
+      "resumo": "A carreata passa pela Igreja da Purificação, pelos terreiros antigos e pelas casas de matriarcas como Dona Canô até alcançar o Rio Subaé e a praia de Itapema com balaios para Yemanjá e Oxum."
+    },
+    {
+      "numero": 5,
+      "titulo": "De Santo Amaro à Baixada: O Egbé Nilopolitano",
+      "resumo": "Une a Bahia e a Baixada Fluminense na tradição de Cabana ('Ser de Nilópolis é a mesma coisa que ser da Bahia'), transformando a Sapucaí num grande egbé em festa."
+    }
+  ],
+  "analise_samba": "Com notas 9,9 (Carlos Fonseca) e 10 (Cláudio Carvalho e Marco Maciel) na avaliação do Sambario, a junção nilopolitana equilibra discurso político direto e cadência de terreiro. Os três refrães concentram a força comunicativa da obra: o central ('Põe erva pra defumar / Um ebó pra proteger / Saraiéié Bokunan, Saraiéié!') alia invocação ritual e resposta imediata de arquibancada; o pré-bis ('Atabaque ecoou, liberdade que retumba / Isso aqui vai virar macumba!') funciona como clímax dramático; e o refrão principal repete nos dois primeiros versos ('Deixa girar que a rua virou Bembé'), retomando a fórmula vitoriosa de 2025.\n\nEntre as passagens melódicas mais elogiadas por Fonseca e Maciel está o bloco das Yabás na segunda estrofe ('Yemanjá alodê no mar (no mar) / É D'Oxum toda beleza do ibá / É reza no corpo, é dança na alma / A rosa, a palma, o Omolucum...'), que suaviza a valentia aguerrida das cabeças com lirismo devocional antes da explosão para Nilópolis e a Baixada de Todos os Santos.",
+  "fontes": [
+    {
+      "label": "Sinopse oficial — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=sinopsebeija2026"
+    },
+    {
+      "label": "Letra e ficha — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=beija2026"
+    },
+    {
+      "label": "Apuração 2026 — Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2026"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Primeira Parte — O Grito de Liberdade e João de Obá",
+      "linhas": [
+        "Não me peça pra calar minha verdade",
+        "Pois a nossa liberdade, não depende de papel",
+        "Em Santo Amaro, todo treze de maio",
+        "Nossa ancestralidade é festejada à luz do céu",
+        "Ê ê... João de Obá, griô sagrado",
+        "Ê ê... herança viva no mercado",
+        "Cantando, saudamos a nossa fé",
+        "As nações do candomblé",
+        "Onde a paz e o respeito",
+        "Ressoam no couro do axé funfun",
+        "Não tememos ataque algum",
+        "A rua ocupamos por direito"
+      ]
+    },
+    {
+      "label": "Refrão Central — Saraiéié Bokunan",
+      "linhas": [
+        "Põe erva pra defumar",
+        "Um ebó pra proteger",
+        "Saraiéié Bokunan, Saraiéié!",
+        "Nosso povo é da encruza ( bis )"
+      ]
+    },
+    {
+      "label": "Segunda Parte — O Xirê e o Balaio às Yabás",
+      "linhas": [
+        "Arte preta de terreiro",
+        "É mistura de cultura",
+        "Multidão de macumbeiro",
+        "O povo gira no xirê, a celebrar...",
+        "A fé se espalha em cada canto, em cada olhar",
+        "Transborda magia no toque do tambor",
+        "Às Yabás, o balaio e o amor...",
+        "Yemanjá alodê no mar (no mar)",
+        "É D'Oxum toda beleza do ibá",
+        "É reza no corpo, é dança na alma",
+        "A rosa, a palma, o Omolucum...",
+        "É Dona Canô de todo recanto",
+        "Evoco a Baixada de Todos os Santos!",
+        "Atabaque ecoou, liberdade que retumba ( bis )",
+        "Isso aqui vai virar macumba!"
+      ]
+    },
+    {
+      "label": "Refrão Principal — A Rua Virou Bembé",
+      "linhas": [
+        "Deixa girar que a rua virou Bembé",
+        "Deixa girar que a rua virou Bembé ( bis )",
+        "O meu Egbé faz valer o seu lugar",
+        "Laroyê, Beija-Flor, alafiá!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "beija26-papel",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "não depende de papel",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Para além da canetada de 13 de maio",
+      "texto": [
+        "Crítica direta aos limites da Lei Áurea (13 de maio de 1888): a abolição formal no papel não veio acompanhada de terra, cidadania nem reparação.",
+        "Por isso, a sinopse define a ocupação das ruas pelos negros libertos como um ato real e autônomo de liberdade."
+      ],
+      "citacao_sinopse": "Num país que aboliu a escravidão com uma canetada, sem nenhuma reparação, ocupar é — e sempre foi — nossa forma de autorreparação."
+    },
+    {
+      "id": "beija26-santo-amaro",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Santo Amaro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Santo Amaro da Purificação e o 13 de maio de 1889",
+      "texto": [
+        "Município do Recôncavo Baiano onde, exatamente um ano após a Lei Áurea (em 13 de maio de 1889), teve início o Bembé do Mercado — celebrado há mais de 136 anos à luz do céu."
+      ],
+      "glossario_id": "bembe-do-mercado",
+      "citacao_sinopse": "Ao toque dos primeiros atabaques, Santo Amaro da Purificação desperta. (...) É nesse lugar — não por acaso, mas por destino — que, no mês de maio, tudo se prepara para ser encantado. E assim tem sido há 136 anos."
+    },
+    {
+      "id": "beija26-joao-oba",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "João de Obá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "João de Obá, fundador do Bembé do Mercado",
+      "texto": [
+        "Líder religioso afro-baiano de origem malê que, em 1889, conduziu pescadores, ganhadeiras, capoeiristas e mães de santo ao Largo do Mercado para erguer a cumeeira e hastear a bandeira do primeiro candomblé de rua do mundo."
+      ],
+      "glossario_id": "joao-de-oba",
+      "citacao_sinopse": "Assim se dá o Bembé — o maior Candomblé de rua do mundo — nascido da transgressão de João de Obá..."
+    },
+    {
+      "id": "beija26-grio",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "griô",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "O guardião da memória viva do mercado",
+      "texto": [
+        "O samba consagra João de Obá como 'griô sagrado' por ter inaugurado uma tradição oral e ritual transmitida sem interrupções de geração em geração por nomes como Pai Tidu, Mãe Lídia, Pai Pote e sua Iyá Egbé."
+      ],
+      "glossario_id": "grio"
+    },
+    {
+      "id": "beija26-axe-funfun",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "axé funfun",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Sob a régia dos Orixás Funfun",
+      "texto": [
+        "Funfun significa 'branco' em iorubá e designa os orixás primordiais da criação e da paz, liderados por Oxalá. A expressão reafirma que o Bembé ocupa a praça pública em nome da paz, do respeito e da fé, sem recuar diante de ataques intolerantes."
+      ],
+      "glossario_id": "funfun",
+      "citacao_sinopse": "Seguimos, sob a régia de Funfun, no equilíbrio das forças que nos guiam, rumo ao território que antes nos fora negado."
+    },
+    {
+      "id": "beija26-rua-direito",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "A rua ocupamos por direito",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Ocupar para ver e ser visto",
+      "texto": [
+        "Síntese da filosofia política do enredo: contra a invisibilização e o preconceito religioso, o candomblé ganha o meio da rua porque o espaço público pertence a toda a cidadania."
+      ],
+      "citacao_sinopse": "Não nos detemos diante dos olhos tortos — seguimos. Não reagimos a ataques — ocupamos."
+    },
+    {
+      "id": "beija26-ebo",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "ebó",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Defumação com ervas e ebó de proteção",
+      "texto": [
+        "Articulado ao verso anterior ('Põe erva pra defumar', evocando alfazema, arruda, manjericão, guiné, pindoba e peregum no Mercado), o ebó é definido na sinopse como 'tecnologia ancestral de proteção e resistência' para afastar inveja e violência."
+      ],
+      "glossario_id": "ebo",
+      "citacao_sinopse": "É ebó, tecnologia ancestral de proteção e resistência. Sem ele, não estaríamos aqui."
+    },
+    {
+      "id": "beija26-saraieie",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Saraiéié Bokunan",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Cântico ritual de limpeza e descarrego",
+      "texto": [
+        "Grafia consagrada nas cantigas brasileiras para a fórmula das línguas mina/fon 'sara nyenye bokonon' ('limpe-me completamente, ó sacerdote de Fá/Bokonon').",
+        "Entoada em rituais de ebó para purificar corpos e caminhos contra energias negativas e perseguições."
+      ],
+      "glossario_id": "saraieie-bokunan"
+    },
+    {
+      "id": "beija26-encruza",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "encruza",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O Mercado como Casa de Exu",
+      "texto": [
+        "Na visão do enredo, o Largo do Mercado de Santo Amaro é uma grande encruzilhada — 'Casa de Exu, quem transforma interditos em passagens' — onde o povo preto afirma sua fé sem pedir licença."
+      ],
+      "glossario_id": "encruza",
+      "citacao_sinopse": "É o Mercado. É o meio da rua. Casa de Exu, quem transforma interditos em passagens."
+    },
+    {
+      "id": "beija26-arte-preta",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Arte preta de terreiro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "As manifestações populares do Recôncavo",
+      "texto": [
+        "Além do rito religioso, o Bembé abriga tendas de artesanato, culinária e expressões tradicionais do Recôncavo Baiano citadas na sinopse: Nego Fugido, Maculelê, samba de roda, capoeira, terno de reis, mandus, bombachos e caretas."
+      ],
+      "citacao_sinopse": "Ali, a arte preta também se coloca — nas tendas de artesanato, culinária, literatura, teatro — expressões vivas do nosso fazer criativo..."
+    },
+    {
+      "id": "beija26-xire",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "xirê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O xirê em praça pública",
+      "texto": [
+        "Sequência litúrgica de cânticos e danças em roda para saudar os orixás na ordem tradicional — que no Bembé rompe as paredes dos barracões para acontecer a céu aberto durante as noites de celebração."
+      ],
+      "glossario_id": "xire",
+      "citacao_sinopse": "Nesse mesmo território, o xirê acontece em nossas noites de cânticos e oferendas aos espíritos que regem a festa."
+    },
+    {
+      "id": "beija26-yabas",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "Yabás",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Os dois balaios das Mães das Águas",
+      "texto": [
+        "No ápice do Bembé, trompetes anunciam os dois balaios ofertados às Yabás (orixás femininas): um azul dedicado a Yemanjá e outro dourado dedicado a Oxum, levados em carreata do Mercado até o Rio Subaé e a praia de Itapema."
+      ],
+      "glossario_id": "yaba",
+      "citacao_sinopse": "No ápice da celebração, os trompetes anunciam a chegada dos presentes. Dois balaios se oferecem em reverência às Yabás: um azul para Yemanjá; outro dourado para Oxum."
+    },
+    {
+      "id": "beija26-yemanja",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "Yemanjá alodê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Yemanjá Alodê, Senhora do Mar de Itapema",
+      "texto": [
+        "Alodê (ou Olodê) designa uma das qualidades mais antigas e respeitadas de Iemanjá, ligada às margens, à transição entre o rio e o mar e à maternidade protetora de todos os orís.",
+        "Recebe na praia de Itapema o balaio azul com rosas brancas, lírios, alfazema e espelhos."
+      ],
+      "glossario_id": "iemanja",
+      "citacao_sinopse": "Das margens do Rio Subaé às marés da praia de Itapema, o cortejo avança em direção ao mar sagrado, azul e branco."
+    },
+    {
+      "id": "beija26-oxum",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Oxum",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Oxum e as águas doces do Rio Subaé",
+      "texto": [
+        "Senhora das águas doces, da fertilidade e do amor, Oxum recebe o balaio dourado com girassóis, perfumes e espelhos na travessia que acompanha as águas do Rio Subaé."
+      ],
+      "glossario_id": "oxum"
+    },
+    {
+      "id": "beija26-iba",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "ibá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Ibá, o assentamento sagrado",
+      "texto": [
+        "Variante de igbá (em iorubá, ìbá): designa o receptáculo ou altar onde se assentam as pedras, ferramentas de metal e elementos consagrados de um orixá no terreiro."
+      ],
+      "glossario_id": "igba"
+    },
+    {
+      "id": "beija26-omolucum",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "Omolucum",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A rosa, a palma e o Omolucum",
+      "texto": [
+        "O verso reúne flores rituais (rosas brancas e palmas) à comida votiva mais emblemática de Oxum: o omolokum, preparado com feijão-fradinho cozido, cebola, camarão seco, dendê e ovos inteiros simbolizando fertilidade."
+      ],
+      "glossario_id": "omolokum"
+    },
+    {
+      "id": "beija26-dona-cano",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "Dona Canô",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "As matriarcas de Santo Amaro da Purificação",
+      "texto": [
+        "Claudionor Vianna Teles Velloso, a Dona Canô (1907–2012), simboliza as grandes mulheres santo-amarenses que sustentaram a cultura local. Na sinopse, a carreata do Bembé passa pelas casas de Tia Ciata, Dona Canô, Edith do Prato, Nicinha do Samba e Mãe Guiomar."
+      ],
+      "citacao_sinopse": "...e segue pelas casas de personalidades santoamarenses, símbolos de uma tradição viva: Tia Ciata, Dona Canô, Edith do Prato, Nicinha do Samba, Mãe Guiomar, entre tantas outras."
+    },
+    {
+      "id": "beija26-baixada",
+      "secao_idx": 2,
+      "linha_idx": 12,
+      "match": "Baixada de Todos os Santos",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Nilópolis e a Bahia como uma só terra",
+      "texto": [
+        "O verso funde a Baixada Fluminense à Baía de Todos os Santos, ecoando o famoso lema da canção 'Eu Sou de Nilópolis' (de Beethoven, imortalizada por Neguinho da Beija-Flor) citado na sinopse via Cabana: 'Ser de Nilópolis é a mesma coisa que ser da Bahia'."
+      ],
+      "citacao_sinopse": "É o encontro agendado pela ancestralidade, que confirma o que nos ensinou Cabana: 'Ser de Nilópolis é a mesma coisa que ser da Bahia.'"
+    },
+    {
+      "id": "beija26-macumba",
+      "secao_idx": 2,
+      "linha_idx": 14,
+      "match": "Isso aqui vai virar macumba!",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O grito de guerra do pré-refrão",
+      "texto": [
+        "Apontado por Carlos Fonseca como um dos momentos de maior potência da obra, o verso subverte o sentido pejorativo historicamente imposto ao termo 'macumba' e o transforma em proclamação festiva de domínio da avenida."
+      ],
+      "glossario_id": "macumba"
+    },
+    {
+      "id": "beija26-egbe",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Egbé",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O Egbé como comunidade de santo e escola de samba",
+      "texto": [
+        "Em iorubá, Egbé significa confraria ou comunidade religiosa — preservada no Bembé pela Iyá Egbé e seus detentores. No refrão, designa simultaneamente o povo do candomblé e a própria comunidade nilopolitana da Beija-Flor."
+      ],
+      "glossario_id": "egbe",
+      "citacao_sinopse": "...preservado na firmeza de sua Iyá Egbé e de seus detentores."
+    },
+    {
+      "id": "beija26-alafia",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "alafiá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Laroyê e Alafiá: caminhos abertos e paz à Beija-Flor",
+      "texto": [
+        "O verso final encerra o samba reunindo a saudação de Exu ('Laroyê', abrindo os caminhos da rua) ao termo iorubá 'Alafiá' (paz, equilíbrio e confirmação plena nos búzios), abençoando a escola em seu novo ciclo."
+      ],
+      "glossario_id": "alafia"
+    }
+  ]
+}

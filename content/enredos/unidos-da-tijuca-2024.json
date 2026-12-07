@@ -1,0 +1,366 @@
+{
+  "id": "unidos-da-tijuca-2024",
+  "status": "anotado",
+  "compositores_full": "Júlio Alves, Cláudio Russo, Jorge Arthur, Silas Augusto, Chico Alves e D’Sousa",
+  "subtitulo_editorial": "Entre mitos lusitanos, dores do tráfico atlântico e sincretismo afro-católico, o cortejo da Pura Cadência que gabaritou Bateria e Evolução na Sapucaí",
+  "resumo_curto": "Décima primeira colocada no Grupo Especial de 2024 com 265,7 pontos, a Unidos da Tijuca apresentou 'O Conto de Fados', assinado por Alexandre Louzada com estreia de Ito Melodia no carro de som e retorno de Lucinha Nobre ao pavilhão. Apesar das notas 10 unânimes em Bateria e Evolução, descontos em Enredo, Alegorias e Fantasias mantiveram a escola do Borel na parte inferior da tabela.",
+  "narrador": "Um 'Orfeu do Carnaval' tijucano — aedo que colhe histórias perdidas nas espumas do Atlântico e converte o fado lusitano em samba de roda e terreiro.",
+  "tese_ensaio": [
+    "Em 'O Conto de Fados', Alexandre Louzada e André Luis Junior adotam a figura de Orfeu da Conceição como aedo e narrador mítico para costurar um Portugal fabuloso antes mesmo de sua consolidação como reino. A sinopse recorre ao mito clássico da fundação de Lisboa (Olissipo), no qual Odisseu, desviando-se do Mar Egeu para além das Colunas de Hércules, seduz a solitária rainha-serpente do reino mítico de Ofiússa — a 'terra das serpentes' — e faz erguer a cidade na foz do Tejo, somando-se à lenda fenícia do ouro de Ofir guardado pelos rochedos negros dos Cavalos de Fão.",
+    "Num segundo movimento, o enredo atravessa camadas sucessivas de ocupação e mestiçagem na Península Ibérica: dos ritos druidas dos celtiberos e da celebração das cepas de vinho na Idade do Bronze à resistência do guerreiro lusitano Viriato, culminando no longo domínio mourisco — evocado pelas 'mil e uma noites' que modelaram arquitetura, língua, encantarias e doçaria. Quando a coroa portuguesa se lança ao oceano a partir de Sagres, a sinopse recusa o elogio acrítico das navegações ao contrapor as especiarias do Índico e o alerta humanista do Velho do Restelo de Camões à violência da escravização.",
+    "O desfecho da tese promove a fusão devocional e rítmica entre as duas margens do Atlântico. Da passagem pelo Reino africano de Matamba e pelas conchas oraculares de Ifá ao desembarque sob o céu de Vera Cruz e Pindorama, a narrativa aproxima Nossa Senhora de Fátima (na Cova da Iria) de Nossa Senhora Aparecida, de Oxum e das Yabás — declarando que 'toda mãe é rainha em oração' e convertendo a procissão do Santo Rosário e os banhos de alfazema e alecrim numa gira tijucana em que o fado se transmuta em samba."
+  ],
+  "bastidores": "Buscando reverter uma sequência de colocações discretas no Grupo Especial, a Unidos da Tijuca apostou em nomes de peso para 2024: contratou o multicampeão Alexandre Louzada para assinar o enredo ao lado de André Luis Junior, repatriou a consagrada porta-bandeira Lucinha Nobre após mais de quinze anos (formando par com Matheus André) e estreou Ito Melodia no microfone oficial junto à bateria Pura Cadência de Mestre Casagrande. Na crítica do Sambario sobre o samba de Júlio Alves, Cláudio Russo e parceiros, as avaliações oscilaram entre 9,0 (Bruno Malta) e 9,6 (Carlos Fonseca e Cláudio Carvalho), com reconhecimento ao refrão central do vinho ('Põe no balaio...') e à coragem de denunciar o passado escravocrata.",
+  "na_avenida": [
+    "Quinta escola a entrar na Marquês de Sapucaí na noite de domingo, 11 de fevereiro de 2024 (já na madrugada de segunda-feira), a Unidos da Tijuca realizou uma travessia sustentada pelo fôlego de sua comunidade, pela voz segura de Ito Melodia e pelo desempenho arrebatador da bateria Pura Cadência de Mestre Casagrande — os bambas do Borel, acompanhados pela rainha Lexa e pelo bailado do casal Lucinha Nobre e Matheus André.",
+    "Na apuração oficial da LIESA, a excelência de pista rendeu à escola 30,0 pontos máximos válidos tanto em Bateria (quatro notas 10,0 unânimes do júri) quanto em Evolução. Ainda assim, descontos severos nos quesitos Enredo, Alegorias e Adereços, Fantasias e Samba-Enredo derrubaram a pontuação geral para 265,7 pontos e deixaram a agremiação na 11ª colocação — resultado que levou a diretoria da escola a divulgar nota oficial de protesto contra as justificativas dos jurados —, passando em branco no Estandarte de Ouro e no Estrela do Carnaval de 2024."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Fados de Ofiússa e Ofir",
+      "resumo": "Apresenta o Portugal mítico pré-cristão: a viagem de Odisseu, o romance com a rainha-serpente que origina Lisboa (Olissipo) e o tesouro das praias de Fão protegido pelos rochedos guardiões."
+    },
+    {
+      "numero": 2,
+      "titulo": "Fados de Magia",
+      "resumo": "Celebra os povos da Idade do Bronze, a magia druida dos celtiberos, as divindades pagãs da primavera e a introdução das cepas de vinho na fertilidade dos vales."
+    },
+    {
+      "numero": 3,
+      "titulo": "Fados Invasores",
+      "resumo": "Retrata a sucessão de impérios invasores, a coragem do herói lusitano Viriato e os séculos de presença mourisca na Península Ibérica, legando arquitetura, sabores e histórias das 'mil e uma noites'."
+    },
+    {
+      "numero": 4,
+      "titulo": "Fados à Beira Mar",
+      "resumo": "A epopeia marítima a partir de Sagres, os contatos com o Reino de Matamba, Zanzibar e a Costa do Malabar sob a voz crítica do Velho do Restelo contra a cobiça e o tráfico escravista."
+    },
+    {
+      "numero": 5,
+      "titulo": "Fados d'Alma 'Portuguesa com Certeza'",
+      "resumo": "A travessia cultural para a Terra de Vera Cruz e Pindorama, celebrando a diáspora lusitana, os poetas, as 'eiras e beiras' e a chegada do canto ao Morro do Borel."
+    },
+    {
+      "numero": 6,
+      "titulo": "Fados dos Segredos da Fé",
+      "resumo": "O encontro sincrético entre Fátima, o Santo Rosário, Aparecida, Oxum e as Yabás, encerrando o cortejo em gira defumada de alecrim, alfazema e benjoim."
+    }
+  ],
+  "analise_samba": "Com notas 9,0 (Bruno Malta), 9,6 (Carlos Fonseca) e 9,6 (Cláudio Carvalho) no Sambario, o samba assinado por Júlio Alves, Cláudio Russo e parceiros enfrentou o desafio de condensar uma sinopse extensa e erudita em cadência de desfile. Tanto Carlos Fonseca quanto Bruno Malta destacaram o refrão central ('Põe no balaio um punhado de magia / Que do cacho eu faço vinho') como o trecho mais comunicativo e envolvente da faixa, ao passo que Cláudio Carvalho apontou a entrada da segunda parte ('N'alma do fado mil e uma noites / Sonho de Sagres foi a Matamba') como a passagem de maior força poética.\n\nAs principais ressalvas recaíram sobre buracos melódicos e rimas previsíveis na cabeça da obra e nas transições para os refrães, além de uma levada festiva considerada por Bruno Malta distante da dolência associada ao fado. Em contrapartida, Carlos Fonseca louvou a coragem política de expor o passado escravista em 'Ao monstro que sangrou escravizados' e a adaptação segura de Ito Melodia em sua estreia no Borel.",
+  "fontes": [
+    {
+      "label": "Sinopse oficial — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=sinopsetijuca2024"
+    },
+    {
+      "label": "Letra e ficha — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=tijuca2024"
+    },
+    {
+      "label": "Apuração 2024 — Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2024"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Abertura — Samba Fadado",
+      "linhas": [
+        "UM SAMBA FADADO",
+        "AO MAR DO OUTRO LADO",
+        "A PESCAR HISTÓRIAS, MEMÓRIA ANCESTRAL",
+        "VIAJA NA BRUMA DA BRANCA ESPUMA",
+        "PRA ENCANTAR NO CARNAVAL"
+      ]
+    },
+    {
+      "label": "Primeira Parte — Olissipo, Ofir e o Vinho",
+      "linhas": [
+        "VAI BUSCAR",
+        "NO VASTO OCEANO O HERÓICO ODISSEU",
+        "QUE ALÉM DO EGEU NÃO SE AMEDRONTOU",
+        "COM UMA RAINHA TÃO SÓ E CARENTE",
+        "MULHER OU SERPENTE QUE JUROU O SEU AMOR",
+        "À BEIRA DO TEJO NASCIA LISBOA",
+        "A MUSA DAS LOAS DOS SEUS MENESTREIS",
+        "NA PRAIA BRAVIA O OURO ESCORRIA",
+        "E O GUARDIÃO EMERGIA DAS MARÉS",
+        "PÕE NO BALAIO UM PUNHADO DE MAGIA",
+        "DAS DIVINDADES QUE INVADIAM O LUGAR",
+        "PÕE NO BALAIO E AMASSA COM CARINHO ( bis )",
+        "QUE DO CACHO EU FAÇO VINHO",
+        "PRA COLHEITA FESTEJAR"
+      ]
+    },
+    {
+      "label": "Segunda Parte — Sagres, Matamba e Vera Cruz",
+      "linhas": [
+        "N’ALMA DO FADO MIL E UMA NOITES",
+        "DOCES SABORES, VELHO SABER",
+        "SONHO DE SAGRES FOI A MATAMBA",
+        "HERDOU O SAMBA, IFÁ, DENDÊ",
+        "PORTUGAL DAS GLÓRIAS QUE REVELAM O PASSADO",
+        "AO MONSTRO QUE SANGROU ESCRAVIZADOS",
+        "E VEIO APORTAR NO MAR",
+        "QUE BRILHA SOB O CÉU DE VERA CRUZ",
+        "UM BANHO DE ALFAZEMA QUE CONDUZ",
+        "O SANTO ROSÁRIO E O POVO DE FÉ (DE FÉ)",
+        "PRA CANTAR O FADO TIJUCANO",
+        "MACUMBADO DE AMÉM E AXÉ"
+      ]
+    },
+    {
+      "label": "Refrão Principal — Gira de Samba e Fado",
+      "linhas": [
+        "GIRA BAIANA PERFUMADA DE ALECRIM",
+        "QUE A UNIDOS DA TIJUCA DEFUMA NO BENJOIN ( bis )",
+        "GIRA NA RODA A SAIA DE LINHO RENDADO",
+        "QUE O FADO VIRA SAMBA, E O SAMBA VIRA FADO"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "tijuca24-fadado",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "FADADO",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Duplo sentido entre destino e fado lusitano",
+      "texto": [
+        "Logo na abertura, o adjetivo 'fadado' ativa a polissemia do enredo: remete ao fado (destino, sina) e ao gênero musical português, conectando o narrador Orfeu às histórias que atravessam o oceano."
+      ],
+      "citacao_sinopse": "Nosso Orfeu, juntando as lendas, tentou fazer um fado, mas quis o destino que saísse um samba fadado..."
+    },
+    {
+      "id": "tijuca24-pescar-historias",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "PESCAR HISTÓRIAS",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A Tijuca como pescadora de memórias no Atlântico",
+      "texto": [
+        "Retoma diretamente o primeiro quadro da sinopse, no qual a escola do Borel lança suas redes sobre as ondas e brumas do Atlântico para recolher mitos fundacionais que ligam Europa, África e Brasil."
+      ],
+      "citacao_sinopse": "Hoje a Tijuca é o pescador de histórias, essas que flutuam nas vagas de um oceano mágico, imaginário, de espumas que rendam e bordam personagens."
+    },
+    {
+      "id": "tijuca24-odisseu",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "ODISSEU",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ulisses além das Colunas de Hércules",
+      "texto": [
+        "Na mitologia grega e em tradições ibéricas clássicas, Odisseu (Ulisses) teria navegado para além do Mar Egeu e do Estreito de Gibraltar (Colunas de Hércules) após a Guerra de Troia, alcançando a foz do Rio Tejo."
+      ]
+    },
+    {
+      "id": "tijuca24-mulher-serpente",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "MULHER OU SERPENTE",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Ofiússa e o mito de fundação de Lisboa (Olissipo)",
+      "texto": [
+        "Alusão à lenda da rainha-serpente de Ofiússa ('terra das serpentes'), que governava um povo temido pelos navegantes. Seduzida por Odisseu, ela teria erguido em sua honra a cidade de Olissipo — origem mítica de Lisboa."
+      ],
+      "citacao_sinopse": "Descreve do alto de um castro imponente, a morada encantada da mulher, rainha serpente, fadada à solidão e carente..."
+    },
+    {
+      "id": "tijuca24-loas",
+      "secao_idx": 1,
+      "linha_idx": 6,
+      "match": "LOAS",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Cantos de louvor dos menestréis e da tradição oral",
+      "texto": [
+        "Loas são cantos ou versos de exaltação recitados por trovadores, menestréis e cortejos populares, ligando os acordes medievais ibéricos às tradições poéticas preservadas no Brasil."
+      ],
+      "glossario_id": "loa"
+    },
+    {
+      "id": "tijuca24-ouro-escorria",
+      "secao_idx": 1,
+      "linha_idx": 7,
+      "match": "OURO ESCORRIA",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A lenda fenícia do ouro de Ofir",
+      "texto": [
+        "A sinopse associa o litoral português à mítica região de Ofir, de onde teriam partido metais preciosos para adornar o trono do rei Salomão em Jerusalém."
+      ],
+      "citacao_sinopse": "Contam suas águas, em melodia, nos acordes dessa lira do delírio, que nessa terra, um dia, se deixou desvendar o segredo guardado das naus fenícias, que serias tu a terra mágica das riquezas escondidas, da prata e do ouro de Ofir."
+    },
+    {
+      "id": "tijuca24-guardiao",
+      "secao_idx": 1,
+      "linha_idx": 8,
+      "match": "GUARDIÃO EMERGIA DAS MARÉS",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Os Cavalos de Fão na costa de Esposende",
+      "texto": [
+        "Refere-se aos Cavalos de Fão, recifes negros no norte de Portugal. Segundo o folclore local retomado pelo enredo, Salomão teria enviado corcéis em agradecimento ao ouro recebido, mas a embarcação naufragou e os animais foram petrificados em rochedos para vigiar a praia contra a cobiça."
+      ]
+    },
+    {
+      "id": "tijuca24-vinho",
+      "secao_idx": 1,
+      "linha_idx": 12,
+      "match": "VINHO",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Ritos agrários, celtiberos e celebração da vindima",
+      "texto": [
+        "O refrão central sintetiza o segundo setor da sinopse, evocando os cultos primaveris dos povos da Idade do Bronze, os rituais druidas celtiberos e a chegada das cepas de videira que transformaram Portugal em terra do vinho."
+      ],
+      "citacao_sinopse": "Também foste o refúgio dos povos que te ofereceram a celebração do vinho e te trouxeram as cepas para germinar, na fertilidade de seus vales..."
+    },
+    {
+      "id": "tijuca24-mil-e-uma-noites",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "MIL E UMA NOITES",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A herança mourisca na Península Ibérica",
+      "texto": [
+        "Após recordar a resistência lusitana de Viriato, o enredo evoca os séculos de presença muçulmana (moura) no território português, responsáveis por marcas profundas na arquitetura, no vocabulário, nos doces e nos saberes encantados."
+      ],
+      "citacao_sinopse": "Passaram-se centenas de 'mil e uma noites' nesse teu 'Conto de Fado'..."
+    },
+    {
+      "id": "tijuca24-sagres",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "SAGRES",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O promontório de Sagres e a expansão marítima",
+      "texto": [
+        "Símbolo da navegação oceânica portuguesa nos séculos XV e XVI, Sagres marca no samba a partida das caravelas que interligaram portos da África, do Índico e das Américas."
+      ]
+    },
+    {
+      "id": "tijuca24-matamba",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "MATAMBA",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O Reino de Matamba e as rotas centro-africanas",
+      "texto": [
+        "Estado pré-colonial banto situado na atual Angola e célebre pela resistência da rainha Njinga Mbandi contra o domínio português. Na sinopse, Matamba marca o contato atlântico com as matrizes musicais que desaguaram no samba."
+      ]
+    },
+    {
+      "id": "tijuca24-ifa",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "IFÁ",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "A filosofia oracular de Ifá na diáspora",
+      "texto": [
+        "Sistema divinatório e corpo filosófico de origem iorubá, preservado e reinterpretado no Atlântico negro como saber ancestral e guia espiritual."
+      ],
+      "glossario_id": "ifa"
+    },
+    {
+      "id": "tijuca24-dende",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "DENDÊ",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "O azeite sagrado da África Ocidental ao Brasil",
+      "texto": [
+        "Extraído do dendezeiro (Elaeis guineensis), o azeite de dendê simboliza no samba a permanência dos sabores, rituais e oferendas afro-brasileiras vindas da costa africana."
+      ],
+      "glossario_id": "dende"
+    },
+    {
+      "id": "tijuca24-monstro",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "MONSTRO QUE SANGROU ESCRAVIZADOS",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A denúncia do tráfico negreiro e a voz do Velho do Restelo",
+      "texto": [
+        "Em consonância com a crítica ao colonialismo inspirada no Velho do Restelo de Camões na sinopse, o verso recusa qualquer idealização do império português ao nomear diretamente o horror da escravização.",
+        "Carlos Fonseca destacou esse trecho como um acerto ético decisivo dos compositores."
+      ]
+    },
+    {
+      "id": "tijuca24-vera-cruz",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "VERA CRUZ",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Ilha de Vera Cruz e o encontro em Pindorama",
+      "texto": [
+        "Primeira denominação oficial atribuída pelos navegadores portugueses às terras de Pindorama em 1500, marcando a chegada do cortejo ao solo brasileiro."
+      ],
+      "glossario_id": "terra-brasilis"
+    },
+    {
+      "id": "tijuca24-rosario",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "SANTO ROSÁRIO",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "De Fátima na Cova da Iria a Aparecida e às Yabás",
+      "texto": [
+        "Evoca Nossa Senhora do Rosário de Fátima, cultuada na Cova da Iria em Portugal. No fechamento da sinopse, sua devoção é irmanada à de Nossa Senhora Aparecida, Oxum e todas as Yabás."
+      ],
+      "citacao_sinopse": "Que Fátima, com seu último segredo, nos faz descobrir que também és 'Aparecida' e nesse enredo, esse Fado de sambistas, 'Orfeus do Carnaval' és também Oxum e todas as Yabás..."
+    },
+    {
+      "id": "tijuca24-axe",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "AXÉ",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "O sincretismo popular entre 'amém' e 'axé'",
+      "texto": [
+        "Define a fé híbrida do 'fado tijucano': a energia vital sagrada (axé) das religiões de matriz africana caminha lado a lado com a liturgia católica portuguesa ('amém')."
+      ],
+      "glossario_id": "axe"
+    },
+    {
+      "id": "tijuca24-gira",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "GIRA",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Roda de terreiro e saia rendada entre dois mundos",
+      "texto": [
+        "A gira — movimento circular sagrado de umbanda e candomblé — encontra o giro da ala das baianas perfumada com alecrim e benjoim, transformando o fado em samba na pista."
+      ],
+      "glossario_id": "gira"
+    },
+    {
+      "id": "tijuca24-tijuca",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "UNIDOS DA TIJUCA",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O Pavão do Borel e a força da Pura Cadência",
+      "texto": [
+        "No refrão principal, a escola do Morro do Borel afirma sua identidade comunitária e abre caminho para a sustentação da bateria Pura Cadência de Mestre Casagrande, que garantiu 30,0 pontos máximos na apuração de 2024."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "id": "unidos-do-viradouro-2023",
+  "status": "anotado",
+  "compositores_full": "Cláudio Mattos, Dan Passos, Marco Moreno, Victor Rangel, Lucas Neves, Deco, Thiago Meiners, Valtinho Botafogo, Luis Anderson, Jefferson Oliveira e Bertolo",
+  "subtitulo_editorial": "A saga da preta courá que enfrentou a escravidão e a Inquisição para ser a primeira mulher negra a escrever um livro no Brasil",
+  "resumo_curto": "Vice-campeã do Carnaval 2023 com 269,7 pontos — apenas 0,1 atrás da campeã Imperatriz —, a Viradouro de Tarcísio Zanon trouxe a história de Rosa Maria Egipcíaca da Vera Cruz. Conduzido por Zé Paulo Sierra, o samba venceu em aclamação popular na Avenida e rendeu à escola o Estrela do Carnaval de Desfile do Ano.",
+  "narrador": "Desdobramento em duas vozes: um narrador externo abre a obra invocando Rosa em terceira pessoa ('Rosa Maria, menina flor') e, a partir da primeira parte, cede lugar ao eu-lírico da própria Rosa Maria Egipcíaca ('Distante me encontro das origens'), culminando num breve diálogo coral no fecho.",
+  "tese_ensaio": [
+    "Inspirado no livro seminal 'Rosa Egipcíaca: Uma Santa Africana no Brasil' (1993), do antropólogo e historiador Luiz Mott, o enredo concebido por Tarcísio Zanon e redigido por João Gustavo devolve protagonismo a uma personagem setecentista apagada pelos manuais escolares. Nascida na Costa da Mina (nação courá) e traficada ainda criança para o Rio de Janeiro no século XVIII, Rosa atravessou a escravidão em Minas Gerais, o trabalho compulsório na exploração do ouro e a perseguição inquisitorial antes de se tornar mística venerada pelo povo e autora da 'Sagrada Teologia do Amor Divino das Almas Peregrinas', considerada a primeira obra escrita por uma mulher negra no Brasil.",
+    "A sinopse articula espiritualidade sincrética e crítica ao pacto colonial. Em 'Auri Sacra Fames — A Fome de Ouro', expõe a hipocrisia de uma sociedade devota que rezava ladainhas enquanto violentava corpos negros na Fazenda Cata Preta. É justamente nas frestas desse cativeiro que Rosa cultiva os batuques ancestrais do Acotundá com sedas, joias e cachimbo até renunciar aos bens materiais como Maria do Egito — iniciando uma trajetória pendular entre possessões, sessões de exorcismo comandadas pelo padre 'Xota-Diabos' e a consagração popular como santa.",
+    "No desfecho, Zanon recusa o desterro final nos cárceres de Lisboa e propõe uma canonização poética pela via do sagrado afro-brasileiro e do sebastianismo. Retomando a profecia das águas da infância, Rosa vê erguer-se um dilúvio com duas arcas — a sua e a de Dom Sebastião, Rei dos Encantados — e ascende aos céus aclamada por marimbas, candombes e Guardas da Santa Coroa, convertendo a dor histórica em manifestação de fé dos oprimidos."
+  ],
+  "bastidores": "Depois do quinto lugar em 2022 com o polêmico 'samba-carta' em homenagem a Raulino de Oliveira, a Viradouro manteve Tarcísio Zanon como carnavalesco e apostou no resgate biográfico de Rosa Maria Egipcíaca para 2023. A disputa de samba-enredo, encerrada em outubro de 2022 na quadra de Niterói, teve concorrência acirrada até consagrar a parceria de Cláudio Mattos, Dan Passos, Marco Moreno, Lucas Neves e companheiros. Para a gravação do álbum oficial da LIESA, Zé Paulo Sierra adaptou a linha vocal para casar o timbre dramático da obra com o andamento mais cadenciado da Furacão Vermelho e Branco de Mestre Ciça — gravação que recebeu nota 10 de Carlos Fonseca e Cláudio Carvalho e 9,9 de Marco Maciel no Sambario.",
+  "na_avenida": [
+    "Sexta e última escola a entrar na Marquês de Sapucaí na madrugada de terça-feira, 21 de fevereiro de 2023 (fechando a noite de segunda-feira de desfiles), a Viradouro promoveu uma apresentação arrebatadora sob o canto teatral de Zé Paulo Sierra, o bailado de Ruth Alves e Julinho Nascimento e a bateria de Mestre Ciça à frente da rainha Erika Januza. A estreante dupla de coreógrafos Priscilla Mota e Rodrigo Negri marcou a comissão de frente com um efeito cênico em que ventiladores acoplados a um tripé erguiam um redemoinho de pétalas e flores ao redor da bailarina que representava Rosa em êxtase.",
+    "Na apuração oficial da Quarta-Feira de Cinzas, 22 de fevereiro de 2023, a escola de Niterói terminou como vice-campeã com 269,7 pontos, a apenas um décimo da campeã Imperatriz Leopoldinense (269,8). Sob o descarte da menor nota em cada quesito, a Viradouro gabaritou Enredo, Alegorias, Fantasias, Comissão de Frente e Evolução, perdendo os três décimos decisivos em Harmonia (duas notas 9,9 e uma 9,8 após o descarte) e Bateria (um 9,9 de Rafael Barros Castro). Apesar do vice-campeonato oficial, a escola saiu consagrada pelo júri especializado do prêmio Estrela do Carnaval 2023 com o troféu máximo de Desfile do Ano, além de Melhor Carnavalesco (Tarcísio Zanon) e Melhor Ala de Baianas."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A Profecia das Águas",
+      "resumo": "Ainda menina na Costa da Mina, Rosa tem diante do espelho das águas a visão de uma mulher luminosa numa arca antes de ser arrancada pelo tráfico atlântico e rebatizada no Rio de Janeiro."
+    },
+    {
+      "numero": 2,
+      "titulo": "Auri Sacra Fames — A Fome de Ouro",
+      "resumo": "Vendida para Minas Gerais pela Serra da Mantiqueira, Rosa sobrevive à escravidão colonial na Fazenda Cata Preta, ostenta seus ganhos nos batuques do Acotundá e, como Maria do Egito, doa tudo o que acumulou."
+    },
+    {
+      "numero": 3,
+      "titulo": "Ventanias, Visões e Possessões",
+      "resumo": "Acometida por transes e sete vozes em meio a ventanias ruidosas, divide a freguesia entre acusações de feitiçaria e fé devocional durante exorcismos conduzidos pelo padre 'Xota-Diabos'."
+    },
+    {
+      "numero": 4,
+      "titulo": "A Flor do Rio e o Primeiro Livro",
+      "resumo": "De volta ao Rio de Janeiro, Rosa cruza a devoção a Sant'Ana e ao Rosário com cultos ancestrais, alfabetiza-se para redigir sua obra mística e funda o Recolhimento para acolher mulheres rejeitadas."
+    },
+    {
+      "numero": 5,
+      "titulo": "A Derradeira Profecia e a Santa Negra no Céu",
+      "resumo": "Em visão apocalíptica ao lado de Dom Sebastião, Rosa reconhece no espelho das águas o próprio rosto e ascende ao firmamento aclamada por marimbas, candombes e Guardas da Santa Coroa."
+    }
+  ],
+  "analise_samba": "Aclamado com nota 10 por Carlos Fonseca e Cláudio Carvalho e 9,9 por Marco Maciel no Sambario, o samba da parceria de Cláudio Mattos combina melancolia épica e força dramática, remetendo à linhagem de grandes obras da Viradouro na virada dos anos 1990 para os 2000. A transição narrativa é um dos grandes trunfos da letra: o narrador externo apresenta Rosa na cabeça ('Rosa Maria, menina flor / Rainha do espelho mar') para que a própria personagem assuma a primeira pessoa em 'Distante me encontro das origens', desembocando no refrão central gingado ('É vento na saia da preta courá / Na ginga do Acotundá').\n\nNa segunda parte — apontada por Cláudio Carvalho como o ápice emocional da obra a partir de 'A voz que cobre o cruzeiro' —, a melodia alterna variações de peso e leveza para narrar a escrita devocional, as visões apocalípticas e a vitória sobre a acusação de heresia. No refrão principal, Zé Paulo Sierra conduz um pequeno diálogo entre o fim da primeira passada ('Sou Rosa Maria, imagem de Deus') e a resposta final ('Imagem de Deus, sou eu'), sublinhando o caráter de 'cantor-ator' exaltado por Maciel.",
+  "fontes": [
+    {
+      "label": "Sinopse oficial — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=sinopseviradouro2023"
+    },
+    {
+      "label": "Letra e ficha — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=viradouro2023"
+    },
+    {
+      "label": "Ficha técnica e notas — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-do-viradouro/2023/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Abertura — O Narrador Apresenta Rosa",
+      "linhas": [
+        "Rosa Maria, menina flor",
+        "Rainha do espelho mar",
+        "Na pele do tambor",
+        "Pranto das dores que resistiu",
+        "Deságua no imenso Brasil",
+        "Sua luz incorporou:"
+      ]
+    },
+    {
+      "label": "Primeira Parte — Da Costa da Mina às Minas do Ouro",
+      "linhas": [
+        "Distante me encontro das origens",
+        "Caminho onde o corpo foi prisão",
+        "Ouro que deixou as cicatrizes",
+        "Esperança foi vertigem",
+        "A alma, libertação"
+      ]
+    },
+    {
+      "label": "Refrão Central — Na Ginga do Acotundá",
+      "linhas": [
+        "É vento na saia da preta courá",
+        "Na ginga do Acotundá",
+        "É ventania! ( bis )"
+      ]
+    },
+    {
+      "label": "Segunda Parte — Visões, Escrita e Redenção",
+      "linhas": [
+        "Sete vozes guiaram minhas visões",
+        "Mistério, alucinações, feitiçaria",
+        "Me entrego a escrever a predição",
+        "Lágrima nas contas do rosário",
+        "Dádiva ao clamor do coração",
+        "Palavras de um preto relicário",
+        "A voz que cobre o cruzeiro",
+        "Reluz sobre nós no fim do calvário",
+        "Navega esperança à luz do encantado",
+        "Reflete o azul",
+        "Senti a alma daqueles, os mais oprimidos",
+        "Venci heresia na fé dos divinos",
+        "A mais bela rosa aos pés do senhor",
+        "Candombes e batuques no cortejo",
+        "Eu sou a santa que o povo aclamou"
+      ]
+    },
+    {
+      "label": "Refrão Principal — Imagem de Deus",
+      "linhas": [
+        "Eis a flor do seu altar, sua fé em cada gesto",
+        "O amor em cada olhar dos filhos meus",
+        "No cantar da Viradouro, o meu samba é manifesto ( bis )",
+        "Sou Rosa Maria, imagem de Deus",
+        "(Imagem de Deus, sou eu)"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "viradouro23-menina-flor",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Rosa Maria, menina flor",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Início em terceira pessoa antes da incorporação",
+      "texto": [
+        "Carlos Fonseca ressaltou a construção da letra: a cabeça abre com um narrador externo apresentando a menina africana antes de a própria Rosa assumir o canto no verso seguinte ('Sua luz incorporou:')."
+      ]
+    },
+    {
+      "id": "viradouro23-espelho-mar",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "espelho mar",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O presságio no espelho das águas",
+      "texto": [
+        "Abre a sinopse com o capítulo 'A Profecia das Águas': diante do espelho d'água na África, a menina courana vê uma mulher de manto reluzente sobre uma arca que a protegeria do dilúvio — imagem que no fim se revela como o próprio reflexo de Rosa."
+      ],
+      "citacao_sinopse": "Diante do espelho ondulante das águas, a menina courana sentiu a vida passar diante de si. Uma gota se transformou em oceano, fazendo o real transbordar em vertigem."
+    },
+    {
+      "id": "viradouro23-desagua-brasil",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Deságua no imenso Brasil",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Travessia atlântica e rebatismo no Rio",
+      "texto": [
+        "Capturada na Costa da Mina por volta dos seis anos, Rosa atravessou o Atlântico em navio tumbeiro e foi rebatizada no Rio de Janeiro — descrito na sinopse como um 'bárbaro ritual de esquecimento' para apagar suas memórias de origem."
+      ],
+      "glossario_id": "tumbeiro",
+      "citacao_sinopse": "Dali em diante, tudo se desfez em mar revolto, apagando as memórias dos seus primeiros anos. Foi rebatizada em águas cariocas, no outro lado do Atlântico. E desse bárbaro ritual de esquecimento, brotou uma nova Rosa, preta e cálida: a Rosa mística do Brasil."
+    },
+    {
+      "id": "viradouro23-distante-origens",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Distante me encontro das origens",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A virada para o eu-lírico em primeira pessoa",
+      "texto": [
+        "A partir deste verso, o tom menor acentua a melancolia da diáspora e dá voz direta à protagonista, que passa a narrar na primeira pessoa o cativeiro, as visões e a redenção."
+      ]
+    },
+    {
+      "id": "viradouro23-corpo-prisao",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "corpo foi prisão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O cativeiro nas Minas Gerais setecentistas",
+      "texto": [
+        "Vendida ainda jovem e levada pela Serra da Mantiqueira às Minas Gerais, Rosa foi submetida à escravidão e à exploração na Fazenda Cata Preta (região de Mariana/Inficionado), denunciada na sinopse como pacto de privilégio e violação dos corpos negros."
+      ],
+      "citacao_sinopse": "Vendida às Minas Gerais, foi obrigada a peregrinar com os cativos pela Serra da Mantiqueira, longo percurso que a assombrava com visões de paraísos e infernos."
+    },
+    {
+      "id": "viradouro23-ouro",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Ouro",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Auri Sacra Fames e a renúncia de Maria do Egito",
+      "texto": [
+        "Condensa a segunda parte da sinopse ('Auri Sacra Fames — A Fome de Ouro'): enquanto servia à sociedade mineradora, Rosa juntou joias e sedas até desfazer-se de tudo para doar aos desvalidos, seguindo o exemplo de Santa Maria do Egito."
+      ],
+      "citacao_sinopse": "Enquanto servia de oferenda àquela civilização de escândalos e perversões, Rosa acumulou um tanto de joias para se enfeitar e sedas para se cobrir."
+    },
+    {
+      "id": "viradouro23-preta-coura",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "preta courá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Nação Courá: identidade africana na diáspora",
+      "texto": [
+        "Designação dada no Brasil colonial aos africanos oriundos da Costa da Mina (associados aos povos couranos/mahi da região do atual Benim). Nos autos e na memória popular, era chamada de Rosa Courana antes de adotar o sobrenome Egipcíaca."
+      ],
+      "glossario_id": "coura"
+    },
+    {
+      "id": "viradouro23-acotunda",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Acotundá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Acotundá: dança ritual afro-mineira do século XVIII",
+      "texto": [
+        "Culto sincrético e dança de possessão documentados por Luiz Mott em Minas Gerais (Fazenda Cata Preta), em que escravizados giravam ao som de tambores em louvor às almas dos ancestrais africanos."
+      ],
+      "glossario_id": "acotunda",
+      "citacao_sinopse": "Os parcos ganhos eram ostentados nos batuques do Acotundá. Na magia da noite escura, encandeada de luar e fogueira, a preta girava saia, saudava as almas e soprava aos ares a fumaça do cachimbo, religando-se à ancestralidade que brotava no terreirão da Fazenda Cata Preta, onde era cativa."
+    },
+    {
+      "id": "viradouro23-ventania",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "ventania!",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Ventanias do transe e força de Oyá",
+      "texto": [
+        "As ventanias ruidosas que na sinopse acompanham os transes de Rosa ecoam a simbologia de Oyá/Iansã, senhora dos ventos e tempestades, sintetizando a virada rítmica e gingada do refrão central."
+      ],
+      "glossario_id": "oya",
+      "citacao_sinopse": "Visagens chegavam a Rosa em ventanias ruidosas que apoquentavam sua mente dividida entre os solfejos dos anjos e os gritos dos malignos."
+    },
+    {
+      "id": "viradouro23-sete-vozes",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Sete vozes",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Os sete demônios e os exorcismos de 'Xota-Diabos'",
+      "texto": [
+        "Alude às possessões vividas por Rosa em Minas Gerais, descritas na sinopse como sete demônios em espiral (à semelhança de Maria Madalena) enfrentados em sessões públicas pelo padre português Francisco Gonçalves Lopes, apelidado de 'Xota-Diabos'."
+      ],
+      "citacao_sinopse": "Sentia, atordoada, a presença de sete demônios pairando sobre si em vertiginosas espirais, possuída tal qual Maria Madalena."
+    },
+    {
+      "id": "viradouro23-escrever-predicao",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "escrever a predição",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O primeiro livro escrito por uma mulher negra no Brasil",
+      "texto": [
+        "Alfabetizada no Rio de Janeiro, Rosa Maria Egipcíaca redigiu a 'Sagrada Teologia do Amor Divino das Almas Peregrinas' — tratado místico descoberto e estudado por Luiz Mott que faz dela a primeira autora negra documentada na história brasileira."
+      ],
+      "citacao_sinopse": "Levada pelo dever de perpetuar os pensamentos devocionais, alfabetizou-se nas letras divinas e passou a escrever compulsivamente. Foi assim que colocou no papel aquele que é considerado o primeiro livro a ser escrito por uma mulher negra no Brasil."
+    },
+    {
+      "id": "viradouro23-rosario",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "contas do rosário",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Devoção a Sant'Ana, ao Rosário e o Recolhimento",
+      "texto": [
+        "No Rio de Janeiro, Rosa debulhava as contas do Rosário e cultuava Sant'Ana (avó de Cristo), cruzando o catolicismo com a reverência africana aos mais velhos — além de fundar o Recolhimento de Nossa Senhora do Parto para abrigar ex-prostitutas e mulheres perseguidas."
+      ],
+      "citacao_sinopse": "Vivendo a debulhar as contas do Rosário, retornou ao Rio de Janeiro por onde desfilava como dileta serva de Deus. Sob o pálio da devoção a Santana, avó de Cristo, a negra cruzava a fé dos brancos com os cultos ancestrais aos mais velhos, herança da sua origem na costa africana."
+    },
+    {
+      "id": "viradouro23-cruzeiro",
+      "secao_idx": 3,
+      "linha_idx": 6,
+      "match": "cobre o cruzeiro",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O crescendo dramático da segunda parte",
+      "texto": [
+        "Cláudio Carvalho destacou exatamente o trecho iniciado em 'A voz que cobre o cruzeiro' até 'Eu sou a santa que o povo aclamou' como o momento mais brilhante da partitura."
+      ]
+    },
+    {
+      "id": "viradouro23-encantado",
+      "secao_idx": 3,
+      "linha_idx": 8,
+      "match": "luz do encantado",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O enlace místico com o Rei Dom Sebastião",
+      "texto": [
+        "Em 'A Derradeira Profecia', Rosa sonha com o dilúvio final no qual duas arcas salvam os eleitos: a sua e a de Dom Sebastião, o 'Rei dos Encantados' da tradição sebastianista luso-brasileira."
+      ],
+      "glossario_id": "encantaria",
+      "citacao_sinopse": "Em uma, estava ela, no esplendor do seu último desvario; na outra, o rei Dom Sebastião, desaparecido em épica batalha em nome de Cristo. O enlace com o Rei dos Encantados consumaria a união mística para fundar o grande Império Brasileiro."
+    },
+    {
+      "id": "viradouro23-venci-heresia",
+      "secao_idx": 3,
+      "linha_idx": 11,
+      "match": "Venci heresia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Absolvida na memória contra os autos da Inquisição",
+      "texto": [
+        "Presa pelo Santo Ofício em 1763 e enviada para Lisboa sob acusação de heresia, fingimento de santidade e feitiçaria, Rosa é resgatada pelo enredo através da fé popular que supera a sentença inquisitorial."
+      ]
+    },
+    {
+      "id": "viradouro23-candombes",
+      "secao_idx": 3,
+      "linha_idx": 13,
+      "match": "Candombes",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Candombes e marimbas na coroação celeste",
+      "texto": [
+        "Na cena final da sinopse ('Uma Santa Negra no Céu'), o cortejo de canonização popular é embalado por tambores candombes, marimbas e Guardas da Santa Coroa — referência às tradições afro-mineiras do congado."
+      ],
+      "glossario_id": "candombe",
+      "citacao_sinopse": "E lá no firmamento, aonde as águas do dilúvio a arrebataram, um concerto de marimbas e candombes a aclamou em sua saga de fé. Guardas da Santa Coroa, empunhando fitas e bandeiras, uniram-se em batuques para louvar à Santíssima africana..."
+    },
+    {
+      "id": "viradouro23-samba-manifesto",
+      "secao_idx": 4,
+      "linha_idx": 2,
+      "match": "meu samba é manifesto",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A assinatura épica da Viradouro na Sapucaí",
+      "texto": [
+        "Retoma o espírito das grandes obras da escola de Niterói na avenida — e marca a sintonia entre a potência da Furacão Vermelho e Branco de Mestre Ciça e a interpretação dramática de Zé Paulo Sierra, saudado por Marco Maciel como a melhor do disco de 2023."
+      ]
+    },
+    {
+      "id": "viradouro23-imagem-de-deus",
+      "secao_idx": 4,
+      "linha_idx": 3,
+      "match": "Sou Rosa Maria, imagem de Deus",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Fechamento dialogado no refrão principal",
+      "texto": [
+        "O último verso alterna a afirmação da santa na primeira passada ('Sou Rosa Maria, imagem de Deus') e a inversão responsorial na segunda ('Imagem de Deus, sou eu'), encerrando o samba em pacto direto entre a protagonista e os 'filhos meus' da arquibancada."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "id": "unidos-do-viradouro-2024",
+  "status": "anotado",
+  "compositores_full": "Claudio Mattos, Claudio Russo, Julio Alves, Thiago Meiners, Manolo, Anderson Lemos, Vinicius Xavier, Celino Dias, Bertolo e Marco Moreno",
+  "subtitulo_editorial": "Do Daomé ao Bogum, o culto à serpente Dangbé e a força mística das guerreiras Mino no campeonato perfeito da Viradouro",
+  "resumo_curto": "Campeã do Carnaval 2024 com 270,0 pontos máximos, a Viradouro de Tarcísio Zanon e João Gustavo Melo celebrou o vodum serpente Dangbé, as guerreiras Mino do Daomé e a matriz jeje na Bahia. Conduzido por Wander Pires e Mestre Ciça, o desfile marcou a Avenida pela serpente mecânica na comissão de frente.",
+  "narrador": "Uma voz coletiva iniciada nos mistérios do candomblé jeje — que ora proclama a potência ancestral da serpente ('Eis o poder que rasteja na terra'), ora se assume herdeira das guerreiras Mino e dos terreiros baianos ('Vive em mim / A irmandade que venceu a dor') para invocar a proteção de Dangbé sobre a escola.",
+  "tese_ensaio": [
+    "Em 'Arroboboi, Dangbé', Tarcísio Zanon e João Gustavo Melo deslocam o eixo de representação do sagrado afro-brasileiro no Sambódromo ao elegerem a matriz jeje — dos antigos reinos de Uidá e do Daomé, na Costa da Mina — como fio condutor da narrativa. Em lugar de tratar a serpente como mero motivo plástico, a sinopse apresenta Dangbé como princípio cósmico de proteção, equilíbrio e movimento contínuo, materializado na imagem da cobra que engole a própria cauda e no arco-íris que liga o céu à terra.",
+    "No plano histórico e político, o enredo entrelaça a dimensão guerreira do exército feminino das Mino (ou Agoojié) à travessia atlântica de lideranças religiosas como Ludovina Pessoa. O pacto de lealdade firmado pelas mulheres-soldados nas batalhas africanas reaparece no Brasil sob a forma das irmandades negras e das casas centenárias da Bahia — o Terreiro do Bogum, em Salvador, e o Seja Hundé, em Cachoeira de São Félix —, onde a preservação da fé vodum se somou ao apoio material e espiritual à Revolta dos Malês.",
+    "Ao final, a narrativa funde o terreiro cósmico ao chão da Marquês de Sapucaí. A Viradouro convoca o toque frenético do adarrum, o aguidavi e a saudação 'Arroboboi' para afirmar que a herança jeje atravessa o tempo em peles que se renovam — transformando a bateria de Mestre Ciça e o canto da comunidade no próprio corpo ritual da serpente sagrada."
+  ],
+  "bastidores": "Após o vice-campeonato de 2023 com Rosa Maria Egipcíaca, a Viradouro manteve Tarcísio Zanon na concepção do enredo e João Gustavo Melo na pesquisa e no texto, além de promover o retorno do intérprete Wander Pires ao microfone oficial no lugar de Zé Paulo Sierra. Vitoriosa na disputa interna, a numerosa parceria de Claudio Mattos, Claudio Russo, Julio Alves, Thiago Meiners, Manolo, Anderson Lemos, Vinicius Xavier, Celino Dias, Bertolo e Marco Moreno equilibrou vocabulário litúrgico fon-jeje com refrães de forte explosão. No álbum oficial gravado na Cidade das Artes, o desempenho de Wander Pires e da Furacão Vermelho e Branco recebeu elogios expressivos da crítica do Sambario (9,7 de Bruno Malta, 9,8 de Carlos Fonseca e 10 de Cláudio Carvalho).",
+  "na_avenida": [
+    "Sexta e última escola a entrar na Marquês de Sapucaí na segunda-feira, 12 de fevereiro de 2024 — encerrando os desfiles já sob a luz do amanhecer de terça —, a Viradouro protagonizou uma das apresentações mais impactantes da década. Conduzida pela voz de Wander Pires, pela bateria Furacão Vermelho e Branco de Mestre Ciça (com Erika Januza como rainha) e pelo primeiro casal Julinho Nascimento e Rute Alves, a escola parou a Avenida logo na comissão de frente 'Alafiá', assinada por Priscilla Mota e Rodrigo Negri: uma gigantesca serpente mecânica rastejava e contorcia-se pelo chão entre chamas, lâminas e sacerdotisas guerreiras. Pouco antes da apuração, quatro coirmãs (Grande Rio, Imperatriz, Mocidade e Beija-Flor) protocolaram recurso na LIESA alegando excesso de componentes ocultos sob palhas na comissão, mas o pedido foi indeferido e não alteraria o resultado.",
+    "Na apuração oficial realizada na Quarta-feira de Cinzas (14 de fevereiro de 2024), a escola de Niterói conquistou seu terceiro título no Grupo Especial ao fechar com a pontuação máxima possível de 270,0 pontos. Pelo regulamento de descarte da menor nota entre os quatro jurados de cada um dos nove quesitos, a Viradouro gabaritou todas as notas válidas, descartando apenas três notas 9,9 (uma em Alegorias e Adereços, uma em Enredo e uma em Mestre-Sala e Porta-Bandeira) e abrindo 0,7 ponto sobre a vice-campeã Imperatriz Leopoldinense. O desfile ainda conquistou o Estandarte de Ouro de Melhor Comissão de Frente e venceu o prêmio Estrela do Carnaval nas categorias Desfile do Ano, Mestre-Sala e Porta-Bandeira (Julinho e Rute) e Ala de Baianas."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — O Oráculo e o Rastro de Dangbé em Uidá",
+      "resumo": "Saudada pelo oráculo em 'Alafiou!', a narrativa evoca a batalha épica em que a serpente sagrada atravessa o campo entre Aladá e Uidá para consagrar a vitória e inaugurar o culto ofídico."
+    },
+    {
+      "numero": 2,
+      "titulo": "O Pacto Místico das Guerreiras Mino no Daomé",
+      "resumo": "Retrata o exército feminino das Agoojié/Mino, esposas e guardiãs do palácio do Rei do Daomé, consagradas pelas sacerdotisas voduns em um pacto inquebrável de coragem e lealdade."
+    },
+    {
+      "numero": 3,
+      "titulo": "Travessia Atlântica e os Terreiros da Bahia",
+      "resumo": "Acompanha a chegada de Ludovina Pessoa ao Brasil no trono de Gu Rainha e a fundação do Seja Hundé, em Cachoeira, e do Terreiro do Bogum, em Salvador, reduto de apoio à Revolta dos Malês."
+    },
+    {
+      "numero": 4,
+      "titulo": "Entre a Cruz e a Serpente: Irmandades e Sincretismo",
+      "resumo": "Mostra a rede matriarcal associativa que protegeu os cultos voduns sob a perseguição religiosa, mesclando ladainhas, procissões católicas, cantos, alimentos rituais e adarrum."
+    },
+    {
+      "numero": 5,
+      "titulo": "Terra, Terreiro Cósmico e o Ninho da Serpente",
+      "resumo": "Transfigura o universo inteiro em um terreiro flutuante ligado pelo arco-íris de Bessen e Dangbé, invocando o axé dos atabaques sobre a pista para consagrar a Viradouro."
+    }
+  ],
+  "analise_samba": "Recebido com notas 9,7 (Bruno Malta), 9,8 (Carlos Fonseca) e 10 (Cláudio Carvalho) no Sambario, 'Arroboboi, Dangbé' reafirma a estética densa e aguerrida construída pela Viradouro desde 2020. Cláudio Carvalho compara a estatura da obra a clássicos da mitologia ofídica no Carnaval carioca, como 'Oxumarê, a Lenda do Arco-Íris' (Imperatriz, 1979), destacando o ajuste fino da melodia rica em agudos ao estilo mais melódico de Wander Pires — que, segundo Carlos Fonseca, assinou na faixa de 2024 talvez a melhor gravação de estúdio de sua carreira.\n\nEnquanto a primeira estrofe cumpre papel descritivo com versos de síntese poética elogiados pela crítica ('Num Brasil mais africano, outra areia, mesmo mar'), a segunda parte concentra o ápice lírico e rítmico da composição: a sequência iniciada em 'Vai serpenteando feito rio ao mar' até 'Sagrado gume-kujo' foi apontada por Fonseca como o melhor trecho da obra, embalada por uma convenção da Furacão Vermelho e Branco que prepara a explosão do falso refrão 'Ê Alafiou, ê Alafiá!' e do refrão principal de forte adesão na Avenida.",
+  "fontes": [
+    {
+      "label": "Sinopse oficial — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=sinopseviradouro2024"
+    },
+    {
+      "label": "Letra e ficha — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=viradouro2024"
+    },
+    {
+      "label": "Apuração 2024 — Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2024"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Primeira Parte — Da Costa da Mina ao Daomé",
+      "linhas": [
+        "Eis o poder que rasteja na terra",
+        "Luz pra vencer essa guerra, a força do Vodun",
+        "Rastro que abençoa Agoye",
+        "Reza pra renascer, toque de Adahum",
+        "Lealdade em brasa rubra, fogo em forma de mulher",
+        "Um levante à liberdade, divindade em Daomé",
+        "Já sangrou um oceano pro seu rito incorporar",
+        "Num Brasil mais africano, outra areia, mesmo mar"
+      ]
+    },
+    {
+      "label": "Refrão Central — Casa de Bogum e Costa da Mina",
+      "linhas": [
+        "ERGUE A CASA DE BOGUM, ATABAQUE NA BAHIA",
+        "YA É GU RAINHA, HERDEIRA DO CANDOMBLÉ ( bis )",
+        "CENTENÁRIO FUNDAMENTO DA COSTA DA MINA",
+        "SEMENTE DE UMA LEGIÃO DE FÉ"
+      ]
+    },
+    {
+      "label": "Segunda Parte — Seja Hundé, Bessen e Gume-Kujo",
+      "linhas": [
+        "Vive em mim",
+        "A irmandade que venceu a dor",
+        "A força, herdei de Hundé e da luta Mino",
+        "Vai serpenteando feito rio ao mar",
+        "Arco-íris que no céu vai clarear",
+        "Ayi! Que seu veneno seja meu poder",
+        "Bessen que corta o amanhecer",
+        "Sagrado gume-kujo",
+        "Vodunsis o respeitam, clamam Kolofé",
+        "E os tambores revelam seu afé"
+      ]
+    },
+    {
+      "label": "Falso Refrão — Ninho da Serpente",
+      "linhas": [
+        "Ê Alafiou, ê Alafiá!",
+        "É o ninho da serpente, jamais tente afrontar",
+        "Ê Alafiou, ê Alafiá!",
+        "É o ninho da serpente preparado pra lutar"
+      ]
+    },
+    {
+      "label": "Refrão Principal — Arroboboi, Dangbé",
+      "linhas": [
+        "ARROBOBOI MEU PAI, ARROBOBOI DANGBÊ",
+        "DESTILA SEU AXÉ NA ALMA E NO COURO ( bis )",
+        "DERRAMA NESSE CHÃO A SUA PROTEÇÃO",
+        "PRA VITÓRIA DA VIRADOURO"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "viradouro24-poder-rasteja",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "poder que rasteja",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A serpente que consagrou a vitória de Uidá",
+      "texto": [
+        "Logo no primeiro verso, o samba apresenta Dangbé pelo movimento telúrico sobre o solo, retomando o episódio fundador da sinopse: durante a guerra contra Aladá, a serpente atravessou o campo e uniu-se ao exército de Uidá, sendo erguida pelo grande sacrificador diante da tropa inimiga prostrada."
+      ],
+      "citacao_sinopse": "Um facho sinuoso desliza sobre o chão, chacoalha as folhas, estremece a terra e borbulha as águas. É Dangbé, o vodum da proteção, do equilíbrio e do movimento."
+    },
+    {
+      "id": "viradouro24-vodun",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Vodun",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Vodum, a força invisível do Golfo do Benim",
+      "texto": [
+        "Entre os povos de língua gbe (como os fon e os mahi da antiga Costa dos Escravos), 'vodum' designa as divindades e forças espirituais invisíveis que regem a natureza e o destino — matriz do Candomblé Jeje no Brasil."
+      ],
+      "glossario_id": "vodum",
+      "citacao_sinopse": "Para os povos do Golfo do Benin, vodum é o nome usado para designar as divindades ou forças invisíveis do mundo espiritual."
+    },
+    {
+      "id": "viradouro24-agoye",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Agoye",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Agoyê e a abertura dos caminhos rituais",
+      "texto": [
+        "Divindade ou guardião ligado aos caminhos, à purificação e à permissão espiritual nos cultos voduns. Como observa Bruno Malta, o verso associa o rastro da serpente à bênção e ao cultivo procissional que abre o rito."
+      ],
+      "glossario_id": "agoye"
+    },
+    {
+      "id": "viradouro24-adahum",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Adahum",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Adarrum, o toque frenético de guerra",
+      "texto": [
+        "Grafado na letra como 'Adahum', o adarrum é o toque contínuo e acelerado executado com as varetas sagradas chamadas aguidavis para convocar os voduns ao transe e acompanhar os ritos de guerra."
+      ],
+      "glossario_id": "adarrum",
+      "citacao_sinopse": "A formação do Candomblé na Bahia passa pelo legado da crença Vodum, manifestada no aguidavi, que comanda o toque de guerra do Adarrum."
+    },
+    {
+      "id": "viradouro24-daome",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Daomé",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O antigo Reino do Daomé (atual Benim)",
+      "texto": [
+        "Com capital em Abomé, o Reino do Daomé incorporou a adoração à serpente Dangbé após as guerras contra Uidá, integrando-a ao panteão de divindades ofídicas e aos ritos de iniciação que blindavam espiritualmente suas tropas."
+      ],
+      "glossario_id": "daome",
+      "citacao_sinopse": "Após intensas batalhas contra Uidá, foi incorporado a adoração à serpente Dangbé, ao lado de outras divindades ofídicas já cultuadas no reino."
+    },
+    {
+      "id": "viradouro24-brasil-africano",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Num Brasil mais africano, outra areia, mesmo mar",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A travessia atlântica num verso-síntese",
+      "texto": [
+        "Verso celebrado por Bruno Malta e incluído por Cláudio Carvalho em seu trecho de destaque do samba: a imagem do mesmo mar banhando outra areia condensa a continuidade da fé vodum através da diáspora atlântica sem recorrer a um tom meramente descritivo."
+      ]
+    },
+    {
+      "id": "viradouro24-casa-bogum",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "CASA DE BOGUM",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O Terreiro do Bogum e a Revolta dos Malês",
+      "texto": [
+        "Localizado no Engenho Velho da Federação, em Salvador, o Zoogodô Bogum Malê Rundó é um dos terreiros jejes mais antigos e influentes do Brasil. A sinopse associa o nome 'Bogum' tanto a um aldeamento próximo à Costa da Mina quanto ao baú onde se guardavam ouro e donativos para financiar a Revolta dos Malês."
+      ],
+      "glossario_id": "bogum",
+      "citacao_sinopse": "No Bogum, casa centenária de liderança feminina, foram plantadas sementes de liberdade, tornando-se importante local de apoio à Revolta dos Malês, ocorrida em Salvador na primeira metade do século XIX."
+    },
+    {
+      "id": "viradouro24-gu-rainha",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "GU RAINHA",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Ludovina Pessoa em trono de Gu Rainha",
+      "texto": [
+        "Iniciada no vodum Gu Rainha (também chamado Ogum Rainha), a sacerdotisa Ludovina Pessoa atravessou o Atlântico com o baú de memórias e fundamentos de sua nação, tornando-se liderança central da preservação dos cultos voduns na Bahia."
+      ],
+      "glossario_id": "gu-rainha",
+      "citacao_sinopse": "Os valores místicos das guerreiras atravessaram o Atlântico no baú de memórias e crenças de uma sacerdotisa do Daomé, que chegou ao Brasil em trono de Gu Rainha."
+    },
+    {
+      "id": "viradouro24-costa-mina",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "COSTA DA MINA",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A matriz cultural da Costa da Mina",
+      "texto": [
+        "Designação histórica dada ao litoral da África Ocidental (entre o atual Gana, Togo e Benim) de onde partiram contingentes fon, ewe e mahi trazidos ao Brasil como 'negros minas' ou 'jejes', levando consigo o culto aos voduns."
+      ],
+      "citacao_sinopse": "A manutenção das crenças dos povos da região da Costa da Mina vive na perseverança das sacerdotisas voduns, mulheres escolhidas e iniciadas em ritos de louvor à serpente sagrada..."
+    },
+    {
+      "id": "viradouro24-hunde",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Hundé",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Seja Hundé, o terreiro matriarcal de Cachoeira",
+      "texto": [
+        "Referência ao Zoogodô Bogum Malê Seja Hundé (também conhecido como Roça do Ventura), erguido em Cachoeira de São Félix, no Recôncavo Baiano, com participação ativa de Ludovina Pessoa e vital para a rede de irmandades femininas do candomblé jeje."
+      ],
+      "glossario_id": "seja-hunde",
+      "citacao_sinopse": "Em Cachoeira, no terreiro do Seja Hundé, Ludovina foi o elo entre muitas das sacerdotisas reunidas em irmandades, estabelecendo laços de pertencimento entre os clãs."
+    },
+    {
+      "id": "viradouro24-mino",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Mino",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "As guerreiras Mino ('Nossa Mãe') do Daomé",
+      "texto": [
+        "Também conhecidas como Ahosi ('esposas do rei') ou Agoojié ('última muralha de resistência'), as Mino formavam o temido corpo militar feminino do Daomé, consagrado por um pacto místico de lealdade absoluta conduzido pelas sacerdotisas voduns."
+      ],
+      "glossario_id": "mino",
+      "citacao_sinopse": "As guerreiras Mino, as mulheres mais temidas do mundo, eram esposas e guardiãs do palácio do Rei do Daomé, além de audazes caçadoras de elefantes..."
+    },
+    {
+      "id": "viradouro24-arco-iris",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Arco-íris",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A ponte sagrada entre o céu e a terra",
+      "texto": [
+        "Na cosmologia jeje, a energia da serpente manifesta-se no encantamento do arco-íris, símbolo da ligação perpétua entre os humanos, as águas que correm para o mar e as divindades voduns."
+      ],
+      "citacao_sinopse": "Entidade visível no encantamento do arco-íris, a ponte sagrada que liga os humanos às divindades voduns."
+    },
+    {
+      "id": "viradouro24-ayi",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Ayi!",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Ayi, a força telúrica da Terra em língua fon",
+      "texto": [
+        "Na língua fon, 'Ayi' significa 'Terra'. No samba, a exclamação invoca o poder telúrico do solo sobre o qual a serpente rasteja, abrindo o segmento mais elogiado por Carlos Fonseca na segunda parte."
+      ],
+      "glossario_id": "ayi"
+    },
+    {
+      "id": "viradouro24-bessen",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "Bessen",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Bessen que corta o amanhecer",
+      "texto": [
+        "Vodum da tradição jeje-mahi ligado à serpente sagrada, à fertilidade e ao arco-íris (em correspondência com Dan/Dangbé e com o orixá iorubá Oxumarê). O verso também dialoga com o horário de desfile da Viradouro, sexta escola de segunda-feira, encerrando a jornada ao raiar do dia."
+      ],
+      "glossario_id": "bessen"
+    },
+    {
+      "id": "viradouro24-gume-kujo",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "gume-kujo",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "O sagrado pátio ritual dos voduns",
+      "texto": [
+        "Recinto sagrado ou pátio interno do terreiro jeje reservado aos ritos de fundamento e resguardo dos iniciados — transposto no desfile para o próprio chão sagrado da Marquês de Sapucaí."
+      ],
+      "glossario_id": "gume-kujo"
+    },
+    {
+      "id": "viradouro24-kolofe",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Kolofé",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Kolofé, o pedido de bênção nos terreiros jejes",
+      "texto": [
+        "Saudação ritual de respeito e pedido de bênção utilizada pelos vodunsis (iniciados consagrados aos voduns) ao reverenciarem seus mais velhos e as divindades da casa."
+      ],
+      "glossario_id": "kolofe"
+    },
+    {
+      "id": "viradouro24-alafiou",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Alafiou",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A predição favorável do oráculo",
+      "texto": [
+        "Abrindo e fechando a sinopse ('…Alafiou! Caminhos abertos para a Viradouro!'), o termo deriva de 'alafia', a resposta positiva máxima no jogo oracular que confirma caminhos abertos e vitória."
+      ],
+      "glossario_id": "alafia",
+      "citacao_sinopse": "…ALAFIOU! CAMINHOS ABERTOS PARA A VIRADOURO! A PREDIÇÃO DO ORÁCULO, SENHOR DE TODOS OS CONSELHOS, PRENUNCIA UM TEMPO DE GRANDES BATALHAS."
+    },
+    {
+      "id": "viradouro24-arroboboi",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "ARROBOBOI",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Arroboboi, saudação ao espírito infinito da serpente",
+      "texto": [
+        "Saudação litúrgica entoada para reverenciar Dangbé, Bessen e Oxumarê. Na síntese da sinopse, significa 'Salve o espírito infinito da serpente!', invocando o ciclo eterno sem princípio nem fim."
+      ],
+      "glossario_id": "arroboboi",
+      "citacao_sinopse": "ARROBOBOI: “SALVE O ESPÍRITO INFINITO DA SERPENTE”!"
+    },
+    {
+      "id": "viradouro24-dangbe",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "DANGBÊ",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Dangbé, o vodum serpente da proteção e do equilíbrio",
+      "texto": [
+        "Divindade ofídica originária do reino de Uidá e cultuada no Daomé e nos terreiros jejes brasileiros, símbolo da eternidade, da sabedoria e da renovação contínua."
+      ],
+      "glossario_id": "dangbe",
+      "citacao_sinopse": "É DANGBÉ, O VODUM DA PROTEÇÃO, DO EQUILÍBRIO E DO MOVIMENTO. NELE, NADA PRINCIPIA NEM FINDA, TUDO AVANÇA, TUDO RETORNA."
+    },
+    {
+      "id": "viradouro24-axe-couro",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "AXÉ NA ALMA E NO COURO",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O axé nos corpos e nos tambores da Furacão",
+      "texto": [
+        "Como resume Bruno Malta, o refrão pede que o axé de Dangbé desça simultaneamente sobre a 'alma' dos componentes e sobre o 'couro' da bateria de Mestre Ciça, selando a comunhão entre terreiro e escola de samba rumo aos 270,0 pontos."
+      ],
+      "glossario_id": "axe"
+    }
+  ]
+}

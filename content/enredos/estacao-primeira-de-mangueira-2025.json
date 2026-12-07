@@ -1,0 +1,384 @@
+{
+  "id": "estacao-primeira-de-mangueira-2025",
+  "status": "anotado",
+  "compositores_full": "Lequinho, Júnior Fionda, Gabriel Machado, Júlio Alves, Guilherme Sá e Paulinho Bandolim",
+  "subtitulo_editorial": "Das águas da Kalunga e dos Pretos Novos do Valongo ao funk das vielas, a Mangueira reivindica o Rio de Janeiro como território banto",
+  "resumo_curto": "Sexta colocada no Grupo Especial de 2025 com 269,4 pontos (no desempate com Viradouro e Portela), a Mangueira na estreia de Sidnei França celebrou a herança centro-africana dos povos bantus na formação carioca. Conduzido por Marquinhos Art'Samba e Dowglas Diniz, o samba de Lequinho e parceiros ligou o Cais do Valongo e os zungus ao orgulho de ser cria de favela.",
+  "narrador": "Voz coletiva banta-carioca que atravessa o Atlântico desde Luanda, Benguela e Cabinda até assumir a primeira pessoa da Estação Primeira ('Matriarca das paixões, Mangueira') e da juventude sobrevivente das favelas.",
+  "tese_ensaio": [
+    "Em 'À Flor da Terra – No Rio da Negritude entre Dores e Paixões', o carnavalesco Sidnei França (com pesquisa conjunta de Ariel Portes, Felipe Tinoco e Sthefanye Paz) propõe desaterrar a presença majoritária dos povos bantus na formação do Rio de Janeiro. Saídos de portos como Cabinda, Luanda e Benguela, esses povos trouxeram uma sofisticada leitura bakongo da existência, na qual mundo visível e mundo invisível, vida e morte não se anulam, mas comunicam-se pelo espelho d'água das kalungas. O título do enredo dialoga tanto com a memória do Cemitério dos Pretos Novos no Cais do Valongo quanto com tudo aquilo que brota e se recusa a ser apagado do solo carioca.",
+    "Em Ku Nseke — o plano terreno marcado pelo choque colonial e pela violência escravista —, os bantus reconfiguram laços pelas frestas da 'santíssima macumba' e pelo domínio das ciências naturais das ervas, guiados pelos inquices Kavungo (senhor da terra) e Kaiango/Matamba (senhora dos ventos e passagens). Como ferreiros, quituteiras, barbeiros, aguadeiras e trabalhadores do porto, organizam os zungus — habitações coletivas com panos brancos tremulando às janelas para anunciar refúgio — e forjam espaços urbanos de autonomia e festa.",
+    "No último movimento, o enredo demonstra que a língua, a cozinha e a música do Rio permanecem profundamente bantas: do dengo, do moleque, do quiabo, do fubá e do dendê ao jongo, à capoeira, ao lundu e ao samba macumbado no couro da mão, desaguando no tamborzão e na batida do funk nas vielas. Diante da criminalização histórica que vai da Lei da Vadiagem às balas atuais, a escola proclama a vitalidade de quem sobrevive e dita a cultura da cidade inteira."
+  ],
+  "bastidores": "Contratado para estrear na Estação Primeira de Mangueira no Carnaval de 2025, Sidnei França assinou o enredo e dividiu a pesquisa com Ariel Portes, Felipe Tinoco e Sthefanye Paz. Na disputa interna, venceu pelo terceiro ano consecutivo a parceria formada por Lequinho, Júnior Fionda, Gabriel Machado, Júlio Alves, Guilherme Sá e Paulinho Bandolim. Na gravação oficial do álbum da LIESA de 2025, Marquinhos Art'Samba e Dowglas Diniz cantaram em dueto do início ao fim da faixa — opção elogiada por Carlos Fonseca (nota 9,7, que destacou também os naipes de agogô e timbaus na segunda estrofe) e ponderada por Cláudio Carvalho (nota 9,8, que considerou o samba menos marcante nos refrões que os antecessores de 2023 e 2024, embora tenha exaltado o vigor da segunda parte).",
+  "na_avenida": [
+    "Quarta e última escola a entrar na Marquês de Sapucaí no domingo, 2 de março de 2025 (já na madrugada de segunda-feira, por volta das 2h30), a Mangueira encerrou a primeira noite da nova formatação de três dias do Grupo Especial sob a presidência de Guanayra Firmino. O cortejo foi conduzido por Marquinhos Art'Samba e Dowglas Diniz no carro de som, pelos mestres Taranta Neto e Rodrigo Explosão à frente da bateria Tem Que Respeitar, pelo primeiro casal Matheus Olivério e Cintya Santos e pela rainha Evelyn Bastos — vencedora do prêmio Estrela do Carnaval 2025 de Melhor Rainha de Bateria. A comissão de frente coreografada por Karina Dias e Lucas Maciel foi amplamente aclamada pelo público ao fundir a carga dramática da ancestralidade banta com linguagens de rua, enquanto o conjunto alegórico traduziu em texturas terrosas o Cais do Valongo, as kalungas, os inquices e os zungus.",
+    "Na apuração oficial na Cidade do Samba, a Verde e Rosa somou 269,4 pontos — empatando com Viradouro e Portela — e terminou na 6ª colocação geral pelo critério de desempate (Comissão de Frente), garantindo a última vaga no Desfile das Campeãs. Nas médias registradas pelo Sambario, gabaritou Enredo (10,0; 30,0 pontos válidos) e Evolução (10,0), com 9,97 em Bateria, 9,95 em Mestre-Sala e Porta-Bandeira, Fantasias e Comissão de Frente, 9,93 em Harmonia e Samba-Enredo e 9,92 em Alegorias e Adereços (setor que recebeu reparos pontuais da crítica técnica quanto ao acabamento e à fluidez na reta final do desfile)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A Travessia das Kalungas e os Pretos Novos",
+      "resumo": "De Cabinda, Luanda e Benguela ao Cais do Valongo, o espelho d'água das kalungas e o solo de Kavungo devolvem a memória silenciada dos pretos novos e pretas novas."
+    },
+    {
+      "numero": 2,
+      "titulo": "Ku Nseke, Inquices e Saberes da Cura",
+      "resumo": "Sob os ventos de Kaiango e os mistérios das folhas, os bantus confrontam a opressão colonial pela força espiritual dos inquices e pela ciência das ervas."
+    },
+    {
+      "numero": 3,
+      "titulo": "Zungus e Trabalhadores da Cidade Negra",
+      "resumo": "Ferreiros, quituteiras, barbeiros e aguadeiras articulam a liberdade nas ruas do porto e acolhem os necessitados nos zungus assinalados por panos brancos nas janelas."
+    },
+    {
+      "numero": 4,
+      "titulo": "Herança Banta na Língua, na Ginga e no Terreiro",
+      "resumo": "No cotidiano carioca sobrevivem palavras e ritos centro-africanos — dengo, moleque, quiabo, fubá, dendê, jongo, lundu, capoeira, tambor de congo e macumba."
+    },
+    {
+      "numero": 5,
+      "titulo": "Das Vielas ao Asfalto: Orgulho de Ser Favela",
+      "resumo": "Do samba macumbado no couro ao tamborzão do funk, a juventude negra sobrevive às balas e faz da cultura de favela a matriz que dita a moda e o futuro do Rio."
+    }
+  ],
+  "analise_samba": "Recebido com notas 9,7 (Carlos Fonseca) e 9,8 (Cláudio Carvalho) na crítica do Sambario, o samba de Lequinho, Júnior Fionda e parceiros traduz com contundência a linha histórica e contemporânea da sinopse de Sidnei França. Carlos Fonseca apontou como espinha dorsal mais inspirada a passagem que vai do refrão central afro-banto ('Ê malungo, que bate tambor de Congo / Faz macumba, dança jongo, ginga na capoeira') pelo falso refrão litúrgico ('Bate folha pra benzer, pembelê, kaiango') até o início da segunda parte.\n\nCláudio Carvalho, por sua vez, considerou o samba menos impactante nos refrões do que os dois títulos anteriores da mesma parceria na escola, mas elegeu toda a abertura da segunda estrofe ('Forjado no arrepio da lei que me fez vadio... Lamento informar... um sobrevivente') como o ponto alto da obra pela força social, ao lado da ponte com o funk e a estética cria nas vielas.",
+  "fontes": [
+    {
+      "label": "Sinopse oficial — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=sinopsemangueira2025"
+    },
+    {
+      "label": "Letra e ficha — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira2025"
+    },
+    {
+      "label": "Crítica 2025 — Carlos Fonseca (Sambario)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2025carlos"
+    },
+    {
+      "label": "Crítica 2025 — Cláudio Carvalho (Sambario)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2025claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Primeira Parte — Luanda, Pretos Novos e Cais",
+      "linhas": [
+        "SOU LUANDA E BENGUELA",
+        "A DOR QUE SE REBELA, MORTE E VIDA NO OCEANO",
+        "RESISTÊNCIA QUILOMBOLA",
+        "DOS PRETOS NOVOS DE ANGOLA",
+        "DE CABINDA, SUBURBANO",
+        "TRONCO FORTE EM RIBANCEIRA",
+        "FLOR DA TERRA DE MANGUEIRA",
+        "REVEL DO SANTO CRISTO QUE CONDENA",
+        "MISTÉRIO DAS KALUNGAS ANCESTRAIS",
+        "QUE O TEMPO REVELOU NO CAIS",
+        "E FEZ DO RIO MINHA ÁFRICA PEQUENA"
+      ]
+    },
+    {
+      "label": "Refrão Central — Tambor de Congo, Zambi e Kaiango",
+      "linhas": [
+        "Ê MALUNGO, QUE BATE TAMBOR DE CONGO",
+        "FAZ MACUMBA, DANÇA JONGO, GINGA NA CAPOEIRA",
+        "Ê MALUNGO, O SAMBA ESTANCOU TEU SANGUE",
+        "DE VERDE E ROSA RENASCE A NAÇÃO DE ZAMBI",
+        "BATE FOLHA PRA BENZER, PEMBELÊ, KAIANGO",
+        "GUIA MEU CAMUTUÊ, MÃE PRETA ENSINOU",
+        "BATE FOLHA PRA BENZER, PEMBELÊ, KAIANGO",
+        "SOB A CRUZ DO SEU ALTAR INQUICE INCORPOROU"
+      ]
+    },
+    {
+      "label": "Segunda Parte — Senzala Social, Zungu e Sobrevivente",
+      "linhas": [
+        "FORJADO NO ARREPIO DA LEI QUE ME FEZ VADIO",
+        "LIBERTO NA SENZALA SOCIAL",
+        "MALANDRO, ARENGUEIRO, MARGINAL",
+        "NA GIRA, NO JOGO DE RONDA E LUNDU",
+        "ONDE A ESCOLA DE VIDA É ZUNGU, FUI RISCO IMINENTE",
+        "O ALVO QUE A BALA INSISTE EM ACHAR",
+        "LAMENTO INFORMAR… UM SOBREVIVENTE",
+        "MEU SOM POR VOCÊ CRITICADO",
+        "SEMPRE CENSURADO PELA BURGUESIA",
+        "TOMOU A CIDADE DE ASSALTO",
+        "E HOJE NO ASFALTO A MODA É SER CRIA",
+        "QUER IMITAR MEU RISCADO, DESCOLORIR O CABELO",
+        "BATER CABEÇA NO MEU TERREIRO"
+      ]
+    },
+    {
+      "label": "Refrão Principal — Força de Matamba e Orgulho de Ser Favela",
+      "linhas": [
+        "É DE ARERÊ, FORÇA DE MATAMBA ( bis )",
+        "É DELA O TRONO ONDE REINA O SAMBA",
+        "SOU A VOZ DO GUETO, DONA DAS MULTIDÕES",
+        "MATRIARCA DAS PAIXÕES, MANGUEIRA ( bis )",
+        "O POVO BANTO QUE FLORESCE NAS VIELAS",
+        "ORGULHO DE SER FAVELA"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "mangueira25-luanda-benguela",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "LUANDA E BENGUELA",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Os portos bantos da África Central ao Rio",
+      "texto": [
+        "Luanda, Benguela (em Angola) e Cabinda formaram os principais portos atlânticos de onde milhões de africanos de línguas e culturas bantas foram embarcados rumo ao Sudeste brasileiro, constituindo a base demográfica e cultural negra do Rio de Janeiro."
+      ],
+      "citacao_sinopse": "Ouça o ruído do mar. Pense em quem foi saído de Cabinda, de Luanda, de Benguela. (...) Desaterre a experiência dos bantus, unidos pelos seus traços linguísticos, e criadores de uma sofisticada visão de mundo."
+    },
+    {
+      "id": "mangueira25-pretos-novos",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "PRETOS NOVOS",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O Cemitério dos Pretos Novos e o título 'À Flor da Terra'",
+      "texto": [
+        "Chamavam-se 'pretos novos' os africanos recém-desembarcados nos mercados da zona portuária carioca; os que não sobreviviam à travessia atlântica eram sepultados de modo precário — literalmente 'à flor da terra' — no Cemitério dos Pretos Novos, descoberto na Gamboa.",
+        "Na sinopse, essas entranhas subterrâneas devolvem a história que o racismo tentou apagar."
+      ],
+      "citacao_sinopse": "Anuncia memórias fincadas no solo, que guardam as dores em busca de reparação dos pretos novos e pretas novas. As entranhas subterrâneas revelam a verdade..."
+    },
+    {
+      "id": "mangueira25-kalungas",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "KALUNGAS",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Kalunga, fronteira líquida entre vida e morte",
+      "texto": [
+        "Na cosmologia bakongo, Kalunga designa tanto a imensidão do oceano quanto a linha divisória entre o mundo dos vivos (Ku Nseke) e o dos ancestrais — não como fim absoluto, mas como espelho d'água de passagem e retorno cíclico."
+      ],
+      "glossario_id": "calunga",
+      "citacao_sinopse": "Nas kalungas, vida e morte se sobrepõem, dentre corpos, almas e inquices."
+    },
+    {
+      "id": "mangueira25-cais",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "CAIS",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O Cais do Valongo e o bairro do Santo Cristo",
+      "texto": [
+        "Sítio arqueológico na zona portuária do Rio — vizinho ao Santo Cristo e à Gamboa — que recebeu cerca de um milhão de africanos escravizados antes de ser aterrado no século XIX e redescoberto em escavações recentes."
+      ],
+      "citacao_sinopse": "O Rio também é o Atlântico. Pelo cais, o Rio também recebe o mar."
+    },
+    {
+      "id": "mangueira25-africa-pequena",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "ÁFRICA PEQUENA",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Pequena África, território de memória e samba",
+      "texto": [
+        "Inversão poética de 'Pequena África', nome consagrado por Heitor dos Prazeres para o circuito negro que se estendia do Cais do Valongo, Saúde e Gamboa até a Cidade Nova e os subúrbios cariocas."
+      ],
+      "glossario_id": "pequena-africa"
+    },
+    {
+      "id": "mangueira25-tambor-congo",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "TAMBOR DE CONGO",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Tambor de Congo e a percussão centro-africana",
+      "texto": [
+        "Instrumentos e toques de matriz congo-angolana que atravessaram os batuques de rua, as congadas e os primeiros terreiros cariocas até moldar a cadência do samba."
+      ],
+      "glossario_id": "tambor-de-congo"
+    },
+    {
+      "id": "mangueira25-macumba",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "MACUMBA",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A 'santíssima macumba' nos frestas do Rio",
+      "texto": [
+        "A sinopse reivindica positivamente o termo 'macumba' — historicamente criminalizado e associado aos cultos afro-brasileiros do Sudeste — como território de comunhão, cura e criação musical."
+      ],
+      "glossario_id": "macumba",
+      "citacao_sinopse": "Irmanados pela ancestralidade, pelas frestas da santíssima macumba e por diferentes modos de existir, os bantus se fincam e transformam a sua realidade."
+    },
+    {
+      "id": "mangueira25-jongo",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "JONGO",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Jongo, dança e ponto cantado de raiz banta",
+      "texto": [
+        "Expressão poético-musical banta de roda, tambores e enigmas cantados que migrou das lavouras fluminenses para os morros da cidade, incluindo a Serrinha e a Mangueira."
+      ],
+      "glossario_id": "jongo"
+    },
+    {
+      "id": "mangueira25-zambi",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "ZAMBI",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Nzambi, o Criador supremo na tradição banta",
+      "texto": [
+        "Forma aportuguesada de Nzambi Mpungu, força criadora maior nas cosmologias do Congo e de Angola, preservada no Candomblé de Angola e na Umbanda e evocada aqui como semente da nação verde e rosa."
+      ],
+      "glossario_id": "zambi"
+    },
+    {
+      "id": "mangueira25-pembele",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "PEMBELÊ",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Pembelê, saudação de paz e bênção em kimbundu/kikongo",
+      "texto": [
+        "Expressão litúrgica do Candomblé de Angola usada como saudação reverente que pede licença, saúde e paz aos mais velhos e aos inquices no início das rezas e banhos de folha."
+      ]
+    },
+    {
+      "id": "mangueira25-kaiango",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "KAIANGO",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Kaiango, inquice dos ventos e das passagens",
+      "texto": [
+        "Divindade feminina banta dos ventos, tempestades e condução dos espíritos dos mortos — correspondente a Matamba e frequentemente aproximada de Oyá/Iansã no diálogo entre nações — citada na sinopse como quem guia o retorno ao ciclo da vida."
+      ],
+      "citacao_sinopse": "A ventania de Kaiango governa os cursos espirituais, conduzindo caminhos. Finaliza e recomeça destinos que fazem a passagem e podem assim retornar ao ciclo da vida."
+    },
+    {
+      "id": "mangueira25-camutue",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "CAMUTUÊ",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Camutuê, a cabeça sagrada no Candomblé de Angola",
+      "texto": [
+        "No vocabulário do Candomblé de nação Angola, 'camutuê' (ou 'mutuê') designa a cabeça física e espiritual da pessoa iniciada — equivalente ao Ori iorubá — que recebe bênçãos, folhas e a proteção da Mãe Preta."
+      ]
+    },
+    {
+      "id": "mangueira25-inquice",
+      "secao_idx": 1,
+      "linha_idx": 7,
+      "match": "INQUICE",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Inquice (Nkisi), força sagrada e sincretismo",
+      "texto": [
+        "Nos cultos congo-angolanos, os inquices (do kikongo nkisi) são divindades ligadas às forças da natureza e dos ancestrais — como Kavungo, Kaiango, Kitembo e Roxi Mukumbi — que, 'sob a cruz do seu altar', incorporaram e preservaram sua autonomia sob aparência católica."
+      ]
+    },
+    {
+      "id": "mangueira25-lei-vadio",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "LEI QUE ME FEZ VADIO",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Código Penal de 1890 e a criminalização da vadiagem",
+      "texto": [
+        "Alude diretamente ao Código Penal republicano de 1890, que tipificava como contravenção a 'vadiagem', a capoeiragem e práticas curativas populares, perseguindo negros recém-libertos lançados à margem da cidade sem trabalho nem moradia."
+      ]
+    },
+    {
+      "id": "mangueira25-lundu",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "LUNDU",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Lundu e os jogos de rua do Rio negro",
+      "texto": [
+        "Dança e canção afro-brasileira de raiz banta que atravessou tabernas, zungus e salões dos séculos XVIII e XIX antes de desaguar no maxixe e no samba urbano."
+      ],
+      "glossario_id": "lundu"
+    },
+    {
+      "id": "mangueira25-zungu",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "ZUNGU",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Zungus, casas de angu e refúgio urbano",
+      "texto": [
+        "Do vocabulário banto, os zungus (também chamados casas de angu) eram habitações coletivas no Rio oitocentista onde escravizados e libertos comiam, faziam rodas de música, articulavam alforrias e abrigavam fugitivos sob o sinal de panos brancos às janelas."
+      ],
+      "citacao_sinopse": "Nos zungus, locais de intensa convivência, essa negritude, liberta ou não, recebe, acolhe, festeja (...). Panos brancos tremulam aos ventos nas janelas dessas habitações, anunciando refúgio aos necessitados."
+    },
+    {
+      "id": "mangueira25-sobrevivente",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "LAMENTO INFORMAR… UM SOBREVIVENTE",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Denúncia da violência contra a juventude negra",
+      "texto": [
+        "Apontado por Cláudio Carvalho como parte do melhor trecho da obra, o verso ecoa a denúncia da sinopse sobre os desaparecimentos e a letalidade que atingem a juventude negra das favelas, respondendo ao alvo com a afirmação de existência."
+      ],
+      "citacao_sinopse": "Com feridas abertas de um passado presente, persistem desaparecimentos, silenciamentos e apagamentos de uma juventude marginalizada e negra, que abre novas frestas desejando as venturas do mundo."
+    },
+    {
+      "id": "mangueira25-ser-cria",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "A MODA É SER CRIA",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Do tamborzão do funk à estética das favelas no asfalto",
+      "texto": [
+        "A sinopse explicita a continuidade entre os toques de Angola e o tamborzão e a batida do funk contemporâneo: outrora censurados pela burguesia, o cabelo descolorido ('nevou'), o riscado no pé (passinho) e a gíria dos crias passam a ser apropriados por toda a cidade."
+      ],
+      "citacao_sinopse": "Ouça os toques d'Angola, o tamborzão e a batida do funk. (...) Tem uma nova chance a cada alvorada, a cada cria, a cada sol, que nasce todo dia desse mesmo chão..."
+    },
+    {
+      "id": "mangueira25-terreiro",
+      "secao_idx": 2,
+      "linha_idx": 12,
+      "match": "TERREIRO",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Bater cabeça no terreiro e no chão da Mangueira",
+      "texto": [
+        "Gesto litúrgico de respeito aos mais velhos e aos guias sagrados no chão do terreiro, aproximado aqui à reverência cultural devida pelos que imitam as crias da favela."
+      ],
+      "glossario_id": "terreiro"
+    },
+    {
+      "id": "mangueira25-matamba",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "MATAMBA",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Matamba, rainha guerreira do Candomblé de Angola",
+      "texto": [
+        "Inquice ligada aos ventos, às tempestades, aos raios e ao domínio dos mortos, associada a Kaiango e histórica referência à soberana Nzinga Mbande (rainha de Ndongo e Matamba, na atual Angola). No refrão principal, senta-se no trono onde reina o samba mangueirense."
+      ]
+    }
+  ]
+}
