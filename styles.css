@@ -4598,3 +4598,201 @@ a:hover {
     text-align: left;
   }
 }
+
+/* ============================================================================
+   NÍVEL 1 — ENREDOS RICOS (BADGES, AUTO-GLOSSÁRIO, RAIO-X, CONTINUIDADE) + URL
+   ============================================================================ */
+.btn-copy-link {
+  font-weight: 600;
+}
+
+.btn-copy-link.is-copied {
+  background: var(--forest-soft);
+  border-color: var(--forest);
+  color: var(--forest-ink);
+}
+
+.enredo-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.enredo-status-pill {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.enredo-status-pill.is-editorial {
+  background: var(--crimson-soft);
+  color: var(--crimson);
+}
+
+.enredo-status-pill.is-auto {
+  background: var(--forest-soft);
+  color: var(--forest-ink);
+}
+
+.enredo-tem-pill {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.enredo-tem-pill:hover {
+  border-color: var(--crimson);
+  color: var(--crimson);
+}
+
+.enredo-tem-pill.is-layer {
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+}
+
+.enredo-auto-tem-box {
+  background: var(--surface-alt);
+  border-left: 3px solid var(--crimson);
+  padding: 10px 14px;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.88rem;
+  margin-bottom: 14px;
+}
+
+.enredo-auto-just {
+  margin: 4px 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.enredo-distinct-block {
+  margin-top: 16px;
+}
+
+.enredo-distinct-block h3 {
+  margin: 0 0 4px;
+  font-size: 0.96rem;
+}
+
+.enredo-distinct-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.enredo-word-chip {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+
+.enredo-word-chip:hover {
+  border-color: var(--crimson);
+  background: var(--crimson-soft);
+}
+
+.enredo-word-chip small {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+}
+
+.enredo-prevnext-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.enredo-pn-card,
+.enredo-rel-card {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.12s ease;
+}
+
+.enredo-pn-card:hover,
+.enredo-rel-card:hover {
+  border-color: var(--crimson);
+  background: var(--surface);
+  transform: translateY(-1px);
+}
+
+.enredo-pn-card.is-right {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.enredo-pn-dir,
+.enredo-rel-meta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+}
+
+.enredo-rel-meta em {
+  font-style: normal;
+  color: var(--crimson);
+}
+
+.enredo-pn-card strong,
+.enredo-rel-card strong {
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+.enredo-related-wrap h3 {
+  margin: 0 0 10px;
+  font-size: 0.96rem;
+}
+
+.enredo-related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (max-width: 720px) {
+  .enredo-prevnext-grid,
+  .enredo-related-grid {
+    grid-template-columns: 1fr;
+  }
+  .enredo-pn-card.is-right {
+    text-align: left;
+    align-items: flex-start;
+  }
+}

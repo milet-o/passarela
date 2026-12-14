@@ -760,6 +760,88 @@
       if (temState.onlyManual) parts.push("Auditados");
       activeFilterPill.textContent = parts.length ? parts.join(" · ") : "Overall (1932–2027)";
     }
+
+    syncUrlQuery();
+  }
+
+  function buildQueryString() {
+    const p = new URLSearchParams();
+    if (temState.presetLens && temState.presetLens !== "geral_1932_2027") p.set("lente", temState.presetLens);
+    if (temState.grupo && !temState.presetLens) p.set("grupo", temState.grupo);
+    if (temState.tema) p.set("tema", temState.tema);
+    if (temState.camada) p.set("camada", temState.camada);
+    if (temState.decade) p.set("decada", temState.decade);
+    if (temState.year && !temState.presetLens) p.set("ano", String(temState.year));
+    if (temState.school) p.set("escola", temState.school);
+    if (temState.query.trim()) p.set("q", temState.query.trim());
+    if (temState.onlyDossier) p.set("dossie", "1");
+    if (temState.onlyChamps) p.set("campeas", "1");
+    if (temState.onlyManual) p.set("auditados", "1");
+    const s = p.toString();
+    return s ? `?${s}` : "";
+  }
+
+  function syncUrlQuery() {
+    if (getApi()?.getState()?.activeTab !== "enredos") return;
+    if (!window.SAMBAS_ROUTER?.syncPath) return;
+    const qs = buildQueryString();
+    window.SAMBAS_ROUTER.syncPath("/enredos", {
+      search: qs,
+      replace: true,
+      title: "Enredos (1932–2027) · passarela.",
+      desc: "Classificação temática auditada de 2.845 enredos do carnaval carioca com gráficos por década, filtros e CSV.",
+    });
+  }
+
+  function applyQueryParams(params) {
+    if (!params) return;
+    const lens = params.get("lente");
+    const ld = lens ? LENS_DEFS.find((x) => x.key === lens) : null;
+    temState.presetLens = ld ? ld.key : "";
+    temState.grupo = ld ? ld.grupo : (params.get("grupo") || "");
+    temState.yearMin = ld ? (ld.yearMin === 1932 ? "" : String(ld.yearMin)) : "";
+    temState.yearMax = ld ? (ld.yearMax === 2027 ? "" : String(ld.yearMax)) : "";
+    temState.tema = params.get("tema") || "";
+    temState.camada = params.get("camada") || "";
+    temState.decade = params.get("decada") || "";
+    temState.year = ld && ld.yearMin === ld.yearMax ? String(ld.yearMin) : (params.get("ano") || "");
+    temState.school = params.get("escola") || "";
+    temState.query = params.get("q") || "";
+    temState.onlyDossier = params.get("dossie") === "1";
+    temState.onlyChamps = params.get("campeas") === "1";
+    temState.onlyManual = params.get("auditados") === "1";
+    temState.page = 1;
+    if (!lens && !params.get("grupo") && !params.get("decada") && !params.get("ano")) {
+      temState.presetLens = "geral_1932_2027";
+    }
+  }
+
+  function applyFiltersFromExternal(opts = {}) {
+    Object.assign(temState, {
+      presetLens: opts.lens || "geral_1932_2027",
+      grupo: "",
+      yearMin: "",
+      yearMax: "",
+      tema: opts.tema || "",
+      camada: opts.camada || "",
+      decade: opts.decade || "",
+      year: "",
+      school: opts.school || "",
+      query: "",
+      onlyDossier: false,
+      onlyChamps: false,
+      onlyManual: false,
+      page: 1,
+      expandedRowId: null,
+    });
+    if (opts.lens) {
+      const ld = LENS_DEFS.find((x) => x.key === opts.lens);
+      if (ld) {
+        temState.grupo = ld.grupo;
+        temState.yearMin = ld.yearMin === 1932 ? "" : String(ld.yearMin);
+        temState.yearMax = ld.yearMax === 2027 ? "" : String(ld.yearMax);
+      }
+    }
   }
 
   function renderTab() {
@@ -871,6 +953,7 @@
             <p class="panel-desc">Recorte ativo: <strong id="temActiveFiltersInfo">Overall (1932–2027)</strong> · <span id="temCatalogCount">—</span></p>
           </div>
           <div class="panel-controls">
+            <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="">Copiar link do recorte</button>
             <button type="button" id="btnTemResetFilters" class="btn-secondary btn-sm">Limpar filtros</button>
             <button type="button" id="btnTemExportCsv" class="btn-primary btn-sm">Exportar CSV do recorte</button>
           </div>
@@ -1215,5 +1298,7 @@
 
   window.SAMBAS_TEMATICA = {
     renderTab,
+    applyQueryParams,
+    applyFiltersFromExternal,
   };
 })();

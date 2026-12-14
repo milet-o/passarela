@@ -1117,7 +1117,10 @@
           ${profState.navStack.length ? '<button type="button" class="btn-secondary" id="btnProfileBack">← Voltar</button>' : ""}
           <button type="button" class="btn-secondary" id="btnProfileHome">Catálogo de Escolas &amp; Pessoas</button>
         </div>
-        <button type="button" class="btn-secondary" data-filter-this-school="${api.escapeHtml(sc.name)}">Aplicar esta escola nos filtros globais</button>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button type="button" class="btn-secondary btn-copy-link" data-copy-link="/escola/${encodeURIComponent(sc.slug)}">Copiar link</button>
+          <button type="button" class="btn-secondary" data-filter-this-school="${api.escapeHtml(sc.name)}">Aplicar esta escola nos filtros globais</button>
+        </div>
       </div>
 
       <section class="fm-hero" style="--club-primary:${theme.primary};--club-secondary:${theme.secondary};--club-accent:${theme.accent};">
@@ -1228,6 +1231,7 @@
           ${profState.navStack.length ? '<button type="button" class="btn-secondary" id="btnProfileBack">← Voltar</button>' : ""}
           <button type="button" class="btn-secondary" id="btnProfileHome">Catálogo de Escolas &amp; Pessoas</button>
         </div>
+        <button type="button" class="btn-secondary btn-copy-link" data-copy-link="/integrante/${encodeURIComponent(personKeyToSlug(p.key))}">Copiar link</button>
       </div>
 
       <section class="fm-hero" style="--club-primary:${theme.primary};--club-secondary:${theme.secondary};--club-accent:${theme.accent};">
@@ -1290,11 +1294,20 @@
     inicio: "Início",
     forecast2027: "Previsão 2027",
     simulator: "Simulador",
+    enredos: "Enredos",
     profiles: "Perfis",
     palavras: "Palavras",
     decades: "Décadas",
     method: "Metodologia",
   };
+
+  function personKeyToSlug(pk) {
+    return String(pk || "")
+      .trim()
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  }
 
   // ---------------- RENDER & NAVIGATION ----------------
   function renderTab() {
@@ -1347,12 +1360,13 @@
     if (profState.navStack.length > 20) profState.navStack.shift();
   }
 
-  function openSchool(slugOrName, subTab = "overview", skipPush = false) {
+  function openSchool(slugOrName, subTab = "overview", skipPush = false, opts = {}) {
     buildIndex();
     const slug = profState.schoolsMap.has(slugOrName)
       ? slugOrName
       : profState.schoolByName.get(slugOrName);
-    if (!slug) return;
+    if (!slug) return false;
+    const sc = profState.schoolsMap.get(slug);
     const curTab = getApi().getState().activeTab;
     if (!skipPush && (profState.viewMode !== "home" || curTab !== "profiles")) {
       pushNavHistory(curTab);
@@ -1361,16 +1375,30 @@
     profState.selectedSchoolSlug = slug;
     profState.schoolSubTab = subTab || "overview";
     profState.expandedRecordId = null;
-    getApi().switchTab("profiles");
+    getApi().switchTab("profiles", { skipUrlSync: true });
+    if (!opts.skipUrlSync && window.SAMBAS_ROUTER?.syncPath) {
+      const p = profState.schoolSubTab && profState.schoolSubTab !== "overview"
+        ? `/escola/${encodeURIComponent(slug)}/${encodeURIComponent(profState.schoolSubTab)}`
+        : `/escola/${encodeURIComponent(slug)}`;
+      window.SAMBAS_ROUTER.syncPath(p, {
+        title: `${sc.name} · passarela.`,
+        desc: `Histórico, notas por quesito, títulos e ficha técnica de ${sc.name}.`,
+      });
+    } else if (window.SAMBAS_ROUTER?.setMeta) {
+      const p = `/escola/${encodeURIComponent(slug)}`;
+      window.SAMBAS_ROUTER.setMeta(`${sc.name} · passarela.`, `Histórico e ficha técnica de ${sc.name}.`, p);
+    }
     window.scrollTo({ top: 0, behavior: "smooth" });
+    return true;
   }
 
-  function openPerson(personKeyOrName, skipPush = false) {
+  function openPerson(personKeyOrName, skipPush = false, opts = {}) {
     buildIndex();
     const pk = profState.peopleMap.has(personKeyOrName)
       ? personKeyOrName
       : normPersonKey(personKeyOrName);
-    if (!profState.peopleMap.has(pk)) return;
+    const person = profState.peopleMap.get(pk);
+    if (!person) return false;
     const curTab = getApi().getState().activeTab;
     if (!skipPush && (profState.viewMode !== "home" || curTab !== "profiles")) {
       pushNavHistory(curTab);
@@ -1378,14 +1406,46 @@
     profState.viewMode = "person";
     profState.selectedPersonKey = pk;
     profState.expandedRecordId = null;
-    getApi().switchTab("profiles");
+    getApi().switchTab("profiles", { skipUrlSync: true });
+    const pSlug = personKeyToSlug(pk);
+    if (!opts.skipUrlSync && window.SAMBAS_ROUTER?.syncPath) {
+      window.SAMBAS_ROUTER.syncPath(`/integrante/${encodeURIComponent(pSlug)}`, {
+        title: `${person.name} · passarela.`,
+        desc: `Trajetória, escolas e desfiles de ${person.name} no carnaval carioca.`,
+      });
+    } else if (window.SAMBAS_ROUTER?.setMeta) {
+      window.SAMBAS_ROUTER.setMeta(`${person.name} · passarela.`, `Trajetória e desfiles de ${person.name}.`, `/integrante/${encodeURIComponent(pSlug)}`);
+    }
     window.scrollTo({ top: 0, behavior: "smooth" });
+    return true;
   }
 
-  function openEnredo(enredoId, skipPush = false) {
+  function openPersonBySlug(slug, skipPush = false, opts = {}) {
+    buildIndex();
+    const clean = String(slug || "").toLowerCase().trim();
+    const targetKey = clean.replace(/-/g, " ").replace(/\s+/g, " ").trim();
+    if (profState.peopleMap.has(targetKey)) {
+      return openPerson(targetKey, skipPush, opts);
+    }
+    for (const pk of profState.peopleMap.keys()) {
+      if (personKeyToSlug(pk) === clean) {
+        return openPerson(pk, skipPush, opts);
+      }
+    }
+    return false;
+  }
+
+  function openDirectoryHome(opts = {}) {
+    profState.navStack = [];
+    profState.viewMode = "home";
+    profState.expandedRecordId = null;
+    getApi().switchTab("profiles", { skipUrlSync: Boolean(opts.skipUrlSync) });
+  }
+
+  function openEnredo(enredoId, skipPush = false, opts = {}) {
     buildIndex();
     const rec = profState.recordsById.get(enredoId);
-    if (!rec) return;
+    if (!rec) return false;
     const curTab = getApi().getState().activeTab;
     if (!skipPush) {
       pushNavHistory(curTab);
@@ -1393,7 +1453,15 @@
     profState.viewMode = "enredo";
     profState.selectedEnredoId = enredoId;
     profState.expandedRecordId = null;
-    getApi().switchTab("profiles");
+    getApi().switchTab("profiles", { skipUrlSync: true });
+    const title = `${rec.enredo} (${rec.school}, ${rec.year}) · passarela.`;
+    const desc = `Letra, glossário, ficha técnica e classificação temática de "${rec.enredo}", desfile de ${rec.school} em ${rec.year}.`;
+    const path = `/enredo/${encodeURIComponent(enredoId)}`;
+    if (!opts.skipUrlSync && window.SAMBAS_ROUTER?.syncPath) {
+      window.SAMBAS_ROUTER.syncPath(path, { title, desc });
+    } else if (window.SAMBAS_ROUTER?.setMeta) {
+      window.SAMBAS_ROUTER.setMeta(title, desc, path);
+    }
     window.scrollTo({ top: 0, behavior: "smooth" });
     if (window.SAMBAS_ENREDOS?.needsYearLoad?.(enredoId)) {
       window.SAMBAS_ENREDOS.ensureYearLoaded(rec.year).then((ok) => {
@@ -1402,6 +1470,7 @@
         }
       });
     }
+    return true;
   }
 
   function bindContainerControls() {
@@ -1433,9 +1502,7 @@
     const btnHome = document.getElementById("btnProfileHome");
     if (btnHome) {
       btnHome.addEventListener("click", () => {
-        profState.navStack = [];
-        profState.viewMode = "home";
-        profState.expandedRecordId = null;
+        openDirectoryHome();
         renderTab();
       });
     }
@@ -1595,6 +1662,12 @@
       if (subTabBtn) {
         profState.schoolSubTab = subTabBtn.dataset.schoolSubtab;
         profState.expandedRecordId = null;
+        if (profState.selectedSchoolSlug && window.SAMBAS_ROUTER?.syncPath) {
+          const p = profState.schoolSubTab && profState.schoolSubTab !== "overview"
+            ? `/escola/${encodeURIComponent(profState.selectedSchoolSlug)}/${encodeURIComponent(profState.schoolSubTab)}`
+            : `/escola/${encodeURIComponent(profState.selectedSchoolSlug)}`;
+          window.SAMBAS_ROUTER.syncPath(p, { replace: true });
+        }
         renderTab();
         return;
       }
@@ -1657,7 +1730,10 @@
     renderTab,
     openSchool,
     openPerson,
+    openPersonBySlug,
+    openDirectoryHome,
     openEnredo,
+    personKeyToSlug,
     searchEntities,
     getSchoolTheme,
     makeSchoolChip,

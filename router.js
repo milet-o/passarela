@@ -1,0 +1,273 @@
+(() => {
+  "use strict";
+
+  const SITE_ORIGIN = "https://passareladados.vercel.app";
+  const DEFAULT_TITLE = "passarela. — O carnaval carioca em números, palavras e previsão";
+  const DEFAULT_DESC = "Acervo de 2.845 desfiles (1932–2027), dossiês e glossário interativo de enredos, perfis de escolas e projeções estatísticas para 2027.";
+
+  const TAB_TO_PATH = {
+    inicio: "/",
+    forecast2027: "/previsao-2027",
+    simulator: "/simulador",
+    enredos: "/enredos",
+    profiles: "/perfis",
+    palavras: "/palavras",
+    decades: "/decadas",
+    method: "/metodologia",
+  };
+
+  const PALAVRAS_SUB_TO_PATH = {
+    freq: "/palavras/frequencia",
+    ranking: "/palavras/ranking",
+    lyrics: "/palavras/letras",
+  };
+
+  const TAB_META = {
+    inicio: { title: DEFAULT_TITLE, desc: DEFAULT_DESC },
+    forecast2027: { title: "Previsão 2027 · passarela.", desc: "Projeções estatísticas de Monte Carlo (Weighted Ridge V2 e Plackett-Luce) para o Grupo Especial de 2027." },
+    simulator: { title: "Simulador 2027 · passarela.", desc: "Simule cenários de crítica, ordem de desfile e barracão para o Carnaval de 2027." },
+    enredos: { title: "Enredos (1932–2027) · passarela.", desc: "Classificação temática auditada de 2.845 enredos do carnaval carioca com gráficos por década, filtros e CSV." },
+    profiles: { title: "Perfis de Escolas & Integrantes · passarela.", desc: "Histórico, notas por quesito, fichas técnicas e elencos de escolas de samba e profissionais do carnaval carioca." },
+    palavras: { title: "Palavras & Letras · passarela.", desc: "Frequência lexical, ranking Bayesiano de palavras pé-quente e acervo completo de letras (1932–2026)." },
+    decades: { title: "Décadas (1930s–2020s) · passarela.", desc: "Evolução vocabular e histórica dos sambas-enredo do Rio de Janeiro década a década." },
+    method: { title: "Metodologia · passarela.", desc: "Regras de coleta, classificação temática, suavização Bayesiana e validação do modelo de previsão." },
+  };
+
+  let initialized = false;
+  let resolvingPop = false;
+
+  function setMeta(title, desc, pathname) {
+    const finalTitle = title || DEFAULT_TITLE;
+    const finalDesc = desc || DEFAULT_DESC;
+    const cleanPath = pathname && pathname.startsWith("/") ? pathname : `/${pathname || ""}`;
+    const fullUrl = `${SITE_ORIGIN}${cleanPath}`;
+
+    document.title = finalTitle;
+
+    const descEl = document.querySelector('meta[name="description"]');
+    if (descEl) descEl.setAttribute("content", finalDesc);
+
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute("content", finalTitle);
+
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) ogDesc.setAttribute("content", finalDesc);
+
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.setAttribute("content", fullUrl);
+
+    let canon = document.querySelector('link[rel="canonical"]');
+    if (!canon) {
+      canon = document.createElement("link");
+      canon.setAttribute("rel", "canonical");
+      document.head.appendChild(canon);
+    }
+    canon.setAttribute("href", fullUrl);
+  }
+
+  function pushOrReplace(targetUrl, mode = "push") {
+    if (resolvingPop) return;
+    if (typeof window.history?.pushState !== "function") return;
+    const current = window.location.pathname + window.location.search;
+    if (current === targetUrl) return;
+    try {
+      if (mode === "replace") {
+        window.history.replaceState({ url: targetUrl }, "", targetUrl);
+      } else {
+        window.history.pushState({ url: targetUrl }, "", targetUrl);
+      }
+    } catch (_) {
+      // Ignore history errors on file:// origins
+    }
+  }
+
+  function buildAbsoluteUrl(pathOrUrl) {
+    if (!pathOrUrl) return window.location.href;
+    if (/^https?:\/\//i.test(pathOrUrl)) return pathOrUrl;
+    const path = pathOrUrl.startsWith("/") ? pathOrUrl : `/${pathOrUrl}`;
+    return `${window.location.origin}${path}`;
+  }
+
+  function syncTab(tab, opts = {}) {
+    const mode = opts.replace ? "replace" : "push";
+    let path = TAB_TO_PATH[tab] || "/";
+    if (tab === "palavras" && opts.sub && PALAVRAS_SUB_TO_PATH[opts.sub]) {
+      path = PALAVRAS_SUB_TO_PATH[opts.sub];
+    }
+    const qs = opts.search || "";
+    const targetUrl = path + qs;
+    if (!opts.skipHistory) pushOrReplace(targetUrl, mode);
+    const meta = TAB_META[tab] || TAB_META.inicio;
+    setMeta(opts.title || meta.title, opts.desc || meta.desc, path);
+  }
+
+  function syncPath(path, opts = {}) {
+    const mode = opts.replace ? "replace" : "push";
+    const qs = opts.search || "";
+    const cleanPath = path.startsWith("/") ? path : `/${path}`;
+    const targetUrl = cleanPath + qs;
+    if (!opts.skipHistory) pushOrReplace(targetUrl, mode);
+    setMeta(opts.title, opts.desc, cleanPath);
+  }
+
+  function copyLink(pathOrUrl, btnEl) {
+    const url = buildAbsoluteUrl(pathOrUrl || (window.location.pathname + window.location.search));
+    const done = () => {
+      if (!btnEl) return;
+      const orig = btnEl.dataset.origLabel || btnEl.textContent;
+      btnEl.dataset.origLabel = orig;
+      btnEl.textContent = "Link copiado!";
+      btnEl.classList.add("is-copied");
+      setTimeout(() => {
+        btnEl.textContent = orig;
+        btnEl.classList.remove("is-copied");
+      }, 1800);
+    };
+
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(() => fallbackCopy(url, done));
+    } else {
+      fallbackCopy(url, done);
+    }
+  }
+
+  function fallbackCopy(text, cb) {
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+      cb();
+    } catch (_) {
+      cb();
+    }
+  }
+
+  function resolveCurrentUrl(isPop = false) {
+    const api = window.SAMBAS_APP;
+    const prof = window.SAMBAS_PROFILES;
+    const tem = window.SAMBAS_TEMATICA;
+    if (!api) return false;
+
+    const rawPath = (window.location.pathname || "/").replace(/\/+$/, "") || "/";
+    const params = new URLSearchParams(window.location.search || "");
+
+    resolvingPop = true;
+    try {
+      // 1. /enredo/<id>
+      const mEnredo = rawPath.match(/^\/enredo\/([^/]+)$/i);
+      if (mEnredo && prof?.openEnredo) {
+        const eid = decodeURIComponent(mEnredo[1]);
+        const ok = prof.openEnredo(eid, true, { skipUrlSync: true });
+        if (ok !== false) return true;
+      }
+
+      // 2. /escola/<slug>[/<subtab>]
+      const mSchool = rawPath.match(/^\/escola\/([^/]+)(?:\/([^/]+))?$/i);
+      if (mSchool && prof?.openSchool) {
+        const slug = decodeURIComponent(mSchool[1]);
+        const sub = mSchool[2] ? decodeURIComponent(mSchool[2]) : "overview";
+        const ok = prof.openSchool(slug, sub, true, { skipUrlSync: true });
+        if (ok !== false) return true;
+      }
+
+      // 3. /integrante/<slug>
+      const mPerson = rawPath.match(/^\/integrante\/([^/]+)$/i);
+      if (mPerson && prof?.openPersonBySlug) {
+        const pSlug = decodeURIComponent(mPerson[1]);
+        const ok = prof.openPersonBySlug(pSlug, true, { skipUrlSync: true });
+        if (ok !== false) return true;
+      }
+
+      // 4. /enredos (+ query params)
+      if (rawPath === "/enredos") {
+        if (tem?.applyQueryParams) tem.applyQueryParams(params);
+        api.switchTab("enredos", { skipUrlSync: true });
+        setMeta(TAB_META.enredos.title, TAB_META.enredos.desc, "/enredos");
+        return true;
+      }
+
+      // 5. /palavras[/(frequencia|ranking|letras)]
+      if (rawPath === "/palavras" || rawPath === "/palavras/frequencia") {
+        api.switchTab("freq", { skipUrlSync: true });
+        setMeta(TAB_META.palavras.title, TAB_META.palavras.desc, rawPath);
+        const w = params.get("palavra");
+        if (w && api.openWordDrawer) api.openWordDrawer(w);
+        return true;
+      }
+      if (rawPath === "/palavras/ranking") {
+        api.switchTab("ranking", { skipUrlSync: true });
+        setMeta(TAB_META.palavras.title, TAB_META.palavras.desc, rawPath);
+        return true;
+      }
+      if (rawPath === "/palavras/letras") {
+        api.switchTab("lyrics", { skipUrlSync: true });
+        setMeta(TAB_META.palavras.title, TAB_META.palavras.desc, rawPath);
+        return true;
+      }
+
+      // 6. Rotas diretas de abas
+      const simpleMap = {
+        "/": "inicio",
+        "/previsao-2027": "forecast2027",
+        "/simulador": "simulator",
+        "/perfis": "profiles",
+        "/decadas": "decades",
+        "/metodologia": "method",
+      };
+      if (simpleMap[rawPath]) {
+        const tab = simpleMap[rawPath];
+        if (tab === "profiles" && prof?.openDirectoryHome) {
+          prof.openDirectoryHome({ skipUrlSync: true });
+        } else {
+          api.switchTab(tab, { skipUrlSync: true });
+        }
+        const meta = TAB_META[tab] || TAB_META.inicio;
+        setMeta(meta.title, meta.desc, rawPath);
+        return true;
+      }
+
+      // Fallback -> início
+      api.switchTab("inicio", { skipUrlSync: true });
+      setMeta(DEFAULT_TITLE, DEFAULT_DESC, "/");
+      if (!isPop && rawPath !== "/") pushOrReplace("/", "replace");
+      return false;
+    } finally {
+      resolvingPop = false;
+    }
+  }
+
+  function init() {
+    if (initialized) return;
+    initialized = true;
+
+    window.addEventListener("popstate", () => {
+      resolveCurrentUrl(true);
+    });
+
+    document.addEventListener("click", (e) => {
+      const copyBtn = e.target.closest("[data-copy-link]");
+      if (copyBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        copyLink(copyBtn.dataset.copyLink || "", copyBtn);
+      }
+    });
+
+    resolveCurrentUrl(false);
+  }
+
+  window.SAMBAS_ROUTER = {
+    SITE_ORIGIN,
+    init,
+    syncTab,
+    syncPath,
+    setMeta,
+    copyLink,
+    resolveCurrentUrl,
+  };
+})();

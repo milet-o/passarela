@@ -118,6 +118,357 @@
     return "";
   }
 
+  // ---------------- NÍVEL 1: AUTO-GLOSSÁRIO + TEMÁTICA + RELACIONADOS ----------------
+  const AUTO_GLOSS_STOP = new Set([
+    "samba", "rio", "sol", "mar", "luz", "fe", "cor", "dia", "vida", "amor",
+    "voz", "ouro", "paz", "mae", "pai", "rei", "rua", "ceu", "terra", "festa",
+    "agua", "casa", "alma", "arte", "povo", "tempo", "nome", "nota", "roda",
+    "lado", "hora", "canto", "noite", "lua", "flor", "rosa", "verde", "azul",
+    "branco", "negro", "preto", "fogo", "vento", "mata", "rio", "sul", "norte",
+    "era", "vez", "ser", "vai", "vem", "meu", "sua", "dos", "das", "com",
+    "para", "por", "uma", "uns", "mais", "sem", "ate", "sim", "nao", "som",
+    "bem", "mal", "dor", "fim", "tudo", "todo", "toda", "aqui", "ali", "onde",
+    "como", "quando", "qual", "quem", "esse", "essa", "este", "esta", "isso",
+    "sobre", "entre", "ainda", "sempre", "nunca", "mesmo", "grande", "novo",
+    "nova", "lindo", "linda", "bela", "belo", "forte", "livre", "doce", "puro",
+    "pura", "cheio", "cheia", "santo", "santa", "dono", "dona", "senhor", "senhora",
+    "escola", "avenida", "brasil", "mundo", "historia", "sonho", "alegria",
+    "saudade", "coracao", "paixao", "destino", "caminho", "olhar", "olhos",
+  ]);
+
+  let cachedGlossMatcher = null;
+  let cachedTemMap = null;
+  let cachedDecadeWordAvg = null;
+  let cachedDocFreq = null;
+
+  function normPlain(str) {
+    return String(str || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
+  }
+
+  function getTematicaById(id) {
+    const tem = window.ENREDOS_TEMATICA;
+    if (!tem || !Array.isArray(tem.enredos)) return null;
+    if (!cachedTemMap) {
+      cachedTemMap = new Map();
+      for (const item of tem.enredos) {
+        cachedTemMap.set(item.id, item);
+      }
+    }
+    return cachedTemMap.get(id) || null;
+  }
+
+  function getGlossaryMatcher() {
+    if (cachedGlossMatcher) return cachedGlossMatcher;
+    const ed = getEditorial();
+    const gloss = ed?.glossario;
+    if (!gloss || typeof gloss !== "object") return [];
+
+    const items = [];
+    for (const [gid, entry] of Object.entries(gloss)) {
+      if (!entry || !entry.termo) continue;
+      // Usa apenas a forma principal antes de "/" ou "("
+      const baseTerm = String(entry.termo)
+        .split(/[/(]/)[0]
+        .trim();
+      const termNorm = normPlain(baseTerm).replace(/[^a-z0-9\s]+/g, " ").replace(/\s+/g, " ").trim();
+      if (termNorm.length < 4) continue;
+      if (AUTO_GLOSS_STOP.has(termNorm)) continue;
+      // Ignora frases muito longas que nunca aparecem literais em letra
+      if (termNorm.split(" ").length > 4) continue;
+      items.push({
+        gid,
+        entry,
+        baseTerm,
+        termNorm,
+        len: termNorm.length,
+        isSingle: !termNorm.includes(" "),
+      });
+    }
+    // Termos mais longos primeiro para evitar substring match menor
+    items.sort((a, b) => b.len - a.len);
+    cachedGlossMatcher = items;
+    return items;
+  }
+
+  function findNormSpanInLine(lineTxt, termNorm) {
+    // Cria mapa de índice normalizado -> índice original
+    const normChars = [];
+    const origIdx = [];
+    for (let i = 0; i < lineTxt.length; i++) {
+      const ch = lineTxt[i].toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      for (let k = 0; k < ch.length; k++) {
+        normChars.push(ch[k]);
+        origIdx.push(i);
+      }
+    }
+    const hay = normChars.join("");
+    let pos = 0;
+    while (pos <= hay.length - termNorm.length) {
+      const idx = hay.indexOf(termNorm, pos);
+      if (idx === -1) return null;
+      const before = idx === 0 ? " " : hay[idx - 1];
+      const after = idx + termNorm.length >= hay.length ? " " : hay[idx + termNorm.length];
+      const okBefore = !/[a-z0-9]/.test(before);
+      const okAfter = !/[a-z0-9]/.test(after);
+      if (okBefore && okAfter) {
+        const start = origIdx[idx];
+        const lastOrig = origIdx[idx + termNorm.length - 1];
+        const end = lastOrig + 1;
+        return { start, end, match: lineTxt.slice(start, end) };
+      }
+      pos = idx + 1;
+    }
+    return null;
+  }
+
+  function buildAutoEnredoDoc(rec) {
+    if (!rec || !rec.letra || !rec.letra.trim()) return null;
+    const rawBlocks = String(rec.letra)
+      .replace(/\r\n/g, "\n")
+      .split(/\n{2,}/)
+      .map((b) => b.split("\n").map((l) => l.trim()).filter(Boolean))
+      .filter((lines) => lines.length > 0);
+
+    const secoes = rawBlocks.map((linhas, idx) => ({
+      label: rawBlocks.length > 1 ? `Estrofe ${idx + 1}` : "Letra",
+      linhas,
+    }));
+
+    const matcher = getGlossaryMatcher();
+    const anotacoes = [];
+    const usedGids = new Set();
+    let annSeq = 0;
+
+    for (let sIdx = 0; sIdx < secoes.length; sIdx++) {
+      const linhas = secoes[sIdx].linhas;
+      for (let lIdx = 0; lIdx < linhas.length; lIdx++) {
+        const lineTxt = linhas[lIdx];
+        const lineNorm = normPlain(lineTxt);
+        const lineToks = new Set(lineNorm.split(/[^a-z0-9]+/).filter(Boolean));
+        const usedSpans = [];
+
+        for (const item of matcher) {
+          if (usedGids.has(item.gid)) continue;
+          if (item.isSingle) {
+            if (!lineToks.has(item.termNorm)) continue;
+          } else {
+            if (!lineNorm.includes(item.termNorm)) continue;
+          }
+          const span = findNormSpanInLine(lineTxt, item.termNorm);
+          if (!span) continue;
+          const overlaps = usedSpans.some((u) => !(span.end <= u.start || span.start >= u.end));
+          if (overlaps) continue;
+          // Conta qual ocorrência exata é na linha (geralmente 1)
+          const occIdx = findNthOccurrence(lineTxt, span.match, 1);
+          if (occIdx !== span.start) continue;
+
+          usedSpans.push(span);
+          usedGids.add(item.gid);
+          annSeq += 1;
+          anotacoes.push({
+            id: `auto-ann-${annSeq}`,
+            secao_idx: sIdx,
+            linha_idx: lIdx,
+            match: span.match,
+            occurrence: 1,
+            categoria: item.entry.categoria || "glossario",
+            titulo: item.entry.termo,
+            texto: item.entry.definicao || item.entry.resumo || "",
+            glossario_id: item.gid,
+            origem: item.entry.origem || "",
+            auto: true,
+          });
+          if (anotacoes.length >= 45) break;
+        }
+        if (anotacoes.length >= 45) break;
+      }
+      if (anotacoes.length >= 45) break;
+    }
+
+    return {
+      id: rec.id,
+      status: "auto_glossario",
+      isAuto: true,
+      secoes_letra: secoes,
+      anotacoes,
+    };
+  }
+
+  function ensureCorpusStats() {
+    if (cachedDecadeWordAvg && cachedDocFreq) return;
+    cachedDecadeWordAvg = new Map();
+    cachedDocFreq = new Map();
+    const sambas = window.SAMBAS_DATA?.sambas || [];
+    const api = getApi();
+    const decSums = new Map();
+    const decCnts = new Map();
+
+    for (const s of sambas) {
+      const dec = Math.floor((Number(s.year) || 0) / 10) * 10;
+      if (s.word_count) {
+        decSums.set(dec, (decSums.get(dec) || 0) + Number(s.word_count));
+        decCnts.set(dec, (decCnts.get(dec) || 0) + 1);
+      }
+      if (s.letra && api?.tokenizeText) {
+        const toks = new Set(api.tokenizeText(s.letra, { ignoreStopwords: true, ignoreMarkers: true, stripAccents: false, minLen: 4 }));
+        for (const t of toks) {
+          cachedDocFreq.set(t, (cachedDocFreq.get(t) || 0) + 1);
+        }
+      }
+    }
+    for (const [dec, sum] of decSums.entries()) {
+      cachedDecadeWordAvg.set(dec, sum / (decCnts.get(dec) || 1));
+    }
+  }
+
+  function getDistinctiveWords(rec, limit = 8) {
+    const api = getApi();
+    if (!rec?.letra || !api?.tokenizeText) return [];
+    ensureCorpusStats();
+    const toks = api.tokenizeText(rec.letra, { ignoreStopwords: true, ignoreMarkers: true, stripAccents: false, minLen: 4 });
+    const seen = new Set();
+    const cands = [];
+    for (const t of toks) {
+      if (seen.has(t)) continue;
+      seen.add(t);
+      const df = cachedDocFreq.get(t) || 1;
+      cands.push({ word: t, df });
+    }
+    cands.sort((a, b) => a.df - b.df || b.word.length - a.word.length);
+    return cands.slice(0, limit);
+  }
+
+  function renderAutoRaioXHtml(rec, doc, helpers) {
+    const api = getApi();
+    ensureCorpusStats();
+    const dec = Math.floor((Number(rec.year) || 0) / 10) * 10;
+    const decAvg = cachedDecadeWordAvg.get(dec) || null;
+    const wc = rec.word_count || (rec.letra ? rec.letra.split(/\s+/).filter(Boolean).length : 0);
+    const diffDecPct = decAvg && wc ? ((wc - decAvg) / decAvg) * 100 : null;
+    const distinctive = getDistinctiveWords(rec, 8);
+    const tem = getTematicaById(rec.id);
+
+    const pills = [];
+    if (wc) pills.push(`<div class="enredo-metric-pill"><span>Palavras na letra</span><strong>${api.formatNum(wc)}</strong></div>`);
+    if (rec.vocab_unico) pills.push(`<div class="enredo-metric-pill"><span>Vocabulário único</span><strong>${api.formatNum(rec.vocab_unico)}</strong></div>`);
+    if (diffDecPct !== null) {
+      const sign = diffDecPct >= 0 ? "+" : "";
+      pills.push(`<div class="enredo-metric-pill"><span>Vs. média dos anos ${dec}</span><strong>${sign}${api.formatDec(diffDecPct, 0)}%</strong></div>`);
+    }
+    if (rec.delta_escola != null && Number.isFinite(Number(rec.delta_escola))) {
+      const d = Number(rec.delta_escola);
+      pills.push(`<div class="enredo-metric-pill"><span>Delta vs. média da escola</span><strong>${d >= 0 ? "+" : ""}${api.formatDec(d, 1)} pts</strong></div>`);
+    }
+    if (rec.posicao != null) {
+      pills.push(`<div class="enredo-metric-pill"><span>Colocação oficial</span><strong>${rec.posicao}º${rec.total_grupo ? ` / ${rec.total_grupo}` : ""}${rec.is_campea ? " · Campeã" : ""}</strong></div>`);
+    }
+    if (rec.pontos != null) {
+      pills.push(`<div class="enredo-metric-pill"><span>Pontuação</span><strong>${api.formatDec(rec.pontos, 1)} pts</strong></div>`);
+    }
+    if (rec.estandarte_total) {
+      pills.push(`<div class="enredo-metric-pill"><span>Estandarte de Ouro</span><strong>${rec.estandarte_total} prêmio(s)</strong></div>`);
+    }
+
+    const temBox = tem
+      ? `<div class="enredo-auto-tem-box">
+          <strong>Classificação temática:</strong> ${api.escapeHtml(tem.tema_principal)} · <span>${api.escapeHtml(tem.camada_religiosa)}</span>
+          ${tem.justificativa ? `<p class="enredo-auto-just">${api.escapeHtml(tem.justificativa)}</p>` : ""}
+        </div>`
+      : "";
+
+    const distinctHtml = distinctive.length
+      ? `<div class="enredo-distinct-block">
+          <h3>Palavras mais raras / distintivas desta letra</h3>
+          <p class="panel-desc" style="margin-bottom:8px;">Termos que aparecem em menos sambas de todo o acervo. Clique para auditar no histórico.</p>
+          <div class="enredo-distinct-chips">
+            ${distinctive.map((d) => `<button type="button" class="enredo-word-chip" data-open-word="${api.escapeHtml(d.word)}" title="Aparece em ${d.df} samba(s) no acervo">
+              <span>${api.escapeHtml(d.word)}</span>
+              <small>${d.df}×</small>
+            </button>`).join("")}
+          </div>
+        </div>`
+      : "";
+
+    return `<section id="sec-raiox" class="data-panel pad-panel mb-section enredo-section">
+      <h2>Raio-X do Samba</h2>
+      ${temBox}
+      ${pills.length ? `<div class="enredo-metrics-strip">${pills.join("")}</div>` : ""}
+      ${distinctHtml}
+    </section>`;
+  }
+
+  function renderContinuousNavHtml(rec, schoolObj) {
+    const api = getApi();
+    const allBySchool = (schoolObj?.records || []).slice().sort((a, b) => a.year - b.year);
+    const idx = allBySchool.findIndex((r) => r.id === rec.id);
+    const prevRec = idx > 0 ? allBySchool[idx - 1] : null;
+    const nextRec = idx >= 0 && idx < allBySchool.length - 1 ? allBySchool[idx + 1] : null;
+
+    // Desfiles relacionados (mesmo tema na mesma escola ou mesmo ano no Grupo Especial)
+    const tem = getTematicaById(rec.id);
+    const related = [];
+    const seen = new Set([rec.id]);
+    const pushRel = (item, reason) => {
+      if (!item || seen.has(item.id) || related.length >= 4) return;
+      seen.add(item.id);
+      related.push({ ...item, reason });
+    };
+
+    if (tem && window.ENREDOS_TEMATICA?.enredos) {
+      for (const x of window.ENREDOS_TEMATICA.enredos) {
+        if (x.school_slug === rec.school_slug && x.tema_principal === tem.tema_principal && x.id !== rec.id) {
+          pushRel(x, "Mesmo tema na escola");
+        }
+        if (related.length >= 2) break;
+      }
+      for (const x of window.ENREDOS_TEMATICA.enredos) {
+        if (x.year === rec.year && x.grupo === rec.grupo && x.id !== rec.id) {
+          pushRel(x, `Mesmo ano (${x.year})`);
+        }
+        if (related.length >= 4) break;
+      }
+    }
+
+    const prevNextHtml = prevRec || nextRec
+      ? `<div class="enredo-prevnext-grid">
+          ${prevRec
+            ? `<button type="button" class="enredo-pn-card" data-open-enredo="${api.escapeHtml(prevRec.id)}">
+                <span class="enredo-pn-dir">← Desfile anterior da escola</span>
+                <strong>${prevRec.year} · ${api.escapeHtml(prevRec.enredo)}</strong>
+              </button>`
+            : `<div class="enredo-pn-empty"></div>`}
+          ${nextRec
+            ? `<button type="button" class="enredo-pn-card is-right" data-open-enredo="${api.escapeHtml(nextRec.id)}">
+                <span class="enredo-pn-dir">Próximo desfile da escola →</span>
+                <strong>${nextRec.year} · ${api.escapeHtml(nextRec.enredo)}</strong>
+              </button>`
+            : `<div class="enredo-pn-empty"></div>`}
+        </div>`
+      : "";
+
+    const relHtml = related.length
+      ? `<div class="enredo-related-wrap">
+          <h3>Desfiles da mesma linhagem</h3>
+          <div class="enredo-related-grid">
+            ${related.map((x) => `<button type="button" class="enredo-rel-card" data-open-enredo="${api.escapeHtml(x.id)}">
+              <span class="enredo-rel-meta">${x.year} · ${api.escapeHtml(x.school)} · <em>${api.escapeHtml(x.reason)}</em></span>
+              <strong>${api.escapeHtml(x.enredo)}</strong>
+            </button>`).join("")}
+          </div>
+        </div>`
+      : "";
+
+    if (!prevNextHtml && !relHtml) return "";
+    return `<section id="sec-continuar" class="data-panel pad-panel mb-section enredo-section">
+      <h2>Continuar explorando</h2>
+      ${prevNextHtml}
+      ${relHtml}
+    </section>`;
+  }
+
   function renderLyricSections(doc, rec) {
     const api = getApi();
     if (!doc || !Array.isArray(doc.secoes_letra) || !doc.secoes_letra.length) {
@@ -181,10 +532,11 @@
   function renderAnnotationCardInner(annId, doc, rec) {
     const api = getApi();
     const ed = getEditorial();
+    const annotations = Array.isArray(doc.anotacoes) ? doc.anotacoes : [];
 
     if (!annId || !enrState.annById.has(annId)) {
       const catChips = Object.entries(CATEGORY_META).map(([k, m]) => {
-        const count = (doc.anotacoes || []).filter((a) => a.categoria === k).length;
+        const count = annotations.filter((a) => a.categoria === k).length;
         if (!count) return "";
         return `<span class="ann-cat-pill ${m.cls}">${api.escapeHtml(m.label)} (${count})</span>`;
       }).filter(Boolean).join("");
@@ -207,7 +559,9 @@
         <p class="ann-lead">${api.escapeHtml(doc.resumo_curto)}</p>
         ${doc.narrador ? `<div class="ann-narrator-box"><span>Voz / Narrador:</span> <strong>${api.escapeHtml(doc.narrador)}</strong></div>` : ""}
         <div class="ann-cat-legend">${catChips}</div>
-        <p class="panel-desc" style="margin:12px 0 8px;">Clique em qualquer trecho destacado na letra ao lado — ou escolha uma nota abaixo para iniciar o percurso:</p>
+        <p class="panel-desc" style="margin:12px 0 8px;">${annotations.length
+          ? "Clique em qualquer trecho destacado na letra ao lado — ou escolha uma nota abaixo para iniciar o percurso:"
+          : "A letra é exibida a partir do acervo; este dossiê apresenta análises sem anotações verso a verso."}</p>
         <div class="ann-quick-list">${quickList}</div>
       </div>`;
     }
@@ -284,17 +638,18 @@
       <h2>Sobre o Enredo</h2>
       <div class="enredo-essay">${teseHtml}</div>
       ${doc.bastidores ? `<div class="enredo-bastidores-box">
-        <h3>Bastidores, Sinopse &amp; Momento em 2027</h3>
+        <h3>Bastidores, Sinopse &amp; Contexto</h3>
         <p>${api.escapeHtml(doc.bastidores)}</p>
       </div>` : ""}
     </section>`;
 
     // 2. Setores / Atos da Sinopse
     const setoresList = Array.isArray(doc.setores) ? doc.setores : [];
+    const setoresDescription = doc.setores_nota || "Roteiro estruturado fielmente a partir dos atos e movimentos da sinopse oficial da escola.";
     const setoresSection = setoresList.length
       ? `<section id="sec-setores" class="data-panel pad-panel mb-section enredo-section">
           <h2>Setores &amp; Movimentos do Enredo</h2>
-          <p class="panel-desc" style="margin-bottom:14px;">Roteiro estruturado fielmente a partir dos atos e movimentos da sinopse oficial da escola.</p>
+          <p class="panel-desc" style="margin-bottom:14px;">${api.escapeHtml(setoresDescription)}</p>
           <div class="enredo-setores-grid">
             ${setoresList.map((st) => `<article class="enredo-setor-card">
               <div class="enredo-setor-num">Setor ${api.escapeHtml(String(st.numero).padStart(2, "0"))}</div>
@@ -468,7 +823,11 @@
     const doc = getDoc(rec.id);
     const meta = getMeta(rec.id);
     const isLoadingChunk = !doc && needsYearLoad(rec.id);
+    const autoDoc = !doc && !isLoadingChunk ? buildAutoEnredoDoc(rec) : null;
+    const activeDoc = doc || autoDoc;
+    const isEditorial = Boolean(doc);
     const theme = schoolObj?.theme || helpers.getSchoolTheme(rec.school_slug, rec.school);
+    const temInfo = getTematicaById(rec.id);
 
     if (enrState.activeEnredoId !== rec.id) {
       enrState.activeEnredoId = rec.id;
@@ -476,9 +835,9 @@
       enrState.mobileSheetOpen = false;
     }
     enrState.activeRec = rec;
-    enrState.activeDoc = doc;
+    enrState.activeDoc = activeDoc;
     enrState.activeTheme = theme;
-    enrState.annById = new Map((doc?.anotacoes || []).map((a) => [a.id, a]));
+    enrState.annById = new Map((activeDoc?.anotacoes || []).map((a) => [a.id, a]));
     enrState.orderedAnnIds = [];
 
     const compRaw = getDisplayCompositores(rec);
@@ -497,6 +856,7 @@
       : "";
 
     const hasAvenidaTab = Boolean(doc?.na_avenida && (typeof doc.na_avenida === "string" ? doc.na_avenida.trim() : Array.isArray(doc.na_avenida) && doc.na_avenida.length));
+    const autoAnnCount = activeDoc?.anotacoes?.length || 0;
     const subTabsHtml = doc
       ? `<nav class="fm-subtabs" aria-label="Seções do enredo">
           <button type="button" class="fm-subtab-btn active" data-enredo-scroll="sec-letra">Letra <span class="fm-subtab-count">${doc.anotacoes?.length || 0}</span></button>
@@ -508,11 +868,13 @@
           <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-ficha">Ficha &amp; Dados</button>
         </nav>`
       : `<nav class="fm-subtabs" aria-label="Seções do enredo">
-          <button type="button" class="fm-subtab-btn active" data-enredo-scroll="sec-letra">Letra do Samba</button>
+          <button type="button" class="fm-subtab-btn active" data-enredo-scroll="sec-letra">Letra${autoAnnCount ? ` <span class="fm-subtab-count">${autoAnnCount}</span>` : ""}</button>
+          <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-raiox">Raio-X do Samba</button>
+          ${autoAnnCount ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-glossario">Glossário <span class="fm-subtab-count">${autoAnnCount}</span></button>` : ""}
           <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-ficha">Ficha &amp; Dados</button>
         </nav>`;
 
-    const lyricsHtml = renderLyricSections(doc, rec);
+    const lyricsHtml = renderLyricSections(activeDoc, rec);
 
     let mainWorkspaceHtml = "";
     if (isLoadingChunk) {
@@ -520,21 +882,28 @@
         <section id="sec-letra" class="data-panel pad-panel mb-section enredo-loading-panel">
           <p class="enredo-loading-msg">Carregando dossiê completo, letra e notas de contexto (${rec.year})…</p>
         </section>
+        ${renderAutoRaioXHtml(rec, null, helpers)}
         ${renderFichaSection(null, rec, helpers)}
+        ${renderContinuousNavHtml(rec, schoolObj)}
       `;
     } else if (doc) {
+      const annotationCount = Array.isArray(doc.anotacoes) ? doc.anotacoes.length : 0;
       const cardInner = renderAnnotationCardInner(enrState.activeAnnId, doc, rec);
       mainWorkspaceHtml = `
         <section id="sec-letra" class="enredo-lyrics-shell mb-section${enrState.showHighlights ? "" : " hide-highlights"}" style="--club-primary:${theme.primary};--club-secondary:${theme.secondary};--club-accent:${theme.accent};--club-text-on:${theme.textOnPrimary || "#ffffff"};">
           <div class="enredo-lyrics-toolbar">
             <div class="enredo-toolbar-title">
               <h2>Letra Oficial</h2>
-              <span class="pct-sub" style="margin-left:0;">Clique nos trechos destacados para ler o contexto (${doc.anotacoes.length} notas)</span>
+              <span class="pct-sub" style="margin-left:0;">${annotationCount
+                ? `Clique nos trechos destacados para ler o contexto (${annotationCount} notas)`
+                : "Letra do acervo · sem notas por verso"}</span>
             </div>
             <div class="enredo-toolbar-actions">
-              <button type="button" class="btn-secondary" id="btnToggleHighlights" aria-pressed="${enrState.showHighlights}">${enrState.showHighlights ? "Ocultar destaques" : "Exibir destaques"}</button>
-              <button type="button" class="btn-secondary" id="btnTourPrev">← Nota anterior</button>
-              <button type="button" class="btn-primary" id="btnTourNext">Próxima nota →</button>
+              ${annotationCount ? `
+                <button type="button" class="btn-secondary" id="btnToggleHighlights" aria-pressed="${enrState.showHighlights}">${enrState.showHighlights ? "Ocultar destaques" : "Exibir destaques"}</button>
+                <button type="button" class="btn-secondary" id="btnTourPrev">← Nota anterior</button>
+                <button type="button" class="btn-primary" id="btnTourNext">Próxima nota →</button>
+              ` : ""}
             </div>
           </div>
 
@@ -551,22 +920,95 @@
           </div>
         </section>
         ${renderDossierSections(doc, rec, helpers)}
+        ${renderContinuousNavHtml(rec, schoolObj)}
+      `;
+    } else if (autoDoc && autoDoc.anotacoes.length > 0) {
+      const ed = getEditorial();
+      const autoGlossItems = [];
+      const seenG = new Set();
+      for (const a of autoDoc.anotacoes) {
+        if (a.glossario_id && !seenG.has(a.glossario_id) && ed?.glossario?.[a.glossario_id]) {
+          seenG.add(a.glossario_id);
+          autoGlossItems.push({ gid: a.glossario_id, entry: ed.glossario[a.glossario_id], annId: a.id });
+        }
+      }
+      const autoGlossSection = autoGlossItems.length
+        ? `<section id="sec-glossario" class="data-panel pad-panel mb-section enredo-section">
+            <h2>Glossário deste Enredo (${autoGlossItems.length})</h2>
+            <p class="panel-desc" style="margin-bottom:14px;">Termos identificados automaticamente no glossário do <em>passarela.</em> — clique para saltar ao verso.</p>
+            <div class="enredo-gloss-grid">
+              ${autoGlossItems.map(({ entry, annId }) => `<article class="enredo-gloss-card">
+                <div class="enredo-gloss-top">
+                  <h3>${api.escapeHtml(entry.termo)}</h3>
+                  <span class="badge badge-grupo">${api.escapeHtml(entry.origem)}</span>
+                </div>
+                <p>${api.escapeHtml(entry.definicao || entry.resumo)}</p>
+                <div class="enredo-gloss-foot">
+                  <button type="button" class="btn-link" data-ann-jump="${api.escapeHtml(annId)}">Ver no verso →</button>
+                </div>
+              </article>`).join("")}
+            </div>
+          </section>`
+        : "";
+      const cardInner = renderAnnotationCardInner(enrState.activeAnnId, autoDoc, rec);
+      mainWorkspaceHtml = `
+        <section id="sec-letra" class="enredo-lyrics-shell mb-section${enrState.showHighlights ? "" : " hide-highlights"}" style="--club-primary:${theme.primary};--club-secondary:${theme.secondary};--club-accent:${theme.accent};--club-text-on:${theme.textOnPrimary || "#ffffff"};">
+          <div class="enredo-lyrics-toolbar">
+            <div class="enredo-toolbar-title">
+              <h2>Letra Oficial</h2>
+              <span class="pct-sub" style="margin-left:0;">Auto-glossário ativo: ${autoDoc.anotacoes.length} termo(s) destacado(s) — clique para ver o significado</span>
+            </div>
+            <div class="enredo-toolbar-actions">
+              <button type="button" class="btn-secondary" id="btnToggleHighlights" aria-pressed="${enrState.showHighlights}">${enrState.showHighlights ? "Ocultar destaques" : "Exibir destaques"}</button>
+              <button type="button" class="btn-secondary" id="btnTourPrev">← Termo anterior</button>
+              <button type="button" class="btn-primary" id="btnTourNext">Próximo termo →</button>
+            </div>
+          </div>
+
+          <div class="enredo-split-grid">
+            <div class="enredo-lyrics-col" id="enredoLyricsCol">
+              ${lyricsHtml}
+            </div>
+            <aside class="enredo-ann-col" id="enredoAnnCol" aria-live="polite">
+              <div class="enredo-ann-card" id="enredoAnnCard">
+                <span class="enredo-ann-caret hidden" id="enredoAnnCaret" aria-hidden="true"></span>
+                <div id="enredoAnnCardBody">${cardInner}</div>
+              </div>
+            </aside>
+          </div>
+        </section>
+        ${renderAutoRaioXHtml(rec, autoDoc, helpers)}
+        ${autoGlossSection}
+        ${renderFichaSection(null, rec, helpers)}
+        ${renderContinuousNavHtml(rec, schoolObj)}
       `;
     } else {
       mainWorkspaceHtml = `
         <section id="sec-letra" class="data-panel pad-panel mb-section">
           <div class="enredo-base-banner">
-            <strong>Acervo Histórico (${rec.year})</strong>
-            <p>Registro oficial da letra e ficha técnica deste desfile no acervo completo do <em>passarela.</em></p>
+            <strong>Ficha do Acervo (${rec.year})</strong>
+            <p>Letra oficial, classificação temática e dados técnicos deste desfile no acervo completo do <em>passarela.</em></p>
           </div>
           <h2 style="margin-top:16px;">Letra Oficial</h2>
           ${lyricsHtml}
         </section>
+        ${renderAutoRaioXHtml(rec, null, helpers)}
         ${renderFichaSection(null, rec, helpers)}
+        ${renderContinuousNavHtml(rec, schoolObj)}
       `;
     }
 
     const backLabel = navInfo?.returnTabLabel ? `← Voltar para ${navInfo.returnTabLabel}` : "← Voltar";
+    const enredoPath = `/enredo/${encodeURIComponent(rec.id)}`;
+    const temPillsHtml = temInfo
+      ? `<div class="enredo-hero-badges">
+          <span class="enredo-status-pill ${isEditorial ? "is-editorial" : "is-auto"}">${isEditorial ? "Dossiê editorial" : "Ficha + glossário automático"}</span>
+          <button type="button" class="enredo-tem-pill" data-goto-tematica-tema="${api.escapeHtml(temInfo.tema_principal)}" title="Ver todos os enredos deste tema">${api.escapeHtml(temInfo.tema_principal)}</button>
+          <button type="button" class="enredo-tem-pill is-layer" data-goto-tematica-camada="${api.escapeHtml(temInfo.camada_religiosa)}" title="Ver enredos nesta camada religiosa">${api.escapeHtml(temInfo.camada_religiosa)}</button>
+        </div>`
+      : `<div class="enredo-hero-badges">
+          <span class="enredo-status-pill ${isEditorial ? "is-editorial" : "is-auto"}">${isEditorial ? "Dossiê editorial" : "Ficha do acervo"}</span>
+        </div>`;
 
     return `
       <div class="fm-breadcrumb-bar">
@@ -575,7 +1017,10 @@
           <button type="button" class="btn-secondary" data-open-school="${api.escapeHtml(rec.school_slug)}">Perfil da Escola: ${api.escapeHtml(rec.school)}</button>
           <button type="button" class="btn-secondary" id="btnProfileHome">Catálogo de Escolas &amp; Pessoas</button>
         </div>
-        ${rec.sinopse_url ? `<a class="btn-secondary" style="text-decoration:none;" href="${api.escapeHtml(rec.sinopse_url)}" target="_blank" rel="noopener noreferrer">Sinopse Oficial ↗</a>` : ""}
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button type="button" class="btn-secondary btn-copy-link" data-copy-link="${api.escapeHtml(enredoPath)}">Copiar link</button>
+          ${rec.sinopse_url ? `<a class="btn-secondary" style="text-decoration:none;" href="${api.escapeHtml(rec.sinopse_url)}" target="_blank" rel="noopener noreferrer">Sinopse Oficial ↗</a>` : ""}
+        </div>
       </div>
 
       <section class="fm-hero enredo-hero" style="--club-primary:${theme.primary};--club-secondary:${theme.secondary};--club-accent:${theme.accent};">
@@ -593,6 +1038,7 @@
             <div class="hero-meta-line">${metaParts.join(' <span aria-hidden="true">·</span> ')}</div>
             <h2 class="enredo-hero-title">${api.escapeHtml(rec.enredo)}</h2>
             ${(doc?.subtitulo_editorial || meta?.subtitulo_editorial) ? `<p class="enredo-hero-subtitle">${api.escapeHtml(doc?.subtitulo_editorial || meta?.subtitulo_editorial)}</p>` : ""}
+            ${temPillsHtml}
 
             <div class="enredo-credits-grid">
               <div class="enredo-credit-item">
@@ -780,6 +1226,29 @@
         if (closeBtn) {
           closeMobileSheet();
           selectAnnotation(null, false);
+          return;
+        }
+
+        const temTemaBtn = e.target.closest("[data-goto-tematica-tema]");
+        if (temTemaBtn) {
+          const tema = temTemaBtn.dataset.gotoTematicaTema;
+          if (window.SAMBAS_TEMATICA?.applyFiltersFromExternal) {
+            window.SAMBAS_TEMATICA.applyFiltersFromExternal({ tema });
+          }
+          getApi()?.switchTab("enredos");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          return;
+        }
+
+        const temCamadaBtn = e.target.closest("[data-goto-tematica-camada]");
+        if (temCamadaBtn) {
+          const camada = temCamadaBtn.dataset.gotoTematicaCamada;
+          if (window.SAMBAS_TEMATICA?.applyFiltersFromExternal) {
+            window.SAMBAS_TEMATICA.applyFiltersFromExternal({ camada });
+          }
+          getApi()?.switchTab("enredos");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          return;
         }
       });
 

@@ -1218,6 +1218,9 @@
       container.querySelectorAll("#palavrasSubTabs .sub-tab").forEach((btn) => {
         btn.addEventListener("click", () => {
           state.palavrasSub = btn.dataset.sub;
+          if (window.SAMBAS_ROUTER?.syncTab) {
+            window.SAMBAS_ROUTER.syncTab("palavras", { sub: state.palavrasSub });
+          }
           renderPalavrasTab();
         });
       });
@@ -1843,7 +1846,7 @@
     state.drawerWord = null;
   }
 
-  function switchTab(tab) {
+  function switchTab(tab, opts = {}) {
     if (!tab) return;
     if (tab === "freq" || tab === "ranking" || tab === "lyrics") {
       state.palavrasSub = tab;
@@ -1858,6 +1861,12 @@
     document.querySelectorAll(".tab-panel").forEach((p) => {
       p.classList.toggle("active", p.id === `tab-${tab}`);
     });
+    if (!opts.skipUrlSync && window.SAMBAS_ROUTER?.syncTab) {
+      window.SAMBAS_ROUTER.syncTab(tab, {
+        sub: tab === "palavras" ? state.palavrasSub : undefined,
+        replace: opts.replace,
+      });
+    }
     renderActiveTab();
   }
 
@@ -2193,5 +2202,8 @@
     if (!initData()) return;
     bindEvents();
     applyFiltersAndRecompute();
+    if (window.SAMBAS_ROUTER?.init) {
+      window.SAMBAS_ROUTER.init();
+    }
   });
 })();
