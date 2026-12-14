@@ -6065,126 +6065,140 @@ a:hover {
 
 /* ---------------- HERO DE ENREDO EDITORIAL PLANO (SEM DEGRADÊ / SEM NEON) ---------------- */
 .fm-hero.enredo-hero {
-  background: var(--surface);
-  color: var(--ink);
-  border: 1px solid var(--border-strong);
+  --ink: #141414;
+  --ink-muted: #52504b;
+  --ink-faint: #6f6c65;
+  --surface: #ffffff;
+  --surface-alt: #f3f1ea;
+  --surface-hover: #ece9df;
+  --border: #e2ded5;
+  --border-strong: #c9c4b8;
+  background: #ffffff;
+  color: #141414;
+  border: 1px solid #c9c4b8;
   box-shadow: var(--shadow-sm);
 }
 
 .enredo-hero .enredo-school-parent-bar {
-  background: var(--surface-alt);
-  border-bottom: 1px solid var(--border);
+  background: #f3f1ea;
+  border-bottom: 1px solid #e2ded5;
 }
 
 .enredo-hero .enredo-school-parent-crest {
-  border: 1px solid var(--border-strong);
+  border: 1px solid #c9c4b8;
   background: #ffffff;
 }
 
 .enredo-hero .enredo-school-parent-name {
-  color: var(--ink);
+  color: #141414;
 }
 
 .enredo-hero .enredo-school-parent-meta {
-  color: var(--ink-muted);
+  color: #52504b;
 }
 
 .enredo-hero .enredo-school-parent-link {
-  background: var(--surface);
-  color: var(--ink);
-  border: 1px solid var(--border-strong);
+  background: #ffffff;
+  color: #141414;
+  border: 1px solid #c9c4b8;
 }
 
 .enredo-hero .enredo-school-parent-link:hover {
-  background: var(--surface-hover);
-  border-color: var(--crimson);
-  color: var(--crimson);
+  background: #ece9df;
+  border-color: #c8102e;
+  color: #c8102e;
 }
 
 .enredo-hero .enredo-subarea-kicker {
-  color: var(--ink-faint);
+  color: #6f6c65;
 }
 
 .enredo-hero .enredo-subarea-body .enredo-hero-title {
-  color: var(--ink);
+  color: #141414;
 }
 
 .enredo-hero .enredo-subarea-body .enredo-hero-subtitle {
-  color: var(--ink-muted);
+  color: #52504b;
 }
 
 .enredo-hero .enredo-era-pill {
-  background: var(--surface-alt);
-  color: var(--ink-muted);
-  border: 1px solid var(--border);
+  background: #f3f1ea;
+  color: #52504b;
+  border: 1px solid #d5d0c5;
 }
 
 .enredo-hero .enredo-tem-pill {
-  background: var(--surface);
-  color: var(--ink);
-  border: 1px solid var(--border-strong);
+  background: #ffffff;
+  color: #141414;
+  border: 1px solid #c9c4b8;
 }
 
 .enredo-hero .enredo-tem-pill:hover {
-  background: var(--surface-hover);
-  color: var(--crimson);
-  border-color: var(--crimson);
+  background: #ece9df;
+  color: #c8102e;
+  border-color: #c8102e;
 }
 
 .enredo-hero .enredo-tem-pill.is-layer {
-  background: var(--surface-alt);
-  color: var(--ink-muted);
-  border: 1px solid var(--border);
+  background: #f3f1ea;
+  color: #52504b;
+  border: 1px solid #d5d0c5;
 }
 
 .enredo-hero .enredo-credits-list {
-  border-top: 1px solid var(--border);
+  border-top: 1px solid #e2ded5;
 }
 
 .enredo-hero .enredo-credit-row dt {
-  color: var(--ink-faint);
+  color: #6f6c65;
 }
 
 .enredo-hero .enredo-credit-row dd {
+  display: block;
   font-size: 0;
-  color: var(--ink);
+  line-height: 1.5;
+  color: #141414;
 }
 
 .enredo-hero .enredo-credits-list .person-chip {
+  display: inline;
   font-size: 0.9rem;
-  color: var(--ink);
+  font-weight: 600;
+  color: #141414;
+  margin: 0;
+  padding: 0;
 }
 
 .enredo-hero .enredo-credits-list .person-chip:hover {
-  color: var(--crimson);
+  color: #c8102e;
   text-decoration: underline;
 }
 
 .enredo-hero .enredo-credits-list .person-chip:not(:last-child)::after {
   content: ",\00a0";
-  color: var(--ink-faint);
+  color: #6f6c65;
 }
 
 .enredo-hero .enredo-subtabs {
-  background: var(--surface-alt);
-  border-top: 1px solid var(--border);
+  background: #f3f1ea;
+  border-top: 1px solid #e2ded5;
 }
 
 .enredo-hero .enredo-subtabs .fm-subtab-btn {
-  color: var(--ink-muted);
+  color: #52504b;
 }
 
 .enredo-hero .enredo-subtabs .fm-subtab-btn:hover {
-  color: var(--ink);
+  color: #141414;
 }
 
 .enredo-hero .enredo-subtabs .fm-subtab-btn.active {
-  color: var(--ink);
-  border-bottom-color: var(--crimson);
-  background: var(--surface);
+  color: #141414;
+  border-bottom-color: #c8102e;
+  background: #ffffff;
 }
 
 .enredo-hero .enredo-subtabs .fm-subtab-count {
-  background: var(--border);
-  color: var(--ink-muted);
+  background: #e2ded5;
+  color: #52504b;
 }
