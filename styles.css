@@ -6062,3 +6062,129 @@ a:hover {
     padding: 0 10px;
   }
 }
+
+/* ---------------- HERO DE ENREDO EDITORIAL PLANO (SEM DEGRADÊ / SEM NEON) ---------------- */
+.fm-hero.enredo-hero {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.enredo-hero .enredo-school-parent-bar {
+  background: var(--surface-alt);
+  border-bottom: 1px solid var(--border);
+}
+
+.enredo-hero .enredo-school-parent-crest {
+  border: 1px solid var(--border-strong);
+  background: #ffffff;
+}
+
+.enredo-hero .enredo-school-parent-name {
+  color: var(--ink);
+}
+
+.enredo-hero .enredo-school-parent-meta {
+  color: var(--ink-muted);
+}
+
+.enredo-hero .enredo-school-parent-link {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+}
+
+.enredo-hero .enredo-school-parent-link:hover {
+  background: var(--surface-hover);
+  border-color: var(--crimson);
+  color: var(--crimson);
+}
+
+.enredo-hero .enredo-subarea-kicker {
+  color: var(--ink-faint);
+}
+
+.enredo-hero .enredo-subarea-body .enredo-hero-title {
+  color: var(--ink);
+}
+
+.enredo-hero .enredo-subarea-body .enredo-hero-subtitle {
+  color: var(--ink-muted);
+}
+
+.enredo-hero .enredo-era-pill {
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+  border: 1px solid var(--border);
+}
+
+.enredo-hero .enredo-tem-pill {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+}
+
+.enredo-hero .enredo-tem-pill:hover {
+  background: var(--surface-hover);
+  color: var(--crimson);
+  border-color: var(--crimson);
+}
+
+.enredo-hero .enredo-tem-pill.is-layer {
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+  border: 1px solid var(--border);
+}
+
+.enredo-hero .enredo-credits-list {
+  border-top: 1px solid var(--border);
+}
+
+.enredo-hero .enredo-credit-row dt {
+  color: var(--ink-faint);
+}
+
+.enredo-hero .enredo-credit-row dd {
+  font-size: 0;
+  color: var(--ink);
+}
+
+.enredo-hero .enredo-credits-list .person-chip {
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+.enredo-hero .enredo-credits-list .person-chip:hover {
+  color: var(--crimson);
+  text-decoration: underline;
+}
+
+.enredo-hero .enredo-credits-list .person-chip:not(:last-child)::after {
+  content: ",\00a0";
+  color: var(--ink-faint);
+}
+
+.enredo-hero .enredo-subtabs {
+  background: var(--surface-alt);
+  border-top: 1px solid var(--border);
+}
+
+.enredo-hero .enredo-subtabs .fm-subtab-btn {
+  color: var(--ink-muted);
+}
+
+.enredo-hero .enredo-subtabs .fm-subtab-btn:hover {
+  color: var(--ink);
+}
+
+.enredo-hero .enredo-subtabs .fm-subtab-btn.active {
+  color: var(--ink);
+  border-bottom-color: var(--crimson);
+  background: var(--surface);
+}
+
+.enredo-hero .enredo-subtabs .fm-subtab-count {
+  background: var(--border);
+  color: var(--ink-muted);
+}

@@ -1312,17 +1312,13 @@
     const backLabel = navInfo?.returnTabLabel ? `← Voltar para ${navInfo.returnTabLabel}` : "← Voltar";
     const enredoPath = `/enredo/${encodeURIComponent(rec.id)}`;
     const eraInfo = getCarnivalEra(rec.year);
-    const statusBadgeClass = hasHistoric ? "is-historic" : isEditorial ? "is-editorial" : "is-auto";
-    const statusBadgeLabel = hasHistoric ? "Dossiê histórico" : isEditorial ? "Dossiê editorial" : "Ficha + glossário automático";
     const temPillsHtml = temInfo
       ? `<div class="enredo-hero-badges">
-          <span class="enredo-status-pill ${statusBadgeClass}">${statusBadgeLabel}</span>
           <span class="enredo-era-pill" title="${api.escapeHtml(eraInfo.palco)}">${api.escapeHtml(eraInfo.label)} (${api.escapeHtml(eraInfo.periodo)})</span>
           <button type="button" class="enredo-tem-pill" data-goto-tematica-tema="${api.escapeHtml(temInfo.tema_principal)}" title="Ver todos os enredos deste tema">${api.escapeHtml(temInfo.tema_principal)}</button>
           <button type="button" class="enredo-tem-pill is-layer" data-goto-tematica-camada="${api.escapeHtml(temInfo.camada_religiosa)}" title="Ver enredos nesta camada religiosa">${api.escapeHtml(temInfo.camada_religiosa)}</button>
         </div>`
       : `<div class="enredo-hero-badges">
-          <span class="enredo-status-pill ${statusBadgeClass}">${hasHistoric ? "Dossiê histórico" : isEditorial ? "Dossiê editorial" : "Ficha do acervo"}</span>
           <span class="enredo-era-pill" title="${api.escapeHtml(eraInfo.palco)}">${api.escapeHtml(eraInfo.label)} (${api.escapeHtml(eraInfo.periodo)})</span>
         </div>`;
 
