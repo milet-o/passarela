@@ -5803,3 +5803,262 @@ a:hover {
     flex: 1 1 100%;
   }
 }
+
+/* ---------------- HERO DE ENREDO COMO SUBÁREA DA ESCOLA ---------------- */
+.enredo-breadcrumb-bar {
+  align-items: center;
+}
+
+.enredo-breadcrumb-trail {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.enredo-crumb-nav {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.86rem;
+}
+
+.enredo-crumb-link {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--ink-muted);
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.enredo-crumb-link:hover {
+  color: var(--crimson);
+  text-decoration: underline;
+}
+
+.enredo-crumb-sep {
+  color: var(--ink-faint);
+  font-size: 0.82rem;
+}
+
+.enredo-crumb-current {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.enredo-school-parent-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 22px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.enredo-school-parent-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.enredo-school-parent-crest {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 3px;
+  margin: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  background: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.enredo-school-parent-crest .school-logo-frame {
+  border: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.enredo-school-parent-info {
+  min-width: 0;
+}
+
+.enredo-school-parent-name {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+  cursor: pointer;
+  text-align: left;
+}
+
+.enredo-school-parent-name:hover {
+  text-decoration: underline;
+}
+
+.enredo-school-parent-meta {
+  margin: 3px 0 0;
+  font-size: 0.78rem;
+  color: rgba(226, 232, 240, 0.85);
+}
+
+.enredo-school-parent-link {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.enredo-school-parent-link:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.48);
+}
+
+.enredo-subarea-body {
+  padding: 18px 22px 16px;
+}
+
+.enredo-subarea-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: rgba(226, 232, 240, 0.72);
+  margin-bottom: 4px;
+}
+
+.enredo-subarea-body .enredo-hero-title {
+  margin: 0 0 6px;
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+}
+
+.enredo-subarea-body .enredo-hero-subtitle {
+  margin: 0 0 12px;
+  max-width: 70ch;
+}
+
+.enredo-credits-list {
+  margin: 14px 0 0;
+  padding: 12px 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.enredo-credit-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 10px;
+}
+
+.enredo-credit-row dt {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(203, 213, 225, 0.8);
+}
+
+.enredo-credit-row dd {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0;
+  font-size: 0.9rem;
+  color: #f8fafc;
+}
+
+.enredo-hero .enredo-credits-list .person-chip {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #f8fafc;
+  text-decoration: none;
+  line-height: 1.4;
+}
+
+.enredo-hero .enredo-credits-list .person-chip:hover {
+  background: transparent;
+  border-color: transparent;
+  text-decoration: underline;
+  color: #fde68a;
+}
+
+.enredo-hero .enredo-credits-list .person-chip:not(:last-child)::after {
+  content: ",\00a0";
+  color: rgba(203, 213, 225, 0.68);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.enredo-hero .enredo-subtabs {
+  flex-wrap: wrap;
+  overflow-x: visible;
+  scrollbar-width: none;
+  gap: 2px;
+  padding: 0 14px;
+}
+
+.enredo-hero .enredo-subtabs::-webkit-scrollbar {
+  display: none;
+}
+
+.enredo-hero .enredo-subtabs .fm-subtab-btn {
+  padding: 10px 10px;
+  font-size: 0.81rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .enredo-school-parent-bar,
+  .enredo-subarea-body {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .enredo-credit-row {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .enredo-school-parent-link {
+    width: 100%;
+    text-align: center;
+  }
+  .enredo-hero .enredo-subtabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 0 10px;
+  }
+}

@@ -1157,24 +1157,24 @@
     const hasHistoric = Boolean(doc?.linha_do_tempo?.length || doc?.galeria_historica?.length || doc?.imprensa_historica?.length);
     const autoAnnCount = activeDoc?.anotacoes?.length || 0;
     const subTabsHtml = doc
-      ? `<nav class="fm-subtabs" aria-label="Seções do enredo">
+      ? `<nav class="fm-subtabs enredo-subtabs" aria-label="Seções do enredo">
           <button type="button" class="fm-subtab-btn active" data-enredo-scroll="sec-letra">Letra <span class="fm-subtab-count">${doc.anotacoes?.length || 0}</span></button>
-          <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-sobre">Sobre o Enredo</button>
+          <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-sobre">Enredo</button>
           ${doc.linha_do_tempo?.length ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-cronologia">Cronologia <span class="fm-subtab-count">${doc.linha_do_tempo.length}</span></button>` : ""}
           ${doc.galeria_historica?.length ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-galeria">Galeria <span class="fm-subtab-count">${doc.galeria_historica.length}</span></button>` : ""}
           ${doc.imprensa_historica?.length ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-imprensa">Imprensa <span class="fm-subtab-count">${doc.imprensa_historica.length}</span></button>` : ""}
           ${doc.setores?.length ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-setores">Setores <span class="fm-subtab-count">${doc.setores.length}</span></button>` : ""}
-          ${hasAvenidaTab ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-avenida">Na Avenida</button>` : ""}
+          ${hasAvenidaTab ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-avenida">Avenida</button>` : ""}
           ${doc.legado_destaques?.length ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-legado">Legado</button>` : ""}
-          <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-raiox">Raio-X do Samba</button>
+          <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-raiox">Raio-X</button>
           <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-glossario">Glossário</button>
-          <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-ficha">Ficha &amp; Dados</button>
+          <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-ficha">Ficha</button>
         </nav>`
-      : `<nav class="fm-subtabs" aria-label="Seções do enredo">
+      : `<nav class="fm-subtabs enredo-subtabs" aria-label="Seções do enredo">
           <button type="button" class="fm-subtab-btn active" data-enredo-scroll="sec-letra">Letra${autoAnnCount ? ` <span class="fm-subtab-count">${autoAnnCount}</span>` : ""}</button>
-          <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-raiox">Raio-X do Samba</button>
+          <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-raiox">Raio-X</button>
           ${autoAnnCount ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-glossario">Glossário <span class="fm-subtab-count">${autoAnnCount}</span></button>` : ""}
-          <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-ficha">Ficha &amp; Dados</button>
+          <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-ficha">Ficha</button>
         </nav>`;
 
     const lyricsHtml = renderLyricSections(activeDoc, rec);
@@ -1327,46 +1327,51 @@
         </div>`;
 
     return `
-      <div class="fm-breadcrumb-bar">
-        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-          ${navInfo?.canGoBack ? `<button type="button" class="btn-secondary" id="btnProfileBack">${api.escapeHtml(backLabel)}</button>` : ""}
-          <button type="button" class="btn-secondary" data-open-school="${api.escapeHtml(rec.school_slug)}">Perfil da Escola: ${api.escapeHtml(rec.school)}</button>
-          <button type="button" class="btn-secondary" id="btnProfileHome">Catálogo de Escolas &amp; Pessoas</button>
+      <div class="fm-breadcrumb-bar enredo-breadcrumb-bar">
+        <div class="enredo-breadcrumb-trail">
+          ${navInfo?.canGoBack ? `<button type="button" class="btn-secondary btn-sm" id="btnProfileBack">${api.escapeHtml(backLabel)}</button>` : ""}
+          <nav class="enredo-crumb-nav" aria-label="Caminho de navegação">
+            <button type="button" class="enredo-crumb-link" id="btnProfileHome">Escolas</button>
+            <span class="enredo-crumb-sep" aria-hidden="true">/</span>
+            <button type="button" class="enredo-crumb-link" data-open-school="${api.escapeHtml(rec.school_slug)}">${api.escapeHtml(rec.school)}</button>
+            <span class="enredo-crumb-sep" aria-hidden="true">/</span>
+            <span class="enredo-crumb-current">Carnaval ${rec.year}</span>
+          </nav>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-          <button type="button" class="btn-secondary btn-copy-link" data-copy-link="${api.escapeHtml(enredoPath)}">Copiar link</button>
-          ${rec.sinopse_url ? `<a class="btn-secondary" style="text-decoration:none;" href="${api.escapeHtml(rec.sinopse_url)}" target="_blank" rel="noopener noreferrer">Sinopse Oficial ↗</a>` : ""}
+          <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="${api.escapeHtml(enredoPath)}">Copiar link</button>
+          ${rec.sinopse_url ? `<a class="btn-secondary btn-sm" style="text-decoration:none;" href="${api.escapeHtml(rec.sinopse_url)}" target="_blank" rel="noopener noreferrer">Sinopse Oficial ↗</a>` : ""}
         </div>
       </div>
 
       <section class="fm-hero enredo-hero" style="--club-primary:${theme.primary};--club-secondary:${theme.secondary};--club-accent:${theme.accent};">
         <div class="fm-hero-stripe"></div>
-        <div class="enredo-hero-inner">
-          <div class="enredo-cover-card">
-            <div class="enredo-cover-crest">${helpers.renderClubCrestSvg(theme, 114, rec.school_slug, rec.school)}</div>
-            <div class="enredo-cover-meta">
-              <span class="enredo-cover-school">${api.escapeHtml(theme.abbr || "")}</span>
-              <span class="enredo-cover-year">${rec.year}</span>
+
+        <div class="enredo-school-parent-bar">
+          <div class="enredo-school-parent-left">
+            <button type="button" class="enredo-school-parent-crest" data-open-school="${api.escapeHtml(rec.school_slug)}" aria-label="Abrir perfil de ${api.escapeHtml(rec.school)}">
+              ${helpers.renderClubCrestSvg(theme, 44, rec.school_slug, rec.school)}
+            </button>
+            <div class="enredo-school-parent-info">
+              <button type="button" class="enredo-school-parent-name" data-open-school="${api.escapeHtml(rec.school_slug)}">${api.escapeHtml(rec.school)}</button>
+              <div class="hero-meta-line enredo-school-parent-meta">${metaParts.join(' <span aria-hidden="true">·</span> ')}</div>
             </div>
           </div>
+          <button type="button" class="enredo-school-parent-link" data-open-school="${api.escapeHtml(rec.school_slug)}">Ver perfil da escola →</button>
+        </div>
 
-          <div class="enredo-hero-meta">
-            <div class="hero-meta-line">${metaParts.join(' <span aria-hidden="true">·</span> ')}</div>
-            <h2 class="enredo-hero-title">${api.escapeHtml(rec.enredo)}</h2>
-            ${(doc?.subtitulo_editorial || meta?.subtitulo_editorial) ? `<p class="enredo-hero-subtitle">${api.escapeHtml(doc?.subtitulo_editorial || meta?.subtitulo_editorial)}</p>` : ""}
-            ${temPillsHtml}
+        <div class="enredo-subarea-body">
+          <div class="enredo-subarea-kicker">Enredo do Carnaval ${rec.year}</div>
+          <h2 class="enredo-hero-title">${api.escapeHtml(rec.enredo)}</h2>
+          ${(doc?.subtitulo_editorial || meta?.subtitulo_editorial) ? `<p class="enredo-hero-subtitle">${api.escapeHtml(doc?.subtitulo_editorial || meta?.subtitulo_editorial)}</p>` : ""}
+          ${temPillsHtml}
 
-            <div class="enredo-credits-grid">
-              <div class="enredo-credit-item">
-                <span>Escola</span>
-                <div>${helpers.makeSchoolChip(rec.school_slug, rec.school)}</div>
-              </div>
-              ${rec.carnavalesco ? `<div class="enredo-credit-item"><span>Carnavalesco</span><div>${helpers.makePersonChipsFromRaw(rec.carnavalesco)}</div></div>` : ""}
-              ${compRaw ? `<div class="enredo-credit-item"><span>Compositores</span><div>${helpers.makePersonChipsFromRaw(compRaw)}</div></div>` : ""}
-              ${rec.interprete ? `<div class="enredo-credit-item"><span>Intérprete</span><div>${helpers.makePersonChipsFromRaw(rec.interprete)}</div></div>` : ""}
-            </div>
-            ${audioHtml}
-          </div>
+          <dl class="enredo-credits-list">
+            ${rec.carnavalesco ? `<div class="enredo-credit-row"><dt>Carnavalesco</dt><dd>${helpers.makePersonChipsFromRaw(rec.carnavalesco)}</dd></div>` : ""}
+            ${compRaw ? `<div class="enredo-credit-row"><dt>Compositores</dt><dd>${helpers.makePersonChipsFromRaw(compRaw)}</dd></div>` : ""}
+            ${rec.interprete ? `<div class="enredo-credit-row"><dt>Intérprete</dt><dd>${helpers.makePersonChipsFromRaw(rec.interprete)}</dd></div>` : ""}
+          </dl>
+          ${audioHtml}
         </div>
         ${subTabsHtml}
       </section>
