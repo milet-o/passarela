@@ -152,5 +152,106 @@
         "Pedro Ernesto Baptista governou o Distrito Federal na década de 1930 e teve papel importante na oficialização e subvenção dos desfiles das escolas de samba, o que explica sua lembrança afetuosa na avenida."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1954",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1954",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Cícero dos Santos e Pelado da Mangueira; intérprete: José Bispo Clementino dos Santos (Jamelão)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1954",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Rio antigo e moderno\"",
+      "descricao": "A Estação Primeira de Mangueira conquistou o título do Grupo Especial em 1954 com 180 pontos, superando outras 26 agremiações na classificação registrada pela Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1954",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 27 escolas (Campeã), 180.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile da Escola de Samba Mangueira (1954)",
+      "ano": 1954,
+      "legenda": "Desfile da Escola de Samba Mangueira (1954)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Desfile_da_Escola_de_Samba_Mangueira_%281954%29.jpg/1280px-Desfile_da_Escola_de_Samba_Mangueira_%281954%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Mangueira_(1954).jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Rio antigo e moderno\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1950 a 1959) registra 2 ocorrência(s) exata(s) para \"Rio antigo e moderno\". Primeira ocorrência localizada na página física 11247.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_07&pesq=%22Rio%20antigo%20e%20moderno%22",
+      "bib": "030015_07",
+      "pagfis": "11247",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1949 a 1959",
+      "manchete": "Busca indexada: \"Rio antigo e moderno\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1949 a 1959) registra 1 ocorrência(s) exata(s) para \"Rio antigo e moderno\". Primeira ocorrência localizada na página física 19582.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_01&pesq=%22Rio%20antigo%20e%20moderno%22",
+      "bib": "154083_01",
+      "pagfis": "19582",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Rio antigo e moderno\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1950 a 1959) registra 2 ocorrência(s) exata(s) para \"Rio antigo e moderno\". Primeira ocorrência localizada na página física 34526.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_06&pesq=%22Rio%20antigo%20e%20moderno%22",
+      "bib": "089842_06",
+      "pagfis": "34526",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1954. Pontuação final registrada: 180.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Estruturado em uma única estrofe longa de 24 versos curtos, o samba segue o formato narrativo linear comum à década de 1950. Os adjetivos elevados ('suntuoso', 'primoroso', 'sublime', 'vibrátil', 'soberbo') reforçam o tom solene de exaltação, enquanto a enumeração final de figuras históricas organiza a memória da cidade como uma sucessão de grandes administradores."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "5 registros na imprensa da época",
+      "texto": "A busca pública por \"Rio antigo e moderno\" localizou 5 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1954)",
+      "texto": "Campeã do Carnaval de 1954 com 180 pontos entre 27 escolas, a Mangueira exaltou a trajetória histórica e arquitetônica do Rio de Janeiro, da corte imperial ao século XX."
+    }
   ]
 }

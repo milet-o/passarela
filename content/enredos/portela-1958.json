@@ -134,5 +134,81 @@
         "Marechal Deodoro da Fonseca (primeiro presidente), Rui Barbosa (jurista e ministro da Fazenda) e Quintino Bocaiúva (jornalista republicano) representam a articulação militar e civil do 15 de novembro de 1889."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1958",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1958",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Djalma Vogue; compositores: Simeão e Jorge Porqueiro).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1958",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Vultos e efemérides do Brasil\"",
+      "descricao": "A Portela conquistou o 1º lugar entre 18 escolas no Grupo Especial de 1958, alcançando 106,5 pontos segundo a apuração da Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1958",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 18 escolas (Campeã), 106.5 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnival in Rio de Janeiro, 1958 (827824-59)",
+      "ano": 1958,
+      "legenda": "Carnival in Rio de Janeiro, 1958, Desfile de Escola de Samba Portela.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Carnival_in_Rio_de_Janeiro%2C_1958_%28827824-59%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnival_in_Rio_de_Janeiro,_1958_(827824-59).jpg",
+      "credito": "Fotógrafo Jorge Nogueira from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1958)",
+      "ano": 1958,
+      "legenda": "Desfile da Escola de Samba Portela (1958)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Desfile_da_Escola_de_Samba_Portela_%281958%29.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281958%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1958).jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1958) - 2",
+      "ano": 1958,
+      "legenda": "Desfile da Escola de Samba Portela (1958)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Desfile_da_Escola_de_Samba_Portela_%281958%29_-_2.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281958%29_-_2.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1958)_-_2.jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1958. Pontuação final registrada: 106.5 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Em estrofe única e contínua, a letra encadeia rimas emparelhadas (edificou/revelou, inconfidente/independente, Mineira/brasileira, Abolição/Proclamação) para facilitar a memorização de nomes e datas em sequência."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1958)",
+      "texto": "Campeã do Grupo Especial de 1958 (1º lugar entre 18 escolas, com 106,5 pontos), a Portela condensou quatro séculos de datas e personagens centrais da história brasileira."
+    }
   ]
 }

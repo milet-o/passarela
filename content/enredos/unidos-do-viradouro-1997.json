@@ -209,5 +209,95 @@
         "O fecho traz a bateria de Mestre Jorjão para o centro da cena, transformando a metáfora do Big Bang em explosão sonora e alegria na avenida."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1997",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Unidos do Viradouro no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1997",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Joãosinho Trinta; compositores: Dominguinhos do Estácio, Mocotó, Flavinho Machado e Heraldo Faria; intérprete: Domingos da Costa Ferreira (Dominguinhos do Estácio)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1997",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Trevas! Luz! A explosão do universo\"",
+      "descricao": "A Unidos do Viradouro conquistou seu inédito título do Grupo Especial em 1997, vencendo entre 16 agremiações com 180,0 pontos e somando 1 Estandarte de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1997",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 16 escolas (Campeã), 180.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Trevas Luz A explosão\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1990 a 1999) registra 11 ocorrência(s) exata(s) para \"Trevas Luz A explosão\". Primeira ocorrência localizada na página física 195744.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_11&pesq=%22Trevas%20Luz%20A%20explos%C3%A3o%22",
+      "bib": "030015_11",
+      "pagfis": "195744",
+      "ocorrencias_acervo": 11,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Trevas Luz A explosão\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1990 a 1999) registra 2 ocorrência(s) exata(s) para \"Trevas Luz A explosão\". Primeira ocorrência localizada na página física 62693.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_13&pesq=%22Trevas%20Luz%20A%20explos%C3%A3o%22",
+      "bib": "100439_13",
+      "pagfis": "62693",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Trevas Luz A explosão\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 2 ocorrência(s) exata(s) para \"Trevas Luz A explosão\". Primeira ocorrência localizada na página física 298048.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Trevas%20Luz%20A%20explos%C3%A3o%22",
+      "bib": "004120",
+      "pagfis": "298048",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Unidos do Viradouro conquistou o título do carnaval de 1997. Pontuação final registrada: 180.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Um dos sambas mais explosivos da história recente da Sapucaí, marcado pela energia vocal de Dominguinhos do Estácio e por exclamações constantes que inflamam o canto coletivo. A transição das imagens cósmicas para as saudações aos orixás ('Oh! Mãe Iemanjá', 'Ora iê, iê, ô, mamãe Oxum') garante clímax melódico no meio da obra, preparando o terreno para o refrão final de andamento arrebatador."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "15 registros na imprensa da época",
+      "texto": "A busca pública por \"Trevas Luz A explosão\" localizou 15 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Unidos do Viradouro (1997)",
+      "texto": "Campeã do Grupo Especial de 1997 com 180,0 pontos e 1 Estandarte de Ouro, a Unidos do Viradouro levou à Sapucaí o Big Bang, os elementos primordiais e os orixás das águas."
+    }
   ]
 }

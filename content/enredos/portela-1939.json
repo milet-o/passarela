@@ -141,5 +141,52 @@
         "Num tempo em que as escolas de samba ainda lutavam por plena aceitação institucional, o verso reivindica o morro como lugar de estudo, afeto e civilidade."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1939",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1939",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Paulo Benjamin de Oliveira (Paulo da Portela); compositores: Paulo da Portela).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1939",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Teste ao samba\"",
+      "descricao": "A Portela conquistou o 1º lugar no Grupo Especial de 1939, superando um recorde de 30 escolas na disputa. A base consultada não apresenta pontuação detalhada nem notas individuais por quesito.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1939",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 30 escolas (Campeã).",
+      "destaque": true
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1939."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Um dos maiores exemplos de humor e unidade narrativa do samba-enredo primitivo. As três estrofes formam um pequeno auto teatral em que a voz do professor e a voz do coro de alunos se respondem naturalmente. A rima de \"cuíca\" com \"fica\" e o uso coloquial de \"fessor\" conferem leveza e oralidade, sem perder o rigor da ideia central."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1939)",
+      "texto": "Campeã do Grupo Especial de 1939 (1º lugar entre 30 escolas), a Portela fez história com \"Teste ao samba\", concebido e composto por Paulo da Portela."
+    }
   ]
 }

@@ -216,5 +216,157 @@
         "Emblema do pavilhão e da tradição das agremiações cariocas, o estandarte sintetiza aqui a elegância histórica da Portela na avenida."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1984",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1984",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Edmundo Braga e Paulino Espírito Santo; compositores: Dedé da Portela e Norival Reis; intérprete: Sílvio Pereira da Silva (Silvinho da Portela)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1984",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Contos de Areia\"",
+      "descricao": "No Grupo Especial de 1984, a Portela alcançou o 1º lugar (com 203,0 pontos entre 14 escolas), sem premiação registrada no Estandarte de Ouro naquela edição.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1984",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 14 escolas (Campeã), 203.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile da Escola de Samba Portela - Sambódromo da Marquês de Sapucaí, 1984",
+      "ano": 1984,
+      "legenda": "Desfile da Escola de Samba Portela - Sambódromo da Marquês de Sapucaí, 1984",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1984.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1984.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1984.jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela - Sambódromo da Marquês de Sapucaí, 1984 (2)",
+      "ano": 1984,
+      "legenda": "Desfile da Escola de Samba Portela - Sambódromo da Marquês de Sapucaí, 1984",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1984_%282%29.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1984_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1984_(2).jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela - Sambódromo da Marquês de Sapucaí, 1984 (3)",
+      "ano": 1984,
+      "legenda": "Desfile da Escola de Samba Portela - Sambódromo da Marquês de Sapucaí, 1984",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1984_%283%29.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1984_%283%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1984_(3).jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela - Sambódromo da Marquês de Sapucaí, 1984 (4)",
+      "ano": 1984,
+      "legenda": "Desfile da Escola de Samba Portela - Sambódromo da Marquês de Sapucaí, 1984",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1984_%284%29.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1984_%284%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1984_(4).jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Contos de Areia\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 14 ocorrência(s) exata(s) para \"Contos de Areia\". Primeira ocorrência localizada na página física 112543.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22Contos%20de%20Areia%22",
+      "bib": "030015_10",
+      "pagfis": "112543",
+      "ocorrencias_acervo": 14,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Contos de Areia\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 1 ocorrência(s) exata(s) para \"Contos de Areia\". Primeira ocorrência localizada na página física 15035.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22Contos%20de%20Areia%22",
+      "bib": "154083_04",
+      "pagfis": "15035",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Contos de Areia\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1980 a 1989) registra 3 ocorrência(s) exata(s) para \"Contos de Areia\". Primeira ocorrência localizada na página física 36591.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22Contos%20de%20Areia%22",
+      "bib": "100439_12",
+      "pagfis": "36591",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Contos de Areia\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1980 a 1989) registra 5 ocorrência(s) exata(s) para \"Contos de Areia\". Primeira ocorrência localizada na página física 21409.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22Contos%20de%20Areia%22",
+      "bib": "112518_05",
+      "pagfis": "21409",
+      "ocorrencias_acervo": 5,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Contos de Areia\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 6 ocorrência(s) exata(s) para \"Contos de Areia\". Primeira ocorrência localizada na página física 224176.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Contos%20de%20Areia%22",
+      "bib": "004120",
+      "pagfis": "224176",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1984. Pontuação final registrada: 203.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Assinado por Dedé da Portela e Norival Reis, o samba é uma obra-prima de concisão e força ritual. As mudanças de clima entre as estrofes — da louvação solene a Paulo da Portela ao brado 'Epa-hei! Iansã Epa-hei!' — dão à composição um dramatismo raro, que atravessou décadas como hino afetivo da escola."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "29 registros na imprensa da época",
+      "texto": "A busca pública por \"Contos de Areia\" localizou 29 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1984)",
+      "texto": "Campeã do Grupo Especial em 1984 (203,0 pontos entre 14 escolas), a Portela emocionou a inauguração da Sapucaí com 'Contos de Areia', celebrando os orixás, Paulo da Portela, Natal e Clara Nunes."
+    }
   ]
 }

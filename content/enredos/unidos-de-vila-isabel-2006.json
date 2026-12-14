@@ -201,5 +201,157 @@
         "Canção folclórica mexicana popularizada mundialmente pelo rock latino. Colocada ao lado do samba, encerra a narrativa celebrando o diálogo musical das Américas."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "2006",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Contemporânea (2000-2009)",
+      "descricao": "Profissionalização da Cidade do Samba e consolidação do espetáculo moderno na Sapucaí. Desfile da Unidos de Vila Isabel no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 2006",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Alexandre Louzada; compositores: André Diniz, Serginho 20, Carlinhos do Peixe e Carlinhos Petisco; intérprete: Anderson Antônio dos Santos (Tinga)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 2006",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Soy loco por ti América: a Vila canta a latinidade\"",
+      "descricao": "A Unidos de Vila Isabel sagrou-se campeã do Grupo Especial de 2006, entre 14 escolas, alcançando 397,6 pontos no placar oficial. A agremiação não conquistou Estandartes de Ouro na edição, mas sustentou desempenho sólido ao longo de todo o julgamento.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 2006",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 14 escolas (Campeã), 397.6 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Unidos de Vila Isabel - Carnaval 2006 (55051915827)",
+      "ano": 2006,
+      "legenda": "Unidos de Vila Isabel - Carnaval 2006",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Unidos_de_Vila_Isabel_-_Carnaval_2006_%2855051915827%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Unidos_de_Vila_Isabel_-_Carnaval_2006_(55051915827).jpg",
+      "credito": "Wallace Menezes from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Unidos de Vila Isabel - Carnaval 2006 (55051915857)",
+      "ano": 2006,
+      "legenda": "Unidos de Vila Isabel - Carnaval 2006",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Unidos_de_Vila_Isabel_-_Carnaval_2006_%2855051915857%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Unidos_de_Vila_Isabel_-_Carnaval_2006_(55051915857).jpg",
+      "credito": "Wallace Menezes from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Unidos de Vila Isabel - Carnaval 2006 (55052819776)",
+      "ano": 2006,
+      "legenda": "Unidos de Vila Isabel - Carnaval 2006",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Unidos_de_Vila_Isabel_-_Carnaval_2006_%2855052819776%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Unidos_de_Vila_Isabel_-_Carnaval_2006_(55052819776).jpg",
+      "credito": "Wallace Menezes from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Unidos de Vila Isabel - Carnaval 2006 (55052819791)",
+      "ano": 2006,
+      "legenda": "Unidos de Vila Isabel - Carnaval 2006",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Unidos_de_Vila_Isabel_-_Carnaval_2006_%2855052819791%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Unidos_de_Vila_Isabel_-_Carnaval_2006_(55052819791).jpg",
+      "credito": "Wallace Menezes from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 4.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Soy loco por ti\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (2000 a 2009) registra 58 ocorrência(s) exata(s) para \"Soy loco por ti\". Primeira ocorrência localizada na página física 33661.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_12&pesq=%22Soy%20loco%20por%20ti%22",
+      "bib": "030015_12",
+      "pagfis": "33661",
+      "ocorrencias_acervo": 58,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Soy loco por ti\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (2000 a 2009) registra 26 ocorrência(s) exata(s) para \"Soy loco por ti\". Primeira ocorrência localizada na página física 5456.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_06&pesq=%22Soy%20loco%20por%20ti%22",
+      "bib": "154083_06",
+      "pagfis": "5456",
+      "ocorrencias_acervo": 26,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Soy loco por ti\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (2000 a 2009) registra 29 ocorrência(s) exata(s) para \"Soy loco por ti\". Primeira ocorrência localizada na página física 32949.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_14&pesq=%22Soy%20loco%20por%20ti%22",
+      "bib": "100439_14",
+      "pagfis": "32949",
+      "ocorrencias_acervo": 29,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Soy loco por ti\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (2000 a 2009) registra 1 ocorrência(s) exata(s) para \"Soy loco por ti\". Primeira ocorrência localizada na página física 428.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_07&pesq=%22Soy%20loco%20por%20ti%22",
+      "bib": "112518_07",
+      "pagfis": "428",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Soy loco por ti\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 8 ocorrência(s) exata(s) para \"Soy loco por ti\". Primeira ocorrência localizada na página física 84861.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Soy%20loco%20por%20ti%22",
+      "bib": "004120",
+      "pagfis": "84861",
+      "ocorrencias_acervo": 8,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Unidos de Vila Isabel conquistou o título do carnaval de 2006. Pontuação final registrada: 397.6 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A força poética do samba está na leveza do bilinguismo e na eficácia melódica dos refrões. O uso pontual de expressões em espanhol — 'sangue caliente', 'sin perder la ternura', 'arriba', 'irá pulsar mí corazón' — cria familiaridade imediata e colore a dicção sem comprometer a métrica brasileira. Os versos curtos e exclamativos favorecem a respiração coletiva e amplificam o apelo de avenida."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "122 registros na imprensa da época",
+      "texto": "A busca pública por \"Soy loco por ti\" localizou 122 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Unidos de Vila Isabel (2006)",
+      "texto": "Campeã do Grupo Especial em 2006 com 397,6 pontos, a Unidos de Vila Isabel celebrou a latinidade em um samba festivo, político e solar que gabaritou Enredo e Conjunto."
+    }
   ]
 }

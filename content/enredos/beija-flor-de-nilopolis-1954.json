@@ -148,5 +148,107 @@
         "Manuel de Borba Gato (genro de Fernão Dias) e Antônio Rodrigues Arzão são lembrados na historiografia tradicional como pioneiros na descoberta de ouro em Minas Gerais no final do século XVII."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1954",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Beija-Flor de Nilópolis no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1954",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Cabana; compositores: Ozório de Lima).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1954",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"O caçador de esmeraldas\"",
+      "descricao": "A Beija-Flor de Nilópolis conquistou o 1º lugar entre 25 agremiações no resultado de 1954 registrado pela Galeria do Samba, somando 122,0 pontos.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1954",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 25 escolas (Campeã), 122.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"O caçador de esmeraldas\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1950 a 1959) registra 20 ocorrência(s) exata(s) para \"O caçador de esmeraldas\". Primeira ocorrência localizada na página física 33441.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_07&pesq=%22O%20ca%C3%A7ador%20de%20esmeraldas%22",
+      "bib": "030015_07",
+      "pagfis": "33441",
+      "ocorrencias_acervo": 20,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1949 a 1959",
+      "manchete": "Busca indexada: \"O caçador de esmeraldas\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1949 a 1959) registra 11 ocorrência(s) exata(s) para \"O caçador de esmeraldas\". Primeira ocorrência localizada na página física 494.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_01&pesq=%22O%20ca%C3%A7ador%20de%20esmeraldas%22",
+      "bib": "154083_01",
+      "pagfis": "494",
+      "ocorrencias_acervo": 11,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"O caçador de esmeraldas\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1950 a 1959) registra 30 ocorrência(s) exata(s) para \"O caçador de esmeraldas\". Primeira ocorrência localizada na página física 892.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_06&pesq=%22O%20ca%C3%A7ador%20de%20esmeraldas%22",
+      "bib": "089842_06",
+      "pagfis": "892",
+      "ocorrencias_acervo": 30,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"O caçador de esmeraldas\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 35 ocorrência(s) exata(s) para \"O caçador de esmeraldas\". Primeira ocorrência localizada na página física 891.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22O%20ca%C3%A7ador%20de%20esmeraldas%22",
+      "bib": "004120",
+      "pagfis": "891",
+      "ocorrencias_acervo": 35,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Beija-Flor de Nilópolis conquistou o título do carnaval de 1954. Pontuação final registrada: 122.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Em dezenove versos contínuos, Ozório de Lima constrói uma narrativa linear que alterna versos longos de informação histórica e dísticos de exaltação. As rimas finais em \"-ão\" (sertão/canção/Arzão/tradição) e \"-antes\" (bandeirantes/rutilantes/radiantes) sustentam o ritmo marcial da letra."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "96 registros na imprensa da época",
+      "texto": "A busca pública por \"O caçador de esmeraldas\" localizou 96 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Beija-Flor de Nilópolis (1954)",
+      "texto": "Campeã entre 25 escolas no Carnaval de 1954 (1º lugar, com 122,0 pontos), a Beija-Flor de Nilópolis cantou a jornada de Fernão Dias e de outros bandeirantes pelos sertões."
+    }
   ]
 }

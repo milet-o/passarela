@@ -189,5 +189,52 @@
         "O jogo sonoro com o verbo 'virar' sintetiza tanto a virada criativa promovida pela dupla Renato Lage e Lílian Rabelo quanto o giro contínuo da própria folia carnavalesca."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1990",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Mocidade Independente de Padre Miguel no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1990",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Renato Lage e Lílian Rabelo; compositores: Toco, Jorginho Medeiros e Tiãozinho; intérprete: Paulo Costa Alves (Paulinho Mocidade)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1990",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Vira, virou, a Mocidade chegou\"",
+      "descricao": "A Mocidade Independente de Padre Miguel conquistou o título de campeã do Grupo Especial de 1990 entre 16 agremiações, somando 565,0 pontos (no sistema de pontuação vigente naquele ano).",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1990",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 16 escolas (Campeã), 565.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Mocidade Independente de Padre Miguel conquistou o título do carnaval de 1990. Pontuação final registrada: 565.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Assinado por Toco, Jorginho Medeiros e Tiãozinho, o samba equilibra lirismo nostálgico e energia de afirmação. A enumeração de antigos enredos flui naturalmente sem soar burocrática, preparando o terreno para o impacto popular do refrão 'Ah, vira virou, vira virou / A Mocidade chegou'."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Mocidade Independente de Padre Miguel (1990)",
+      "texto": "Campeã do Grupo Especial de 1990 com 565,0 pontos e nota 10,0 em todos os dez quesitos, a Mocidade Independente revisitou sua própria história sob o signo da estrela-guia e da modernização carnavalesca."
+    }
   ]
 }

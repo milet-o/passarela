@@ -189,5 +189,119 @@
         "O último verso devolve o sonho abstrato ao espaço concreto da Marquês de Sapucaí, encerrando o samba com as cores tradicionais da escola."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1992",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Mocidade Independente de Padre Miguel no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1992",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Renato Lage e Lílian Rabelo; compositores: Paulinho Mocidade, Dico da Viola e Moleque Silveira; intérprete: Paulo Costa Alves (Paulinho Mocidade)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1992",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Sonhar não custa nada, ou quase nada\"",
+      "descricao": "A Mocidade Independente de Padre Miguel conquistou o vice-campeonato do Grupo Especial de 1992 entre 15 agremiações, somando 297,0 pontos (1,5 ponto atrás da campeã Estácio de Sá) e conquistando 1 Estandarte de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1992",
+      "fase": "Resultado",
+      "titulo": "Classificação final (2º lugar)",
+      "descricao": "Resultado oficial registrado no acervo: 2º lugar entre 15 escolas, 297.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": false
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Sonhar não custa nada\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1990 a 1999) registra 37 ocorrência(s) exata(s) para \"Sonhar não custa nada\". Primeira ocorrência localizada na página física 52665.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_11&pesq=%22Sonhar%20n%C3%A3o%20custa%20nada%22",
+      "bib": "030015_11",
+      "pagfis": "52665",
+      "ocorrencias_acervo": 37,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Sonhar não custa nada\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1990 a 1999) registra 9 ocorrência(s) exata(s) para \"Sonhar não custa nada\". Primeira ocorrência localizada na página física 14749.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_05&pesq=%22Sonhar%20n%C3%A3o%20custa%20nada%22",
+      "bib": "154083_05",
+      "pagfis": "14749",
+      "ocorrencias_acervo": 9,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Sonhar não custa nada\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1990 a 1999) registra 12 ocorrência(s) exata(s) para \"Sonhar não custa nada\". Primeira ocorrência localizada na página física 18988.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_13&pesq=%22Sonhar%20n%C3%A3o%20custa%20nada%22",
+      "bib": "100439_13",
+      "pagfis": "18988",
+      "ocorrencias_acervo": 12,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Sonhar não custa nada\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1990 a 1999) registra 24 ocorrência(s) exata(s) para \"Sonhar não custa nada\". Primeira ocorrência localizada na página física 1480.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_06&pesq=%22Sonhar%20n%C3%A3o%20custa%20nada%22",
+      "bib": "112518_06",
+      "pagfis": "1480",
+      "ocorrencias_acervo": 24,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Sonhar não custa nada\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 4 ocorrência(s) exata(s) para \"Sonhar não custa nada\". Primeira ocorrência localizada na página física 127562.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Sonhar%20n%C3%A3o%20custa%20nada%22",
+      "bib": "004120",
+      "pagfis": "127562",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "2º lugar em 1992",
+      "texto": "Classificação oficial de 2º lugar no carnaval de 1992. Pontuação final registrada: 297.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Composto por Paulinho Mocidade, Dico da Viola e Moleque Silveira, o samba adota um tom suave, melódico e imediatamente memorável. O verso-título 'Sonhar não custa nada' entrou para o imaginário popular brasileiro muito além do Carnaval, funcionando como refrão afetivo e fácil de cantar."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "86 registros na imprensa da época",
+      "texto": "A busca pública por \"Sonhar não custa nada\" localizou 86 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Mocidade Independente de Padre Miguel (1992)",
+      "texto": "Vice-campeã do Grupo Especial de 1992 com 297,0 pontos e 1 Estandarte de Ouro, a Mocidade Independente levou à Sapucaí o universo onírico em mais um desfile de grande impacto visual."
+    }
   ]
 }

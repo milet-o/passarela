@@ -121,5 +121,95 @@
         "Expressão elevada, típica da tradição cívica e da influência do Hino Nacional nos sambas-enredo das décadas de 1940 e 1950."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1950",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Império Serrano no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1950",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Silas de Oliveira).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1950",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Batalha Naval do Riachuelo\"",
+      "descricao": "O Império Serrano obteve o primeiro lugar em 1950 com 320 pontos entre 44 agremiações registradas pela Galeria do Samba, assegurando seu tricampeonato na elite do carnaval carioca.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1950",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 44 escolas (Campeã), 320.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Batalha Naval do Riachuelo\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1950 a 1959) registra 37 ocorrência(s) exata(s) para \"Batalha Naval do Riachuelo\". Primeira ocorrência localizada na página física 11567.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_07&pesq=%22Batalha%20Naval%20do%20Riachuelo%22",
+      "bib": "030015_07",
+      "pagfis": "11567",
+      "ocorrencias_acervo": 37,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1949 a 1959",
+      "manchete": "Busca indexada: \"Batalha Naval do Riachuelo\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1949 a 1959) registra 15 ocorrência(s) exata(s) para \"Batalha Naval do Riachuelo\". Primeira ocorrência localizada na página física 3999.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_01&pesq=%22Batalha%20Naval%20do%20Riachuelo%22",
+      "bib": "154083_01",
+      "pagfis": "3999",
+      "ocorrencias_acervo": 15,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Batalha Naval do Riachuelo\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1950 a 1959) registra 66 ocorrência(s) exata(s) para \"Batalha Naval do Riachuelo\". Primeira ocorrência localizada na página física 2760.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_06&pesq=%22Batalha%20Naval%20do%20Riachuelo%22",
+      "bib": "089842_06",
+      "pagfis": "2760",
+      "ocorrencias_acervo": 66,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Império Serrano conquistou o título do carnaval de 1950. Pontuação final registrada: 320.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Dividido em duas estrofes — uma oitava e uma quadra —, o samba adota cadência marcial e rimas diretas ('homenagem / coragem', 'imperial / Naval', 'Guerra / encerra', 'Barroso / garboso'). A brevidade favorece o coro imediato e a imponência da bateria."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "118 registros na imprensa da época",
+      "texto": "A busca pública por \"Batalha Naval do Riachuelo\" localizou 118 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Império Serrano (1950)",
+      "texto": "Campeão da elite do carnaval carioca em 1950 com 320 pontos entre 44 escolas, o Império Serrano conquistou o tricampeonato com a homenagem de Silas de Oliveira à Batalha Naval do Riachuelo."
+    }
   ]
 }

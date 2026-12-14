@@ -181,5 +181,63 @@
         "A referência fecha o enredo na corte de D. Pedro II, responsável por conceder títulos e condecorações militares aos comandantes da campanha."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1960",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Império Serrano no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1960",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Silas de Oliveira e Mano Décio).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1960",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Medalhas e brasões\"",
+      "descricao": "No Carnaval de 1960, o Império Serrano conquistou o 1º lugar entre 12 escolas na elite do Carnaval carioca, somando 78,0 pontos segundo a apuração registrada na Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1960",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 12 escolas (Campeã), 78.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile da Escola de Samba Império Serrano (1960)",
+      "ano": 1960,
+      "legenda": "Desfile da Escola de Samba Império Serrano (1960)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Desfile_da_Escola_de_Samba_Imp%C3%A9rio_Serrano_%281960%29.jpg/1280px-Desfile_da_Escola_de_Samba_Imp%C3%A9rio_Serrano_%281960%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Imp%C3%A9rio_Serrano_(1960).jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Império Serrano conquistou o título do carnaval de 1960. Pontuação final registrada: 78.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Assinada por Silas de Oliveira e Mano Décio, a letra combina dicção solene e cadência marcante, encadeando rimas em \"-ões\", \"-ou\" e \"-órias\" para dar sensação de marcha festiva até a vocalização final (\"Lá... Lá... Lá... Lá...\")."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Império Serrano (1960)",
+      "texto": "Campeão na elite do Carnaval carioca de 1960 (1º lugar entre 12 escolas, com 78,0 pontos), o Império Serrano consagrou \"Medalhas e brasões\" sob a assinatura de Silas de Oliveira e Mano Décio."
+    }
   ]
 }

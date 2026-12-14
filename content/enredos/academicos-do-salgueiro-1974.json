@@ -189,5 +189,157 @@
         "Alusão à conhecida lenda maranhense da serpente gigante que dormiria sob a ilha de São Luís e um dia despertaria."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1974",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Acadêmicos do Salgueiro no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1974",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Joãosinho Trinta e Maria Augusta; compositores: Zé Di e Malandro; intérprete: Zé Di e Laila).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1974",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"O Rei de França na Ilha da Assombração\"",
+      "descricao": "Os Acadêmicos do Salgueiro conquistaram o título do Grupo Especial de 1974 com 94,0 pontos, à frente de outras 9 agremiações.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1974",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 94.0 pontos, 3 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Baianas e suas fantasias que lembram azuleijos de casarões maranhenses. Salgueiro-Joãoz...",
+      "ano": 1974,
+      "legenda": "Carnaval Salgueiro 1974 / FRANCISCO ALVES",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Baianas_e_suas_fantasias_que_lembram_azuleijos_de_casar%C3%B5es_maranhenses._Salgueiro-Jo%C3%A3ozinho_Trinta..jpg/1280px-Baianas_e_suas_fantasias_que_lembram_azuleijos_de_casar%C3%B5es_maranhenses._Salgueiro-Jo%C3%A3ozinho_Trinta..jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Baianas_e_suas_fantasias_que_lembram_azuleijos_de_casar%C3%B5es_maranhenses._Salgueiro-Jo%C3%A3ozinho_Trinta..jpg",
+      "credito": "Francisco Alves from São Paulo, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "CARNAVAIS Dantas Emoções- Salgueiro 1974",
+      "ano": 1974,
+      "legenda": "SÉRIE CARNAVAIS Dantas Emoções - Desfile da Acadêmicos do Salgueiro em 1974. Na época, os desfiles aconteciam na Av. Presidente Antônio Carlos. O REI DE FRANÇA NA ILHA DA ASSOMBRAÇÃO Carnavalescos: Joãosinho Trinta e Maria Augusta Foto: Eurico Dantas.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es-_Salgueiro_1974.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es-_Salgueiro_1974.jpg",
+      "credito": "Eurico Dantas",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "CARNAVAIS Dantas Emoções - Acadêmicos do Salgueiro 1974",
+      "ano": 1974,
+      "legenda": "SÉRIE CARNAVAIS Dantas Emoções - Desfile da Acadêmicos do Salgueiro em 1974. Na época, os desfiles aconteciam na Av. Presidente Antônio Carlos. O REI DE FRANÇA NA ILHA DA ASSOMBRAÇÃO Carnavalescos: Joãosinho Trinta e Maria Augusta Foto: Eurico Dantas.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Acad%C3%AAmicos_do_Salgueiro_1974.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Acad%C3%AAmicos_do_Salgueiro_1974.jpg",
+      "credito": "Eurico Dantas",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Carruagem de Nhá Jança e as mulas sem cabeças. Salgueiro - Joãozinho Trinta",
+      "ano": 1974,
+      "legenda": "Carnaval Salgueiro 1974 / FRANCISCO ALVES",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Carruagem_de_Nh%C3%A1_Jan%C3%A7a_e_as_mulas_sem_cabe%C3%A7as._Salgueiro_-_Jo%C3%A3ozinho_Trinta.jpg/1280px-Carruagem_de_Nh%C3%A1_Jan%C3%A7a_e_as_mulas_sem_cabe%C3%A7as._Salgueiro_-_Jo%C3%A3ozinho_Trinta.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carruagem_de_Nh%C3%A1_Jan%C3%A7a_e_as_mulas_sem_cabe%C3%A7as._Salgueiro_-_Jo%C3%A3ozinho_Trinta.jpg",
+      "credito": "Francisco Alves from São Paulo, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O Rei de França\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1970 a 1979) registra 99 ocorrência(s) exata(s) para \"O Rei de França\". Primeira ocorrência localizada na página física 178368.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_09&pesq=%22O%20Rei%20de%20Fran%C3%A7a%22",
+      "bib": "030015_09",
+      "pagfis": "178368",
+      "ocorrencias_acervo": 99,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O Rei de França\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1970 a 1979) registra 33 ocorrência(s) exata(s) para \"O Rei de França\". Primeira ocorrência localizada na página física 21.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_03&pesq=%22O%20Rei%20de%20Fran%C3%A7a%22",
+      "bib": "154083_03",
+      "pagfis": "21",
+      "ocorrencias_acervo": 33,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O Rei de França\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1970 a 1979) registra 29 ocorrência(s) exata(s) para \"O Rei de França\". Primeira ocorrência localizada na página física 4140.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_11&pesq=%22O%20Rei%20de%20Fran%C3%A7a%22",
+      "bib": "100439_11",
+      "pagfis": "4140",
+      "ocorrencias_acervo": 29,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O Rei de França\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1970 a 1979) registra 15 ocorrência(s) exata(s) para \"O Rei de França\". Primeira ocorrência localizada na página física 4156.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_04&pesq=%22O%20Rei%20de%20Fran%C3%A7a%22",
+      "bib": "112518_04",
+      "pagfis": "4156",
+      "ocorrencias_acervo": 15,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"O Rei de França\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 82 ocorrência(s) exata(s) para \"O Rei de França\". Primeira ocorrência localizada na página física 768.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22O%20Rei%20de%20Fran%C3%A7a%22",
+      "bib": "004120",
+      "pagfis": "768",
+      "ocorrencias_acervo": 82,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Acadêmicos do Salgueiro conquistou o título do carnaval de 1974. Pontuação final registrada: 94.0 pontos. Premiações no Estandarte de Ouro: 3."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Curto, arrepiante e carregado de oralidade, o samba de Zé Di e Malandro brilha pela construção atmosférica. Os dois refrões iniciais criam imediatamente um clima de suspense e folia, enquanto a estrofe final encadeia imagens surrealistas — touro negro, carruagem de fogo, azulejos e serpente de prata — em ritmo crescente."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "258 registros na imprensa da época",
+      "texto": "A busca pública por \"O Rei de França\" localizou 258 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Acadêmicos do Salgueiro (1974)",
+      "texto": "Campeã do Grupo Especial em 1974 com 94,0 pontos (entre 10 escolas) e 3 Estandartes de Ouro, o Salgueiro encantou a avenida com o folclore fantástico de São Luís do Maranhão assinado por Joãosinho Trinta e Maria Augusta."
+    }
   ]
 }

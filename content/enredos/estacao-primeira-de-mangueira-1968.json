@@ -115,7 +115,9 @@
       "occurrence": 1,
       "categoria": "escola",
       "titulo": "Autoafirmação estética",
-      "texto": ["A Mangueira reivindica a autenticidade popular e comunitária do samba de morro como patrimônio cultural maior do Brasil."]
+      "texto": [
+        "A Mangueira reivindica a autenticidade popular e comunitária do samba de morro como patrimônio cultural maior do Brasil."
+      ]
     },
     {
       "id": "man68-2",
@@ -125,7 +127,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Matriz plural brasileira",
-      "texto": ["Reconhecimento da contribuição de cantos regionais, especialmente baianos e nordestinos, na formação do samba urbano do Rio de Janeiro."]
+      "texto": [
+        "Reconhecimento da contribuição de cantos regionais, especialmente baianos e nordestinos, na formação do samba urbano do Rio de Janeiro."
+      ]
     },
     {
       "id": "man68-3",
@@ -136,7 +140,9 @@
       "categoria": "historia",
       "glossario_id": "praca-onze",
       "titulo": "Praça Onze",
-      "texto": ["Palco mítico dos primeiros desfiles oficiais (1932–1941) e território central da Pequena África carioca onde o samba urbano se consolidou."]
+      "texto": [
+        "Palco mítico dos primeiros desfiles oficiais (1932–1941) e território central da Pequena África carioca onde o samba urbano se consolidou."
+      ]
     },
     {
       "id": "man68-4",
@@ -146,7 +152,9 @@
       "occurrence": 1,
       "categoria": "poetica",
       "titulo": "Rodas de batucada",
-      "texto": ["As reuniões percussivas que antecederam a organização formal das baterias de escola de samba."]
+      "texto": [
+        "As reuniões percussivas que antecederam a organização formal das baterias de escola de samba."
+      ]
     },
     {
       "id": "man68-5",
@@ -157,7 +165,9 @@
       "categoria": "historia",
       "glossario_id": "cordao",
       "titulo": "Cordões carnavalescos",
-      "texto": ["Agremiações populares mascaradas e percussivas das ruas cariocas que precederam diretamente blocos e escolas de samba."]
+      "texto": [
+        "Agremiações populares mascaradas e percussivas das ruas cariocas que precederam diretamente blocos e escolas de samba."
+      ]
     },
     {
       "id": "man68-6",
@@ -167,7 +177,9 @@
       "occurrence": 1,
       "categoria": "sinopse",
       "titulo": "Síntese do enredo",
-      "texto": ["Verso que ecoa diretamente o título do enredo, afirmando o carnaval como celebração coletiva de origem popular."]
+      "texto": [
+        "Verso que ecoa diretamente o título do enredo, afirmando o carnaval como celebração coletiva de origem popular."
+      ]
     },
     {
       "id": "man68-7",
@@ -177,7 +189,149 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Projeção internacional do samba",
-      "texto": ["Tributo aos músicos, cantores e grupos brasileiros que apresentaram o samba na Europa e nos Estados Unidos ao longo do século XX."]
+      "texto": [
+        "Tributo aos músicos, cantores e grupos brasileiros que apresentaram o samba na Europa e nos Estados Unidos ao longo do século XX."
+      ]
+    }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1968",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1968",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Júlio Matos; compositores: Hélio Turco, Darci, Luís Batista, Dico e Luiz; intérprete: Jamelão e Darci).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1968",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Samba, festa de um povo\"",
+      "descricao": "A Estação Primeira de Mangueira sagrou-se campeã do Grupo Especial em 1968, consolidando sua força histórica na Avenida Presidente Vargas.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1968",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 125.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Destaque da Mangueira, Carnaval do Rio de Janeiro, 1968",
+      "ano": 1968,
+      "legenda": "Destaque da Mangueira, Carnaval do Rio de Janeiro, 1968 (photo Geraldo Viola)",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Destaque_da_Mangueira%2C_Carnaval_do_Rio_de_Janeiro%2C_1968.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Destaque_da_Mangueira,_Carnaval_do_Rio_de_Janeiro,_1968.jpg",
+      "credito": "Geraldo Viola from Rio de Janeiro, Brasil",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Estação Primeira de Mangueira, 1968",
+      "ano": 1968,
+      "legenda": "Estação Primeira de Mangueira, 1968",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira%2C_1968.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Primeira_de_Mangueira,_1968.jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Estação Primeira de Mangueira, 1968 (2)",
+      "ano": 1968,
+      "legenda": "Estação Primeira de Mangueira, 1968",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira%2C_1968_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Primeira_de_Mangueira,_1968_(2).jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Estação Primeira de Mangueira, 1968 (3)",
+      "ano": 1968,
+      "legenda": "Estação Primeira de Mangueira, 1968",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira%2C_1968_%283%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Primeira_de_Mangueira,_1968_(3).jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Mangueira Samba\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1960 a 1969) registra 10 ocorrência(s) exata(s) para \"Mangueira Samba\". Primeira ocorrência localizada na página física 21108.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_08&pesq=%22Mangueira%20Samba%22",
+      "bib": "030015_08",
+      "pagfis": "21108",
+      "ocorrencias_acervo": 10,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Mangueira Samba\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1960 a 1969) registra 4 ocorrência(s) exata(s) para \"Mangueira Samba\". Primeira ocorrência localizada na página física 19393.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_02&pesq=%22Mangueira%20Samba%22",
+      "bib": "154083_02",
+      "pagfis": "19393",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Mangueira Samba\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1960 a 1969) registra 7 ocorrência(s) exata(s) para \"Mangueira Samba\". Primeira ocorrência localizada na página física 15113.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_03&pesq=%22Mangueira%20Samba%22",
+      "bib": "112518_03",
+      "pagfis": "15113",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Mangueira Samba\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1960 a 1969) registra 14 ocorrência(s) exata(s) para \"Mangueira Samba\". Primeira ocorrência localizada na página física 1509.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_07&pesq=%22Mangueira%20Samba%22",
+      "bib": "089842_07",
+      "pagfis": "1509",
+      "ocorrencias_acervo": 14,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1968. Pontuação final registrada: 125.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Samba de corte clássico e estrutura narrativa muito limpa: seis estrofes bem distribuídas que conduzem da gênese folclórica à memória nostálgica da Praça Onze e encerram em tom de exaltação solene."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "35 registros na imprensa da época",
+      "texto": "A busca pública por \"Mangueira Samba\" localizou 35 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1968)",
+      "texto": "Em 1968, a Estação Primeira de Mangueira celebrou a própria história do samba brasileiro — das batucadas da Praça Onze aos cordões e artistas que levaram o ritmo ao exterior — conquistando o título do Grupo Especial."
     }
   ]
 }

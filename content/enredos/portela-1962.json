@@ -151,5 +151,72 @@
         "O pintor alemão Johann Moritz Rugendas (1802–1858) tem seu nome carinhosamente aportuguesado no fecho do samba."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1962",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1962",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Nelson de Andrade; compositores: Ze Kéti, Batatinha, Carlos Elias e Marques Balbino; intérprete: Zé Keti e Marques Balbino).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1962",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Rugendas ou Viagens pitorescas através do Brasil\"",
+      "descricao": "A Portela venceu o Grupo Especial em 1962 em 1º lugar entre 10 escolas, totalizando 126,5 pontos na apuração oficial.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1962",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 126.5 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnival in Rio de Janeiro, 1962 (987389-59)",
+      "ano": 1962,
+      "legenda": "Carnival in Rio de Janeiro, 1962, Desfile de Escola de Samba Portela.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Carnival_in_Rio_de_Janeiro%2C_1962_%28987389-59%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnival_in_Rio_de_Janeiro,_1962_(987389-59).jpg",
+      "credito": "Fotógrafo Jorge Nogueira from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Carnival of Rio de Janeiro in the old days, Río-03-04-1962, Portela",
+      "ano": 1962,
+      "legenda": "Carnival of Rio de Janeiro in the old days, Río-03-04-1962, Portela",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Carnival_of_Rio_de_Janeiro_in_the_old_days%2C_R%C3%ADo-03-04-1962%2C_Portela.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnival_of_Rio_de_Janeiro_in_the_old_days,_R%C3%ADo-03-04-1962,_Portela.jpg",
+      "credito": "Mathias Abreu from USA",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1962. Pontuação final registrada: 126.5 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Construído em estrofe única e contínua na letra-fonte, o samba aposta na clareza expositiva e na nobreza de tom. A transição das cenas \"tristes e alegres\" da escravatura para a glória de divulgar o Brasil ao mundo confere equilíbrio crítico e celebrativo à homenagem."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1962)",
+      "texto": "Campeã do Grupo Especial em 1962 com 126,5 pontos (1º de 10 escolas), a Portela venceu homenageando a obra documental e artística de Johann Moritz Rugendas."
+    }
   ]
 }

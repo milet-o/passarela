@@ -199,5 +199,130 @@
       ],
       "glossario_id": "tropicalia"
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1992",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Estácio de Sá no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1992",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Mário Monteiro e Chiquinho Spinoza; compositores: Djalma Branco, Déo, Maneco e Caruso; intérprete: Domingos da Costa Ferreira (Dominguinhos do Estácio)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1992",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Paulicéia desvairada, 70 anos de modernismo no Brasil\"",
+      "descricao": "A Estácio de Sá sagrou-se campeã do Grupo Especial de 1992 entre 15 agremiações, totalizando 298,5 pontos e conquistando nada menos que 5 Estandartes de Ouro — uma consagração crítica e popular.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1992",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 15 escolas (Campeã), 298.5 pontos, 5 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "\"Paulicéia Desvairada - 70 anos de Modernismo no Brasil\"",
+      "ano": 1992,
+      "legenda": "Estácio de Sá 1992 Foto - Sebastião Marinho",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/%22Paulic%C3%A9ia_Desvairada_-_70_anos_de_Modernismo_no_Brasil%22.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:%22Paulic%C3%A9ia_Desvairada_-_70_anos_de_Modernismo_no_Brasil%22.jpg",
+      "credito": "Sebastião Marinho from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Paulicéia desvairada\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1990 a 1999) registra 50 ocorrência(s) exata(s) para \"Paulicéia desvairada\". Primeira ocorrência localizada na página física 34610.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_11&pesq=%22Paulic%C3%A9ia%20desvairada%22",
+      "bib": "030015_11",
+      "pagfis": "34610",
+      "ocorrencias_acervo": 50,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Paulicéia desvairada\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1990 a 1999) registra 175 ocorrência(s) exata(s) para \"Paulicéia desvairada\". Primeira ocorrência localizada na página física 3220.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_05&pesq=%22Paulic%C3%A9ia%20desvairada%22",
+      "bib": "154083_05",
+      "pagfis": "3220",
+      "ocorrencias_acervo": 175,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Paulicéia desvairada\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1990 a 1999) registra 3 ocorrência(s) exata(s) para \"Paulicéia desvairada\". Primeira ocorrência localizada na página física 6046.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_13&pesq=%22Paulic%C3%A9ia%20desvairada%22",
+      "bib": "100439_13",
+      "pagfis": "6046",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Paulicéia desvairada\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1990 a 1999) registra 9 ocorrência(s) exata(s) para \"Paulicéia desvairada\". Primeira ocorrência localizada na página física 1804.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_06&pesq=%22Paulic%C3%A9ia%20desvairada%22",
+      "bib": "112518_06",
+      "pagfis": "1804",
+      "ocorrencias_acervo": 9,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Paulicéia desvairada\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 87 ocorrência(s) exata(s) para \"Paulicéia desvairada\". Primeira ocorrência localizada na página física 3078.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Paulic%C3%A9ia%20desvairada%22",
+      "bib": "004120",
+      "pagfis": "3078",
+      "ocorrencias_acervo": 87,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estácio de Sá conquistou o título do carnaval de 1992. Pontuação final registrada: 298.5 pontos. Premiações no Estandarte de Ouro: 5."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Obra de Djalma Branco, Déo, Maneco e Caruso, o samba ficou célebre pela leveza contagiante e pelo equilíbrio raro entre erudição cultural e apelo de arquibancada. O refrão 'Me dê, me dá, me dá, me dê' tornou-se marca registrada daquele Carnaval, enquanto as estrofes longas deslizam com dicção clara e andamento envolvente na voz marcante de Dominguinhos do Estácio."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "324 registros na imprensa da época",
+      "texto": "A busca pública por \"Paulicéia desvairada\" localizou 324 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estácio de Sá (1992)",
+      "texto": "Campeã do Grupo Especial de 1992 com 298,5 pontos e 5 Estandartes de Ouro, a Estácio de Sá transformou a Semana de Arte Moderna de 1922 em uma explosão popular de brasilidade."
+    }
   ]
 }

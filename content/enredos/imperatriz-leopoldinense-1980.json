@@ -174,5 +174,118 @@
       ],
       "glossario_id": "dende"
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1980",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Imperatriz Leopoldinense no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1980",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Arlindo Rodrigues; compositores: Darci Nascimento e Dominguinhos do Estácio; intérprete: Domingos da Costa Ferreira (Dominguinhos do Estácio)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1980",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"O Que é Que a Bahia Tem\"",
+      "descricao": "Em 1980, a Imperatriz Leopoldinense conquistou seu primeiro título no Grupo Especial ao somar 93,0 pontos (em empate no topo entre 10 escolas participantes).",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1980",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 93.0 pontos, 2 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "\"O quê é que a Bahia tem?\"",
+      "ano": 1980,
+      "legenda": "Imperatriz Leopoldinense 1980 Foto - Sebastião Marinho",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%22O_qu%C3%AA_%C3%A9_que_a_Bahia_tem%3F%22.jpg/1280px-%22O_qu%C3%AA_%C3%A9_que_a_Bahia_tem%3F%22.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:%22O_qu%C3%AA_%C3%A9_que_a_Bahia_tem%3F%22.jpg",
+      "credito": "Sebastião Marinho from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"O Que é Que\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 1452 ocorrência(s) exata(s) para \"O Que é Que\". Primeira ocorrência localizada na página física 13.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22O%20Que%20%C3%A9%20Que%22",
+      "bib": "030015_10",
+      "pagfis": "13",
+      "ocorrencias_acervo": 1452,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"O Que é Que\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 2306 ocorrência(s) exata(s) para \"O Que é Que\". Primeira ocorrência localizada na página física 1.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22O%20Que%20%C3%A9%20Que%22",
+      "bib": "154083_04",
+      "pagfis": "1",
+      "ocorrencias_acervo": 2306,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"O Que é Que\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1980 a 1989) registra 1534 ocorrência(s) exata(s) para \"O Que é Que\". Primeira ocorrência localizada na página física 5.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22O%20Que%20%C3%A9%20Que%22",
+      "bib": "100439_12",
+      "pagfis": "5",
+      "ocorrencias_acervo": 1534,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"O Que é Que\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 2176 ocorrência(s) exata(s) para \"O Que é Que\". Primeira ocorrência localizada na página física 57.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22O%20Que%20%C3%A9%20Que%22",
+      "bib": "004120",
+      "pagfis": "57",
+      "ocorrencias_acervo": 2176,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Imperatriz Leopoldinense conquistou o título do carnaval de 1980. Pontuação final registrada: 93.0 pontos. Premiações no Estandarte de Ouro: 2."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Apresentado em estrofe contínua na fonte, o samba tem grande fluidez melódica e alterna versos declamatórios com dois bis extremamente marcantes — o primeiro ritual ('Caô, meu pai Xangô') e o segundo comercial e popular ('Quem vai querer / Fubá de castanha / Pé-de-moleque e dendê'). Essa dupla âncora de coro garante energia até o último compasso."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "7468 registros na imprensa da época",
+      "texto": "A busca pública por \"O Que é Que\" localizou 7468 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Imperatriz Leopoldinense (1980)",
+      "texto": "Campeã do Grupo Especial em 1980 com 93,0 pontos (entre 10 escolas) e 2 Estandartes de Ouro, a Imperatriz Leopoldinense celebrou o sagrado e o profano baianos sob o comando de Arlindo Rodrigues."
+    }
   ]
 }

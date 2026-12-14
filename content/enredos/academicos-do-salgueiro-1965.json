@@ -219,5 +219,107 @@
         "O fecho incorpora os versos da célebre marcha-rancho de 1899, conectando a escola de samba às raízes fundadoras da música carnavalesca carioca."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1965",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Acadêmicos do Salgueiro no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1965",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Fernando Pamplona e Arlindo Rodrigues; compositores: Geraldo Babão e Valdevino Rosa; intérprete: Jorge Goulart).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1965",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"História do Carnaval Carioca - Eneida\"",
+      "descricao": "O Acadêmicos do Salgueiro venceu o Grupo Especial em 1965 em 1º lugar entre 10 escolas, totalizando 132,0 pontos.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1965",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 132.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"História do Carnaval Carioca\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1960 a 1969) registra 26 ocorrência(s) exata(s) para \"História do Carnaval Carioca\". Primeira ocorrência localizada na página física 1693.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_08&pesq=%22Hist%C3%B3ria%20do%20Carnaval%20Carioca%22",
+      "bib": "030015_08",
+      "pagfis": "1693",
+      "ocorrencias_acervo": 26,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"História do Carnaval Carioca\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1960 a 1969) registra 23 ocorrência(s) exata(s) para \"História do Carnaval Carioca\". Primeira ocorrência localizada na página física 188.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_02&pesq=%22Hist%C3%B3ria%20do%20Carnaval%20Carioca%22",
+      "bib": "154083_02",
+      "pagfis": "188",
+      "ocorrencias_acervo": 23,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"História do Carnaval Carioca\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1960 a 1969) registra 6 ocorrência(s) exata(s) para \"História do Carnaval Carioca\". Primeira ocorrência localizada na página física 17284.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_03&pesq=%22Hist%C3%B3ria%20do%20Carnaval%20Carioca%22",
+      "bib": "112518_03",
+      "pagfis": "17284",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"História do Carnaval Carioca\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1960 a 1969) registra 16 ocorrência(s) exata(s) para \"História do Carnaval Carioca\". Primeira ocorrência localizada na página física 48299.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_07&pesq=%22Hist%C3%B3ria%20do%20Carnaval%20Carioca%22",
+      "bib": "089842_07",
+      "pagfis": "48299",
+      "ocorrencias_acervo": 16,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Acadêmicos do Salgueiro conquistou o título do carnaval de 1965. Pontuação final registrada: 132.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Por tratar da história do próprio carnaval, o samba assume caráter enciclopédico sem perder vibração. A transição final para os versos célebres de \"Ó abre alas\" funciona como um golpe de efeito emocionante, convidando toda a avenida a cantar uma melodia já gravada na memória nacional."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "71 registros na imprensa da época",
+      "texto": "A busca pública por \"História do Carnaval Carioca\" localizou 71 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Acadêmicos do Salgueiro (1965)",
+      "texto": "Campeão do Grupo Especial em 1965 com 132,0 pontos (1º de 10 escolas), o Salgueiro celebrou os quatro séculos do Rio contando a própria história da folia carioca."
+    }
   ]
 }

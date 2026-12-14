@@ -124,7 +124,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Zumbi dos Palmares",
-      "texto": ["Principal liderança do Quilombo dos Palmares no século XVII, saudado logo no primeiro verso como agente histórico central da luta pela liberdade."]
+      "texto": [
+        "Principal liderança do Quilombo dos Palmares no século XVII, saudado logo no primeiro verso como agente histórico central da luta pela liberdade."
+      ]
     },
     {
       "id": "vi88-2",
@@ -134,7 +136,9 @@
       "occurrence": 1,
       "categoria": "glossario",
       "titulo": "Kizomba",
-      "texto": ["Palavra de origem quimbundo (Angola) que significa encontro, festa e celebração coletiva de identidade."]
+      "texto": [
+        "Palavra de origem quimbundo (Angola) que significa encontro, festa e celebração coletiva de identidade."
+      ]
     },
     {
       "id": "vi88-3",
@@ -145,7 +149,9 @@
       "categoria": "glossario",
       "titulo": "Jongo",
       "glossario_id": "jongo",
-      "texto": ["Manifestação cultural afro-brasileira de matriz banto ligada ao canto, tambor e dança em roda no Sudeste."]
+      "texto": [
+        "Manifestação cultural afro-brasileira de matriz banto ligada ao canto, tambor e dança em roda no Sudeste."
+      ]
     },
     {
       "id": "vi88-4",
@@ -156,7 +162,9 @@
       "categoria": "glossario",
       "titulo": "Maracatu",
       "glossario_id": "maracatu",
-      "texto": ["Expressão tradicional pernambucana que reúne música percussiva, cortejo real e memória afro-brasileira."]
+      "texto": [
+        "Expressão tradicional pernambucana que reúne música percussiva, cortejo real e memória afro-brasileira."
+      ]
     },
     {
       "id": "vi88-5",
@@ -166,7 +174,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Escrava Anastácia",
-      "texto": ["Figura emblemática da memória popular e da resistência contra a violência da escravidão no Brasil."]
+      "texto": [
+        "Figura emblemática da memória popular e da resistência contra a violência da escravidão no Brasil."
+      ]
     },
     {
       "id": "vi88-6",
@@ -176,7 +186,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Clementina de Jesus",
-      "texto": ["Uma das maiores vozes da música negra brasileira, fundamental para preservar e divulgar jongos, corimás e partidos-altos."]
+      "texto": [
+        "Uma das maiores vozes da música negra brasileira, fundamental para preservar e divulgar jongos, corimás e partidos-altos."
+      ]
     },
     {
       "id": "vi88-7",
@@ -186,7 +198,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "A Constituinte de 1988",
-      "texto": ["Referência direta ao momento político brasileiro: em 1988 estava sendo promulgada a nova Constituição Federal, e a escola reivindicava igualdade racial plena na Carta."]
+      "texto": [
+        "Referência direta ao momento político brasileiro: em 1988 estava sendo promulgada a nova Constituição Federal, e a escola reivindicava igualdade racial plena na Carta."
+      ]
     },
     {
       "id": "vi88-8",
@@ -197,7 +211,9 @@
       "categoria": "glossario",
       "titulo": "Ajeum",
       "glossario_id": "ajeum",
-      "texto": ["Refeição comunitária ritual ligada à tradição dos terreiros de candomblé, símbolo de partilha e pertencimento."]
+      "texto": [
+        "Refeição comunitária ritual ligada à tradição dos terreiros de candomblé, símbolo de partilha e pertencimento."
+      ]
     },
     {
       "id": "vi88-9",
@@ -207,7 +223,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Conexão Brasil–Angola",
-      "texto": ["Capital de Angola e símbolo das trocas culturais banto que estruturam o samba e o carnaval carioca."]
+      "texto": [
+        "Capital de Angola e símbolo das trocas culturais banto que estruturam o samba e o carnaval carioca."
+      ]
     },
     {
       "id": "vi88-10",
@@ -217,7 +235,137 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Combate ao apartheid",
-      "texto": ["Em 1988, o regime de segregação racial na África do Sul ainda estava em vigor; o samba projeta uma mensagem internacionalista contra o racismo."]
+      "texto": [
+        "Em 1988, o regime de segregação racial na África do Sul ainda estava em vigor; o samba projeta uma mensagem internacionalista contra o racismo."
+      ]
+    }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1988",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Unidos de Vila Isabel no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1988",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Milton Siqueira, Paulo César Cardoso e Ilvamar Magalhães; compositores: Rodolpho, Jonas e Luiz Carlos da Vila; intérprete: Gera e Jorge Tropical).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1988",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Kizomba, festa da raça\"",
+      "descricao": "A Unidos de Vila Isabel sagrou-se campeã do Grupo Especial de 1988 com 224,0 pontos, conquistando o primeiro título da sua história na elite do carnaval carioca.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1988",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 16 escolas (Campeã), 224.0 pontos, 5 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "\"Kizomba, a festa da raça\"",
+      "ano": 1988,
+      "legenda": "Unidos de Vila Isabel 1988 Foto - Sebastião Marinho",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/%22Kizomba%2C_a_festa_da_ra%C3%A7a%22.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:%22Kizomba,_a_festa_da_ra%C3%A7a%22.jpg",
+      "credito": "Sebastião Marinho from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Carnival Brazil 1988",
+      "ano": 1988,
+      "legenda": "Samba School Unidos de Vila Isabel 1988 (Gustavo Reinaldi)",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Carnival_Brazil_1988.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnival_Brazil_1988.jpg",
+      "credito": "Gustavo Reinaldi",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Desfile Vila Isabel 2012 (4269)",
+      "ano": 1988,
+      "legenda": "Rio de Janeiro - Com o enredo Angola , Vila Isabel fez o público, que foi à Sapucaí, voltar ao ano de 1988, quando a escola ganhou o título de elite com o tema Kizomba, uma festa multirracial (Repórter Vladimir Platonow/ABr)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Desfile_Vila_Isabel_2012_%284269%29.JPG/1280px-Desfile_Vila_Isabel_2012_%284269%29.JPG",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_Vila_Isabel_2012_(4269).JPG",
+      "credito": "Vladimir Platonow/ABr",
+      "licenca": "CC BY 3.0 br"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Vila Isabel - Sambódromo da Marquês de Sapucaí, 1988",
+      "ano": 1988,
+      "legenda": "Desfile da Escola de Samba Vila Isabel - Sambódromo da Marquês de Sapucaí, 1988",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Desfile_da_Escola_de_Samba_Vila_Isabel_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1988.jpg/1280px-Desfile_da_Escola_de_Samba_Vila_Isabel_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1988.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Vila_Isabel_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1988.jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Vila Isabel Kizomba\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 1 ocorrência(s) exata(s) para \"Vila Isabel Kizomba\". Primeira ocorrência localizada na página física 223719.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22Vila%20Isabel%20Kizomba%22",
+      "bib": "030015_10",
+      "pagfis": "223719",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Vila Isabel Kizomba\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 1 ocorrência(s) exata(s) para \"Vila Isabel Kizomba\". Primeira ocorrência localizada na página física 33342.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22Vila%20Isabel%20Kizomba%22",
+      "bib": "154083_04",
+      "pagfis": "33342",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Vila Isabel Kizomba\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1980 a 1989) registra 1 ocorrência(s) exata(s) para \"Vila Isabel Kizomba\". Primeira ocorrência localizada na página física 49212.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22Vila%20Isabel%20Kizomba%22",
+      "bib": "112518_05",
+      "pagfis": "49212",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Unidos de Vila Isabel conquistou o título do carnaval de 1988. Pontuação final registrada: 224.0 pontos. Premiações no Estandarte de Ouro: 5."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Uma das obras mais marcantes da década de 1980: une densidade política, musicalidade banto e cadência firme para a bateria de Mestre Mug. A abertura exclamativa \"Valeu Zumbi!\" se tornou uma das saudações mais célebres do carnaval."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "3 registros na imprensa da época",
+      "texto": "A busca pública por \"Vila Isabel Kizomba\" localizou 3 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Unidos de Vila Isabel (1988)",
+      "texto": "Celebrando a resistência negra, a ancestralidade banto e o fim do apartheid, a Unidos de Vila Isabel venceu o Carnaval de 1988 com 224 pontos e 5 Estandartes de Ouro — seu primeiro título no Grupo Especial."
     }
   ]
 }

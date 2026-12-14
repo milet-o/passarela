@@ -109,7 +109,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Ponto de partida da rota dos Itas",
-      "texto": ["Belém funcionava como um dos principais portos de partida das linhas costeiras que ligavam o Norte ao Rio de Janeiro na primeira metade do século XX."]
+      "texto": [
+        "Belém funcionava como um dos principais portos de partida das linhas costeiras que ligavam o Norte ao Rio de Janeiro na primeira metade do século XX."
+      ]
     },
     {
       "id": "sal93-2",
@@ -119,7 +121,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Os navios Ita",
-      "texto": ["Embarcações da Companhia Nacional de Navegação Costeira batizadas com nomes começando por \"Ita\" (Itaquera, Itapé, Itaimbé), imortalizadas por Dorival Caymmi em \"Peguei um Ita no Norte\"."]
+      "texto": [
+        "Embarcações da Companhia Nacional de Navegação Costeira batizadas com nomes começando por \"Ita\" (Itaquera, Itapé, Itaimbé), imortalizadas por Dorival Caymmi em \"Peguei um Ita no Norte\"."
+      ]
     },
     {
       "id": "sal93-3",
@@ -129,7 +133,9 @@
       "occurrence": 1,
       "categoria": "poetica",
       "titulo": "A travessia afetiva",
-      "texto": ["A letra destaca a dimensão emocional da migração interna: deixar a família para buscar oportunidade em outra região do país."]
+      "texto": [
+        "A letra destaca a dimensão emocional da migração interna: deixar a família para buscar oportunidade em outra região do país."
+      ]
     },
     {
       "id": "sal93-4",
@@ -139,7 +145,9 @@
       "occurrence": 1,
       "categoria": "sinopse",
       "titulo": "Mosaico de portos brasileiros",
-      "texto": ["Resumo do trajeto alegórico do Salgueiro, que recriava manifestações culturais das escalas ao longo da costa brasileira."]
+      "texto": [
+        "Resumo do trajeto alegórico do Salgueiro, que recriava manifestações culturais das escalas ao longo da costa brasileira."
+      ]
     },
     {
       "id": "sal93-5",
@@ -149,7 +157,9 @@
       "occurrence": 1,
       "categoria": "poetica",
       "titulo": "O Rio imaginado pelo viajante",
-      "texto": ["Síntese dos ícones cariocas que povoavam o imaginário de quem chegava à antiga capital federal pelo mar."]
+      "texto": [
+        "Síntese dos ícones cariocas que povoavam o imaginário de quem chegava à antiga capital federal pelo mar."
+      ]
     },
     {
       "id": "sal93-6",
@@ -159,7 +169,94 @@
       "occurrence": 1,
       "categoria": "escola",
       "titulo": "Hino eterno do Salgueiro",
-      "texto": ["Um dos refrões mais populares da história dos desfiles, cantado até hoje em quadras e arquibancadas como marca registrada da Academia do Samba."]
+      "texto": [
+        "Um dos refrões mais populares da história dos desfiles, cantado até hoje em quadras e arquibancadas como marca registrada da Academia do Samba."
+      ]
+    }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1993",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Acadêmicos do Salgueiro no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1993",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Mário Borriello; compositores: Demá Chagas, Arizão, Celso Trindade, Bala, Guaracy e Quinho; intérprete: Melquisedeque Marins Marques (Quinho)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1993",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Peguei um Ita no Norte\"",
+      "descricao": "O Acadêmicos do Salgueiro conquistou o título do Grupo Especial de 1993 com 300,5 pontos, levando 4 prêmios no Estandarte de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1993",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 14 escolas (Campeã), 300.5 pontos, 4 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Acadêmicos do Salgueiro 1993 - Wigder Frota",
+      "ano": 1993,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 1993 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota.jpg/1280px-Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota.jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Acadêmicos do Salgueiro 1993 - Wigder Frota (10)",
+      "ano": 1993,
+      "legenda": "Acadêmicos do Salgueiro 1993 - Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota_%2810%29.jpg/1280px-Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota_%2810%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota_(10).jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Acadêmicos do Salgueiro 1993 - Wigder Frota (11)",
+      "ano": 1993,
+      "legenda": "Acadêmicos do Salgueiro 1993 - Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota_%2811%29.jpg/1280px-Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota_%2811%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota_(11).jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Acadêmicos do Salgueiro 1993 - Wigder Frota (3)",
+      "ano": 1993,
+      "legenda": "Acadêmicos do Salgueiro 1993 - Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota_%283%29.jpg/1280px-Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota_%283%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Acad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota_(3).jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Acadêmicos do Salgueiro conquistou o título do carnaval de 1993. Pontuação final registrada: 300.5 pontos. Premiações no Estandarte de Ouro: 4."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O segredo de \"Peguei um Ita no Norte\" está na economia lexical e no pulso melódico: poucas frases, imagens imediatas e um refrão que convida toda a avenida a cantar em uníssono sem perder clareza rítmica."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Acadêmicos do Salgueiro (1993)",
+      "texto": "Inspirado na migração de passageiros nos antigos navios Ita do Norte ao Rio de Janeiro, o Salgueiro de Mário Borriello venceu o Carnaval de 1993 com 300,5 pontos e 4 Estandartes de Ouro em um dos desfiles mais cantados da história."
     }
   ]
 }

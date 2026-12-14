@@ -198,5 +198,157 @@
         "A disputa entre Obatalá e Odudua se converte em união criadora, encerrando a narrativa cósmica com o surgimento da vida."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1978",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Beija-Flor de Nilópolis no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1978",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Joãosinho Trinta; compositores: Neguinho da Beija-Flor, Gilson Dr. e Mazinho; intérprete: Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1978",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"A criação do mundo na tradição nagô\"",
+      "descricao": "A Beija-Flor de Nilópolis venceu o Grupo Especial de 1978 com 166,0 pontos entre 10 escolas, consolidando um histórico tricampeonato consecutivo (1976–1978).",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1978",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 166.0 pontos, 3 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "A criação do mundo, Beija, 1978",
+      "ano": 1978,
+      "legenda": "Desfile da Beija-Flor de Nilópolis no ano de 1978, foto de Paulo Moreira.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/A_cria%C3%A7%C3%A3o_do_mundo%2C_Beija%2C_1978.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:A_cria%C3%A7%C3%A3o_do_mundo,_Beija,_1978.jpg",
+      "credito": "Paulo Moreira",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Beija-Flor 1978)",
+      "ano": 1978,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Desfile-Carnaval-Rio_%28Beija-Flor_1978%29.jpg/1280px-Desfile-Carnaval-Rio_%28Beija-Flor_1978%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Beija-Flor_1978).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Beija-Flor 1978-3)",
+      "ano": 1978,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Desfile-Carnaval-Rio_%28Beija-Flor_1978-3%29.jpg/1280px-Desfile-Carnaval-Rio_%28Beija-Flor_1978-3%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Beija-Flor_1978-3).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Beija-Flor 1978 2)",
+      "ano": 1978,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Desfile-Carnaval-Rio_%28Beija-Flor_1978_2%29.jpg/1280px-Desfile-Carnaval-Rio_%28Beija-Flor_1978_2%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Beija-Flor_1978_2).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"A criação do mundo\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1970 a 1979) registra 170 ocorrência(s) exata(s) para \"A criação do mundo\". Primeira ocorrência localizada na página física 180453.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_09&pesq=%22A%20cria%C3%A7%C3%A3o%20do%20mundo%22",
+      "bib": "030015_09",
+      "pagfis": "180453",
+      "ocorrencias_acervo": 170,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"A criação do mundo\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1970 a 1979) registra 37 ocorrência(s) exata(s) para \"A criação do mundo\". Primeira ocorrência localizada na página física 26.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_03&pesq=%22A%20cria%C3%A7%C3%A3o%20do%20mundo%22",
+      "bib": "154083_03",
+      "pagfis": "26",
+      "ocorrencias_acervo": 37,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"A criação do mundo\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1970 a 1979) registra 47 ocorrência(s) exata(s) para \"A criação do mundo\". Primeira ocorrência localizada na página física 76580.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_11&pesq=%22A%20cria%C3%A7%C3%A3o%20do%20mundo%22",
+      "bib": "100439_11",
+      "pagfis": "76580",
+      "ocorrencias_acervo": 47,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"A criação do mundo\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1970 a 1979) registra 27 ocorrência(s) exata(s) para \"A criação do mundo\". Primeira ocorrência localizada na página física 3085.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_04&pesq=%22A%20cria%C3%A7%C3%A3o%20do%20mundo%22",
+      "bib": "112518_04",
+      "pagfis": "3085",
+      "ocorrencias_acervo": 27,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"A criação do mundo\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 86 ocorrência(s) exata(s) para \"A criação do mundo\". Primeira ocorrência localizada na página física 12558.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22A%20cria%C3%A7%C3%A3o%20do%20mundo%22",
+      "bib": "004120",
+      "pagfis": "12558",
+      "ocorrencias_acervo": 86,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Beija-Flor de Nilópolis conquistou o título do carnaval de 1978. Pontuação final registrada: 166.0 pontos. Premiações no Estandarte de Ouro: 3."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Um dos mais belos sambas-enredo da era Joãosinho Trinta, marcado por cadência solene e vocabulário mítico riquíssimo. A passagem de versos narrativos solenes para o refrão vocal 'Iererê, ierê, ierê ôôô' cria uma elevação ritual que uniu perfeitamente a grandiosidade alegórica da escola à emoção da arquibancada."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "367 registros na imprensa da época",
+      "texto": "A busca pública por \"A criação do mundo\" localizou 367 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Beija-Flor de Nilópolis (1978)",
+      "texto": "Campeã do Grupo Especial em 1978 com 166,0 pontos (entre 10 escolas) e 3 Estandartes de Ouro, a Beija-Flor conquistou o tricampeonato narrando a criação do mundo segundo a tradição nagô."
+    }
   ]
 }

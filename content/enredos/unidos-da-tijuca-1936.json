@@ -126,5 +126,82 @@
         "A constatação de que 'tudo é ilusão' dá tom melancólico e filosófico ao final da letra, contrastando com a euforia dos versos anteriores."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1936",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Unidos da Tijuca no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1936",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Henrique Mesquita).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1936",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Sonhos delirantes\"",
+      "descricao": "A Unidos da Tijuca sagrou-se campeã do Grupo Especial em 1936, com 39,0 pontos, ficando em 1º lugar entre 11 escolas na apuração oficial registrada.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1936",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 11 escolas (Campeã), 39.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Paulo Barros Carnavelesco Champion 2010 Rio Carnaval (5198498994)",
+      "ano": 1936,
+      "legenda": "The 2010 Championship production was entitled: It's a secret! This time Tijuca's brilliant Carnavelesco Paulo Barros would not be denied what the people had said too often about his past highs on Sambódromo da Marquês de Sapucaí in the past. Breaking a fast of",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paulo_Barros_Carnavelesco_Champion_2010_Rio_Carnaval_%285198498994%29.jpg/1280px-Paulo_Barros_Carnavelesco_Champion_2010_Rio_Carnaval_%285198498994%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Paulo_Barros_Carnavelesco_Champion_2010_Rio_Carnaval_(5198498994).jpg",
+      "credito": "Carnaval.com Studios from The Inner Mission San Francisco, Earth",
+      "licenca": "CC BY 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1930 a 1939",
+      "manchete": "Busca indexada: \"Sonhos delirantes\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1930 a 1939) registra 1 ocorrência(s) exata(s) para \"Sonhos delirantes\". Primeira ocorrência localizada na página física 93876.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_05&pesq=%22Sonhos%20delirantes%22",
+      "bib": "030015_05",
+      "pagfis": "93876",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Unidos da Tijuca conquistou o título do carnaval de 1936. Pontuação final registrada: 39.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Estruturado em uma única estrofe de onze versos com ecos de resposta entre parênteses — \"(tô genial!)\", \"(Meu Borel!)\" —, o samba privilegia o canto responsorial e o clima de euforia. As rimas agudas e sonoras em \"-ão\" (pavão / emoção / ilusão) concentram o clímax emocional no encerramento."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "1 registros na imprensa da época",
+      "texto": "A busca pública por \"Sonhos delirantes\" localizou 1 ocorrência(s) distribuída(s) em 1 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Unidos da Tijuca (1936)",
+      "texto": "Campeã do Grupo Especial de 1936 com 39 pontos (1º lugar entre 11 escolas), a Unidos da Tijuca venceu com \"Sonhos delirantes\", samba de Henrique Mesquita."
+    }
   ]
 }

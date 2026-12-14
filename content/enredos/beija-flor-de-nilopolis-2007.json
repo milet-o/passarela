@@ -238,5 +238,90 @@
       ],
       "glossario_id": "pedra-do-sal"
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "2007",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Contemporânea (2000-2009)",
+      "descricao": "Profissionalização da Cidade do Samba e consolidação do espetáculo moderno na Sapucaí. Desfile da Beija-Flor de Nilópolis no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 2007",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Comissão de Carnaval; compositores: Cláudio Russo, J. Velloso, Gilson Dr e Carlinhos do Detran; intérprete: Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 2007",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Áfricas - Do berço real à corte brasiliana\"",
+      "descricao": "No desfile do Grupo Especial de 2007, disputado por 13 escolas, a Beija-Flor de Nilópolis sagrou-se campeã com 399,3 pontos e conquistou 2 Estandartes de Ouro. A escola manteve regularidade máxima do início ao fim, somando notas próximas ao teto em todos os quesitos avaliados.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 2007",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 13 escolas (Campeã), 399.3 pontos, 2 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Beija-Flor 2007 - Wigder Frota",
+      "ano": 2007,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 2007 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Beija-Flor_2007_-_Wigder_Frota.jpg/1280px-Beija-Flor_2007_-_Wigder_Frota.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Beija-Flor_2007_-_Wigder_Frota.jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Beija-Flor 2007 - Wigder Frota (2)",
+      "ano": 2007,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 2007 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Beija-Flor_2007_-_Wigder_Frota_%282%29.jpg/1280px-Beija-Flor_2007_-_Wigder_Frota_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Beija-Flor_2007_-_Wigder_Frota_(2).jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Beija-Flor 2007 - Wigder Frota (3)",
+      "ano": 2007,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 2007 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Beija-Flor_2007_-_Wigder_Frota_%283%29.jpg/1280px-Beija-Flor_2007_-_Wigder_Frota_%283%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Beija-Flor_2007_-_Wigder_Frota_(3).jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Beija-Flor 2007 - Wigder Frota 2",
+      "ano": 2007,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 2007 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Beija-Flor_2007_-_Wigder_Frota_2.jpg/1280px-Beija-Flor_2007_-_Wigder_Frota_2.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Beija-Flor_2007_-_Wigder_Frota_2.jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Beija-Flor de Nilópolis conquistou o título do carnaval de 2007. Pontuação final registrada: 399.3 pontos. Premiações no Estandarte de Ouro: 2."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba articula solenidade épica e cadência de terreiro com economia narrativa notável. A abertura em invocação grave estabelece o tom litúrgico, enquanto as enumerações rápidas — 'Machado de Xangô, cajado de Oxalá', 'Gamboa, a Pequena África de Obá' — funcionam como estandartes sonoros fáceis de reter pela comunidade. Os dois refrões têm forte contraste rítmico: o central martela o canto jeje com aliteração percussiva, e o final fecha o enredo em clave de afirmação comunitária."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Beija-Flor de Nilópolis (2007)",
+      "texto": "Campeã do Grupo Especial em 2007 com 399,3 pontos e 2 Estandartes de Ouro, a Beija-Flor de Nilópolis transformou a diáspora africana e suas linhagens reais em um épico afro-brasileiro de forte pulso comunitário."
+    }
   ]
 }

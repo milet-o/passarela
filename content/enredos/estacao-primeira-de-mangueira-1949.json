@@ -156,5 +156,52 @@
         "O samba fecha repetindo os quatro nomes apresentados na abertura, recurso simples e eficaz para fixar a homenagem na memória do público."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1949",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1949",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Nelson Sargento e Alfredo Português).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1949",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Apologia aos mestres\"",
+      "descricao": "A Estação Primeira de Mangueira conquistou o título do Grupo Especial em 1949 superando outras 24 escolas (25 participantes no total), conforme a Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1949",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 25 escolas (Campeã).",
+      "destaque": true
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1949."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Em 28 versos curtos agrupados em estrofe única, o samba aposta na repetição estratégica dos nomes próprios como recurso mnemônico. A transcrição histórica preserva ainda a variação 'Miguel Costa' na primeira menção e 'Miguel Couto' nas duas seguintes, evidenciando o caráter oral da transmissão da letra."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1949)",
+      "texto": "Campeã do Grupo Especial em 1949 entre 25 escolas, a Mangueira homenageou quatro grandes nomes da história brasileira — Oswaldo Cruz, Miguel Couto, Rui Barbosa e Ana Néri."
+    }
   ]
 }

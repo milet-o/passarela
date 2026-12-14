@@ -162,5 +162,139 @@
         "Imagem sonora de encerramento que evoca fanfarra e alvorada festiva, coroando o clima teatral do samba."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1979",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Unidos de Vila Isabel no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1979",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Fernando Costa e Sílvio Cunha; compositores: Rodolfo de Souza, Tião Grande, Luiz Carlos da Vila e Jonas Rodrigues; intérprete: Marcos Moran).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1979",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Os Dourados Anos de Carlos Machado\"",
+      "descricao": "A Unidos de Vila Isabel conquistou o 1º lugar na sua disputa de 1979 com 163,0 pontos entre 8 escolas participantes.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1979",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 8 escolas (Campeã), 163.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile-Carnaval-Rio (Unidos de Vila Isabel 1979)",
+      "ano": 1979,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Desfile-Carnaval-Rio_%28Unidos_de_Vila_Isabel_1979%29.jpg/1280px-Desfile-Carnaval-Rio_%28Unidos_de_Vila_Isabel_1979%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Unidos_de_Vila_Isabel_1979).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Vila Isabel 1979)",
+      "ano": 1979,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Desfile-Carnaval-Rio_%28Vila_Isabel_1979%29.jpg/1280px-Desfile-Carnaval-Rio_%28Vila_Isabel_1979%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Vila_Isabel_1979).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Os Dourados Anos de\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1970 a 1979) registra 70 ocorrência(s) exata(s) para \"Os Dourados Anos de\". Primeira ocorrência localizada na página física 29985.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_09&pesq=%22Os%20Dourados%20Anos%20de%22",
+      "bib": "030015_09",
+      "pagfis": "29985",
+      "ocorrencias_acervo": 70,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Os Dourados Anos de\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1970 a 1979) registra 19 ocorrência(s) exata(s) para \"Os Dourados Anos de\". Primeira ocorrência localizada na página física 23233.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_03&pesq=%22Os%20Dourados%20Anos%20de%22",
+      "bib": "154083_03",
+      "pagfis": "23233",
+      "ocorrencias_acervo": 19,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Os Dourados Anos de\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1970 a 1979) registra 25 ocorrência(s) exata(s) para \"Os Dourados Anos de\". Primeira ocorrência localizada na página física 36260.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_11&pesq=%22Os%20Dourados%20Anos%20de%22",
+      "bib": "100439_11",
+      "pagfis": "36260",
+      "ocorrencias_acervo": 25,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Os Dourados Anos de\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1970 a 1979) registra 6 ocorrência(s) exata(s) para \"Os Dourados Anos de\". Primeira ocorrência localizada na página física 41761.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_04&pesq=%22Os%20Dourados%20Anos%20de%22",
+      "bib": "112518_04",
+      "pagfis": "41761",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Os Dourados Anos de\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 14 ocorrência(s) exata(s) para \"Os Dourados Anos de\". Primeira ocorrência localizada na página física 165577.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Os%20Dourados%20Anos%20de%22",
+      "bib": "004120",
+      "pagfis": "165577",
+      "ocorrencias_acervo": 14,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Unidos de Vila Isabel conquistou o título do carnaval de 1979. Pontuação final registrada: 163.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Assinado por um time que inclui Luiz Carlos da Vila, o samba brilha pela melodia sofisticada e pelas rimas musicais e esfuziantes. O refrão 'Oba oba' entrega alegria imediata de teatro de revista, enquanto o bis final ('O Rio amanheceu cantando / Clarins em fá') encerra a narrativa com sensação de apoteose luminosa."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "134 registros na imprensa da época",
+      "texto": "A busca pública por \"Os Dourados Anos de\" localizou 134 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Unidos de Vila Isabel (1979)",
+      "texto": "Campeã em 1979 com 163,0 pontos (entre 8 escolas, sem Estandartes de Ouro), a Unidos de Vila Isabel celebrou a boemia elegante e os espetáculos de Carlos Machado com um clássico samba assinado por Luiz Carlos da Vila e parceiros."
+    }
   ]
 }

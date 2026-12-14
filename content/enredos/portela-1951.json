@@ -128,5 +128,107 @@
         "Criada em 1941, no governo Vargas, com a unificação das aviações do Exército e da Marinha sob o Ministério da Aeronáutica."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1951",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1951",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Lino Manuel dos Reis; compositores: Josias e Chatim).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1951",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"A volta do filho pródigo\"",
+      "descricao": "A Portela conquistou o título do Grupo Especial de 1951, superando 22 concorrentes na disputa que reuniu 23 escolas segundo a Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1951",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 23 escolas (Campeã).",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"A volta do filho pródigo\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1950 a 1959) registra 6 ocorrência(s) exata(s) para \"A volta do filho pródigo\". Primeira ocorrência localizada na página física 9392.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_07&pesq=%22A%20volta%20do%20filho%20pr%C3%B3digo%22",
+      "bib": "030015_07",
+      "pagfis": "9392",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1949 a 1959",
+      "manchete": "Busca indexada: \"A volta do filho pródigo\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1949 a 1959) registra 10 ocorrência(s) exata(s) para \"A volta do filho pródigo\". Primeira ocorrência localizada na página física 1825.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_01&pesq=%22A%20volta%20do%20filho%20pr%C3%B3digo%22",
+      "bib": "154083_01",
+      "pagfis": "1825",
+      "ocorrencias_acervo": 10,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"A volta do filho pródigo\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1950 a 1959) registra 7 ocorrência(s) exata(s) para \"A volta do filho pródigo\". Primeira ocorrência localizada na página física 17.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_02&pesq=%22A%20volta%20do%20filho%20pr%C3%B3digo%22",
+      "bib": "112518_02",
+      "pagfis": "17",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"A volta do filho pródigo\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1950 a 1959) registra 11 ocorrência(s) exata(s) para \"A volta do filho pródigo\". Primeira ocorrência localizada na página física 27455.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_06&pesq=%22A%20volta%20do%20filho%20pr%C3%B3digo%22",
+      "bib": "089842_06",
+      "pagfis": "27455",
+      "ocorrencias_acervo": 11,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1951."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Em 16 versos concisos, o samba apoia-se em rimas fáceis e sonoras em '-ou' ('falou / deixou / triunfou / voltou / deixou') e '-il' ('Brasil / anil / Brasil'). A repetição rítmica facilita o canto imediato do público e reforça a atmosfera de comício festivo em forma de samba."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "34 registros na imprensa da época",
+      "texto": "A busca pública por \"A volta do filho pródigo\" localizou 34 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1951)",
+      "texto": "Campeã do Grupo Especial em 1951 entre 23 escolas, a Portela dedicou seu enredo ao retorno de Getúlio Vargas à presidência da República, evocando leis trabalhistas, Volta Redonda e a FAB."
+    }
   ]
 }

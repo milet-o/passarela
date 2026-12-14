@@ -152,5 +152,121 @@
         "Com a Impressão Régia em 1808, passou a circular a Gazeta do Rio de Janeiro, primeiro periódico impresso regularmente em território brasileiro."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1957",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1957",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Djalma Vogue, Candeia e Joacir; compositores: Candeia, Waldir 59 e Picolino).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1957",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Legados de D. João VI\"",
+      "descricao": "A Portela conquistou o 1º lugar entre 18 escolas no Grupo Especial de 1957, somando 103,0 pontos segundo a Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1957",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 18 escolas (Campeã), 103.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnival in Rio de Janeiro, 1957 (545856-64)",
+      "ano": 1957,
+      "legenda": "Carnival in Rio de Janeiro, 1957, Desfile de Escola de Samba Portela.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Carnival_in_Rio_de_Janeiro%2C_1957_%28545856-64%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnival_in_Rio_de_Janeiro,_1957_(545856-64).jpg",
+      "credito": "Fotógrafo Jorge Nogueira from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Carnival of Rio de Janeiro in the old days, Río-03-03-1957, Portela",
+      "ano": 1957,
+      "legenda": "Carnival of Rio de Janeiro in the old days, Río-03-03-1957, Portela",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Carnival_of_Rio_de_Janeiro_in_the_old_days%2C_R%C3%ADo-03-03-1957%2C_Portela.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnival_of_Rio_de_Janeiro_in_the_old_days,_R%C3%ADo-03-03-1957,_Portela.jpg",
+      "credito": "Mathias Abreu from USA",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1957)",
+      "ano": 1957,
+      "legenda": "Desfile da Escola de Samba Portela (1957)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Desfile_da_Escola_de_Samba_Portela_%281957%29.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281957%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1957).jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1957) - 2",
+      "ano": 1957,
+      "legenda": "Desfile da Escola de Samba Portela (1957)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Desfile_da_Escola_de_Samba_Portela_%281957%29_-_2.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281957%29_-_2.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1957)_-_2.jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Legados de D João VI\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1950 a 1959) registra 1 ocorrência(s) exata(s) para \"Legados de D João VI\". Primeira ocorrência localizada na página física 71219.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_07&pesq=%22Legados%20de%20D%20Jo%C3%A3o%20VI%22",
+      "bib": "030015_07",
+      "pagfis": "71219",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Legados de D João VI\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1950 a 1959) registra 1 ocorrência(s) exata(s) para \"Legados de D João VI\". Primeira ocorrência localizada na página física 75470.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_06&pesq=%22Legados%20de%20D%20Jo%C3%A3o%20VI%22",
+      "bib": "089842_06",
+      "pagfis": "75470",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1957. Pontuação final registrada: 103.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba apresenta versos amplos e vocabulário erudito (\"incomensurável séquito\", \"vulto de notável mérito\"), traço característico da escrita de sambas-enredo históricos dos anos 1950. As rimas internas e finais (séquito/mérito, Nacional/jornal, mil/Brasil) garantem fluência à narrativa extensa."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "2 registros na imprensa da época",
+      "texto": "A busca pública por \"Legados de D João VI\" localizou 2 ocorrência(s) distribuída(s) em 2 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1957)",
+      "texto": "Campeã do Grupo Especial de 1957 (1º lugar entre 18 escolas, com 103,0 pontos), a Portela celebrou as realizações institucionais e culturais de D. João VI no Brasil."
+    }
   ]
 }

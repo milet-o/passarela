@@ -187,5 +187,136 @@
         "A expressão dialoga diretamente com cantigas tradicionais de capoeira, encerrando o samba com impacto percussivo imediato."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1969",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Acadêmicos do Salgueiro no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1969",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Fernando Pamplona e Arlindo Rodrigues; compositores: Bala e Manuel Rosa; intérprete: Elza Soares).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1969",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Bahia de todos os deuses\"",
+      "descricao": "O Acadêmicos do Salgueiro venceu o Grupo Especial de 1969 em 1º lugar entre 10 escolas, totalizando 129,0 pontos.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1969",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 129.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Acadêmicos do Salgueiro, 1969",
+      "ano": 1969,
+      "legenda": "Acadêmicos do Salgueiro, 1969",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Acad%C3%AAmicos_do_Salgueiro%2C_1969.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Acad%C3%AAmicos_do_Salgueiro,_1969.jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Acadêmicos do Salgueiro, 1969 (2)",
+      "ano": 1969,
+      "legenda": "Acadêmicos do Salgueiro, 1969",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Acad%C3%AAmicos_do_Salgueiro%2C_1969_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Acad%C3%AAmicos_do_Salgueiro,_1969_(2).jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "CARNAVAIS Dantas Emoções - Salgueiro 1969",
+      "ano": 1969,
+      "legenda": "SÉRIE CARNAVAIS Dantas Emoções - Desfile do Salgueiro em 1969. Desfile na Candelária, Centro do RJ.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Salgueiro_1969.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Salgueiro_1969.jpg",
+      "credito": "Eurico Dantas from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Bahia de todos os deuses\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1960 a 1969) registra 21 ocorrência(s) exata(s) para \"Bahia de todos os deuses\". Primeira ocorrência localizada na página física 122034.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_08&pesq=%22Bahia%20de%20todos%20os%20deuses%22",
+      "bib": "030015_08",
+      "pagfis": "122034",
+      "ocorrencias_acervo": 21,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Bahia de todos os deuses\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1960 a 1969) registra 10 ocorrência(s) exata(s) para \"Bahia de todos os deuses\". Primeira ocorrência localizada na página física 36306.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_02&pesq=%22Bahia%20de%20todos%20os%20deuses%22",
+      "bib": "154083_02",
+      "pagfis": "36306",
+      "ocorrencias_acervo": 10,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Bahia de todos os deuses\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1960 a 1969) registra 8 ocorrência(s) exata(s) para \"Bahia de todos os deuses\". Primeira ocorrência localizada na página física 41643.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_03&pesq=%22Bahia%20de%20todos%20os%20deuses%22",
+      "bib": "112518_03",
+      "pagfis": "41643",
+      "ocorrencias_acervo": 8,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Bahia de todos os deuses\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1960 a 1969) registra 29 ocorrência(s) exata(s) para \"Bahia de todos os deuses\". Primeira ocorrência localizada na página física 96972.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_07&pesq=%22Bahia%20de%20todos%20os%20deuses%22",
+      "bib": "089842_07",
+      "pagfis": "96972",
+      "ocorrencias_acervo": 29,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Acadêmicos do Salgueiro conquistou o título do carnaval de 1969. Pontuação final registrada: 129.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba equilibra elegância descritiva e pulso popular. As rimas claras e a enumeração rápida de lugares e riquezas conduzem naturalmente ao ponto alto rítmico final, onde o canto em onomatopeia (\"Zum, zum, zum\") sintetiza a energia física da capoeira."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "68 registros na imprensa da época",
+      "texto": "A busca pública por \"Bahia de todos os deuses\" localizou 68 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Acadêmicos do Salgueiro (1969)",
+      "texto": "Campeão do Grupo Especial em 1969 com 129,0 pontos (1º de 10 escolas), o Salgueiro exaltou a história, a fé e a cultura popular da Bahia com voz marcante de Elza Soares."
+    }
   ]
 }

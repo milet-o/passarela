@@ -128,5 +128,95 @@
         "O fecho sintetiza o espírito de 'Motivos patrióticos'. Assim como em 1943 e 1944, a ficha técnica do desfile atribui o papel de carnavalesco à Liga de Defesa Nacional, entidade cívica que patrocinava temas nacionalistas nos desfiles do período."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1945",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1945",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Liga de Defesa Nacional; compositores: Zé Barriga Dura e Nilton Batatinha).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1945",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Motivos patrióticos\"",
+      "descricao": "A Portela venceu o Grupo Especial de 1945, ficando em 1º lugar entre apenas 2 escolas registradas na apuração consultada. Não há registro de pontuação detalhada, quesitos individuais ou Estandarte de Ouro para este ano na base utilizada.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1945",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 2 escolas (Campeã).",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1940 a 1949",
+      "manchete": "Busca indexada: \"Motivos patrióticos\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1940 a 1949) registra 5 ocorrência(s) exata(s) para \"Motivos patrióticos\". Primeira ocorrência localizada na página física 543.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_06&pesq=%22Motivos%20patri%C3%B3ticos%22",
+      "bib": "030015_06",
+      "pagfis": "543",
+      "ocorrencias_acervo": 5,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1940 a 1949",
+      "manchete": "Busca indexada: \"Motivos patrióticos\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1940 a 1949) registra 9 ocorrência(s) exata(s) para \"Motivos patrióticos\". Primeira ocorrência localizada na página física 523.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_05&pesq=%22Motivos%20patri%C3%B3ticos%22",
+      "bib": "089842_05",
+      "pagfis": "523",
+      "ocorrencias_acervo": 9,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1931 a 1949",
+      "manchete": "Busca indexada: \"Motivos patrióticos\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1931 a 1949) registra 1 ocorrência(s) exata(s) para \"Motivos patrióticos\". Primeira ocorrência localizada na página física 40097.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_01&pesq=%22Motivos%20patri%C3%B3ticos%22",
+      "bib": "112518_01",
+      "pagfis": "40097",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1945."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba estrutura-se em duas estrofes curtas com métrica próxima da marcha cívica e do samba-enredo embrionário dos anos 1940. O recurso às rimas internas e ao encadeamento sonoro em \"azul / anil / Brasil\" cria um fecho de fácil memorização na primeira estrofe, enquanto a repetição do sufixo \"-eira\" (fronteira / inteira / bandeira) sustenta a cadência marcial da segunda parte."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "15 registros na imprensa da época",
+      "texto": "A busca pública por \"Motivos patrióticos\" localizou 15 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1945)",
+      "texto": "Campeã do Grupo Especial de 1945 (1º lugar entre 2 escolas), a Portela apresentou \"Motivos patrióticos\", samba de exaltação cívica em tempos de guerra assinado por Zé Barriga Dura e Nilton Batatinha sob orientação da Liga de Defesa Nacional."
+    }
   ]
 }

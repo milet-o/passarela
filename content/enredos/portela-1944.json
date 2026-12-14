@@ -128,5 +128,95 @@
         "Adjetivo de forte circulação nos hinos e manuais cívicos da década de 1940, associado à coragem e à prontidão da população diante da Segunda Guerra Mundial."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1944",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1944",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Liga de Defesa Nacional; compositores: Ventura).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1944",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Brasil glorioso\"",
+      "descricao": "A Portela sagrou-se campeã do Grupo Especial em 1944, alcançando a 1ª colocação entre 2 escolas registradas na apuração. A base consultada não traz detalhamento de pontos ou quesitos, e o prêmio Estandarte de Ouro só seria criado décadas depois.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1944",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 2 escolas (Campeã).",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1940 a 1949",
+      "manchete": "Busca indexada: \"Brasil glorioso\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1940 a 1949) registra 20 ocorrência(s) exata(s) para \"Brasil glorioso\". Primeira ocorrência localizada na página física 1424.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_06&pesq=%22Brasil%20glorioso%22",
+      "bib": "030015_06",
+      "pagfis": "1424",
+      "ocorrencias_acervo": 20,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1940 a 1949",
+      "manchete": "Busca indexada: \"Brasil glorioso\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1940 a 1949) registra 3 ocorrência(s) exata(s) para \"Brasil glorioso\". Primeira ocorrência localizada na página física 12824.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_05&pesq=%22Brasil%20glorioso%22",
+      "bib": "089842_05",
+      "pagfis": "12824",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1931 a 1949",
+      "manchete": "Busca indexada: \"Brasil glorioso\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1931 a 1949) registra 4 ocorrência(s) exata(s) para \"Brasil glorioso\". Primeira ocorrência localizada na página física 75.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_01&pesq=%22Brasil%20glorioso%22",
+      "bib": "112518_01",
+      "pagfis": "75",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1944."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba apoia-se em duas sextilhas paralelas encerradas por versos-refrão quase idênticos (\"Ó pátria amada, terra adorada...\"). Esse paralelismo aproxima a letra da estrutura de hino popular, facilitando o canto coletivo. A escolha de adjetivos clássicos — glorioso, colosso, varonil — evidencia a forte influência da tradição escolar e ufanista do período."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "27 registros na imprensa da época",
+      "texto": "A busca pública por \"Brasil glorioso\" localizou 27 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1944)",
+      "texto": "Campeã do Grupo Especial de 1944 (1º lugar entre 2 escolas), a Portela levou à avenida \"Brasil glorioso\", samba de Ventura concebido sob a orientação cívica da Liga de Defesa Nacional."
+    }
   ]
 }

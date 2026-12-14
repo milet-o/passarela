@@ -136,5 +136,109 @@
         "O fecho transfere a narrativa dos heróis individuais para os emblemas coletivos — hinos e bandeira — encerrando o desfile em clima de apoteose cívica."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1953",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1953",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Lino Manuel dos Reis; compositores: Candeia e Altair Prego).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1953",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Seis Datas Magnas\"",
+      "descricao": "A Portela venceu o Carnaval de 1953 no Grupo Especial com 400 pontos, superando outras 25 agremiações segundo os registros da Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1953",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 26 escolas (Campeã), 400.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1953)",
+      "ano": 1953,
+      "legenda": "Desfile da Escola de Samba Portela (1953)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Desfile_da_Escola_de_Samba_Portela_%281953%29.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281953%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1953).jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1953) - 2",
+      "ano": 1953,
+      "legenda": "Desfile da Escola de Samba Portela (1953)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Desfile_da_Escola_de_Samba_Portela_%281953%29_-_2.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281953%29_-_2.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1953)_-_2.jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1953) - 3",
+      "ano": 1953,
+      "legenda": "Desfile da Escola de Samba Portela (1953)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Desfile_da_Escola_de_Samba_Portela_%281953%29_-_3.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281953%29_-_3.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1953)_-_3.jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1953) - 4",
+      "ano": 1953,
+      "legenda": "Desfile da Escola de Samba Portela (1953)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Desfile_da_Escola_de_Samba_Portela_%281953%29_-_4.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281953%29_-_4.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1953)_-_4.jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Seis Datas Magnas\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 2 ocorrência(s) exata(s) para \"Seis Datas Magnas\". Primeira ocorrência localizada na página física 181430.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Seis%20Datas%20Magnas%22",
+      "bib": "004120",
+      "pagfis": "181430",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1953. Pontuação final registrada: 400.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Dividido em duas estrofes na transcrição de referência, o samba utiliza versos de fôlego mais longo na primeira parte — quase em cadência de crônica cantada — e acelera em frases curtas e rimadas na segunda ('criados / amada / aclamada / desfraldada'). Essa economia verbal privilegia a clareza histórica sem perder o balanço."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "2 registros na imprensa da época",
+      "texto": "A busca pública por \"Seis Datas Magnas\" localizou 2 ocorrência(s) distribuída(s) em 1 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1953)",
+      "texto": "Campeã de 1953 com 400 pontos entre 26 escolas, a Portela celebrou seis marcos da história nacional no samba que marcou a estreia vitoriosa de Candeia como compositor de enredo."
+    }
   ]
 }

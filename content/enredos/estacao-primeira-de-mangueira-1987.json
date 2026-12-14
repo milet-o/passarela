@@ -199,5 +199,157 @@
         "Referência direta ao poema 'O elefante', de 'A rosa do povo' (1945), no qual o eu lírico fabrica um elefante de recursos mínimos em busca de afeto e compreensão."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1987",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1987",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Júlio Matos; compositores: Rody, Verinha e Bira do Ponto; intérprete: José Bispo Clementino dos Santos (Jamelão)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1987",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"No reino das palavras, Carlos Drummond de Andrade\"",
+      "descricao": "A Mangueira sagrou-se campeã do Grupo Especial de 1987 com 224,0 pontos, superando as demais 15 concorrentes da elite, e conquistou 1 Estandarte de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1987",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 16 escolas (Campeã), 224.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnaval 1987 - Mangueira (RJ)",
+      "ano": 1987,
+      "legenda": "Carnaval 1987 - Mangueira (RJ)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Carnaval_1987_-_Mangueira_%28RJ%29.jpg/1280px-Carnaval_1987_-_Mangueira_%28RJ%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval_1987_-_Mangueira_(RJ).jpg",
+      "credito": "João Cordeiro Jr from São Paulo, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Carnaval 1987 - R.J. - Brasil. Mangueira",
+      "ano": 1987,
+      "legenda": "Carnaval 1987 - R.J. / Brasil. Mangueira - MARCELO REGUA",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Carnaval_1987_-_R.J._-_Brasil._Mangueira.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval_1987_-_R.J._-_Brasil._Mangueira.jpg",
+      "credito": "Marcelo Regua from Rio de Janeiro, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sap...",
+      "ano": 1987,
+      "legenda": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1987",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1987.jpg/1280px-Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1987.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1987.jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile de Carnaval Mangueira 1987 no Sambodromo",
+      "ano": 1987,
+      "legenda": "Desfile de Carnaval Mangueira 1987 no Sambodromo (Otávio Magalhães)",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Desfile_de_Carnaval_Mangueira_1987_no_Sambodromo.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_de_Carnaval_Mangueira_1987_no_Sambodromo.jpg",
+      "credito": "Otávio Magalhães from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"No reino das palavras\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 5 ocorrência(s) exata(s) para \"No reino das palavras\". Primeira ocorrência localizada na página física 64594.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22No%20reino%20das%20palavras%22",
+      "bib": "030015_10",
+      "pagfis": "64594",
+      "ocorrencias_acervo": 5,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"No reino das palavras\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 6 ocorrência(s) exata(s) para \"No reino das palavras\". Primeira ocorrência localizada na página física 22547.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22No%20reino%20das%20palavras%22",
+      "bib": "154083_04",
+      "pagfis": "22547",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"No reino das palavras\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1980 a 1989) registra 2 ocorrência(s) exata(s) para \"No reino das palavras\". Primeira ocorrência localizada na página física 54769.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22No%20reino%20das%20palavras%22",
+      "bib": "100439_12",
+      "pagfis": "54769",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"No reino das palavras\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1980 a 1989) registra 7 ocorrência(s) exata(s) para \"No reino das palavras\". Primeira ocorrência localizada na página física 39127.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22No%20reino%20das%20palavras%22",
+      "bib": "112518_05",
+      "pagfis": "39127",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"No reino das palavras\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 2 ocorrência(s) exata(s) para \"No reino das palavras\". Primeira ocorrência localizada na página física 243677.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22No%20reino%20das%20palavras%22",
+      "bib": "004120",
+      "pagfis": "243677",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1987. Pontuação final registrada: 224.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba de Rody, Verinha e Bira do Ponto aposta na leveza melódica e em imagens diretas, fáceis de cantar pelo grande público. A alternância entre versos curtos de forte apelo visual (como a enumeração de Dom Quixote, Zé Pereira e Charlie Chaplin) e passagens mais líricas traduz o espírito da poesia drummondiana em cadência de samba de morro."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "22 registros na imprensa da época",
+      "texto": "A busca pública por \"No reino das palavras\" localizou 22 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1987)",
+      "texto": "Campeã do Grupo Especial em 1987 (224,0 pontos entre 16 escolas) e vencedora de 1 Estandarte de Ouro, a Mangueira levou para a avenida o universo poético de Carlos Drummond de Andrade."
+    }
   ]
 }

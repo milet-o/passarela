@@ -189,5 +189,145 @@
         "O último verso transforma a Estação Primeira de Mangueira em espaço de coroação e dignidade, onde a cultura negra reina soberana."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1988",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1988",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Júlio Matos; compositores: Hélio Turco, Jurandir e Alvinho; intérprete: José Bispo Clementino dos Santos (Jamelão)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1988",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"100 anos de liberdade, realidade ou ilusão?\"",
+      "descricao": "A Estação Primeira de Mangueira conquistou o vice-campeonato do Grupo Especial de 1988 entre 16 agremiações, somando 223,0 pontos (nenhum Estandarte de Ouro registrado no ano).",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1988",
+      "fase": "Resultado",
+      "titulo": "Classificação final (2º lugar)",
+      "descricao": "Resultado oficial registrado no acervo: 2º lugar entre 16 escolas, 223.0 pontos.",
+      "destaque": false
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sap...",
+      "ano": 1988,
+      "legenda": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1988",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1988.jpg/1280px-Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1988.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1988.jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sap...",
+      "ano": 1988,
+      "legenda": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1988",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1988_%282%29.jpg/1280px-Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1988_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1988_(2).jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Estação P de Mangueira 1988",
+      "ano": 1988,
+      "legenda": "Mangueira 1988 Foto: Ricardo Leoni",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Esta%C3%A7%C3%A3o_P_de_Mangueira_1988.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_P_de_Mangueira_1988.jpg",
+      "credito": "Ricardo Leoni",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Estação Primeira de Mangueira 1988 - Wigder Frota",
+      "ano": 1988,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 1988 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_1988_-_Wigder_Frota.jpg/1280px-Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_1988_-_Wigder_Frota.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_1988_-_Wigder_Frota.jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"100 anos de liberdade\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 10 ocorrência(s) exata(s) para \"100 anos de liberdade\". Primeira ocorrência localizada na página física 111007.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22100%20anos%20de%20liberdade%22",
+      "bib": "030015_10",
+      "pagfis": "111007",
+      "ocorrencias_acervo": 10,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"100 anos de liberdade\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 6 ocorrência(s) exata(s) para \"100 anos de liberdade\". Primeira ocorrência localizada na página física 33412.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22100%20anos%20de%20liberdade%22",
+      "bib": "154083_04",
+      "pagfis": "33412",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"100 anos de liberdade\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1980 a 1989) registra 2 ocorrência(s) exata(s) para \"100 anos de liberdade\". Primeira ocorrência localizada na página física 66646.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22100%20anos%20de%20liberdade%22",
+      "bib": "100439_12",
+      "pagfis": "66646",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"100 anos de liberdade\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1980 a 1989) registra 1 ocorrência(s) exata(s) para \"100 anos de liberdade\". Primeira ocorrência localizada na página física 45698.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22100%20anos%20de%20liberdade%22",
+      "bib": "112518_05",
+      "pagfis": "45698",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "2º lugar em 1988",
+      "texto": "Classificação oficial de 2º lugar no carnaval de 1988. Pontuação final registrada: 223.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Hélio Turco, Jurandir e Alvinho compuseram um samba de arquitetura impecável, que cresce dramaticamente das perguntas hesitantes ('Será...') à denúncia explícita do refrão ('Livre do açoite da senzala / Preso na miséria da favela'). Na interpretação solene e vigorosa de Jamelão, cada verso soa como manifesto histórico."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "19 registros na imprensa da época",
+      "texto": "A busca pública por \"100 anos de liberdade\" localizou 19 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1988)",
+      "texto": "Vice-campeã do Grupo Especial de 1988 com 223,0 pontos, a Mangueira marcou o centenário da Lei Áurea com uma das perguntas mais contundentes da história do samba-enredo brasileiro."
+    }
   ]
 }

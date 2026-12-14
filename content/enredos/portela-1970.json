@@ -188,5 +188,136 @@
         "A entrada do saci pererê conclui o samba em tom bem-humorado e ágil, conectando as lendas amazônicas ao folclore nacional mais amplo."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1970",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1970",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Clóvis Bornay e Arnaldo Pederneiras; compositores: Catoni, Jabolo e Waltenir; intérprete: Sílvio Pereira da Silva (Silvinho da Portela)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1970",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Lendas e mistérios da Amazônia\"",
+      "descricao": "A Portela venceu o Grupo Especial em 1970, alcançando o 1º lugar entre 10 escolas com 88,0 pontos.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1970",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 88.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Portela, 1970",
+      "ano": 1970,
+      "legenda": "Portela, 1970",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Portela%2C_1970.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Portela,_1970.jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Portela, 1970 (2)",
+      "ano": 1970,
+      "legenda": "Portela, 1970",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Portela%2C_1970_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Portela,_1970_(2).jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Portela, 1970 (4)",
+      "ano": 1970,
+      "legenda": "Portela, 1970",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Portela%2C_1970_%284%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Portela,_1970_(4).jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Lendas e mistérios da Amazônia\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1970 a 1979) registra 20 ocorrência(s) exata(s) para \"Lendas e mistérios da Amazônia\". Primeira ocorrência localizada na página física 178210.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_09&pesq=%22Lendas%20e%20mist%C3%A9rios%20da%20Amaz%C3%B4nia%22",
+      "bib": "030015_09",
+      "pagfis": "178210",
+      "ocorrencias_acervo": 20,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Lendas e mistérios da Amazônia\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1970 a 1979) registra 3 ocorrência(s) exata(s) para \"Lendas e mistérios da Amazônia\". Primeira ocorrência localizada na página física 377.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_03&pesq=%22Lendas%20e%20mist%C3%A9rios%20da%20Amaz%C3%B4nia%22",
+      "bib": "154083_03",
+      "pagfis": "377",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Lendas e mistérios da Amazônia\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1970 a 1979) registra 1 ocorrência(s) exata(s) para \"Lendas e mistérios da Amazônia\". Primeira ocorrência localizada na página física 622.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_04&pesq=%22Lendas%20e%20mist%C3%A9rios%20da%20Amaz%C3%B4nia%22",
+      "bib": "112518_04",
+      "pagfis": "622",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Lendas e mistérios da Amazônia\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 8 ocorrência(s) exata(s) para \"Lendas e mistérios da Amazônia\". Primeira ocorrência localizada na página física 103079.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Lendas%20e%20mist%C3%A9rios%20da%20Amaz%C3%B4nia%22",
+      "bib": "004120",
+      "pagfis": "103079",
+      "ocorrencias_acervo": 8,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1970. Pontuação final registrada: 88.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A composição usa marcadores da oralidade (\"Dizem que\", \"E dizem mais\") para costurar lendas distintas sem perder unidade. A cadência mais sentimental nas cenas de amor trágico contrasta eficazmente com o encerramento acelerado e travesso de \"Ô esquindô lá, lá\"."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "32 registros na imprensa da época",
+      "texto": "A busca pública por \"Lendas e mistérios da Amazônia\" localizou 32 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1970)",
+      "texto": "Campeã do Grupo Especial em 1970 com 88,0 pontos (1º de 10 escolas), a Portela encantou a avenida ao reunir lendas amazônicas em uma narrativa lírica e vibrante."
+    }
   ]
 }

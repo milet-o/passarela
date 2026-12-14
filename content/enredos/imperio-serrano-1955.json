@@ -135,5 +135,95 @@
         "A antítese resume a dupla face de Caxias exaltada pelo samba: o comandante militar nos campos de batalha e o estadista político nos momentos de pacificação."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1955",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Império Serrano no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1955",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Silas de Oliveira, Mano Décio da Viola e João Fabrício).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1955",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Exaltação a Caxias\"",
+      "descricao": "O Império Serrano conquistou o 1º lugar entre 20 escolas na elite do Carnaval carioca de 1955, somando 174,0 pontos segundo o resultado registrado na Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1955",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 20 escolas (Campeã), 174.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Exaltação a Caxias\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1950 a 1959) registra 1 ocorrência(s) exata(s) para \"Exaltação a Caxias\". Primeira ocorrência localizada na página física 91715.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_07&pesq=%22Exalta%C3%A7%C3%A3o%20a%20Caxias%22",
+      "bib": "030015_07",
+      "pagfis": "91715",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1949 a 1959",
+      "manchete": "Busca indexada: \"Exaltação a Caxias\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1949 a 1959) registra 1 ocorrência(s) exata(s) para \"Exaltação a Caxias\". Primeira ocorrência localizada na página física 33703.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_01&pesq=%22Exalta%C3%A7%C3%A3o%20a%20Caxias%22",
+      "bib": "154083_01",
+      "pagfis": "33703",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Exaltação a Caxias\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1950 a 1959) registra 6 ocorrência(s) exata(s) para \"Exaltação a Caxias\". Primeira ocorrência localizada na página física 4752.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_06&pesq=%22Exalta%C3%A7%C3%A3o%20a%20Caxias%22",
+      "bib": "089842_06",
+      "pagfis": "4752",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Império Serrano conquistou o título do carnaval de 1955. Pontuação final registrada: 174.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A letra combina precisão biográfica na abertura com abstrações morais de tom elevado (\"opulenta galhardia\", \"civismo\", \"patriotismo\", \"casta primazia\"). A tríade final (\"encerra / guerra / militar\") fecha o samba com firmeza rítmica."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "8 registros na imprensa da época",
+      "texto": "A busca pública por \"Exaltação a Caxias\" localizou 8 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Império Serrano (1955)",
+      "texto": "Campeão na elite do Carnaval carioca de 1955 (1º lugar entre 20 escolas, com 174,0 pontos), o Império Serrano consagrou \"Exaltação a Caxias\" com Silas, Mano Décio e João Fabrício."
+    }
   ]
 }

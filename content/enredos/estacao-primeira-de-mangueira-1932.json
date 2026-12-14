@@ -109,5 +109,95 @@
         "Expressão popular que designa um esforço inútil — bater no ferro frio não o molda. O fecho ancora a letra curta na oralidade das ruas e dos terreiros de samba."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1932",
+      "fase": "Contexto",
+      "titulo": "Praça Onze (1932-1935)",
+      "descricao": "Primeiros concursos oficiais das escolas de samba na Praça Onze. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1932",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: 1. Carlos Cachaça e Cartola / 2. Gradim).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1932",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Na Floresta\"",
+      "descricao": "A Estação Primeira de Mangueira sagrou-se campeã do Grupo Especial em 1932, conquistando o 1º lugar entre 5 escolas registradas na apuração. Não há detalhamento de pontos ou quesitos na base consultada.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1932",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 5 escolas (Campeã).",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1930 a 1939",
+      "manchete": "Busca indexada: \"Na Floresta\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1930 a 1939) registra 4432 ocorrência(s) exata(s) para \"Na Floresta\". Primeira ocorrência localizada na página física 114.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_05&pesq=%22Na%20Floresta%22",
+      "bib": "030015_05",
+      "pagfis": "114",
+      "ocorrencias_acervo": 4432,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1930 a 1939",
+      "manchete": "Busca indexada: \"Na Floresta\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1930 a 1939) registra 3628 ocorrência(s) exata(s) para \"Na Floresta\". Primeira ocorrência localizada na página física 2.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_04&pesq=%22Na%20Floresta%22",
+      "bib": "089842_04",
+      "pagfis": "2",
+      "ocorrencias_acervo": 3628,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1931 a 1949",
+      "manchete": "Busca indexada: \"Na Floresta\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1931 a 1949) registra 1359 ocorrência(s) exata(s) para \"Na Floresta\". Primeira ocorrência localizada na página física 158.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_01&pesq=%22Na%20Floresta%22",
+      "bib": "112518_01",
+      "pagfis": "158",
+      "ocorrencias_acervo": 1359,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1932."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A sextilha preservada obedece à concisão dos sambas de roda e de terreiro dos primeiros carnavais. Com rimas simples e diretas (ninho / caminho, brio / frio), a composição condensa em poucas sílabas uma cena dramática completa, sem refrões extensos ou seções explicativas."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "9419 registros na imprensa da época",
+      "texto": "A busca pública por \"Na Floresta\" localizou 9419 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1932)",
+      "texto": "Campeã do Grupo Especial de 1932 (1º lugar entre 5 escolas), a Estação Primeira de Mangueira venceu com \"Na Floresta\", primeiro desfile competitivo registrado na série, com sambas atribuídos a Carlos Cachaça e Cartola e a Gradim."
+    }
   ]
 }

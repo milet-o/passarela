@@ -104,5 +104,82 @@
         "Lacrimário é um pequeno vaso destinado na Antiguidade a recolher lágrimas. O termo erudito, em rima rica com 'santuário', ilustra a ambição poética de compositores como Bibi e Chatim."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1941",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1941",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Paulo da Portela e Lino Manuel; compositores: Bibi e Chatim).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1941",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Dez anos de glórias\"",
+      "descricao": "A Portela venceu o Grupo Especial de 1941 com 410,0 pontos, ficando em 1º lugar entre 17 escolas participantes. A base consultada não detalha notas por quesito.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1941",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 17 escolas (Campeã), 410.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1941)",
+      "ano": 1941,
+      "legenda": "Desfile da Escola de Samba Portela (1941)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Desfile_da_Escola_de_Samba_Portela_%281941%29.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281941%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1941).jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1940 a 1949",
+      "manchete": "Busca indexada: \"Dez anos de glórias\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1940 a 1949) registra 1 ocorrência(s) exata(s) para \"Dez anos de glórias\". Primeira ocorrência localizada na página física 43462.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_05&pesq=%22Dez%20anos%20de%20gl%C3%B3rias%22",
+      "bib": "089842_05",
+      "pagfis": "43462",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1941. Pontuação final registrada: 410.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O fragmento preservado funciona como uma pequena joia de lirismo melancólico. A pausa dramática logo no primeiro verso (\"Vem...\") prepara o andamento dolente, sustentado pela oposição entre a felicidade perdida e a imagem sacra do \"santuário\". O uso da palavra erudita \"lacrimário\" demonstra o apreço dos sambistas da época por um vocabulário nobre e elevado."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "1 registros na imprensa da época",
+      "texto": "A busca pública por \"Dez anos de glórias\" localizou 1 ocorrência(s) distribuída(s) em 1 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1941)",
+      "texto": "Campeã do Grupo Especial de 1941 com 410 pontos (1º lugar entre 17 escolas), a Portela desfilou com o enredo \"Dez anos de glórias\". A letra-fonte preservada traz um breve trecho lírico de Bibi e Chatim."
+    }
   ]
 }

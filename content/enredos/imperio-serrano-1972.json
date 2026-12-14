@@ -157,5 +157,81 @@
         "O refrão aposta na repetição rítmica e no humor direto, favorecendo o canto em uníssono da escola e das arquibancadas."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1972",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Império Serrano no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1972",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Fernando Pinto; compositores: Wilson Diabo, Heitor Rocha e Maneco; intérprete: Marlene).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1972",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Alô, alô, taí Carmem Miranda\"",
+      "descricao": "O Império Serrano sagrou-se campeão da elite do carnaval carioca em 1972, em 1º lugar entre 12 escolas, com 68,0 pontos.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1972",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 12 escolas (Campeã), 68.0 pontos, 4 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Alô, Alô, Taí, Carmem Miranda",
+      "ano": 1972,
+      "legenda": "Homenagem do Império Serrano a Carmem Miranda. Foto de arquivo. Em 1972.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Al%C3%B4%2C_Al%C3%B4%2C_Ta%C3%AD%2C_Carmem_Miranda.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Al%C3%B4,_Al%C3%B4,_Ta%C3%AD,_Carmem_Miranda.jpg",
+      "credito": "Andre Lucco",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Carnaval, Rio de Janeiro, 1972, Império Serrano (48088231277)",
+      "ano": 1972,
+      "legenda": "Carnaval, Rio de Janeiro, 1972, Império Serrano.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Carnaval%2C_Rio_de_Janeiro%2C_1972%2C_Imp%C3%A9rio_Serrano_%2848088231277%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval,_Rio_de_Janeiro,_1972,_Imp%C3%A9rio_Serrano_(48088231277).jpg",
+      "credito": "André Wanderley",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Marlene e Abílio Martins no desfile do Império Serrano, Rio, 1972",
+      "ano": 1972,
+      "legenda": "Marlene e Abílio Martins no desfile do Império Serrano, Rio, 1972",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Marlene_e_Ab%C3%ADlio_Martins_no_desfile_do_Imp%C3%A9rio_Serrano%2C_Rio%2C_1972.jpg/1280px-Marlene_e_Ab%C3%ADlio_Martins_no_desfile_do_Imp%C3%A9rio_Serrano%2C_Rio%2C_1972.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Marlene_e_Ab%C3%ADlio_Martins_no_desfile_do_Imp%C3%A9rio_Serrano,_Rio,_1972.jpg",
+      "credito": "Tadeu Lubambo from Recife, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Império Serrano conquistou o título do carnaval de 1972. Pontuação final registrada: 68.0 pontos. Premiações no Estandarte de Ouro: 4."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba de 1972 é exemplar na economia verbal e no uso da coloquialidade. O salto de \"Pandeiro, camisa listrada\" para \"Que grilo é esse?\" cria um curto-circuito entre a memória dos anos 1930-1940 e a juventude carioca do início dos anos 1970, preparando o terreno para um refrão extremamente popular e fácil de memorizar."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Império Serrano (1972)",
+      "texto": "Campeão da elite do carnaval carioca em 1972 com 68,0 pontos (1º de 12 escolas) e 4 Estandartes de Ouro, o Império Serrano celebrou Carmen Miranda com um samba ágil e comunicativo."
+    }
   ]
 }

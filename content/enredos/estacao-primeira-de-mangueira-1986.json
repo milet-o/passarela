@@ -201,5 +201,157 @@
         "Pratos icônicos da culinária afro-baiana ligados tanto ao cotidiano de Salvador quanto à ritualística e às cantigas populares."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1986",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1986",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Júlio Matos; compositores: Ivo Meirelles, Paulinho e Lula; intérprete: Jamelão e Lula).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1986",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Caymmi mostra ao mundo o que a Bahia tem e a Mangueira também\"",
+      "descricao": "A Estação Primeira de Mangueira conquistou o título do Grupo Especial de 1986 com 214,0 pontos entre 15 escolas e recebeu 1 Estandarte de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1986",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 15 escolas (Campeã), 214.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Caymmi na Mangueira",
+      "ano": 1986,
+      "legenda": "CAYMMI NA MANGUEIRA - MARCO VOASS",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Caymmi_na_Mangueira.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Caymmi_na_Mangueira.jpg",
+      "credito": "Marco Voass from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Estação Primeira de Mangueira - 1986",
+      "ano": 1986,
+      "legenda": "10.02.1986 - Fotografo Luiz Pinto - Desfile da Escola de Samba Estação Primeira de Mangueira, com o enredo \"CAYMMI MOSTRA AO MUNDO O QUE A BAHIA TEM E A MANGUEIRA TAMBÉM\", do carnavalesco Júlio Matos.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_1986.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_1986.jpg",
+      "credito": "Luiz Pinto from Rio de Janeiro, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sap...",
+      "ano": 1986,
+      "legenda": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1986",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1986.jpg/1280px-Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1986.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1986.jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sap...",
+      "ano": 1986,
+      "legenda": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1986",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1986_%282%29.jpg/1280px-Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1986_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1986_(2).jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Caymmi mostra ao mundo\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 12 ocorrência(s) exata(s) para \"Caymmi mostra ao mundo\". Primeira ocorrência localizada na página física 157586.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22Caymmi%20mostra%20ao%20mundo%22",
+      "bib": "030015_10",
+      "pagfis": "157586",
+      "ocorrencias_acervo": 12,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Caymmi mostra ao mundo\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 4 ocorrência(s) exata(s) para \"Caymmi mostra ao mundo\". Primeira ocorrência localizada na página física 21731.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22Caymmi%20mostra%20ao%20mundo%22",
+      "bib": "154083_04",
+      "pagfis": "21731",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Caymmi mostra ao mundo\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1980 a 1989) registra 2 ocorrência(s) exata(s) para \"Caymmi mostra ao mundo\". Primeira ocorrência localizada na página física 51614.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22Caymmi%20mostra%20ao%20mundo%22",
+      "bib": "100439_12",
+      "pagfis": "51614",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Caymmi mostra ao mundo\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1980 a 1989) registra 6 ocorrência(s) exata(s) para \"Caymmi mostra ao mundo\". Primeira ocorrência localizada na página física 29549.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22Caymmi%20mostra%20ao%20mundo%22",
+      "bib": "112518_05",
+      "pagfis": "29549",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Caymmi mostra ao mundo\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 3 ocorrência(s) exata(s) para \"Caymmi mostra ao mundo\". Primeira ocorrência localizada na página física 236410.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Caymmi%20mostra%20ao%20mundo%22",
+      "bib": "004120",
+      "pagfis": "236410",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1986. Pontuação final registrada: 214.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba de Ivo Meirelles, Paulinho e Lula equilibra lirismo marítimo e explosão de refrão. A cadência envolvente da primeira parte prepara o terreno para versos curtos e marcantes na terceira estrofe ('Lua cheia / Leva a jangada pro mar'), que se tornaram imediatamente memoráveis na voz de Jamelão."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "27 registros na imprensa da época",
+      "texto": "A busca pública por \"Caymmi mostra ao mundo\" localizou 27 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1986)",
+      "texto": "Campeã do Grupo Especial em 1986 (214,0 pontos entre 15 escolas) e vencedora de 1 Estandarte de Ouro, a Mangueira exaltou Dorival Caymmi e a cultura afro-baiana em um desfile quase perfeito nos quesitos."
+    }
   ]
 }

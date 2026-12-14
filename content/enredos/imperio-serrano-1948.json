@@ -114,5 +114,52 @@
         "O verso conecta o homenageado à Bahia, estado natal de Castro Alves e território fundamental para a formação da cultura afro-brasileira e do próprio samba."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1948",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Império Serrano no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1948",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Altamiro Maia (Comprido)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1948",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Homenagem a Antônio Castro Alves\"",
+      "descricao": "O Império Serrano conquistou o primeiro lugar em 1948 com 128 pontos entre 37 agremiações listadas na Galeria do Samba, iniciando sua sequência histórica de títulos na elite do carnaval carioca.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1948",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 37 escolas (Campeã), 128.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Império Serrano conquistou o título do carnaval de 1948. Pontuação final registrada: 128.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Formado por uma sextilha e uma quadra, o samba usa paralelismo e repetição de ideias ('Brasil / mil', 'esqueceu', 'linda / ainda', 'varonil / Brasil', 'deu / esqueceu') para criar uma melodia fácil de memorizar e cantar em coro na estreia da escola."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Império Serrano (1948)",
+      "texto": "Em seu primeiro desfile oficial na elite do carnaval carioca, em 1948, o Império Serrano sagrou-se campeão com 128 pontos entre 37 escolas homenageando Antônio Castro Alves."
+    }
   ]
 }

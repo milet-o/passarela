@@ -131,5 +131,95 @@
         "Sob a presidência de Benício Alberto dos Santos e direção de bateria de Betinho, a Portela celebra o próprio amadurecimento do gênero que ajudou a consolidar nos desfiles oficiais."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1942",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1942",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Lino Manuel dos Reis; compositores: Alvaiade e Chatim).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1942",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"A Vida do Samba\"",
+      "descricao": "A Portela conquistou o 1º lugar no Grupo Especial de 1942, somando 178,0 pontos entre 25 escolas participantes. A base consultada não apresenta detalhamento de quesitos individuais.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1942",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 25 escolas (Campeã), 178.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1940 a 1949",
+      "manchete": "Busca indexada: \"A Vida do Samba\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1940 a 1949) registra 2 ocorrência(s) exata(s) para \"A Vida do Samba\". Primeira ocorrência localizada na página física 6967.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_06&pesq=%22A%20Vida%20do%20Samba%22",
+      "bib": "030015_06",
+      "pagfis": "6967",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1940 a 1949",
+      "manchete": "Busca indexada: \"A Vida do Samba\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1940 a 1949) registra 1 ocorrência(s) exata(s) para \"A Vida do Samba\". Primeira ocorrência localizada na página física 11408.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_05&pesq=%22A%20Vida%20do%20Samba%22",
+      "bib": "089842_05",
+      "pagfis": "11408",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1931 a 1949",
+      "manchete": "Busca indexada: \"A Vida do Samba\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1931 a 1949) registra 1 ocorrência(s) exata(s) para \"A Vida do Samba\". Primeira ocorrência localizada na página física 15705.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_01&pesq=%22A%20Vida%20do%20Samba%22",
+      "bib": "112518_01",
+      "pagfis": "15705",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1942. Pontuação final registrada: 178.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Dividido em duas estrofes equilibradas, o samba aposta na personificação do próprio ritmo, tratado ora na terceira pessoa (\"ele desce do morro\"), ora interpelado diretamente na segunda (\"Samba, tu és muito conhecido\"). A mudança de tratamento intensifica o diálogo afetivo com o gênero e sustenta o tom comemorativo de uma escola que vivia plena maturidade artística sob o trabalho de Lino Manuel dos Reis."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "4 registros na imprensa da época",
+      "texto": "A busca pública por \"A Vida do Samba\" localizou 4 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1942)",
+      "texto": "Campeã do Grupo Especial de 1942 com 178 pontos (1º lugar entre 25 escolas), a Portela apresentou \"A Vida do Samba\", de Alvaiade e Chatim, com concepção visual de Lino Manuel dos Reis."
+    }
   ]
 }

@@ -206,5 +206,157 @@
         "O refrão adapta o famoso verso de Caetano Veloso ('Atrás do trio elétrico só não vai quem já morreu') para as cores da Estação Primeira, selando o abraço entre o Carnaval de Salvador e o samba do Rio."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1994",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1994",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Ilvamar Magalhães; compositores: Femando de Lima, David Corrêa, Carlos Sena e Paulinho de Carvalho; intérprete: José Bispo Clementino dos Santos (Jamelão)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1994",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Atrás da Verde e Rosa só não vai quem já morreu\"",
+      "descricao": "A Estação Primeira de Mangueira terminou o Grupo Especial de 1994 na 11ª posição entre 16 escolas, com 287,0 pontos e nenhum Estandarte de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1994",
+      "fase": "Resultado",
+      "titulo": "Classificação final (11º lugar)",
+      "descricao": "Resultado oficial registrado no acervo: 11º lugar entre 16 escolas, 287.0 pontos.",
+      "destaque": false
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnaval 1994 Unidos da Ponte Homenageia Dona Zica em Desfile na Sapucaí no Rio de Janeiro",
+      "ano": 1994,
+      "legenda": "A Escola de Samba Unidos da Ponte homenageia Dona Zica da Mangueira desfilando em um carro alegórico da Ponte na Marquês de Sapucai no Sambódromo do Rio de Janeiro_RJ. Na foto: Dona Zica desfila destaque no carro da Unidos da Ponte",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Carnaval_1994_Unidos_da_Ponte_Homenageia_Dona_Zica_em_Desfile_na_Sapuca%C3%AD_no_Rio_de_Janeiro.jpg/1280px-Carnaval_1994_Unidos_da_Ponte_Homenageia_Dona_Zica_em_Desfile_na_Sapuca%C3%AD_no_Rio_de_Janeiro.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval_1994_Unidos_da_Ponte_Homenageia_Dona_Zica_em_Desfile_na_Sapuca%C3%AD_no_Rio_de_Janeiro.jpg",
+      "credito": "Sandra de Souza from Salvador, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sap...",
+      "ano": 1994,
+      "legenda": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1994",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994.jpg/1280px-Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1994.jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sap...",
+      "ano": 1994,
+      "legenda": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1994",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994_%282%29.jpg/1280px-Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1994_(2).jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Os Doces Barbaros Desfilam Pela Mangueira",
+      "ano": 1994,
+      "legenda": "OS DOCES BÁRBAROS DESFILAM PELA MANGUEIRA EM 1994 LUIZ CARLOS FONTES - FOTOBRASIL",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Os_Doces_Barbaros_Desfilam_Pela_Mangueira.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Os_Doces_Barbaros_Desfilam_Pela_Mangueira.jpg",
+      "credito": "LUIZ CARLOS FONTES from Pernambuco, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Atrás da Verde e\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1990 a 1999) registra 33 ocorrência(s) exata(s) para \"Atrás da Verde e\". Primeira ocorrência localizada na página física 124568.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_11&pesq=%22Atr%C3%A1s%20da%20Verde%20e%22",
+      "bib": "030015_11",
+      "pagfis": "124568",
+      "ocorrencias_acervo": 33,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Atrás da Verde e\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1990 a 1999) registra 9 ocorrência(s) exata(s) para \"Atrás da Verde e\". Primeira ocorrência localizada na página física 18952.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_05&pesq=%22Atr%C3%A1s%20da%20Verde%20e%22",
+      "bib": "154083_05",
+      "pagfis": "18952",
+      "ocorrencias_acervo": 9,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Atrás da Verde e\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1990 a 1999) registra 4 ocorrência(s) exata(s) para \"Atrás da Verde e\". Primeira ocorrência localizada na página física 34232.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_13&pesq=%22Atr%C3%A1s%20da%20Verde%20e%22",
+      "bib": "100439_13",
+      "pagfis": "34232",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Atrás da Verde e\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1990 a 1999) registra 19 ocorrência(s) exata(s) para \"Atrás da Verde e\". Primeira ocorrência localizada na página física 16969.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_06&pesq=%22Atr%C3%A1s%20da%20Verde%20e%22",
+      "bib": "112518_06",
+      "pagfis": "16969",
+      "ocorrencias_acervo": 19,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Atrás da Verde e\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 3 ocorrência(s) exata(s) para \"Atrás da Verde e\". Primeira ocorrência localizada na página física 138880.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Atr%C3%A1s%20da%20Verde%20e%22",
+      "bib": "004120",
+      "pagfis": "138880",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "11º lugar em 1994",
+      "texto": "Classificação oficial de 11º lugar no carnaval de 1994. Pontuação final registrada: 287.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba de Femando de Lima, David Corrêa, Carlos Sena e Paulinho de Carvalho destaca-se pela fluidez narrativa e pela habilidade em costurar títulos de músicas e marcos culturais sem engessar a melodia. O refrão principal tem enorme poder de canto coletivo, garantindo nota máxima em Samba-Enredo mesmo em um desfile de desempenho irregular no conjunto plástico."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "68 registros na imprensa da época",
+      "texto": "A busca pública por \"Atrás da Verde e\" localizou 68 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1994)",
+      "texto": "Décima primeira colocada no Grupo Especial de 1994 com 287,0 pontos, a Mangueira gabaritou Samba-Enredo e Evolução ao homenagear Caetano Veloso, Gilberto Gil, Maria Bethânia e Gal Costa."
+    }
   ]
 }

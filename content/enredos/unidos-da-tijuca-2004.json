@@ -188,5 +188,145 @@
         "Em 2004, a Unidos da Tijuca ficou muito perto do título ao conquistar o vice-campeonato, consolidando o projeto que a levaria a vencer em anos seguintes."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "2004",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Contemporânea (2000-2009)",
+      "descricao": "Profissionalização da Cidade do Samba e consolidação do espetáculo moderno na Sapucaí. Desfile da Unidos da Tijuca no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 2004",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Paulo Barros; compositores: Jurandir, Wanderlei, Sereno e Enilson; intérprete: Wantuir).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 2004",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"O sonho da criação e a criação do sonho. A arte da ciência no tempo do impossível\"",
+      "descricao": "A Unidos da Tijuca conquistou o 2º lugar no Grupo Especial de 2004 com 387,9 pontos entre 14 escolas e venceu 2 Estandartes de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 2004",
+      "fase": "Resultado",
+      "titulo": "Classificação final (2º lugar)",
+      "descricao": "Resultado oficial registrado no acervo: 2º lugar entre 14 escolas, 387.9 pontos, 2 Estandarte(s) de Ouro.",
+      "destaque": false
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnaval 2004 - Unidos da Tijuca",
+      "ano": 2004,
+      "legenda": "Carnaval 2004 - Unidos da Tijuca",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Carnaval_2004_-_Unidos_da_Tijuca.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval_2004_-_Unidos_da_Tijuca.jpg",
+      "credito": "Alexandre Loureiro from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Paulo Barros Carnavelesco Champion 2010 Rio Carnaval (5198498994)",
+      "ano": 2004,
+      "legenda": "The 2010 Championship production was entitled: It's a secret! This time Tijuca's brilliant Carnavelesco Paulo Barros would not be denied what the people had said too often about his past highs on Sambódromo da Marquês de Sapucaí in the past. Breaking a fast of",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paulo_Barros_Carnavelesco_Champion_2010_Rio_Carnaval_%285198498994%29.jpg/1280px-Paulo_Barros_Carnavelesco_Champion_2010_Rio_Carnaval_%285198498994%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Paulo_Barros_Carnavelesco_Champion_2010_Rio_Carnaval_(5198498994).jpg",
+      "credito": "Carnaval.com Studios from The Inner Mission San Francisco, Earth",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Unidos da Tijuca 2004 - Wigder Frota",
+      "ano": 2004,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 2004 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Unidos_da_Tijuca_2004_-_Wigder_Frota.jpg/1280px-Unidos_da_Tijuca_2004_-_Wigder_Frota.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Unidos_da_Tijuca_2004_-_Wigder_Frota.jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Unidos da Tijuca 2004 2 - Wigder Frota",
+      "ano": 2004,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 2004 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Unidos_da_Tijuca_2004_2_-_Wigder_Frota.jpg/1280px-Unidos_da_Tijuca_2004_2_-_Wigder_Frota.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Unidos_da_Tijuca_2004_2_-_Wigder_Frota.jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"O sonho da criação\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (2000 a 2009) registra 21 ocorrência(s) exata(s) para \"O sonho da criação\". Primeira ocorrência localizada na página física 103211.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_12&pesq=%22O%20sonho%20da%20cria%C3%A7%C3%A3o%22",
+      "bib": "030015_12",
+      "pagfis": "103211",
+      "ocorrencias_acervo": 21,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"O sonho da criação\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (2000 a 2009) registra 4 ocorrência(s) exata(s) para \"O sonho da criação\". Primeira ocorrência localizada na página física 5053.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_06&pesq=%22O%20sonho%20da%20cria%C3%A7%C3%A3o%22",
+      "bib": "154083_06",
+      "pagfis": "5053",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"O sonho da criação\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (2000 a 2009) registra 2 ocorrência(s) exata(s) para \"O sonho da criação\". Primeira ocorrência localizada na página física 42226.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_14&pesq=%22O%20sonho%20da%20cria%C3%A7%C3%A3o%22",
+      "bib": "100439_14",
+      "pagfis": "42226",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"O sonho da criação\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 4 ocorrência(s) exata(s) para \"O sonho da criação\". Primeira ocorrência localizada na página física 72773.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22O%20sonho%20da%20cria%C3%A7%C3%A3o%22",
+      "bib": "004120",
+      "pagfis": "72773",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "2º lugar em 2004",
+      "texto": "Classificação oficial de 2º lugar no carnaval de 2004. Pontuação final registrada: 387.9 pontos. Premiações no Estandarte de Ouro: 2."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Composto por Jurandir, Wanderlei, Sereno e Enilson, o samba adota uma dicção ágil e afirmativa, marcada por verbos no infinitivo ('Acreditar, desafiar', 'Superar', 'Brincar', 'Querer voar e flutuar') que traduzem a energia inventiva do enredo. Na voz potente de Wantuir, a composição funcionou como combustível perfeito para a vibração do desfile."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "31 registros na imprensa da época",
+      "texto": "A busca pública por \"O sonho da criação\" localizou 31 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Unidos da Tijuca (2004)",
+      "texto": "Vice-campeã do Grupo Especial em 2004 (387,9 pontos entre 14 escolas) e vencedora de 2 Estandartes de Ouro, a Unidos da Tijuca inaugurou uma nova era plástica na Sapucaí com Paulo Barros."
+    }
   ]
 }

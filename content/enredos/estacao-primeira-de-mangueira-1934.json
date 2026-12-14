@@ -149,5 +149,71 @@
         "O último verso dramático resolve o ressentimento pela via artística: a mágoa não gera violência, mas sim o próprio samba."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1934",
+      "fase": "Contexto",
+      "titulo": "Praça Onze (1932-1935)",
+      "descricao": "Primeiros concursos oficiais das escolas de samba na Praça Onze. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1934",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Comissão de Carnaval; compositores: Cartola).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1934",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"República da orgia\"",
+      "descricao": "A Estação Primeira de Mangueira venceu o Grupo Especial de 1934, conquistando o 1º lugar entre 16 escolas registradas na apuração. Não há registro de pontuação detalhada ou notas por quesito na base consultada.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1934",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 16 escolas (Campeã).",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1931 a 1949",
+      "manchete": "Busca indexada: \"República da orgia\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1931 a 1949) registra 1 ocorrência(s) exata(s) para \"República da orgia\". Primeira ocorrência localizada na página física 32624.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_01&pesq=%22Rep%C3%BAblica%20da%20orgia%22",
+      "bib": "112518_01",
+      "pagfis": "32624",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1934."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A composição destaca-se pelo uso dramático do \"(Breque)\" antes da retomada suspensa de \"Tudo acabado...\". Esse recurso musical interrompe a fluência da bateria para sublinhar a ruptura emocional vivida pelo narrador. As rimas curtas e ágeis da primeira parte (acabado / encerrado / atordoado; dama / chama) aceleram o relato da paixão até o desabafo final."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "1 registros na imprensa da época",
+      "texto": "A busca pública por \"República da orgia\" localizou 1 ocorrência(s) distribuída(s) em 1 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1934)",
+      "texto": "Campeã do Grupo Especial de 1934 (1º lugar entre 16 escolas), a Estação Primeira de Mangueira desfilou com o enredo \"República da orgia\" e a composição de Cartola registrada na letra-fonte."
+    }
   ]
 }

@@ -191,5 +191,157 @@
         "O último verso ancora a viagem histórica nos gestos e objetos tradicionais do Carnaval brasileiro: água-de-cheiro, confete, serpentina e lança-perfume."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1989",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da União da Ilha do Governador no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1989",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Ney Ayan; compositores: J. Brito e Bujão; intérprete: Melquisedeque Marins Marques (Quinho)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1989",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Festa profana\"",
+      "descricao": "A União da Ilha do Governador conquistou o 3º lugar no Grupo Especial de 1989 entre 18 agremiações, somando 209,0 pontos e arrematando 1 Estandarte de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1989",
+      "fase": "Resultado",
+      "titulo": "Classificação final (3º lugar)",
+      "descricao": "Resultado oficial registrado no acervo: 3º lugar entre 18 escolas, 209.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": false
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "\"Festa Profana\"",
+      "ano": 1989,
+      "legenda": "União da Ilha 1989 Foto - Sebastião Marinho",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%22Festa_Profana%22.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:%22Festa_Profana%22.jpg",
+      "credito": "Sebastião Marinho from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "\"Festa Profana\" (02)",
+      "ano": 1989,
+      "legenda": "União da Ilha 1989 Foto - Sebastião Marinho",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%22Festa_Profana%22_%2802%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:%22Festa_Profana%22_(02).jpg",
+      "credito": "Sebastião Marinho from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "\"Festa Profana\" (03)",
+      "ano": 1989,
+      "legenda": "União da Ilha 1989 Foto - Sebastião Marinho",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/%22Festa_Profana%22_%2803%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:%22Festa_Profana%22_(03).jpg",
+      "credito": "Sebastião Marinho from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba União da Ilha - Sambódromo da Marquês de Sapucaí, 1989",
+      "ano": 1989,
+      "legenda": "Desfile da Escola de Samba União da Ilha - Sambódromo da Marquês de Sapucaí, 1989",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Desfile_da_Escola_de_Samba_Uni%C3%A3o_da_Ilha_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1989.jpg/1280px-Desfile_da_Escola_de_Samba_Uni%C3%A3o_da_Ilha_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1989.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Uni%C3%A3o_da_Ilha_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1989.jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Festa profana\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 25 ocorrência(s) exata(s) para \"Festa profana\". Primeira ocorrência localizada na página física 42925.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22Festa%20profana%22",
+      "bib": "030015_10",
+      "pagfis": "42925",
+      "ocorrencias_acervo": 25,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Festa profana\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 10 ocorrência(s) exata(s) para \"Festa profana\". Primeira ocorrência localizada na página física 24064.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22Festa%20profana%22",
+      "bib": "154083_04",
+      "pagfis": "24064",
+      "ocorrencias_acervo": 10,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Festa profana\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1980 a 1989) registra 10 ocorrência(s) exata(s) para \"Festa profana\". Primeira ocorrência localizada na página física 4348.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22Festa%20profana%22",
+      "bib": "100439_12",
+      "pagfis": "4348",
+      "ocorrencias_acervo": 10,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Festa profana\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1980 a 1989) registra 10 ocorrência(s) exata(s) para \"Festa profana\". Primeira ocorrência localizada na página física 45433.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22Festa%20profana%22",
+      "bib": "112518_05",
+      "pagfis": "45433",
+      "ocorrencias_acervo": 10,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Festa profana\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 6 ocorrência(s) exata(s) para \"Festa profana\". Primeira ocorrência localizada na página física 52545.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Festa%20profana%22",
+      "bib": "004120",
+      "pagfis": "52545",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "3º lugar em 1989",
+      "texto": "Classificação oficial de 3º lugar no carnaval de 1989. Pontuação final registrada: 209.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Assinado por J. Brito e Bujão, 'Festa profana' é uma lição de síntese e suingue. O refrão principal rompeu fronteiras além da Sapucaí, enquanto a citação divertida à marchinha 'Cachaça' ('Você pensa que esse vinho é água') demonstra domínio absoluto da tradição humorística do Carnaval carioca."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "61 registros na imprensa da época",
+      "texto": "A busca pública por \"Festa profana\" localizou 61 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "União da Ilha do Governador (1989)",
+      "texto": "Terceira colocada no Grupo Especial de 1989 com 209,0 pontos e 1 Estandarte de Ouro, a União da Ilha consagrou 'Festa profana' como um dos sambas mais populares da história do Carnaval."
+    }
   ]
 }

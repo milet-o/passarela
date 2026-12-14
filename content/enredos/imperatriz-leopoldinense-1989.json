@@ -106,7 +106,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Centenário da República (1889–1989)",
-      "texto": ["Em 1989, o Brasil celebrava cem anos da Proclamação da República, contexto histórico que motivou a escolha do enredo."]
+      "texto": [
+        "Em 1989, o Brasil celebrava cem anos da Proclamação da República, contexto histórico que motivou a escolha do enredo."
+      ]
     },
     {
       "id": "imp89-2",
@@ -116,7 +118,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "A corte e a nobreza do Império",
-      "texto": ["Referência aos bailes e à ostentação da elite imperial brasileira na véspera do 15 de novembro, em contraste com a crise política e social."]
+      "texto": [
+        "Referência aos bailes e à ostentação da elite imperial brasileira na véspera do 15 de novembro, em contraste com a crise política e social."
+      ]
     },
     {
       "id": "imp89-3",
@@ -126,7 +130,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Duque de Caxias",
-      "texto": ["Luís Alves de Lima e Silva, o Duque de Caxias, patrono do Exército Brasileiro e figura central nos conflitos do Império, especialmente a Guerra do Paraguai."]
+      "texto": [
+        "Luís Alves de Lima e Silva, o Duque de Caxias, patrono do Exército Brasileiro e figura central nos conflitos do Império, especialmente a Guerra do Paraguai."
+      ]
     },
     {
       "id": "imp89-4",
@@ -136,7 +142,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Ciclo imigratório",
-      "texto": ["A chegada de imigrantes europeus e de outras origens no final do século XIX transformou a economia, a cultura e o trabalho urbano e rural no país."]
+      "texto": [
+        "A chegada de imigrantes europeus e de outras origens no final do século XIX transformou a economia, a cultura e o trabalho urbano e rural no país."
+      ]
     },
     {
       "id": "imp89-5",
@@ -146,7 +154,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Princesa Isabel e a Lei Áurea",
-      "texto": ["Alusão à assinatura da Lei Áurea em 13 de maio de 1888, ponto retratado aqui dentro da perspectiva histórica tradicional de 1989."]
+      "texto": [
+        "Alusão à assinatura da Lei Áurea em 13 de maio de 1888, ponto retratado aqui dentro da perspectiva histórica tradicional de 1989."
+      ]
     },
     {
       "id": "imp89-6",
@@ -156,7 +166,9 @@
       "occurrence": 1,
       "categoria": "historia",
       "titulo": "Marechal Deodoro da Fonseca",
-      "texto": ["Líder da Proclamação da República em 15 de novembro de 1889 e primeiro presidente do Brasil."]
+      "texto": [
+        "Líder da Proclamação da República em 15 de novembro de 1889 e primeiro presidente do Brasil."
+      ]
     },
     {
       "id": "imp89-7",
@@ -166,7 +178,75 @@
       "occurrence": 1,
       "categoria": "poetica",
       "titulo": "O hino que transcendeu o carnaval",
-      "texto": ["Verso-refrão de repercussão nacional, inspirado no Hino da Proclamação da República, que se tornou símbolo de esperança e cidadania muito além da Marquês de Sapucaí."]
+      "texto": [
+        "Verso-refrão de repercussão nacional, inspirado no Hino da Proclamação da República, que se tornou símbolo de esperança e cidadania muito além da Marquês de Sapucaí."
+      ]
+    }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1989",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Imperatriz Leopoldinense no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1989",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Max Lopes; compositores: Niltinho Tristeza, Preto Jóia, Vicentinho e Jurandir; intérprete: Domingos da Costa Ferreira (Dominguinhos do Estácio)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1989",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Liberdade, Liberdade, Abre as Asas sobre Nós\"",
+      "descricao": "A Imperatriz Leopoldinense venceu o Carnaval de 1989 com 210,0 pontos — gabaritando os 10 quesitos oficiais da apuração (Bateria, Samba-Enredo, Harmonia, Evolução, Conjunto, Enredo, Fantasias, Comissão de Frente, Mestre-Sala e Porta-Bandeira e Alegorias).",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1989",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 18 escolas (Campeã), 210.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Imperatriz Liberdade\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 1 ocorrência(s) exata(s) para \"Imperatriz Liberdade\". Primeira ocorrência localizada na página física 249433.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Imperatriz%20Liberdade%22",
+      "bib": "004120",
+      "pagfis": "249433",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Imperatriz Leopoldinense conquistou o título do carnaval de 1989. Pontuação final registrada: 210.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Construção de equilíbrio raro: estrofes narrativas precisas que cumprem todo o roteiro histórico sem perder fluidez rítmica, preparando um refrão de amplo alcance melódico e altíssima capacidade de canto coletivo."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "1 registros na imprensa da época",
+      "texto": "A busca pública por \"Imperatriz Liberdade\" localizou 1 ocorrência(s) distribuída(s) em 1 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Imperatriz Leopoldinense (1989)",
+      "texto": "Celebrando os 100 anos da Proclamação da República, a Imperatriz Leopoldinense de Max Lopes conquistou o título de 1989 com 210 pontos e nota máxima em todos os 10 quesitos oficiais, embalada por um dos refrões mais cantados do Brasil."
     }
   ]
 }

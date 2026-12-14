@@ -188,5 +188,63 @@
         "O verso condensa o pacto carnavalesco da festa: suspender a dor cotidiana para afirmar o júbilo coletivo diante da realeza celebrada."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1971",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Acadêmicos do Salgueiro no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1971",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Fernando Pamplona, Arlindo Rodrigues, Maria Augusta e Joãsinho Trinta; compositores: Zuzuca; intérprete: Noel Rosa de Oliveira e Zuzuca).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1971",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Festa para um rei negro\"",
+      "descricao": "O Acadêmicos do Salgueiro conquistou o 1º lugar entre 10 escolas no Grupo Especial em 1971, alcançando 128,0 pontos na apuração oficial.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1971",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 128.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnaval, Rio de Janeiro, 1971, Academia do Salgueiro (48088171868)",
+      "ano": 1971,
+      "legenda": "Carnaval, Rio de Janeiro, 1971, Academia do Salgueiro.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Carnaval%2C_Rio_de_Janeiro%2C_1971%2C_Academia_do_Salgueiro_%2848088171868%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval,_Rio_de_Janeiro,_1971,_Academia_do_Salgueiro_(48088171868).jpg",
+      "credito": "André Wanderley",
+      "licenca": "CC BY 2.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Acadêmicos do Salgueiro conquistou o título do carnaval de 1971. Pontuação final registrada: 128.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A genialidade do samba está no equilíbrio entre simplicidade estrutural e pulso percussivo. O refrão intercalado três vezes ancora toda a composição, funcionando como chamada direta à dança e ao canto coletivo, enquanto as estrofes mantêm rimas abertas e andamento alegre."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Acadêmicos do Salgueiro (1971)",
+      "texto": "Campeão do Grupo Especial em 1971 com 128,0 pontos (1º de 10 escolas), o Salgueiro apresentou um dos sambas mais populares da história do carnaval com a assinatura de Zuzuca."
+    }
   ]
 }

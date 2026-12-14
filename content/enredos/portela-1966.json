@@ -195,5 +195,90 @@
         "A citação da modinha de viola introduz um gênero lírico-amoroso histórico dentro do samba-enredo, criando um desfecho delicado e surpreendente."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1966",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1966",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Nelson de Andrade; compositores: Paulinho da Viola; intérprete: Catoni, Tia Surica e Mazinho).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1966",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Memórias de um sargento de milícias\"",
+      "descricao": "A Portela venceu o Grupo Especial em 1966 em 1º lugar entre 10 escolas, somando 130,0 pontos na apuração oficial.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1966",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 130.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnival in Rio de Janeiro, 1966 (572392-59)",
+      "ano": 1966,
+      "legenda": "Carnival in Rio de Janeiro, 1966, Desfile de Escola de Samba Portela.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Carnival_in_Rio_de_Janeiro%2C_1966_%28572392-59%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnival_in_Rio_de_Janeiro,_1966_(572392-59).jpg",
+      "credito": "Fotógrafo Jorge Nogueira from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Portela, 1966",
+      "ano": 1966,
+      "legenda": "Portela, 1966",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Portela%2C_1966.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Portela,_1966.jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Portela, 1966 (2)",
+      "ano": 1966,
+      "legenda": "Portela, 1966",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Portela%2C_1966_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Portela,_1966_(2).jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Portela, 1966 (3)",
+      "ano": 1966,
+      "legenda": "Portela, 1966",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Portela%2C_1966_%283%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Portela,_1966_(3).jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1966. Pontuação final registrada: 130.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A composição de Paulinho da Viola é uma obra-prima de concisão narrativa. Mesmo percorrendo dezenas de acontecimentos do romance em uma longa estrofe contínua, a letra jamais perde graça, clareza sintática ou fluidez musical, culminando no efeito metalinguístico da modinha final."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1966)",
+      "texto": "Campeã do Grupo Especial em 1966 com 130,0 pontos (1º de 10 escolas), a Portela venceu com o célebre samba de Paulinho da Viola sobre 'Memórias de um sargento de milícias'."
+    }
   ]
 }

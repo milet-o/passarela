@@ -161,5 +161,157 @@
         "O nome do escritor só aparece no fechamento repetido em bis, coroando o suspense lírico construído ao longo de toda a letra."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1967",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1967",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Julinho; compositores: Luiz, Batista da Mangueira e Darci da Mangueira; intérprete: José Bispo Clementino dos Santos (Jamelão)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1967",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"O mundo encantado de Monteiro Lobato\"",
+      "descricao": "A Estação Primeira de Mangueira conquistou o 1º lugar entre 10 escolas no Grupo Especial em 1967, alcançando 113,0 pontos na apuração oficial.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1967",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 113.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Bateria da Mangueira, Carnaval do Rio de Janeiro, 1967",
+      "ano": 1967,
+      "legenda": "Bateria da Mangueira, Carnaval do Rio de Janeiro, 1967 (photo Geraldo Viola)",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Bateria_da_Mangueira%2C_Carnaval_do_Rio_de_Janeiro%2C_1967.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Bateria_da_Mangueira,_Carnaval_do_Rio_de_Janeiro,_1967.jpg",
+      "credito": "Geraldo Viola from Rio de Janeiro, Brasil",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "CARNAVAIS Dantas Emoções - Mangueira 1967",
+      "ano": 1967,
+      "legenda": "SÉRIE CARNAVAIS Dantas Emoções - Desfile da Estação Primeira de Mangueira em 1983. Foto: Eurico Dantas.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Mangueira_1967.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Mangueira_1967.jpg",
+      "credito": "Eurico Dantas from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Casal da Mangueira, Carnaval do Rio de Janeiro, 1967",
+      "ano": 1967,
+      "legenda": "Casal da Mangueira, Carnaval do Rio de Janeiro, 1967 (photo Geraldo Viola)",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Casal_da_Mangueira%2C_Carnaval_do_Rio_de_Janeiro%2C_1967.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Casal_da_Mangueira,_Carnaval_do_Rio_de_Janeiro,_1967.jpg",
+      "credito": "Geraldo Viola from Rio de Janeiro, Brasil",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Estação Primeira de Mangueira, 1967",
+      "ano": 1967,
+      "legenda": "Estação Primeira de Mangueira, 1967",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira%2C_1967.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Primeira_de_Mangueira,_1967.jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"O mundo encantado de\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1960 a 1969) registra 131 ocorrência(s) exata(s) para \"O mundo encantado de\". Primeira ocorrência localizada na página física 2578.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_08&pesq=%22O%20mundo%20encantado%20de%22",
+      "bib": "030015_08",
+      "pagfis": "2578",
+      "ocorrencias_acervo": 131,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"O mundo encantado de\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1960 a 1969) registra 60 ocorrência(s) exata(s) para \"O mundo encantado de\". Primeira ocorrência localizada na página física 7041.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_02&pesq=%22O%20mundo%20encantado%20de%22",
+      "bib": "154083_02",
+      "pagfis": "7041",
+      "ocorrencias_acervo": 60,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"O mundo encantado de\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1960 a 1969) registra 8 ocorrência(s) exata(s) para \"O mundo encantado de\". Primeira ocorrência localizada na página física 2131.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_10&pesq=%22O%20mundo%20encantado%20de%22",
+      "bib": "100439_10",
+      "pagfis": "2131",
+      "ocorrencias_acervo": 8,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"O mundo encantado de\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1960 a 1969) registra 41 ocorrência(s) exata(s) para \"O mundo encantado de\". Primeira ocorrência localizada na página física 3691.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_03&pesq=%22O%20mundo%20encantado%20de%22",
+      "bib": "112518_03",
+      "pagfis": "3691",
+      "ocorrencias_acervo": 41,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"O mundo encantado de\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1960 a 1969) registra 159 ocorrência(s) exata(s) para \"O mundo encantado de\". Primeira ocorrência localizada na página física 7382.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_07&pesq=%22O%20mundo%20encantado%20de%22",
+      "bib": "089842_07",
+      "pagfis": "7382",
+      "ocorrencias_acervo": 159,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1967. Pontuação final registrada: 113.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Apresentado em bloco único na letra-fonte, o samba progride em crescendo lírico: da luz interior da imaginação (\"luz divinal\"), passa pela lembrança íntima (\"relicário de criança\") e se abre para o louvor coletivo às \"obras imortais\", até desaguar no bis de consagração a Monteiro Lobato."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "399 registros na imprensa da época",
+      "texto": "A busca pública por \"O mundo encantado de\" localizou 399 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1967)",
+      "texto": "Campeã do Grupo Especial em 1967 com 113,0 pontos (1º de 10 escolas), a Mangueira encantou a avenida celebrando o universo literário e infantil de Monteiro Lobato."
+    }
   ]
 }

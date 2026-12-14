@@ -180,5 +180,145 @@
         "Figura do folclore brasileiro de matriz indígena, Iara (ou Mãe-d'Água) é conhecida pelo canto irresistível que atrai banhistas e navegantes para o fundo das águas."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1973",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1973",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Júlio Matos; compositores: Jajá, Preto Rico e Manuel; intérprete: José Bispo Clementino dos Santos (Jamelão)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1973",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Lendas do Abaeté\"",
+      "descricao": "A Estação Primeira de Mangueira venceu o Carnaval de 1973 em 1º lugar entre 10 escolas do Grupo Especial, somando 59,0 pontos na apuração oficial.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1973",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 59.0 pontos, 3 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "BAIANAS DA MANGUEIRA",
+      "ano": 1973,
+      "legenda": "BAIANAS DA MANGUEIRA CARNAVAL 1973",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/BAIANAS_DA_MANGUEIRA.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:BAIANAS_DA_MANGUEIRA.jpg",
+      "credito": "Alberto Ferreira from São Paulo, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "CARNAVAIS Dantas Emoções - Mangueira 1973",
+      "ano": 1973,
+      "legenda": "SÉRIE CARNAVAIS Dantas Emoções - Desfile da Estação Primeira de Mangueira em 1973. Desfile partindo da Candelária, Centro do RJ.. LENDAS DO ABAETÉ Carnavalesco: Júlio Matos Foto: Eurico Dantas / Ag. O Globo.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Mangueira_1973.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Mangueira_1973.jpg",
+      "credito": "Eurico Dantas",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Carnaval, Rio de Janeiro, 1973, Estação Primeira de Mangueira (48088134061)",
+      "ano": 1973,
+      "legenda": "Carnaval, Rio de Janeiro, 1973, Estação Primeira de Mangueira.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Carnaval%2C_Rio_de_Janeiro%2C_1973%2C_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_%2848088134061%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval,_Rio_de_Janeiro,_1973,_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_(48088134061).jpg",
+      "credito": "André Wanderley",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Mangueira 1973)",
+      "ano": 1973,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Desfile-Carnaval-Rio_%28Mangueira_1973%29.jpg/1280px-Desfile-Carnaval-Rio_%28Mangueira_1973%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Mangueira_1973).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Lendas do Abaeté\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1970 a 1979) registra 9 ocorrência(s) exata(s) para \"Lendas do Abaeté\". Primeira ocorrência localizada na página física 3739.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_09&pesq=%22Lendas%20do%20Abaet%C3%A9%22",
+      "bib": "030015_09",
+      "pagfis": "3739",
+      "ocorrencias_acervo": 9,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Lendas do Abaeté\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1970 a 1979) registra 7 ocorrência(s) exata(s) para \"Lendas do Abaeté\". Primeira ocorrência localizada na página física 11448.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_03&pesq=%22Lendas%20do%20Abaet%C3%A9%22",
+      "bib": "154083_03",
+      "pagfis": "11448",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Lendas do Abaeté\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1970 a 1979) registra 2 ocorrência(s) exata(s) para \"Lendas do Abaeté\". Primeira ocorrência localizada na página física 10767.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_11&pesq=%22Lendas%20do%20Abaet%C3%A9%22",
+      "bib": "100439_11",
+      "pagfis": "10767",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Lendas do Abaeté\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1970 a 1979) registra 6 ocorrência(s) exata(s) para \"Lendas do Abaeté\". Primeira ocorrência localizada na página física 14822.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_04&pesq=%22Lendas%20do%20Abaet%C3%A9%22",
+      "bib": "112518_04",
+      "pagfis": "14822",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1973. Pontuação final registrada: 59.0 pontos. Premiações no Estandarte de Ouro: 3."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Curto, melódico e direto, o samba de 1973 foge dos longos relatos descritivos da década anterior. A repetição de \"Janaína agô, agoiá\" atua como eixo rítmico e ritual, preparando o ouvinte para o lirismo noturno da terceira estrofe e para a tensão trágica dos quatro versos finais, onde o canto de Iara sela o mistério."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "24 registros na imprensa da época",
+      "texto": "A busca pública por \"Lendas do Abaeté\" localizou 24 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1973)",
+      "texto": "Campeã do Grupo Especial em 1973 com 59,0 pontos (1º de 10 escolas) e 3 Estandartes de Ouro, a Mangueira levou para a avenida a atmosfera mítica da Lagoa do Abaeté."
+    }
   ]
 }

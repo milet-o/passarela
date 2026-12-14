@@ -196,5 +196,145 @@
         "Símbolo da Portela incorporado com respeito pela Beija-Flor para despedir Natal em tom solene e afetivo."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1976",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Beija-Flor de Nilópolis no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1976",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Joãosinho Trinta; compositores: Neguinho da Beija-Flor (Neguinho da Vala); intérprete: Neguinho da Beija-Flor e Zamba).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1976",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Sonhar com rei dá leão\"",
+      "descricao": "Em 1976, a Beija-Flor de Nilópolis venceu pela primeira vez o Grupo Especial, somando 122,0 pontos em um desfile com 14 escolas.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1976",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 14 escolas (Campeã), 122.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile da Beija-Flor, Rio de Janeiro, 1976",
+      "ano": 1976,
+      "legenda": "Desfile da Beija-Flor, Rio de Janeiro, 1976",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Desfile_da_Beija-Flor%2C_Rio_de_Janeiro%2C_1976.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Beija-Flor,_Rio_de_Janeiro,_1976.jpg",
+      "credito": "Tadeu Lubambo from Recife, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Beija-Flor - 1976",
+      "ano": 1976,
+      "legenda": "01.03.1976 - Fotógrafo Luiz Pinto - Desfile da Escola de Samba \"Beija-Flor de Nilópolis\", com o enredo \"Sonhar com Rei dá Leão\", do carnavalesco Joãosinho Trinta.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Desfile_da_Escola_de_Samba_Beija-Flor_-_1976.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Beija-Flor_-_1976.jpg",
+      "credito": "Luiz Pinto from Rio de Janeiro, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Beija-Flor - 1976 (02)",
+      "ano": 1976,
+      "legenda": "01.03.1976 - Fotografo Luiz Pinto - Desfile da Escola de Samba \"Beija-Flor de Nilópolis\", com o enredo \"Sonhar com Rei dá Leão\", do carnavalesco Joãosinho Trinta.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Desfile_da_Escola_de_Samba_Beija-Flor_-_1976_%2802%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Beija-Flor_-_1976_(02).jpg",
+      "credito": "Luiz Pinto from Rio de Janeiro, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Beija-Flor - 1976 (03)",
+      "ano": 1976,
+      "legenda": "01.03.1976 - Fotografo Luiz Pinto - Desfile da Escola de Samba \"Beija-Flor de Nilópolis\", com o enredo \"Sonhar com Rei dá Leão\", do carnavalesco Joãosinho Trinta.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Desfile_da_Escola_de_Samba_Beija-Flor_-_1976_%2803%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Beija-Flor_-_1976_(03).jpg",
+      "credito": "Luiz Pinto from Rio de Janeiro, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Sonhar com rei dá leão\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1970 a 1979) registra 7 ocorrência(s) exata(s) para \"Sonhar com rei dá leão\". Primeira ocorrência localizada na página física 21828.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_03&pesq=%22Sonhar%20com%20rei%20d%C3%A1%20le%C3%A3o%22",
+      "bib": "154083_03",
+      "pagfis": "21828",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Sonhar com rei dá leão\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1970 a 1979) registra 7 ocorrência(s) exata(s) para \"Sonhar com rei dá leão\". Primeira ocorrência localizada na página física 33832.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_11&pesq=%22Sonhar%20com%20rei%20d%C3%A1%20le%C3%A3o%22",
+      "bib": "100439_11",
+      "pagfis": "33832",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Sonhar com rei dá leão\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1970 a 1979) registra 3 ocorrência(s) exata(s) para \"Sonhar com rei dá leão\". Primeira ocorrência localizada na página física 34180.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_04&pesq=%22Sonhar%20com%20rei%20d%C3%A1%20le%C3%A3o%22",
+      "bib": "112518_04",
+      "pagfis": "34180",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Sonhar com rei dá leão\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 7 ocorrência(s) exata(s) para \"Sonhar com rei dá leão\". Primeira ocorrência localizada na página física 157680.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Sonhar%20com%20rei%20d%C3%A1%20le%C3%A3o%22",
+      "bib": "004120",
+      "pagfis": "157680",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Beija-Flor de Nilópolis conquistou o título do carnaval de 1976. Pontuação final registrada: 122.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Assinado solitariamente por Neguinho da Beija-Flor, o samba é um primor de malícia carioca e comunicação instantânea. A abertura já funciona como refrão inesquecível ('Sonhar com anjo é borboleta / Sonhar com rei dá leão'), enquanto a virada final para a elegia a Natal muda o tom de humor para reverência solene sem perder o balanço."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "24 registros na imprensa da época",
+      "texto": "A busca pública por \"Sonhar com rei dá leão\" localizou 24 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Beija-Flor de Nilópolis (1976)",
+      "texto": "Campeã do Grupo Especial em 1976 com 122,0 pontos (entre 14 escolas) e 1 Estandarte de Ouro, a Beija-Flor conquistou seu primeiro campeonato com um samba-enredo lendário de Neguinho da Beija-Flor."
+    }
   ]
 }

@@ -200,5 +200,109 @@
         "Apelido histórico de Manaus no apogeu do ciclo da borracha, marcado por arquitetura europeia, boulevards e a construção do Teatro Amazonas."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "2004",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Contemporânea (2000-2009)",
+      "descricao": "Profissionalização da Cidade do Samba e consolidação do espetáculo moderno na Sapucaí. Desfile da Beija-Flor de Nilópolis no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 2004",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Comissão de Carnaval; compositores: Cláudio Russo, José Luis, Marquinhos e Jessey; intérprete: Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 2004",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Manõa, Manaus, Amazônia, Terra Santa: alimenta o corpo, equilibra a alma e transmite a paz\"",
+      "descricao": "Disputando o Grupo Especial de 2004 entre 14 escolas, a Beija-Flor de Nilópolis conquistou o primeiro lugar com 388,7 pontos, confirmando sua força competitiva na Sapucaí.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 2004",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 14 escolas (Campeã), 388.7 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Beija-Flor 2004 - Wigder Frota",
+      "ano": 2004,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 2004 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Beija-Flor_2004_-_Wigder_Frota.jpg/1280px-Beija-Flor_2004_-_Wigder_Frota.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Beija-Flor_2004_-_Wigder_Frota.jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Beija-Flor 2004 - Wigder Frota 2",
+      "ano": 2004,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 2004 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Beija-Flor_2004_-_Wigder_Frota_2.jpg/1280px-Beija-Flor_2004_-_Wigder_Frota_2.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Beija-Flor_2004_-_Wigder_Frota_2.jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Beija-flor 2004",
+      "ano": 2004,
+      "legenda": "Rio de Janeiro - Desfile Beija-flor em 2004. (Foto: Gustavo Azeredo/O Globo)",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Beija-flor_2004.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Beija-flor_2004.jpg",
+      "credito": "Gustavo Azeredo",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Carnaval 2004 - Beija-Flor",
+      "ano": 2004,
+      "legenda": "Carnaval 2004 - Beija-Flor De Nilopolis",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Carnaval_2004_-_Beija-Flor.jpg/1280px-Carnaval_2004_-_Beija-Flor.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval_2004_-_Beija-Flor.jpg",
+      "credito": "Alexandre Loureiro from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Beija-Flor Manõa\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (2000 a 2009) registra 1111 ocorrência(s) exata(s) para \"Beija-Flor Manõa\". Primeira ocorrência localizada na página física 55.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_14&pesq=%22Beija-Flor%20Man%C3%B5a%22",
+      "bib": "100439_14",
+      "pagfis": "55",
+      "ocorrencias_acervo": 1111,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Beija-Flor de Nilópolis conquistou o título do carnaval de 2004. Pontuação final registrada: 388.7 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba aposta em fluência melódica e vocabulário imagético de fácil visualização. Os termos indígenas e regionais — 'igarapés', 'Tupã', 'Manôa', 'Iara', 'Anauê', 'Mamirauá' — criam textura sonora própria da Amazônia, enquanto os refrões diretos e exclamativos garantem forte projeção de canto no desfile."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "1111 registros na imprensa da época",
+      "texto": "A busca pública por \"Beija-Flor Manõa\" localizou 1111 ocorrência(s) distribuída(s) em 1 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Beija-Flor de Nilópolis (2004)",
+      "texto": "Campeã do Grupo Especial em 2004 com 388,7 pontos, a Beija-Flor de Nilópolis exaltou a Amazônia e a cultura manauara com nota 10 em Harmonia, Bateria, Enredo, Samba-Enredo e Fantasias."
+    }
   ]
 }

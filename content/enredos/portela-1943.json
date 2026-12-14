@@ -119,5 +119,83 @@
         "Com a vitória de 1943, a Portela deu início a uma sequência de três campeonatos consecutivos (1943, 1944 e 1945) com enredos supervisionados pela Liga de Defesa Nacional."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1943",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1943",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Liga de Defesa Nacional; compositores: Nilson e Alvaiade).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1943",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Carnaval de guerra\"",
+      "descricao": "A Portela conquistou o 1º lugar no Grupo Especial de 1943, superando um conjunto de 19 escolas participantes. Não constam na base consultada a pontuação final ou notas discriminadas por quesito.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1943",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 19 escolas (Campeã).",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1940 a 1949",
+      "manchete": "Busca indexada: \"Carnaval de guerra\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1940 a 1949) registra 6 ocorrência(s) exata(s) para \"Carnaval de guerra\". Primeira ocorrência localizada na página física 8267.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_06&pesq=%22Carnaval%20de%20guerra%22",
+      "bib": "030015_06",
+      "pagfis": "8267",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1940 a 1949",
+      "manchete": "Busca indexada: \"Carnaval de guerra\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1940 a 1949) registra 4 ocorrência(s) exata(s) para \"Carnaval de guerra\". Primeira ocorrência localizada na página física 4906.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_05&pesq=%22Carnaval%20de%20guerra%22",
+      "bib": "089842_05",
+      "pagfis": "4906",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1943."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A composição concentra todo o arco dramático em oito versos corridos, estruturados por rimas emparelhadas (liberdade/falsidade, guerra/terra, duelo/amarelo, perdida/querida). Essa economia formal, típica dos sambas de enredo dos anos 1940, cria uma progressão direta da proclamação moral até o sacrifício pessoal. Note-se na transcrição da fonte o uso de \"perdão\" no sexto verso — provável variação/erro de registro histórico para \"pendão\" (bandeira)."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "10 registros na imprensa da época",
+      "texto": "A busca pública por \"Carnaval de guerra\" localizou 10 ocorrência(s) distribuída(s) em 2 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1943)",
+      "texto": "Campeã do Grupo Especial de 1943 (1º lugar entre 19 escolas), a Portela venceu com \"Carnaval de guerra\", samba de Nilson e Alvaiade criado sob a orientação da Liga de Defesa Nacional."
+    }
   ]
 }

@@ -171,5 +171,95 @@
         "O fecho sintetiza o projeto cultural de Cartola e Carlos Cachaça: levar o samba do morro ao reconhecimento artístico e histórico pleno."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1933",
+      "fase": "Contexto",
+      "titulo": "Praça Onze (1932-1935)",
+      "descricao": "Primeiros concursos oficiais das escolas de samba na Praça Onze. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1933",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Pedro Palheta e Maçu; compositores: Cartola e Carlos Cachaça).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1933",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Uma segunda-feira do Bonfim, na Ribeira\"",
+      "descricao": "A Estação Primeira de Mangueira conquistou o 1º lugar no Grupo Especial de 1933, superando 32 concorrentes entre as 33 escolas registradas. A base consultada não traz notas individuais nem pontuação final.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1933",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 33 escolas (Campeã).",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1930 a 1939",
+      "manchete": "Busca indexada: \"Uma segunda\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1930 a 1939) registra 361 ocorrência(s) exata(s) para \"Uma segunda\". Primeira ocorrência localizada na página física 13.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_05&pesq=%22Uma%20segunda%22",
+      "bib": "030015_05",
+      "pagfis": "13",
+      "ocorrencias_acervo": 361,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1930 a 1939",
+      "manchete": "Busca indexada: \"Uma segunda\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1930 a 1939) registra 724 ocorrência(s) exata(s) para \"Uma segunda\". Primeira ocorrência localizada na página física 44.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_04&pesq=%22Uma%20segunda%22",
+      "bib": "089842_04",
+      "pagfis": "44",
+      "ocorrencias_acervo": 724,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1931 a 1949",
+      "manchete": "Busca indexada: \"Uma segunda\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1931 a 1949) registra 200 ocorrência(s) exata(s) para \"Uma segunda\". Primeira ocorrência localizada na página física 23.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_01&pesq=%22Uma%20segunda%22",
+      "bib": "112518_01",
+      "pagfis": "23",
+      "ocorrencias_acervo": 200,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1933."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Apresentado em uma longa estrofe contínua de 44 versos (com retomada integral do bloco inicial), o samba articula lirismo erudito e oralidade popular com maestria rara. Expressões como \"matizando amores\", \"cimo do outeiro\" e \"verde colina\" convivem naturalmente com a declaração direta de amor ao samba, antecipando o refinamento literário que marcaria a escola de Cartola e Carlos Cachaça."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "1285 registros na imprensa da época",
+      "texto": "A busca pública por \"Uma segunda\" localizou 1285 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1933)",
+      "texto": "Campeã do Grupo Especial de 1933 (1º lugar entre 33 escolas), a Estação Primeira de Mangueira registrou o enredo \"Uma segunda-feira do Bonfim, na Ribeira\", enquanto a letra-fonte preserva a célebre homenagem poética de Cartola e Carlos Cachaça a Castro Alves, Olavo Bilac e Gonçalves Dias."
+    }
   ]
 }

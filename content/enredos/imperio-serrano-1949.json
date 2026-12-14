@@ -115,5 +115,52 @@
         "Movimento separatista articulado em Vila Rica (atual Ouro Preto) em 1789 contra a dominação fiscal portuguesa, reprimido antes mesmo de deflagrar a revolta."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1949",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Império Serrano no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1949",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Penteado, Mano Décio e Estanilau Silva).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1949",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Exaltação à Tiradentes\"",
+      "descricao": "O Império Serrano venceu em 1949 com 150 pontos em disputa registrada com 38 escolas na Galeria do Samba, conquistando seu bicampeonato na elite do carnaval carioca.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1949",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 38 escolas (Campeã), 150.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Império Serrano conquistou o título do carnaval de 1949. Pontuação final registrada: 150.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Construído sobre a anáfora 'Joaquim José da Silva Xavier' abrindo ambas as estrofes, o samba tem impacto imediato e clareza silábica. As rimas finais simples ('Abril / Brasil', 'jamais / Gerais', 'Tiradentes', 'liberdade / lembrado') privilegiam a força coral do refrão histórico."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Império Serrano (1949)",
+      "texto": "Campeão da elite do carnaval carioca em 1949 com 150 pontos entre 38 escolas, o Império Serrano conquistou o bicampeonato cantando o sacrifício e a lealdade de Tiradentes."
+    }
   ]
 }

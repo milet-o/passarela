@@ -203,5 +203,109 @@
         "Tambor agudo e vibrante da bateria das escolas de samba, frequentemente usado para chamadas e convenções rítmicas que guiam os demais naipes."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "2009",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Contemporânea (2000-2009)",
+      "descricao": "Profissionalização da Cidade do Samba e consolidação do espetáculo moderno na Sapucaí. Desfile da Acadêmicos do Salgueiro no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 2009",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Renato Lage; compositores: Moisés Santiago, Paulo Shell, Leandro Costa e Tatiana Leite; intérprete: Melquisedeque Marins Marques (Quinho)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 2009",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Tambor\"",
+      "descricao": "O Acadêmicos do Salgueiro sagrou-se campeão do Grupo Especial de 2009 (1º lugar entre 12 escolas) com 399,0 pontos e 2 Estandartes de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 2009",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 12 escolas (Campeã), 399.0 pontos, 2 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnaval 2009 - Salgueiro - SF0808 (52535142774)",
+      "ano": 2009,
+      "legenda": "Carnaval 2009 - Salgueiro - SF0894",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Carnaval_2009_-_Salgueiro_-_SF0808_%2852535142774%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval_2009_-_Salgueiro_-_SF0808_(52535142774).jpg",
+      "credito": "Sérgio Fonseca from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Carnaval 2009 - Salgueiro - SF0811 (52534391952)",
+      "ano": 2009,
+      "legenda": "Carnaval 2009 - Salgueiro - SF0894",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Carnaval_2009_-_Salgueiro_-_SF0811_%2852534391952%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval_2009_-_Salgueiro_-_SF0811_(52534391952).jpg",
+      "credito": "Sérgio Fonseca from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Carnaval 2009 - Salgueiro - SF8194 (52534861966)",
+      "ano": 2009,
+      "legenda": "Carnaval 2009 - Salgueiro - SF0894",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Carnaval_2009_-_Salgueiro_-_SF8194_%2852534861966%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval_2009_-_Salgueiro_-_SF8194_(52534861966).jpg",
+      "credito": "Sérgio Fonseca from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Salgueiro - Carnaval 2009 (55051922572)",
+      "ano": 2009,
+      "legenda": "Salgueiro - Carnaval 2009",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Salgueiro_-_Carnaval_2009_%2855051922572%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Salgueiro_-_Carnaval_2009_(55051922572).jpg",
+      "credito": "Wallace Menezes from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 4.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Salgueiro Tambor\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (2000 a 2009) registra 1 ocorrência(s) exata(s) para \"Salgueiro Tambor\". Primeira ocorrência localizada na página física 279641.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_12&pesq=%22Salgueiro%20Tambor%22",
+      "bib": "030015_12",
+      "pagfis": "279641",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Acadêmicos do Salgueiro conquistou o título do carnaval de 2009. Pontuação final registrada: 399.0 pontos. Premiações no Estandarte de Ouro: 2."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A letra mimetiza o próprio tema por meio de aliterações percussivas, repetições enfáticas (\"ecoa, ecoa\", \"Salgueiro... Salgueiro\") e versos cheios de consoantes oclusivas. No refrão final, a enumeração rápida de instrumentos funciona como convenção verbal que dialoga diretamente com a bateria."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "1 registros na imprensa da época",
+      "texto": "A busca pública por \"Salgueiro Tambor\" localizou 1 ocorrência(s) distribuída(s) em 1 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Acadêmicos do Salgueiro (2009)",
+      "texto": "Campeão do Grupo Especial em 2009 com 399,0 pontos e 2 Estandartes de Ouro, o Salgueiro conquistou o título exaltando o tambor desde suas origens ancestrais até a bateria da Academia."
+    }
   ]
 }

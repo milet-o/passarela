@@ -195,5 +195,145 @@
         "O desfecho transfere toda a herança milenar da folia para a energia contemporânea da comunidade de Nilópolis."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1977",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Beija-Flor de Nilópolis no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1977",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Joãosinho Trinta; compositores: Savinho da Beija-Flor e Luciano da Beija-Flor; intérprete: Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1977",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Vovó e o rei da saturnália na corte egipciana\"",
+      "descricao": "A Beija-Flor de Nilópolis conquistou o bicampeonato do Grupo Especial em 1977 com 86,0 pontos, superando outras 11 agremiações.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1977",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 12 escolas (Campeã), 86.0 pontos, 2 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile-Carnaval-Rio (Beija-Flor 1977)",
+      "ano": 1977,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Desfile-Carnaval-Rio_%28Beija-Flor_1977%29.jpg/1280px-Desfile-Carnaval-Rio_%28Beija-Flor_1977%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Beija-Flor_1977).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Beija-Flor 1977-2)",
+      "ano": 1977,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Desfile-Carnaval-Rio_%28Beija-Flor_1977-2%29.jpg/1280px-Desfile-Carnaval-Rio_%28Beija-Flor_1977-2%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Beija-Flor_1977-2).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Beija-Flor 1977-3)",
+      "ano": 1977,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Desfile-Carnaval-Rio_%28Beija-Flor_1977-3%29.jpg/1280px-Desfile-Carnaval-Rio_%28Beija-Flor_1977-3%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Beija-Flor_1977-3).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Beija-Flor 1977-4)",
+      "ano": 1977,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Desfile-Carnaval-Rio_%28Beija-Flor_1977-4%29.jpg/1280px-Desfile-Carnaval-Rio_%28Beija-Flor_1977-4%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Beija-Flor_1977-4).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Vovó e o rei\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1970 a 1979) registra 10 ocorrência(s) exata(s) para \"Vovó e o rei\". Primeira ocorrência localizada na página física 84594.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_09&pesq=%22Vov%C3%B3%20e%20o%20rei%22",
+      "bib": "030015_09",
+      "pagfis": "84594",
+      "ocorrencias_acervo": 10,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Vovó e o rei\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1970 a 1979) registra 3 ocorrência(s) exata(s) para \"Vovó e o rei\". Primeira ocorrência localizada na página física 1784.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_03&pesq=%22Vov%C3%B3%20e%20o%20rei%22",
+      "bib": "154083_03",
+      "pagfis": "1784",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"Vovó e o rei\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1970 a 1979) registra 4 ocorrência(s) exata(s) para \"Vovó e o rei\". Primeira ocorrência localizada na página física 39187.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_11&pesq=%22Vov%C3%B3%20e%20o%20rei%22",
+      "bib": "100439_11",
+      "pagfis": "39187",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Vovó e o rei\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 4 ocorrência(s) exata(s) para \"Vovó e o rei\". Primeira ocorrência localizada na página física 166370.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Vov%C3%B3%20e%20o%20rei%22",
+      "bib": "004120",
+      "pagfis": "166370",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Beija-Flor de Nilópolis conquistou o título do carnaval de 1977. Pontuação final registrada: 86.0 pontos. Premiações no Estandarte de Ouro: 2."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Um samba sentimental e nostálgico que equilibra doçura íntima e grandiosidade histórica. O contraste entre a cena doméstica da avó diante da TV e o salto repentino para Veneza e a Roma pagã dá frescor ao enredo, sustentado pelo refrão simples e afetivo ('Não chore não vovó')."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "21 registros na imprensa da época",
+      "texto": "A busca pública por \"Vovó e o rei\" localizou 21 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Beija-Flor de Nilópolis (1977)",
+      "texto": "Campeã do Grupo Especial em 1977 com 86,0 pontos (entre 12 escolas) e 2 Estandartes de Ouro, a Beija-Flor conquistou o bicampeonato unindo nostalgia televisiva e origens ancestrais do carnaval."
+    }
   ]
 }

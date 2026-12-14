@@ -193,5 +193,139 @@
         "Enumeração dos tipos mais tradicionais do carnaval carioca, encerrando o sonho com o retorno afetivo à identidade da própria festa."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1980",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Beija-Flor de Nilópolis no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1980",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Joãosinho Trinta; compositores: Zé Maranhão, Wilson Bombeiro e Alceu; intérprete: Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1980",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"O sol da meia-noite, uma viagem ao país das maravilhas\"",
+      "descricao": "Na edição de 1980 do Grupo Especial, que terminou com empate múltiplo no topo, a Beija-Flor de Nilópolis sagrou-se campeã com 93,0 pontos entre 10 escolas.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1980",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 93.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "CARNAVAIS Dantas Emoções - Beija-Flor 1980",
+      "ano": 1980,
+      "legenda": "SÉRIE CARNAVAIS Dantas Emoções - Desfile da Beija-Flor de Nilópolis em 1980. Desfile na Avenida Marquês de Sapucaí, antes da construção do Sambódromo. O SOL DA MEIA-NOITE, UMA VIAGEM AO PAÍS DAS MARAVILHAS Carnavalesco: Joãosinho Trinta Foto: Eurico Dantas.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Beija-Flor_1980.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Beija-Flor_1980.jpg",
+      "credito": "Eurico Dantas",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Beija-Flor - 1980",
+      "ano": 1980,
+      "legenda": "17.02.1980 - Fotografo Luiz Pinto - Desfile da Escola de Samba UNIDOS DE VILA ISABEL, com o enredo \"O SONHO DE UM SONHO\", dos carnavalescos FERNANDO COSTA e SÍLVIO CUNHA. FONTE: http://www.galeriadosamba.com.br/carnavais/unidos-de-vila-isabel/1980/11/",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Desfile_da_Escola_de_Samba_Beija-Flor_-_1980.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Beija-Flor_-_1980.jpg",
+      "credito": "Luiz Pinto from Rio de Janeiro, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"O sol da meia\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 112 ocorrência(s) exata(s) para \"O sol da meia\". Primeira ocorrência localizada na página física 44013.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22O%20sol%20da%20meia%22",
+      "bib": "030015_10",
+      "pagfis": "44013",
+      "ocorrencias_acervo": 112,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"O sol da meia\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 43 ocorrência(s) exata(s) para \"O sol da meia\". Primeira ocorrência localizada na página física 483.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22O%20sol%20da%20meia%22",
+      "bib": "154083_04",
+      "pagfis": "483",
+      "ocorrencias_acervo": 43,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"O sol da meia\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1980 a 1989) registra 13 ocorrência(s) exata(s) para \"O sol da meia\". Primeira ocorrência localizada na página física 1062.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22O%20sol%20da%20meia%22",
+      "bib": "100439_12",
+      "pagfis": "1062",
+      "ocorrencias_acervo": 13,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"O sol da meia\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1980 a 1989) registra 5 ocorrência(s) exata(s) para \"O sol da meia\". Primeira ocorrência localizada na página física 164.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22O%20sol%20da%20meia%22",
+      "bib": "112518_05",
+      "pagfis": "164",
+      "ocorrencias_acervo": 5,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"O sol da meia\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 9 ocorrência(s) exata(s) para \"O sol da meia\". Primeira ocorrência localizada na página física 61613.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22O%20sol%20da%20meia%22",
+      "bib": "004120",
+      "pagfis": "61613",
+      "ocorrencias_acervo": 9,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Beija-Flor de Nilópolis conquistou o título do carnaval de 1980. Pontuação final registrada: 93.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba aposta em versos descritivos de ritmo saltitante, repletos de enumerações visuais que facilitam a tradução alegórica. O momento mais inventivo é o trecho dedicado à 'lingua do P' ('P B P ru P xa'), recurso fônico lúdico que transforma o jogo verbal infantil em brincadeira rítmica na avenida."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "182 registros na imprensa da época",
+      "texto": "A busca pública por \"O sol da meia\" localizou 182 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Beija-Flor de Nilópolis (1980)",
+      "texto": "Campeã do Grupo Especial em 1980 com 93,0 pontos (entre 10 escolas) e 1 Estandarte de Ouro, a Beija-Flor dividiu o título levando à avenida uma viagem onírica pelo imaginário da infância."
+    }
   ]
 }

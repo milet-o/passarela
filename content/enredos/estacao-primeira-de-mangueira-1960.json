@@ -178,5 +178,148 @@
         "O fecho aponta para a circulação da música popular brasileira no exterior, reafirmando o samba como expressão artística capaz de romper fronteiras geográficas."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1960",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1960",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Hélio Turco, Pelado e Cícero; intérprete: José Bispo Clementino dos Santos (Jamelão)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1960",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Carnaval de Todos os Tempos ou Glória ao Samba\"",
+      "descricao": "A Mangueira conquistou o 1º lugar entre 12 agremiações no Grupo Especial de 1960, somando 98,0 pontos segundo a Galeria do Samba, num ano marcado pelo resultado histórico na elite carioca.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1960",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 12 escolas (Campeã), 98.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Estação Primeira de Mangueira, 1960",
+      "ano": 1960,
+      "legenda": "Estação Primeira de Mangueira, 1960",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira%2C_1960.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Primeira_de_Mangueira,_1960.jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Estação Primeira de Mangueira, 1960 (2)",
+      "ano": 1960,
+      "legenda": "Estação Primeira de Mangueira, 1960",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira%2C_1960_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Primeira_de_Mangueira,_1960_(2).jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Estação Primeira de Mangueira, 1960 (3)",
+      "ano": 1960,
+      "legenda": "Estação Primeira de Mangueira, 1960",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira%2C_1960_%283%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Primeira_de_Mangueira,_1960_(3).jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Carnaval de Todos os\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1960 a 1969) registra 87 ocorrência(s) exata(s) para \"Carnaval de Todos os\". Primeira ocorrência localizada na página física 424.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_08&pesq=%22Carnaval%20de%20Todos%20os%22",
+      "bib": "030015_08",
+      "pagfis": "424",
+      "ocorrencias_acervo": 87,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Carnaval de Todos os\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1960 a 1969) registra 45 ocorrência(s) exata(s) para \"Carnaval de Todos os\". Primeira ocorrência localizada na página física 563.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_02&pesq=%22Carnaval%20de%20Todos%20os%22",
+      "bib": "154083_02",
+      "pagfis": "563",
+      "ocorrencias_acervo": 45,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Carnaval de Todos os\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1960 a 1969) registra 25 ocorrência(s) exata(s) para \"Carnaval de Todos os\". Primeira ocorrência localizada na página física 308.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_10&pesq=%22Carnaval%20de%20Todos%20os%22",
+      "bib": "100439_10",
+      "pagfis": "308",
+      "ocorrencias_acervo": 25,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Carnaval de Todos os\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1960 a 1969) registra 37 ocorrência(s) exata(s) para \"Carnaval de Todos os\". Primeira ocorrência localizada na página física 9549.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_03&pesq=%22Carnaval%20de%20Todos%20os%22",
+      "bib": "112518_03",
+      "pagfis": "9549",
+      "ocorrencias_acervo": 37,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Carnaval de Todos os\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1960 a 1969) registra 68 ocorrência(s) exata(s) para \"Carnaval de Todos os\". Primeira ocorrência localizada na página física 1717.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_07&pesq=%22Carnaval%20de%20Todos%20os%22",
+      "bib": "089842_07",
+      "pagfis": "1717",
+      "ocorrencias_acervo": 68,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1960. Pontuação final registrada: 98.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba tem construção lírica enxuta e musicalidade fluente, tratando o samba como interlocutor íntimo (\"Tu és mais empolgante\"). A progressão espacial — colina, Praça Onze, Municipal, terras distantes — dá clareza cinematográfica ao enredo."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "262 registros na imprensa da época",
+      "texto": "A busca pública por \"Carnaval de Todos os\" localizou 262 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1960)",
+      "texto": "Campeã do Grupo Especial de 1960 (1º lugar entre 12 escolas, com 98,0 pontos), a Mangueira celebrou a trajetória histórica e a projeção internacional do próprio samba."
+    }
   ]
 }

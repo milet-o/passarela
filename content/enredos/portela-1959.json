@@ -161,5 +161,124 @@
         "As sílabas abertas funcionam como encerramento melódico típico dos sambas-enredo dos anos 1950, mantendo o canto coletivo sem acrescentar nova informação histórica."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1959",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1959",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Djalma Vogue; compositores: Casquinha, Bubu, Candeia, Waldir 59 e Picolino).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1959",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Brasil, Panteon de Glórias\"",
+      "descricao": "A Portela conquistou o 1º lugar entre 18 escolas no Grupo Especial de 1959, somando 102,5 pontos segundo a Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1959",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 18 escolas (Campeã), 102.5 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnival of Rio de Janeiro in the old days, Río-02-08-1959, Portela",
+      "ano": 1959,
+      "legenda": "Carnival of Rio de Janeiro in the old days, Río-02-08-1959, Portela",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Carnival_of_Rio_de_Janeiro_in_the_old_days%2C_R%C3%ADo-02-08-1959%2C_Portela.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnival_of_Rio_de_Janeiro_in_the_old_days,_R%C3%ADo-02-08-1959,_Portela.jpg",
+      "credito": "Mathias Abreu from USA",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1959)",
+      "ano": 1959,
+      "legenda": "Desfile da Escola de Samba Portela (1959)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Desfile_da_Escola_de_Samba_Portela_%281959%29.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281959%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1959).jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1959) - 2",
+      "ano": 1959,
+      "legenda": "Desfile da Escola de Samba Portela (1959)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Desfile_da_Escola_de_Samba_Portela_%281959%29_-_2.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281959%29_-_2.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1959)_-_2.jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Portela Brasil\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1950 a 1959) registra 6 ocorrência(s) exata(s) para \"Portela Brasil\". Primeira ocorrência localizada na página física 1004.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_07&pesq=%22Portela%20Brasil%22",
+      "bib": "030015_07",
+      "pagfis": "1004",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Portela Brasil\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1950 a 1959) registra 2 ocorrência(s) exata(s) para \"Portela Brasil\". Primeira ocorrência localizada na página física 58377.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_06&pesq=%22Portela%20Brasil%22",
+      "bib": "089842_06",
+      "pagfis": "58377",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Portela Brasil\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 1 ocorrência(s) exata(s) para \"Portela Brasil\". Primeira ocorrência localizada na página física 27090.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Portela%20Brasil%22",
+      "bib": "004120",
+      "pagfis": "27090",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1959. Pontuação final registrada: 102.5 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A letra aposta em economia verbal e versos curtos de fácil resposta do coro (\"Salve os heróis...\", \"Salve Caxias...\", \"Salve a FEB...\"). O paralelismo com a palavra \"Salve\" funciona como coluna vertebral rítmica do samba."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "9 registros na imprensa da época",
+      "texto": "A busca pública por \"Portela Brasil\" localizou 9 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1959)",
+      "texto": "Campeã do Grupo Especial de 1959 (1º lugar entre 18 escolas, com 102,5 pontos), a Portela reuniu heróis militares, diplomáticos e científicos sob a assinatura de grandes nomes da escola."
+    }
   ]
 }

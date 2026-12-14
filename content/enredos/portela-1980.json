@@ -173,5 +173,130 @@
         "A repetição rítmica de 'Dim-Dim' fecha o samba com clima de cantiga popular e alusão à rotina itinerante do palhaço entre o dia e a noite."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1980",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1980",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Viriato Ferreira; compositores: David Correa, Norival Reis e Jorge Macedo; intérprete: Silvinho da Portela e David Correa).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1980",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Hoje tem marmelada\"",
+      "descricao": "A Portela dividiu o título de campeã do Grupo Especial de 1980 ao somar 93,0 pontos entre 10 agremiações.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1980",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 93.0 pontos, 3 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile-Carnaval-Rio (Portela 1980)",
+      "ano": 1980,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Desfile-Carnaval-Rio_%28Portela_1980%29.jpg/1280px-Desfile-Carnaval-Rio_%28Portela_1980%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Portela_1980).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Hoje tem marmelada\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 127 ocorrência(s) exata(s) para \"Hoje tem marmelada\". Primeira ocorrência localizada na página física 41947.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22Hoje%20tem%20marmelada%22",
+      "bib": "030015_10",
+      "pagfis": "41947",
+      "ocorrencias_acervo": 127,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Hoje tem marmelada\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 17 ocorrência(s) exata(s) para \"Hoje tem marmelada\". Primeira ocorrência localizada na página física 518.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22Hoje%20tem%20marmelada%22",
+      "bib": "154083_04",
+      "pagfis": "518",
+      "ocorrencias_acervo": 17,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Hoje tem marmelada\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1980 a 1989) registra 14 ocorrência(s) exata(s) para \"Hoje tem marmelada\". Primeira ocorrência localizada na página física 1221.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22Hoje%20tem%20marmelada%22",
+      "bib": "100439_12",
+      "pagfis": "1221",
+      "ocorrencias_acervo": 14,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Hoje tem marmelada\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1980 a 1989) registra 30 ocorrência(s) exata(s) para \"Hoje tem marmelada\". Primeira ocorrência localizada na página física 44.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22Hoje%20tem%20marmelada%22",
+      "bib": "112518_05",
+      "pagfis": "44",
+      "ocorrencias_acervo": 30,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Hoje tem marmelada\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 7 ocorrência(s) exata(s) para \"Hoje tem marmelada\". Primeira ocorrência localizada na página física 637.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Hoje%20tem%20marmelada%22",
+      "bib": "004120",
+      "pagfis": "637",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1980. Pontuação final registrada: 93.0 pontos. Premiações no Estandarte de Ouro: 3."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Um dos sambas mais líricos da safra de 1980, construído sobre rimas doces e imagens de sonho ('rede do tempo', 'palácio dourado'). A transição do tom nostálgico da primeira estrofe para o refrão efusivo ('Vem de lá, oh criançada') reproduz na estrutura musical o próprio momento em que a cortina do picadeiro se abre."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "195 registros na imprensa da época",
+      "texto": "A busca pública por \"Hoje tem marmelada\" localizou 195 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1980)",
+      "texto": "Campeã do Grupo Especial em 1980 com 93,0 pontos (entre 10 escolas) e 3 Estandartes de Ouro, a Portela emocionou a avenida com o universo mágico do circo assinado por Viriato Ferreira."
+    }
   ]
 }

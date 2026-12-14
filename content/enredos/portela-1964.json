@@ -171,5 +171,157 @@
         "O fecho em sílabas melódicas prolongadas reforça a tradição de sambas de cadência elegante e canto aberto da Portela."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1964",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1964",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Nelson de Andrade; compositores: Marques Balbino e Antônio Alves; intérprete: Abílio Martins e Dilson).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1964",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"O segundo casamento de D. Pedro I\"",
+      "descricao": "A Portela venceu o Grupo Especial em 1964, ocupando o 1º lugar entre 10 escolas com 59,0 pontos na apuração oficial.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1964",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 59.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnival of Rio de Janeiro in the old days, Río-02-09-1964, Portela",
+      "ano": 1964,
+      "legenda": "Carnival of Rio de Janeiro in the old days, Río-02-09-1964, Portela",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Carnival_of_Rio_de_Janeiro_in_the_old_days%2C_R%C3%ADo-02-09-1964%2C_Portela.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnival_of_Rio_de_Janeiro_in_the_old_days,_R%C3%ADo-02-09-1964,_Portela.jpg",
+      "credito": "Mathias Abreu from USA",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Destaque da Portela, Carnaval do Rio de Janeiro, 1964",
+      "ano": 1964,
+      "legenda": "Destaque da Portela, Carnaval do Rio de Janeiro, 1964 (photo Geraldo Viola)",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Destaque_da_Portela%2C_Carnaval_do_Rio_de_Janeiro%2C_1964.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Destaque_da_Portela,_Carnaval_do_Rio_de_Janeiro,_1964.jpg",
+      "credito": "Geraldo Viola from Rio de Janeiro, Brasil",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Portela, 1964",
+      "ano": 1964,
+      "legenda": "Portela, 1964",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Portela%2C_1964.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Portela,_1964.jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Portela, 1964 (2)",
+      "ano": 1964,
+      "legenda": "Portela, 1964",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Portela%2C_1964_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Portela,_1964_(2).jpg",
+      "credito": "Paulo Namorado from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"O segundo casamento de\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1960 a 1969) registra 73 ocorrência(s) exata(s) para \"O segundo casamento de\". Primeira ocorrência localizada na página física 2505.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_08&pesq=%22O%20segundo%20casamento%20de%22",
+      "bib": "030015_08",
+      "pagfis": "2505",
+      "ocorrencias_acervo": 73,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"O segundo casamento de\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1960 a 1969) registra 21 ocorrência(s) exata(s) para \"O segundo casamento de\". Primeira ocorrência localizada na página física 3861.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_02&pesq=%22O%20segundo%20casamento%20de%22",
+      "bib": "154083_02",
+      "pagfis": "3861",
+      "ocorrencias_acervo": 21,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"O segundo casamento de\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1960 a 1969) registra 7 ocorrência(s) exata(s) para \"O segundo casamento de\". Primeira ocorrência localizada na página física 976.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_10&pesq=%22O%20segundo%20casamento%20de%22",
+      "bib": "100439_10",
+      "pagfis": "976",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"O segundo casamento de\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1960 a 1969) registra 9 ocorrência(s) exata(s) para \"O segundo casamento de\". Primeira ocorrência localizada na página física 2538.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_03&pesq=%22O%20segundo%20casamento%20de%22",
+      "bib": "112518_03",
+      "pagfis": "2538",
+      "ocorrencias_acervo": 9,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"O segundo casamento de\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1960 a 1969) registra 45 ocorrência(s) exata(s) para \"O segundo casamento de\". Primeira ocorrência localizada na página física 1572.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_07&pesq=%22O%20segundo%20casamento%20de%22",
+      "bib": "089842_07",
+      "pagfis": "1572",
+      "ocorrencias_acervo": 45,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1964. Pontuação final registrada: 59.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Conciso e elegante, o samba evita digressões políticas ou dramas pessoais, concentrando-se na pompa cerimonial do casamento. As rimas regulares e os dois refrões de vocalização (\"Lá lá lá\" e \"Lá rá lá laiá\") dão leveza e cadência dançante a um tema de corte imperial."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "155 registros na imprensa da época",
+      "texto": "A busca pública por \"O segundo casamento de\" localizou 155 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1964)",
+      "texto": "Campeã do Grupo Especial em 1964 com 59,0 pontos (1º de 10 escolas), a Portela venceu exaltando o fausto do segundo casamento de D. Pedro I."
+    }
   ]
 }

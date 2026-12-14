@@ -77,12 +77,13 @@ def check_url(url: str, expect_image: bool = False) -> tuple[str, str]:
     return "PASS", f"HTTP {status} ({ctype.split(';')[0]})"
 
 
-def audit_single(path: Path) -> tuple[int, int, int]:
+def audit_single(path: Path, url_cache: dict[tuple[str, bool], tuple[str, str]], quiet: bool = False) -> tuple[int, int, int, list[str]]:
     doc = json.loads(path.read_text(encoding="utf-8"))
     eid = doc.get("id", path.stem)
     passes = 0
     warns = 0
     fails = 0
+    fail_lines: list[str] = []
 
     def report(level: str, label: str, detail: str) -> None:
         nonlocal passes, warns, fails
@@ -92,9 +93,12 @@ def audit_single(path: Path) -> tuple[int, int, int]:
             warns += 1
         else:
             fails += 1
-        print(f"  [{level:4}] {label:<36} {detail}")
+            fail_lines.append(f"  [FAIL] {eid} -> {label}: {detail}")
+        if not quiet or level == "FAIL":
+            print(f"  [{level:4}] {label:<36} {detail}")
 
-    print(f"\n=== Auditoria Histórica: {eid} ===")
+    if not quiet:
+        print(f"\n=== Auditoria Histórica: {eid} ===")
 
     # 1. Presença de blocos
     tl = doc.get("linha_do_tempo") or []
@@ -157,9 +161,14 @@ def audit_single(path: Path) -> tuple[int, int, int]:
 
     for label, target, expect_img in urls_to_check:
         if re.match(r"^https?://", target):
-            lvl, detail = check_url(target, expect_image=expect_img)
+            key = (target, expect_img)
+            if key in url_cache:
+                lvl, detail = url_cache[key]
+            else:
+                lvl, detail = check_url(target, expect_image=expect_img)
+                url_cache[key] = (lvl, detail)
+                time.sleep(0.3)
             report(lvl, label, f"{detail} | {target[:75]}")
-            time.sleep(0.5)
         else:
             local_path = BASE_DIR / target.lstrip("/")
             if local_path.exists() and local_path.is_file():
@@ -168,14 +177,16 @@ def audit_single(path: Path) -> tuple[int, int, int]:
             else:
                 report("FAIL", label, f"arquivo local não encontrado | {target}")
 
-    print(f"  Resumo: {passes} PASS · {warns} WARN · {fails} FAIL")
-    return passes, warns, fails
+    if not quiet:
+        print(f"  Resumo: {passes} PASS · {warns} WARN · {fails} FAIL")
+    return passes, warns, fails, fail_lines
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Audita dossiês históricos enriquecidos")
     parser.add_argument("enredo_id", nargs="?", help="ID do enredo para auditar")
     parser.add_argument("--all-enriched", action="store_true", help="Audita todos os dossiês com blocos históricos")
+    parser.add_argument("--quiet", action="store_true", help="Exibe apenas falhas e resumo final")
     args = parser.parse_args()
 
     targets: list[Path] = []
@@ -196,14 +207,23 @@ def main() -> int:
     else:
         parser.error("Informe um enredo_id ou use --all-enriched.")
 
+    url_cache: dict[tuple[str, bool], tuple[str, str]] = {}
     total_p = total_w = total_f = 0
-    for p in targets:
-        pp, ww, ff = audit_single(p)
+    all_fails: list[str] = []
+    for idx, p in enumerate(targets, start=1):
+        pp, ww, ff, fl = audit_single(p, url_cache=url_cache, quiet=args.quiet)
         total_p += pp
         total_w += ww
         total_f += ff
+        all_fails.extend(fl)
+        if args.quiet and (idx % 15 == 0 or idx == len(targets)):
+            print(f"  Progresso auditoria: {idx}/{len(targets)} ({len(url_cache)} URLs únicas verificadas)")
 
-    print(f"\nTOTAL GERAL ({len(targets)} dossiê(s)): {total_p} PASS · {total_w} WARN · {total_f} FAIL")
+    print(f"\nTOTAL GERAL ({len(targets)} dossiê(s), {len(url_cache)} URLs únicas): {total_p} PASS · {total_w} WARN · {total_f} FAIL")
+    if all_fails:
+        print("Falhas detalhadas:")
+        for line in all_fails:
+            print(line)
     return 1 if total_f > 0 else 0
 
 

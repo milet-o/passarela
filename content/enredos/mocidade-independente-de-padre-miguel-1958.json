@@ -162,5 +162,83 @@
         "A referência à Confederação Brasileira das Escolas de Samba (CBES), fundada em 1949, sublinha o papel das entidades representativas na defesa e na organização dos desfiles."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1958",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Mocidade Independente de Padre Miguel no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1958",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Ari de Lima; compositores: Toco e Cleber).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1958",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Apoteose do samba\"",
+      "descricao": "A Mocidade Independente conquistou o 1º lugar entre 25 escolas com 70,0 pontos no resultado de 1958 registrado pela Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1958",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 25 escolas (Campeã), 70.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Apoteose do samba\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1950 a 1959) registra 2 ocorrência(s) exata(s) para \"Apoteose do samba\". Primeira ocorrência localizada na página física 86988.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_06&pesq=%22Apoteose%20do%20samba%22",
+      "bib": "089842_06",
+      "pagfis": "86988",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Apoteose do samba\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 7 ocorrência(s) exata(s) para \"Apoteose do samba\". Primeira ocorrência localizada na página física 92818.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Apoteose%20do%20samba%22",
+      "bib": "004120",
+      "pagfis": "92818",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Mocidade Independente de Padre Miguel conquistou o título do carnaval de 1958. Pontuação final registrada: 70.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba adota dicção de fábula popular, com virada narrativa marcada (\"Mas existia um porém\"). Da intimidade noturna do terreiro, a letra acelera para a enumeração moderna de rádio, imprensa e associações, encerrando na afirmação do samba como \"orgulho nacional\"."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "9 registros na imprensa da época",
+      "texto": "A busca pública por \"Apoteose do samba\" localizou 9 ocorrência(s) distribuída(s) em 2 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Mocidade Independente de Padre Miguel (1958)",
+      "texto": "Campeã entre 25 escolas no resultado de 1958 (1º lugar, com 70,0 pontos), a Mocidade Independente narrou a trajetória do samba desde a dor do cativeiro até o reconhecimento nacional."
+    }
   ]
 }

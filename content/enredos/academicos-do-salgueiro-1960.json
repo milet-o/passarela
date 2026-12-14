@@ -193,5 +193,139 @@
         "Manifestação afro-brasileira de Pernambuco ligada às antigas coroações de reis negros. Ao encerrar o samba com o maracatu da \"coroa imperial\", o Salgueiro une a memória de Palmares à cultura popular pernambucana."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1960",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Acadêmicos do Salgueiro no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1960",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Fernando Pamplona, Arlindo Rodrigues e Newton de Sá; compositores: Noel Rosa de Oliveira, Anescar e Walter Moreira; intérprete: Noel Rosa de Oliveira).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1960",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Quilombo dos Palmares\"",
+      "descricao": "O Salgueiro sagrou-se campeão do Grupo Especial de 1960 (1º lugar entre 12 escolas), com 95,0 pontos na apuração registrada na Galeria do Samba — resultado que dividiu a primeira colocação do ano histórico.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1960",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 12 escolas (Campeã), 95.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnival 1960",
+      "ano": 1960,
+      "legenda": "Carnival at Rio de Janeiro in 1960 - Salgueiro",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Carnival_1960.jpg/1280px-Carnival_1960.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnival_1960.jpg",
+      "credito": "Rodolpho Machado from Washington, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Salgueiro (1960)",
+      "ano": 1960,
+      "legenda": "Desfile da Escola de Samba Salgueiro (1960)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Desfile_da_Escola_de_Samba_Salgueiro_%281960%29.jpg/1280px-Desfile_da_Escola_de_Samba_Salgueiro_%281960%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Salgueiro_(1960).jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Quilombo dos Palmares\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1960 a 1969) registra 7 ocorrência(s) exata(s) para \"Quilombo dos Palmares\". Primeira ocorrência localizada na página física 807.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_08&pesq=%22Quilombo%20dos%20Palmares%22",
+      "bib": "030015_08",
+      "pagfis": "807",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Quilombo dos Palmares\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1960 a 1969) registra 5 ocorrência(s) exata(s) para \"Quilombo dos Palmares\". Primeira ocorrência localizada na página física 15635.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_02&pesq=%22Quilombo%20dos%20Palmares%22",
+      "bib": "154083_02",
+      "pagfis": "15635",
+      "ocorrencias_acervo": 5,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Quilombo dos Palmares\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1960 a 1969) registra 5 ocorrência(s) exata(s) para \"Quilombo dos Palmares\". Primeira ocorrência localizada na página física 7307.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_10&pesq=%22Quilombo%20dos%20Palmares%22",
+      "bib": "100439_10",
+      "pagfis": "7307",
+      "ocorrencias_acervo": 5,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Quilombo dos Palmares\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1960 a 1969) registra 2 ocorrência(s) exata(s) para \"Quilombo dos Palmares\". Primeira ocorrência localizada na página física 8.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_03&pesq=%22Quilombo%20dos%20Palmares%22",
+      "bib": "112518_03",
+      "pagfis": "8",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Quilombo dos Palmares\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1960 a 1969) registra 7 ocorrência(s) exata(s) para \"Quilombo dos Palmares\". Primeira ocorrência localizada na página física 50422.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_07&pesq=%22Quilombo%20dos%20Palmares%22",
+      "bib": "089842_07",
+      "pagfis": "50422",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Acadêmicos do Salgueiro conquistou o título do carnaval de 1960. Pontuação final registrada: 95.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A construção alterna narrativa histórica longa e pausas de grande força sonora. As rimas internas e finais sustentam o andamento épico, enquanto a metáfora clássica da \"tróia\" eleva Palmares ao estatuto das grandes gestas da antiguidade antes do fecho conciso sobre o maracatu."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "26 registros na imprensa da época",
+      "texto": "A busca pública por \"Quilombo dos Palmares\" localizou 26 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Acadêmicos do Salgueiro (1960)",
+      "texto": "Campeão do Grupo Especial de 1960 (1º lugar entre 12 escolas, com 95,0 pontos), o Salgueiro apresentou um dos marcos fundadores do enredo afro-brasileiro no Carnaval carioca."
+    }
   ]
 }

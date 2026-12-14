@@ -190,5 +190,90 @@
         "O verso brinca com o duplo sentido popular de 'abacaxi' (fruta suculenta e problema difícil), encerrando o samba com leveza e picardia."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1991",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Mocidade Independente de Padre Miguel no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1991",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Renato Lage e Lílian Rabelo; compositores: Toco, Jorginho Medeiros e Tiãozinho; intérprete: Paulo Costa Alves (Paulinho Mocidade)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1991",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Chuê, chuá, as águas vão rolar\"",
+      "descricao": "A Mocidade Independente de Padre Miguel conquistou o título de campeã do Grupo Especial de 1991 entre 16 agremiações, com 297,0 pontos e 3 prêmios Estandarte de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1991",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 16 escolas (Campeã), 297.0 pontos, 3 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "DESFILE DAS ESCOLAS DE SAMBA NA MARQUÊS DE SAPUCAI-1991-MOCIDADE(765-5345)",
+      "ano": 1991,
+      "legenda": "RIO DE JANEIRO, 1991 DESFILE DAS ESCOLAS DE SAMBA NA MARQUÊS DE SAPUCAI",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1991-MOCIDADE%28765-5345%29.jpg/1280px-DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1991-MOCIDADE%28765-5345%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1991-MOCIDADE(765-5345).jpg",
+      "credito": "Orlando Abrunhosa from Brasil / Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "DESFILE DAS ESCOLAS DE SAMBA NA MARQUÊS DE SAPUCAI-1991-MOCIDADE(765-5863)",
+      "ano": 1991,
+      "legenda": "RIO DE JANEIRO, 1991 DESFILE DAS ESCOLAS DE SAMBA NA MARQUÊS DE SAPUCAI",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1991-MOCIDADE%28765-5863%29.jpg/1280px-DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1991-MOCIDADE%28765-5863%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1991-MOCIDADE(765-5863).jpg",
+      "credito": "Orlando Abrunhosa from Brasil / Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "DESFILE DAS ESCOLAS DE SAMBA NA MARQUÊS DE SAPUCAI-1991-MOCIDADE(765-8759)",
+      "ano": 1991,
+      "legenda": "RIO DE JANEIRO, 1991 DESFILE DAS ESCOLAS DE SAMBA NA MARQUÊS DE SAPUCAI",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1991-MOCIDADE%28765-8759%29.jpg/1280px-DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1991-MOCIDADE%28765-8759%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1991-MOCIDADE(765-8759).jpg",
+      "credito": "Orlando Abrunhosa from Brasil / Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Mocidade Independente - Sambódromo da Marquês de Sapucaí, 1991",
+      "ano": 1991,
+      "legenda": "Desfile da Escola de Samba Mocidade Independente - Sambódromo da Marquês de Sapucaí, 1991",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Desfile_da_Escola_de_Samba_Mocidade_Independente_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1991.jpg/1280px-Desfile_da_Escola_de_Samba_Mocidade_Independente_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1991.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Mocidade_Independente_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1991.jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Mocidade Independente de Padre Miguel conquistou o título do carnaval de 1991. Pontuação final registrada: 297.0 pontos. Premiações no Estandarte de Ouro: 3."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Pela segunda vez seguida, Toco, Jorginho Medeiros e Tiãozinho entregaram um samba de alta voltagem popular e vocabulário inventivo. Expressões como 'overdose de alegria', 'mentes poluídas' e 'liquidez do abacaxi' conferem modernidade e humor ao texto, enquanto o refrão onomatopeico 'Chuê, chuá' garantiu explosão imediata na Marquês de Sapucaí."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Mocidade Independente de Padre Miguel (1991)",
+      "texto": "Campeã do Grupo Especial de 1991 com 297,0 pontos e 3 Estandartes de Ouro, a Mocidade Independente conquistou o bicampeonato celebrando as águas em seus sentidos míticos, naturais e bem-humorados."
+    }
   ]
 }

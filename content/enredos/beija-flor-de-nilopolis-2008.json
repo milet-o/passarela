@@ -215,5 +215,133 @@
         "O verso final encerra o samba com marcação direta e combativa, consagrando o laço entre o chão de Nilópolis e a conquista de 2008."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "2008",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Contemporânea (2000-2009)",
+      "descricao": "Profissionalização da Cidade do Samba e consolidação do espetáculo moderno na Sapucaí. Desfile da Beija-Flor de Nilópolis no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 2008",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Comissão de Carnaval; compositores: Cláudio Russo, Carlinhos Detran, J. Veloso, Gilson Dr., Kid e Marquinhos; intérprete: Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 2008",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Macapaba: equinócio solar, viagens fantásticas ao meio do mundo\"",
+      "descricao": "A Beija-Flor conquistou o título do Grupo Especial de 2008 (1º lugar entre 12 escolas), somando 399,3 pontos na apuração oficial.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 2008",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 12 escolas (Campeã), 399.3 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Baianas da Beija-Flor, 2008",
+      "ano": 2008,
+      "legenda": "Baianas da Beija-Flor, 2008",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Baianas_da_Beija-Flor%2C_2008.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Baianas_da_Beija-Flor,_2008.jpg",
+      "credito": "Jussara Razzé",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Beija-Flor-2008",
+      "ano": 2008,
+      "legenda": "Beija-Flor in Rio, 2008",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Beija-Flor-2008.jpg/1280px-Beija-Flor-2008.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Beija-Flor-2008.jpg",
+      "credito": "Team at Carnaval.com Studios",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Beija-Flor 2008 - Wigder Frota",
+      "ano": 2008,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 2008 Photo: Wigder Frota",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Beija-Flor_2008_-_Wigder_Frota.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Beija-Flor_2008_-_Wigder_Frota.jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Carnaval 2008 - Beija-Flor - SF0174",
+      "ano": 2008,
+      "legenda": "Carnaval 2008 - Beija-Flor - SF0894",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Carnaval_2008_-_Beija-Flor_-_SF0174.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval_2008_-_Beija-Flor_-_SF0174.jpg",
+      "credito": "Sérgio Fonseca from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Macapaba equinócio solar\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (2000 a 2009) registra 4 ocorrência(s) exata(s) para \"Macapaba equinócio solar\". Primeira ocorrência localizada na página física 241150.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_12&pesq=%22Macapaba%20equin%C3%B3cio%20solar%22",
+      "bib": "030015_12",
+      "pagfis": "241150",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Macapaba equinócio solar\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (2000 a 2009) registra 2 ocorrência(s) exata(s) para \"Macapaba equinócio solar\". Primeira ocorrência localizada na página física 47410.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_06&pesq=%22Macapaba%20equin%C3%B3cio%20solar%22",
+      "bib": "154083_06",
+      "pagfis": "47410",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Macapaba equinócio solar\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (2000 a 2009) registra 13 ocorrência(s) exata(s) para \"Macapaba equinócio solar\". Primeira ocorrência localizada na página física 73992.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_14&pesq=%22Macapaba%20equin%C3%B3cio%20solar%22",
+      "bib": "100439_14",
+      "pagfis": "73992",
+      "ocorrencias_acervo": 13,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Beija-Flor de Nilópolis conquistou o título do carnaval de 2008. Pontuação final registrada: 399.3 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A parceria conduz um tema repleto de topônimos e referências históricas raras sem perder fluência melódica. A riqueza sonora de palavras como \"Macapaba\", \"Cunanis\", \"Maracás\", \"Mairi\" e \"Marabaixo\" confere cor regional autêntica, equilibrada pelo apelo emocional do refrão final."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "19 registros na imprensa da época",
+      "texto": "A busca pública por \"Macapaba equinócio solar\" localizou 19 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Beija-Flor de Nilópolis (2008)",
+      "texto": "Campeã do Grupo Especial em 2008 com 399,3 pontos, a Beija-Flor de Nilópolis venceu desvendando Macapá, o Amapá, suas culturas originárias, a herança de Mazagão e o Marabaixo."
+    }
   ]
 }

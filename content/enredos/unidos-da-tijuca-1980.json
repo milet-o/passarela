@@ -173,5 +173,139 @@
         "A imagem do motor roncando aproxima a energia mecânica da indústria da própria cadência forte da bateria na avenida."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1980",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Unidos da Tijuca no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1980",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Renato Lage; compositores: Adauto Magalha, Adriano, Clomar e Ronaldo; intérprete: Neguinho).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1980",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Delmiro Gouveia\"",
+      "descricao": "A Unidos da Tijuca conquistou o 1º lugar na sua disputa de 1980 com 95,0 pontos, superando outras 11 escolas participantes.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1980",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 12 escolas (Campeã), 95.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "\"Delmiro Gouveia\"",
+      "ano": 1980,
+      "legenda": "Unidos da Tijuca 1980 Foto - Sebastião Marinho",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%22Delmiro_Gouveia%22.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:%22Delmiro_Gouveia%22.jpg",
+      "credito": "Sebastião Marinho from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Carnaval, Rio de Janeiro, 1980, Unidos da Tijuca (48088227037)",
+      "ano": 1980,
+      "legenda": "Carnaval, Rio de Janeiro, 1980, Unidos da Tijuca.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Carnaval%2C_Rio_de_Janeiro%2C_1980%2C_Unidos_da_Tijuca_%2848088227037%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval,_Rio_de_Janeiro,_1980,_Unidos_da_Tijuca_(48088227037).jpg",
+      "credito": "André Wanderley",
+      "licenca": "CC BY 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Delmiro Gouveia\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 164 ocorrência(s) exata(s) para \"Delmiro Gouveia\". Primeira ocorrência localizada na página física 41938.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22Delmiro%20Gouveia%22",
+      "bib": "030015_10",
+      "pagfis": "41938",
+      "ocorrencias_acervo": 164,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Delmiro Gouveia\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 29 ocorrência(s) exata(s) para \"Delmiro Gouveia\". Primeira ocorrência localizada na página física 46.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22Delmiro%20Gouveia%22",
+      "bib": "154083_04",
+      "pagfis": "46",
+      "ocorrencias_acervo": 29,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Delmiro Gouveia\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1980 a 1989) registra 21 ocorrência(s) exata(s) para \"Delmiro Gouveia\". Primeira ocorrência localizada na página física 8874.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22Delmiro%20Gouveia%22",
+      "bib": "100439_12",
+      "pagfis": "8874",
+      "ocorrencias_acervo": 21,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"Delmiro Gouveia\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1980 a 1989) registra 18 ocorrência(s) exata(s) para \"Delmiro Gouveia\". Primeira ocorrência localizada na página física 878.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22Delmiro%20Gouveia%22",
+      "bib": "112518_05",
+      "pagfis": "878",
+      "ocorrencias_acervo": 18,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Delmiro Gouveia\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 43 ocorrência(s) exata(s) para \"Delmiro Gouveia\". Primeira ocorrência localizada na página física 4956.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Delmiro%20Gouveia%22",
+      "bib": "004120",
+      "pagfis": "4956",
+      "ocorrencias_acervo": 43,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Unidos da Tijuca conquistou o título do carnaval de 1980. Pontuação final registrada: 95.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Direto e objetivo, o samba organiza a biografia em frases claras que facilitam o entendimento imediato do enredo na avenida. O contraste entre a narração extensa da terceira estrofe e o refrão curto e percussivo ('Olha a máquina girando / Como ronca o motor') cria ótima dinâmica de canto."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "275 registros na imprensa da época",
+      "texto": "A busca pública por \"Delmiro Gouveia\" localizou 275 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Unidos da Tijuca (1980)",
+      "texto": "Campeã em 1980 com 95,0 pontos (entre 12 escolas, sem Estandartes de Ouro), a Unidos da Tijuca levou à avenida a biografia pioneira do empreendedor nordestino Delmiro Gouveia, com carnaval de Renato Lage."
+    }
   ]
 }

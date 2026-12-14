@@ -133,5 +133,118 @@
         "O verso final ressignifica a expedição frustrada como sacrifício necessário à formação territorial brasileira, encerrando o samba em chave de exaltação."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1956",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Império Serrano no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1956",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Silas de Oliveira e Mano Décio da Viola).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1956",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Caçador de esmeraldas ou Sonho das esmeraldas\"",
+      "descricao": "O Império Serrano sagrou-se campeão na elite do Carnaval carioca de 1956, alcançando o 1º lugar entre 19 escolas com 102,0 pontos segundo a Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1956",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 19 escolas (Campeã), 102.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile da Escola de Samba Império Serrano (1956)",
+      "ano": 1956,
+      "legenda": "Desfile da Escola de Samba Império Serrano (1956)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Desfile_da_Escola_de_Samba_Imp%C3%A9rio_Serrano_%281956%29.jpg/1280px-Desfile_da_Escola_de_Samba_Imp%C3%A9rio_Serrano_%281956%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Imp%C3%A9rio_Serrano_(1956).jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Caçador de esmeraldas ou\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1950 a 1959) registra 20 ocorrência(s) exata(s) para \"Caçador de esmeraldas ou\". Primeira ocorrência localizada na página física 33441.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_07&pesq=%22Ca%C3%A7ador%20de%20esmeraldas%20ou%22",
+      "bib": "030015_07",
+      "pagfis": "33441",
+      "ocorrencias_acervo": 20,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1949 a 1959",
+      "manchete": "Busca indexada: \"Caçador de esmeraldas ou\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1949 a 1959) registra 11 ocorrência(s) exata(s) para \"Caçador de esmeraldas ou\". Primeira ocorrência localizada na página física 494.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_01&pesq=%22Ca%C3%A7ador%20de%20esmeraldas%20ou%22",
+      "bib": "154083_01",
+      "pagfis": "494",
+      "ocorrencias_acervo": 11,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Caçador de esmeraldas ou\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1950 a 1959) registra 30 ocorrência(s) exata(s) para \"Caçador de esmeraldas ou\". Primeira ocorrência localizada na página física 892.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_06&pesq=%22Ca%C3%A7ador%20de%20esmeraldas%20ou%22",
+      "bib": "089842_06",
+      "pagfis": "892",
+      "ocorrencias_acervo": 30,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Caçador de esmeraldas ou\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 35 ocorrência(s) exata(s) para \"Caçador de esmeraldas ou\". Primeira ocorrência localizada na página física 891.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Ca%C3%A7ador%20de%20esmeraldas%20ou%22",
+      "bib": "004120",
+      "pagfis": "891",
+      "ocorrencias_acervo": 35,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Império Serrano conquistou o título do carnaval de 1956. Pontuação final registrada: 102.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Em dezesseis versos precisos, a dupla Silas/Mano Décio equilibra rimas em \"-or\", \"-ou\" e \"-ão\". O contraste entre o tom heroico do início e a melancolia das \"pedras verdes\" dá densidade rara a um samba-enredo dos anos 1950."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "96 registros na imprensa da época",
+      "texto": "A busca pública por \"Caçador de esmeraldas ou\" localizou 96 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Império Serrano (1956)",
+      "texto": "Campeão na elite do Carnaval carioca de 1956 (1º lugar entre 19 escolas, com 102,0 pontos), o Império Serrano celebrou a expedição de Fernão Dias Paes Leme em busca das esmeraldas."
+    }
   ]
 }

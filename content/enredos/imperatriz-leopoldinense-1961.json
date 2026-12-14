@@ -186,5 +186,71 @@
         "A repetição final sintetiza o enredo em imagem grandiosa e prepara a passagem para o canto vocalizado (\"Laiá La, La, Laiá...\") que facilita a sustentação coletiva no desfile."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1961",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Imperatriz Leopoldinense no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1961",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Amaury Jório; compositores: Não especificado na fonte (campo repetido como o título do enredo)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1961",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Riquezas e maravilhas do Brasil\"",
+      "descricao": "A Imperatriz Leopoldinense conquistou o 1º lugar entre 21 escolas no Carnaval de 1961, somando 103,5 pontos segundo a apuração registrada na Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1961",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 21 escolas (Campeã), 103.5 pontos.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Riquezas e maravilhas do Brasil\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1960 a 1969) registra 3 ocorrência(s) exata(s) para \"Riquezas e maravilhas do Brasil\". Primeira ocorrência localizada na página física 103075.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_07&pesq=%22Riquezas%20e%20maravilhas%20do%20Brasil%22",
+      "bib": "089842_07",
+      "pagfis": "103075",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Imperatriz Leopoldinense conquistou o título do carnaval de 1961. Pontuação final registrada: 103.5 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba adota dicção declaratória e direta, apoiada em enumerações rápidas (\"Borracha, cacau, café, cana de açúcar e algodão\"; \"manganês e carvão\"). A ausência de um refrão longo e narrativo é compensada pelo fecho exclamativo e repetitivo (\"Gigante Brasil\"), próprio do canto coletivo de rua."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "3 registros na imprensa da época",
+      "texto": "A busca pública por \"Riquezas e maravilhas do Brasil\" localizou 3 ocorrência(s) distribuída(s) em 1 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Imperatriz Leopoldinense (1961)",
+      "texto": "Primeiro lugar entre 21 agremiações no Carnaval de 1961, com 103,5 pontos, em uma exaltação direta às riquezas agrícolas, minerais, naturais e arquitetônicas do Brasil."
+    }
   ]
 }

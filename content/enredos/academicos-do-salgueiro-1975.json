@@ -175,5 +175,119 @@
         "O amanhecer encerra a narrativa noturna de magia com imagem luminosa e aberta, perfeita para o clímax visual do desfile."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1975",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Acadêmicos do Salgueiro no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1975",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Joãosinho Trinta; compositores: Nininha Rossi, Dauro Ribeiro, Zé Pinto e Mário Pedra; intérprete: Sônia Santos e Noel Rosa de O.).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1975",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"O segredo das minas do Rei Salomão\"",
+      "descricao": "Os Acadêmicos do Salgueiro conquistaram o título do Grupo Especial de 1975 com 108,0 pontos, em disputa com outras 11 agremiações.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1975",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 12 escolas (Campeã), 108.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O segredo das minas\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1970 a 1979) registra 14 ocorrência(s) exata(s) para \"O segredo das minas\". Primeira ocorrência localizada na página física 43940.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_09&pesq=%22O%20segredo%20das%20minas%22",
+      "bib": "030015_09",
+      "pagfis": "43940",
+      "ocorrencias_acervo": 14,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O segredo das minas\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1970 a 1979) registra 6 ocorrência(s) exata(s) para \"O segredo das minas\". Primeira ocorrência localizada na página física 18025.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_03&pesq=%22O%20segredo%20das%20minas%22",
+      "bib": "154083_03",
+      "pagfis": "18025",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O segredo das minas\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1970 a 1979) registra 3 ocorrência(s) exata(s) para \"O segredo das minas\". Primeira ocorrência localizada na página física 19832.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_11&pesq=%22O%20segredo%20das%20minas%22",
+      "bib": "100439_11",
+      "pagfis": "19832",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O segredo das minas\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1970 a 1979) registra 13 ocorrência(s) exata(s) para \"O segredo das minas\". Primeira ocorrência localizada na página física 26893.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_04&pesq=%22O%20segredo%20das%20minas%22",
+      "bib": "112518_04",
+      "pagfis": "26893",
+      "ocorrencias_acervo": 13,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"O segredo das minas\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 4 ocorrência(s) exata(s) para \"O segredo das minas\". Primeira ocorrência localizada na página física 149647.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22O%20segredo%20das%20minas%22",
+      "bib": "004120",
+      "pagfis": "149647",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Acadêmicos do Salgueiro conquistou o título do carnaval de 1975. Pontuação final registrada: 108.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Marcado por atmosfera misteriosa e envolvente, o samba alterna uma primeira estrofe narrativa rica em imagens exóticas com refrões breves e sensuais. O verso sobre o 'muiraquitã' ancora o lirismo mítico num vocábulo de forte sonoridade indígena, preparando o encerramento solar."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "40 registros na imprensa da época",
+      "texto": "A busca pública por \"O segredo das minas\" localizou 40 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Acadêmicos do Salgueiro (1975)",
+      "texto": "Campeã do Grupo Especial em 1975 com 108,0 pontos (entre 12 escolas) e 1 Estandarte de Ouro, o Salgueiro conquistou o bicampeonato unindo Salomão, a Rainha de Sabá e o mito amazônico das icamiabas."
+    }
   ]
 }

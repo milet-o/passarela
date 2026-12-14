@@ -204,5 +204,119 @@
         "Expressão popular nordestina que exalta coragem, bravura e altivez, retomando diretamente o título do enredo."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "2002",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Contemporânea (2000-2009)",
+      "descricao": "Profissionalização da Cidade do Samba e consolidação do espetáculo moderno na Sapucaí. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 2002",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Max Lopes; compositores: Lequinho e Amendoim; intérprete: Jamelão e Clóvis Pê).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 2002",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Brazil com Z é pra cabra da peste, Brasil com S é nação do Nordeste\"",
+      "descricao": "A Estação Primeira de Mangueira sagrou-se campeã do Grupo Especial de 2002, superando outras catorze escolas com 399,5 pontos e conquistando 3 Estandartes de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 2002",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 15 escolas (Campeã), 399.5 pontos, 3 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Brazil com Z é\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (2000 a 2009) registra 2340 ocorrência(s) exata(s) para \"Brazil com Z é\". Primeira ocorrência localizada na página física 7.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_12&pesq=%22Brazil%20com%20Z%20%C3%A9%22",
+      "bib": "030015_12",
+      "pagfis": "7",
+      "ocorrencias_acervo": 2340,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Brazil com Z é\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (2000 a 2009) registra 2539 ocorrência(s) exata(s) para \"Brazil com Z é\". Primeira ocorrência localizada na página física 13.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_06&pesq=%22Brazil%20com%20Z%20%C3%A9%22",
+      "bib": "154083_06",
+      "pagfis": "13",
+      "ocorrencias_acervo": 2539,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Brazil com Z é\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (2000 a 2009) registra 1349 ocorrência(s) exata(s) para \"Brazil com Z é\". Primeira ocorrência localizada na página física 79.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_14&pesq=%22Brazil%20com%20Z%20%C3%A9%22",
+      "bib": "100439_14",
+      "pagfis": "79",
+      "ocorrencias_acervo": 1349,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Brazil com Z é\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (2000 a 2009) registra 268 ocorrência(s) exata(s) para \"Brazil com Z é\". Primeira ocorrência localizada na página física 11.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_07&pesq=%22Brazil%20com%20Z%20%C3%A9%22",
+      "bib": "112518_07",
+      "pagfis": "11",
+      "ocorrencias_acervo": 268,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Brazil com Z é\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 3210 ocorrência(s) exata(s) para \"Brazil com Z é\". Primeira ocorrência localizada na página física 101.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Brazil%20com%20Z%20%C3%A9%22",
+      "bib": "004120",
+      "pagfis": "101",
+      "ocorrencias_acervo": 3210,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 2002. Pontuação final registrada: 399.5 pontos. Premiações no Estandarte de Ouro: 3."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba de Lequinho e Amendoim brilha pela leveza rítmica e pelo encadeamento de rimas internas que sugerem o balanço do forró e do xaxado. Expressões como 'arrasta pé', 'trio da Mangueira', 'Padim, padre Ciço' e 'cabra da peste' criam dicção espontânea e calorosa, tornando os refrões irresistíveis para o canto coletivo na Sapucaí."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "9706 registros na imprensa da época",
+      "texto": "A busca pública por \"Brazil com Z é\" localizou 9706 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (2002)",
+      "texto": "Campeã do Grupo Especial em 2002 com 399,5 pontos e 3 Estandartes de Ouro, a Estação Primeira de Mangueira exaltou a nação nordestina gabaritando sete quesitos."
+    }
   ]
 }

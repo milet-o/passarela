@@ -199,5 +199,81 @@
         "Dito cotidiano ligado ao ato de nivelar o copo e verter um gole em homenagem ao santo. No refrão final, mistura irreverência, religiosidade popular e triunfo."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "2001",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Contemporânea (2000-2009)",
+      "descricao": "Profissionalização da Cidade do Samba e consolidação do espetáculo moderno na Sapucaí. Desfile da Imperatriz Leopoldinense no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 2001",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Rosa Magalhães; compositores: Guga, Tuninho Professor e Marquinho Lessa; intérprete: Paulo Costa Alves (Paulinho Mocidade)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 2001",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Cana-caiana, cana roxa, cana fita, cana preta, amarela, pernambuco... Quero vê descê o cuco, na pancada do ganzá\"",
+      "descricao": "A Imperatriz Leopoldinense sagrou-se campeã do Grupo Especial de 2001, entre 14 escolas, alcançando a pontuação máxima de 300,0 pontos e conquistando 1 Estandarte de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 2001",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 14 escolas (Campeã), 300.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnaval, Rio, 2001, Imperatriz",
+      "ano": 2001,
+      "legenda": "Carnaval do Rio de Janeiro 2001 Foto: Ricardo Leoni",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Carnaval%2C_Rio%2C_2001%2C_Imperatriz.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval,_Rio,_2001,_Imperatriz.jpg",
+      "credito": "Ricardo Leoni from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Imperatriz 2001",
+      "ano": 2001,
+      "legenda": "Rio de Janeiro - Desfile da Imperatriz em 2001. Rio de Janeiro - Desfile Imperatriz em 2001. (Foto: Gustavo Azeredo/O Globo)",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Imperatriz_2001.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Imperatriz_2001.jpg",
+      "credito": "Gustavo Azeredo",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Imperatriz Leopoldinense 2001 - Wigder Frota",
+      "ano": 2001,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 2001 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Imperatriz_Leopoldinense_2001_-_Wigder_Frota.jpg/1280px-Imperatriz_Leopoldinense_2001_-_Wigder_Frota.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Imperatriz_Leopoldinense_2001_-_Wigder_Frota.jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Imperatriz Leopoldinense conquistou o título do carnaval de 2001. Pontuação final registrada: 300.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba é um modelo de leveza, inteligência narrativa e malemolência. Em vez de recorrer a hipérboles solenes, os compositores constroem cenas enxutas e irônicas ('Apesar dos cruzados plantarem / A cana na Europa não vingou', 'Pra garimpar, birita tem'), rematadas por um refrão final contagiante que se vale da expressão popular 'Passa a régua e dá pro santo'."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Imperatriz Leopoldinense (2001)",
+      "texto": "Campeã absoluta do Grupo Especial em 2001 com 300,0 pontos (nota 10 em todos os dez quesitos) e 1 Estandarte de Ouro, a Imperatriz Leopoldinense celebrou a cana-de-açúcar e a aguardente brasileira."
+    }
   ]
 }

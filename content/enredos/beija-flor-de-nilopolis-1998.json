@@ -207,5 +207,95 @@
       ],
       "glossario_id": "siria"
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1998",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Beija-Flor de Nilópolis no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1998",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Comissão de Carnaval; compositores: Alencar de Oliveira, Wilsinho Paz, Noel Costa, Baby e Marcão; intérprete: Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1998",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"O mundo místico dos Caruanas nas águas do Patu-Anu\"",
+      "descricao": "A Beija-Flor de Nilópolis conquistou o título do Grupo Especial de 1998 com 270,0 pontos (em campeonato dividido com a Mangueira), entre 14 escolas, além de conquistar 1 Estandarte de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1998",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 14 escolas (Campeã), 270.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"O mundo místico dos\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1990 a 1999) registra 2 ocorrência(s) exata(s) para \"O mundo místico dos\". Primeira ocorrência localizada na página física 46350.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_05&pesq=%22O%20mundo%20m%C3%ADstico%20dos%22",
+      "bib": "154083_05",
+      "pagfis": "46350",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"O mundo místico dos\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1990 a 1999) registra 4 ocorrência(s) exata(s) para \"O mundo místico dos\". Primeira ocorrência localizada na página física 72212.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_13&pesq=%22O%20mundo%20m%C3%ADstico%20dos%22",
+      "bib": "100439_13",
+      "pagfis": "72212",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"O mundo místico dos\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 2 ocorrência(s) exata(s) para \"O mundo místico dos\". Primeira ocorrência localizada na página física 265335.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22O%20mundo%20m%C3%ADstico%20dos%22",
+      "bib": "004120",
+      "pagfis": "265335",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Beija-Flor de Nilópolis conquistou o título do carnaval de 1998. Pontuação final registrada: 270.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba destaca-se pela densidade narrativa das estrofes longas combinada ao impacto invocatório dos refrões. A alternância entre o relato mítico em terceira pessoa e a incorporação em primeira pessoa ('Sou Caruana, eu sou') confere teatralidade ao canto de Neguinho da Beija-Flor. No trecho final, a enumeração rítmica de manifestações paraenses (carimbó, lundu, siriá, marujada e vaquejada) acelera o balanço e amplia o apelo popular na avenida."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "8 registros na imprensa da época",
+      "texto": "A busca pública por \"O mundo místico dos\" localizou 8 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Beija-Flor de Nilópolis (1998)",
+      "texto": "Campeã do Grupo Especial de 1998 com 270,0 pontos (título dividido) e 1 Estandarte de Ouro, a Beija-Flor de Nilópolis apresentou o universo mítico dos Caruanas e o folclore do Pará."
+    }
   ]
 }

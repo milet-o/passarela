@@ -205,5 +205,157 @@
         "O eco '(é gol)' simula a resposta de arquibancada de futebol dentro da própria cadência do samba-enredo, ampliando o efeito dramático e coletivo do verso."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1983",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Beija-Flor de Nilópolis no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1983",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Joãosinho Trinta; compositores: Neguinho da Beija-Flor e Nêgo; intérprete: Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1983",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"A grande constelação das estrelas negras\"",
+      "descricao": "A Beija-Flor de Nilópolis sagrou-se campeã do Grupo Especial de 1983, superando outras 11 agremiações com 204,0 pontos. A escola conquistou também 3 Estandartes de Ouro na edição.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1983",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 12 escolas (Campeã), 204.0 pontos, 3 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Clementina de Jesus - Beija-Flor de Nilópolis 1983",
+      "ano": 1983,
+      "legenda": "Desfile da Beija-Flor de Nilópolis 1983",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Clementina_de_Jesus_-_Beija-Flor_de_Nil%C3%B3polis_1983.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Clementina_de_Jesus_-_Beija-Flor_de_Nil%C3%B3polis_1983.jpg",
+      "credito": "Ricardo Chaves from Brasil",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Beija-Flor 1983)",
+      "ano": 1983,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Desfile-Carnaval-Rio_%28Beija-Flor_1983%29.jpg/1280px-Desfile-Carnaval-Rio_%28Beija-Flor_1983%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Beija-Flor_1983).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Beija-Flor 1983 2)",
+      "ano": 1983,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Desfile-Carnaval-Rio_%28Beija-Flor_1983_2%29.jpg/1280px-Desfile-Carnaval-Rio_%28Beija-Flor_1983_2%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Beija-Flor_1983_2).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Beija-Flor Grande Otelo 1983)",
+      "ano": 1983,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Desfile-Carnaval-Rio_%28Beija-Flor_Grande_Otelo_1983%29.jpg/1280px-Desfile-Carnaval-Rio_%28Beija-Flor_Grande_Otelo_1983%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Beija-Flor_Grande_Otelo_1983).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"A grande constelação das\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 6 ocorrência(s) exata(s) para \"A grande constelação das\". Primeira ocorrência localizada na página física 81385.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22A%20grande%20constela%C3%A7%C3%A3o%20das%22",
+      "bib": "030015_10",
+      "pagfis": "81385",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"A grande constelação das\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 1 ocorrência(s) exata(s) para \"A grande constelação das\". Primeira ocorrência localizada na página física 11448.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22A%20grande%20constela%C3%A7%C3%A3o%20das%22",
+      "bib": "154083_04",
+      "pagfis": "11448",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"A grande constelação das\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1980 a 1989) registra 1 ocorrência(s) exata(s) para \"A grande constelação das\". Primeira ocorrência localizada na página física 28288.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22A%20grande%20constela%C3%A7%C3%A3o%20das%22",
+      "bib": "100439_12",
+      "pagfis": "28288",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"A grande constelação das\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1980 a 1989) registra 2 ocorrência(s) exata(s) para \"A grande constelação das\". Primeira ocorrência localizada na página física 56404.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22A%20grande%20constela%C3%A7%C3%A3o%20das%22",
+      "bib": "112518_05",
+      "pagfis": "56404",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"A grande constelação das\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 4 ocorrência(s) exata(s) para \"A grande constelação das\". Primeira ocorrência localizada na página física 215967.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22A%20grande%20constela%C3%A7%C3%A3o%20das%22",
+      "bib": "004120",
+      "pagfis": "215967",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Beija-Flor de Nilópolis conquistou o título do carnaval de 1983. Pontuação final registrada: 204.0 pontos. Premiações no Estandarte de Ouro: 3."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba aposta em concisão melódica e versos de alta memorabilidade, alternando interjeições rituais ('Ôôô Yaôs', 'Ô Yaôs') com flashes biográficos diretos. A métrica ágil favorece a resposta imediata da arquibancada, especialmente no clímax dedicado a Pelé ('E o mundo inteiro gritou gol! (é gol)'), que funciona como gancho rítmico e teatral."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "14 registros na imprensa da época",
+      "texto": "A busca pública por \"A grande constelação das\" localizou 14 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Beija-Flor de Nilópolis (1983)",
+      "texto": "Campeã do Grupo Especial em 1983 com 204,0 pontos (entre 12 escolas) e 3 Estandartes de Ouro, a Beija-Flor celebrou personalidades negras históricas e contemporâneas sob assinatura de Joãosinho Trinta."
+    }
   ]
 }

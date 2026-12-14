@@ -101,5 +101,95 @@
         "Termo de conotação heroica ('defensor firme') escolhido tanto pela força semântica quanto para rimar de modo inusitado com 'salte'."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1950",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1950",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Nelson Sargento e Alfredo Português).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1950",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Plano Salte - Saúde, lavoura, transporte e educação\"",
+      "descricao": "A Estação Primeira de Mangueira venceu o Grupo Especial de 1950 em disputa com 11 escolas, segundo a classificação da Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1950",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 11 escolas (Campeã).",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Plano Salte\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1950 a 1959) registra 287 ocorrência(s) exata(s) para \"Plano Salte\". Primeira ocorrência localizada na página física 307.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_07&pesq=%22Plano%20Salte%22",
+      "bib": "030015_07",
+      "pagfis": "307",
+      "ocorrencias_acervo": 287,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1949 a 1959",
+      "manchete": "Busca indexada: \"Plano Salte\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1949 a 1959) registra 223 ocorrência(s) exata(s) para \"Plano Salte\". Primeira ocorrência localizada na página física 10.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_01&pesq=%22Plano%20Salte%22",
+      "bib": "154083_01",
+      "pagfis": "10",
+      "ocorrencias_acervo": 223,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1950 a 1959",
+      "manchete": "Busca indexada: \"Plano Salte\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1950 a 1959) registra 478 ocorrência(s) exata(s) para \"Plano Salte\". Primeira ocorrência localizada na página física 1.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_06&pesq=%22Plano%20Salte%22",
+      "bib": "089842_06",
+      "pagfis": "1",
+      "ocorrencias_acervo": 478,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1950."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A sextilha preserva um esquema rímico simples e simétrico (AABCCB): 'querido / enriquecido / salte' e 'Oswaldo Cruz / luz / baluarte'. A escolha de 'salte' rimando com 'baluarte' mostra engenhosidade sonora típica da escrita enxuta de Nelson Sargento."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "988 registros na imprensa da época",
+      "texto": "A busca pública por \"Plano Salte\" localizou 988 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1950)",
+      "texto": "Campeã do Grupo Especial em 1950 entre 11 escolas, a Mangueira cantou o Plano SALTE e homenageou o sanitarista Oswaldo Cruz em um samba conciso de Nelson Sargento e Alfredo Português."
+    }
   ]
 }

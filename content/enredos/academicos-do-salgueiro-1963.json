@@ -189,5 +189,119 @@
         "Segundo a tradição popular associada à personagem, o contratador mandou erguer um lago com uma embarcação para que Chica conhecesse o mar sem sair de Minas."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1963",
+      "fase": "Contexto",
+      "titulo": "Era Revolução Plástica (1962-1973)",
+      "descricao": "Ascensão da figura do carnavalesco e de grandes narrativas históricas e afro-brasileiras. Desfile da Acadêmicos do Salgueiro no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1963",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Arlindo Rodrigues; compositores: Noel Rosa de Oliveira e Anescarzinho; intérprete: Noel Rosa de Oliviera).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1963",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Chica da Silva\"",
+      "descricao": "O Acadêmicos do Salgueiro venceu o Grupo Especial em 1963 em 1º lugar entre 10 escolas, alcançando 93,0 pontos.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1963",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 93.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Chica da Silva\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1960 a 1969) registra 284 ocorrência(s) exata(s) para \"Chica da Silva\". Primeira ocorrência localizada na página física 11865.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_08&pesq=%22Chica%20da%20Silva%22",
+      "bib": "030015_08",
+      "pagfis": "11865",
+      "ocorrencias_acervo": 284,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Chica da Silva\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1960 a 1969) registra 233 ocorrência(s) exata(s) para \"Chica da Silva\". Primeira ocorrência localizada na página física 2723.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_02&pesq=%22Chica%20da%20Silva%22",
+      "bib": "154083_02",
+      "pagfis": "2723",
+      "ocorrencias_acervo": 233,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Chica da Silva\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1960 a 1969) registra 31 ocorrência(s) exata(s) para \"Chica da Silva\". Primeira ocorrência localizada na página física 9913.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_10&pesq=%22Chica%20da%20Silva%22",
+      "bib": "100439_10",
+      "pagfis": "9913",
+      "ocorrencias_acervo": 31,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Chica da Silva\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1960 a 1969) registra 119 ocorrência(s) exata(s) para \"Chica da Silva\". Primeira ocorrência localizada na página física 13632.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_03&pesq=%22Chica%20da%20Silva%22",
+      "bib": "112518_03",
+      "pagfis": "13632",
+      "ocorrencias_acervo": 119,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Chica da Silva\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1960 a 1969) registra 211 ocorrência(s) exata(s) para \"Chica da Silva\". Primeira ocorrência localizada na página física 804.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_07&pesq=%22Chica%20da%20Silva%22",
+      "bib": "089842_07",
+      "pagfis": "804",
+      "ocorrencias_acervo": 211,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Acadêmicos do Salgueiro conquistou o título do carnaval de 1963. Pontuação final registrada: 93.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba destaca-se pela construção dramática do contraste social: \"gemido da senzala\" opõe-se a \"fidalguia do salão\", e o cativeiro dá lugar ao domínio simbólico de uma mulher \"majestosa e invejada\". O interlúdio vocal \"Ôôô, ôô, ôô\" divide a narrativa entre a transformação pessoal e a geografia lendária do Tijuco."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "878 registros na imprensa da época",
+      "texto": "A busca pública por \"Chica da Silva\" localizou 878 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Acadêmicos do Salgueiro (1963)",
+      "texto": "Campeão do Grupo Especial em 1963 com 93,0 pontos (1º de 10 escolas), o Salgueiro consagrou a revolução temática de Arlindo Rodrigues contando a história de Chica da Silva."
+    }
   ]
 }

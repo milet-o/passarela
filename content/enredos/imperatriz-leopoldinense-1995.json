@@ -191,5 +191,90 @@
       ],
       "glossario_id": "sertao"
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1995",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Imperatriz Leopoldinense no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1995",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Rosa Magalhães; compositores: Eduardo Medrado, João Estevam, Waltinho Honorato e César Som Livre; intérprete: Amauri de Paula (Preto Jóia)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1995",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Mais vale um jegue que me carregue, que um camelo que me derrube lá no Ceará\"",
+      "descricao": "A Imperatriz Leopoldinense sagrou-se campeã do Grupo Especial de 1995 entre 18 agremiações, somando 300,0 pontos na apuração oficial e recebendo 1 Estandarte de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1995",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 18 escolas (Campeã), 300.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "DESFILE DAS ESCOLAS DE SAMBA NA MARQUÊS DE SAPUCAI-1995-IMPERATRIZ(256-3658)",
+      "ano": 1995,
+      "legenda": "RIO DE JANEIRO, 1995 DESFILE DAS ESCOLAS DE SAMBA NA MARQUÊS DE SAPUCAI",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1995-IMPERATRIZ%28256-3658%29.jpg/1280px-DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1995-IMPERATRIZ%28256-3658%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1995-IMPERATRIZ(256-3658).jpg",
+      "credito": "Orlando Abrunhosa from Brasil / Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Imperatriz Leopoldinense - Sambódromo da Marquês de Sapucaí,...",
+      "ano": 1995,
+      "legenda": "Desfile da Escola de Samba Imperatriz Leopoldinense - Sambódromo da Marquês de Sapucaí, 1995",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Desfile_da_Escola_de_Samba_Imperatriz_Leopoldinense_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995.jpg/1280px-Desfile_da_Escola_de_Samba_Imperatriz_Leopoldinense_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Imperatriz_Leopoldinense_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1995.jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Imperatriz L. 1995",
+      "ano": 1995,
+      "legenda": "Rio de Janeiro - Desfile no Sambodromo do Rio de Janeiro. Foto: Cezar Loureiro",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Imperatriz_L._1995.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Imperatriz_L._1995.jpg",
+      "credito": "Cezar Loureiro",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Imperatriz Leopoldinense - Carnaval 1995 - Rio de Janeiro",
+      "ano": 1995,
+      "legenda": "Ricardo Funari / Fotos do Carnaval do Rio de Janeiro para a Revista Samba Rio e Carnaval.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Imperatriz_Leopoldinense_-_Carnaval_1995_-_Rio_de_Janeiro.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Imperatriz_Leopoldinense_-_Carnaval_1995_-_Rio_de_Janeiro.jpg",
+      "credito": "Ricardo Funari from New York, EUA",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Imperatriz Leopoldinense conquistou o título do carnaval de 1995. Pontuação final registrada: 300.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba acompanha perfeitamente o tom narrativo e espirituoso do enredo de Rosa Magalhães. A construção de frases curtas e diretas facilita a compreensão da história pelo público, enquanto o contraste entre 'balanço do deserto' e 'gingado certo' cria um achado poético cheio de malícia brasileira. A segunda parte assume um tom sentencioso e moralizante leve, resolvido no fecho festivo."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Imperatriz Leopoldinense (1995)",
+      "texto": "Campeã do Grupo Especial de 1995 com 300,0 pontos e 1 Estandarte de Ouro, a Imperatriz Leopoldinense resgatou o episódio dos camelos trazidos ao Ceará no século XIX para exaltar a resistência do sertanejo e do jegue."
+    }
   ]
 }

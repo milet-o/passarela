@@ -183,5 +183,148 @@
         "Referência às designações iniciais dadas pelos portugueses às terras recém-alcançadas antes da consolidação do nome Brasil."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1979",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Mocidade Independente de Padre Miguel no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1979",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Arlindo Rodrigues; compositores: Toco e Djalma Crill; intérprete: José da Rocha Vianna (Ney Vianna)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1979",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"O descobrimento do Brasil\"",
+      "descricao": "A Mocidade Independente de Padre Miguel sagrou-se campeã do Grupo Especial de 1979 com 163,0 pontos, em disputa com outras 7 agremiações.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1979",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 8 escolas (Campeã), 163.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "\"O Descobrimento do Brasil\"",
+      "ano": 1979,
+      "legenda": "Mocidade Independente de Padre Miguel 1979 Foto - Sebastião Marinho",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%22O_Descobrimento_do_Brasil%22.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:%22O_Descobrimento_do_Brasil%22.jpg",
+      "credito": "Sebastião Marinho from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "CARNAVAIS Dantas Emoções - Mocidade 1979",
+      "ano": 1979,
+      "legenda": "SÉRIE CARNAVAIS Dantas Emoções - Desfile da Mocidade Independente de Padre Miguel em 1979. Desfile na Avenida Marquês de Sapucaí, antes da construção do Sambódromo. O DESCOBRIMENTO DO BRASIL Carnavalesco: Arlindo Rodrigues Foto: Eurico Dantas.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Mocidade_1979.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CARNAVAIS_Dantas_Emo%C3%A7%C3%B5es_-_Mocidade_1979.jpg",
+      "credito": "Eurico Dantas",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Desfile-Carnaval-Rio (Mocidade 1979)",
+      "ano": 1979,
+      "legenda": "Desfile-Carnaval-Rio",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Desfile-Carnaval-Rio_%28Mocidade_1979%29.jpg/1280px-Desfile-Carnaval-Rio_%28Mocidade_1979%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile-Carnaval-Rio_(Mocidade_1979).jpg",
+      "credito": "Nicolau Drei from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O descobrimento do Brasil\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1970 a 1979) registra 311 ocorrência(s) exata(s) para \"O descobrimento do Brasil\". Primeira ocorrência localizada na página física 180294.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_09&pesq=%22O%20descobrimento%20do%20Brasil%22",
+      "bib": "030015_09",
+      "pagfis": "180294",
+      "ocorrencias_acervo": 311,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O descobrimento do Brasil\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1970 a 1979) registra 54 ocorrência(s) exata(s) para \"O descobrimento do Brasil\". Primeira ocorrência localizada na página física 964.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_03&pesq=%22O%20descobrimento%20do%20Brasil%22",
+      "bib": "154083_03",
+      "pagfis": "964",
+      "ocorrencias_acervo": 54,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O descobrimento do Brasil\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1970 a 1979) registra 82 ocorrência(s) exata(s) para \"O descobrimento do Brasil\". Primeira ocorrência localizada na página física 74604.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_11&pesq=%22O%20descobrimento%20do%20Brasil%22",
+      "bib": "100439_11",
+      "pagfis": "74604",
+      "ocorrencias_acervo": 82,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1970 a 1979",
+      "manchete": "Busca indexada: \"O descobrimento do Brasil\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1970 a 1979) registra 92 ocorrência(s) exata(s) para \"O descobrimento do Brasil\". Primeira ocorrência localizada na página física 1025.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_04&pesq=%22O%20descobrimento%20do%20Brasil%22",
+      "bib": "112518_04",
+      "pagfis": "1025",
+      "ocorrencias_acervo": 92,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"O descobrimento do Brasil\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 135 ocorrência(s) exata(s) para \"O descobrimento do Brasil\". Primeira ocorrência localizada na página física 3033.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22O%20descobrimento%20do%20Brasil%22",
+      "bib": "004120",
+      "pagfis": "3033",
+      "ocorrencias_acervo": 135,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Mocidade Independente de Padre Miguel conquistou o título do carnaval de 1979. Pontuação final registrada: 163.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba apresenta dicção grandiloquente e direta, típica dos enredos cívico-históricos da década de 1970. O refrão central funciona como grito de afirmação coletiva, enquanto a terceira estrofe combina dados escolares da navegação portuguesa com o imaginário mitológico de Netuno."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "674 registros na imprensa da época",
+      "texto": "A busca pública por \"O descobrimento do Brasil\" localizou 674 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Mocidade Independente de Padre Miguel (1979)",
+      "texto": "Campeã do Grupo Especial em 1979 com 163,0 pontos (entre 8 escolas) e 1 Estandarte de Ouro, a Mocidade Independente levou à avenida uma narrativa clássica e mítica do descobrimento do Brasil assinada por Arlindo Rodrigues."
+    }
   ]
 }

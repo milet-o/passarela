@@ -200,5 +200,127 @@
         "No carnaval de 2000, o país celebrava oficialmente os 500 anos da chegada portuguesa, tema que pautou debates culturais e políticos dentro e fora da Marquês de Sapucaí."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "2000",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Contemporânea (2000-2009)",
+      "descricao": "Profissionalização da Cidade do Samba e consolidação do espetáculo moderno na Sapucaí. Desfile da Imperatriz Leopoldinense no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 2000",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Rosa Magalhães; compositores: Marquinhos Lessa, Guga, Tuninho Professor, Amaurizão e Chopinho; intérprete: Paulinho Mocidade, Ronaldo e Braguinha).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 2000",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Quem descobriu o Brasil, foi seu Cabral, no dia 22 de abril, dois meses depois do carnaval\"",
+      "descricao": "Desfilando entre as 14 escolas do Grupo Especial de 2000, a Imperatriz Leopoldinense conquistou o campeonato com 299,5 pontos e recebeu 3 Estandartes de Ouro, confirmando a hegemonia de Rosa Magalhães na virada do milênio.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 2000",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 14 escolas (Campeã), 299.5 pontos, 3 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Imperatriz Leopoldinense 2000 - Wigder Frota",
+      "ano": 2000,
+      "legenda": "From the Series \"Samba Schools, Rio de Janeiro\" Carnival 2000 Photo: Wigder Frota",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Imperatriz_Leopoldinense_2000_-_Wigder_Frota.jpg/1280px-Imperatriz_Leopoldinense_2000_-_Wigder_Frota.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Imperatriz_Leopoldinense_2000_-_Wigder_Frota.jpg",
+      "credito": "Wigder Frota",
+      "licenca": "CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Imperatriz Leopoldinense em 2000",
+      "ano": 2000,
+      "legenda": "Destaque em carro alegórico da Imperatriz Leopoldinense no desfile de 2000. Escola foi a campeã do Grupo Especial com o enredo da carnavalesca Rosa Magalhães sobre o descobrimento do Brasil. Foto de Fernando Maia.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Imperatriz_Leopoldinense_em_2000.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Imperatriz_Leopoldinense_em_2000.jpg",
+      "credito": "Fernando Maia from São Paulo, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Quem descobriu o Brasil\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (2000 a 2009) registra 27 ocorrência(s) exata(s) para \"Quem descobriu o Brasil\". Primeira ocorrência localizada na página física 437.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_12&pesq=%22Quem%20descobriu%20o%20Brasil%22",
+      "bib": "030015_12",
+      "pagfis": "437",
+      "ocorrencias_acervo": 27,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Quem descobriu o Brasil\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (2000 a 2009) registra 7 ocorrência(s) exata(s) para \"Quem descobriu o Brasil\". Primeira ocorrência localizada na página física 365.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_06&pesq=%22Quem%20descobriu%20o%20Brasil%22",
+      "bib": "154083_06",
+      "pagfis": "365",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 2000 a 2009",
+      "manchete": "Busca indexada: \"Quem descobriu o Brasil\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (2000 a 2009) registra 2 ocorrência(s) exata(s) para \"Quem descobriu o Brasil\". Primeira ocorrência localizada na página física 1934.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_14&pesq=%22Quem%20descobriu%20o%20Brasil%22",
+      "bib": "100439_14",
+      "pagfis": "1934",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Quem descobriu o Brasil\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 10 ocorrência(s) exata(s) para \"Quem descobriu o Brasil\". Primeira ocorrência localizada na página física 5454.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Quem%20descobriu%20o%20Brasil%22",
+      "bib": "004120",
+      "pagfis": "5454",
+      "ocorrencias_acervo": 10,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Imperatriz Leopoldinense conquistou o título do carnaval de 2000. Pontuação final registrada: 299.5 pontos. Premiações no Estandarte de Ouro: 3."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Construído com economia vocabular e excelente fluência melódica, o samba equilibra versos narrativos mais longos na abertura com um refrão central de quatro linhas de apelo imediato. A rima entre 'abril' e 'Brasil' e a aliteração aberta na estrofe final sustentam o canto expansivo da escola, enquanto a citação ao tema dos 500 anos evita o tom ufanista pesado ao desaguar na celebração simples do samba."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "46 registros na imprensa da época",
+      "texto": "A busca pública por \"Quem descobriu o Brasil\" localizou 46 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Imperatriz Leopoldinense (2000)",
+      "texto": "Campeã do Grupo Especial de 2000 com 299,5 pontos e 3 Estandartes de Ouro, a Imperatriz Leopoldinense de Rosa Magalhães revisitou os 500 anos da chegada de Cabral partindo da célebre marchinha de Lamartine Babo."
+    }
   ]
 }

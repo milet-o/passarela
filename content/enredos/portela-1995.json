@@ -197,5 +197,119 @@
         "Clubes carnavalescos fundados a partir do século XIX que introduziram no Rio os préstitos alegóricos luxuosos e a sátira política nos carros."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1995",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1995",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): José Félix; compositores: Noca da Portela, Colombo e Gelson; intérprete: Rixxa e Carlinhos de Pilares).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1995",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Gosto que me enrosco\"",
+      "descricao": "A Portela conquistou o vice-campeonato do Grupo Especial de 1995 com 299,5 pontos — apenas meio ponto atrás da campeã Imperatriz Leopoldinense — entre 18 escolas, arrebatando 3 Estandartes de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1995",
+      "fase": "Resultado",
+      "titulo": "Classificação final (2º lugar)",
+      "descricao": "Resultado oficial registrado no acervo: 2º lugar entre 18 escolas, 299.5 pontos, 3 Estandarte(s) de Ouro.",
+      "destaque": false
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Gosto que me enrosco\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1990 a 1999) registra 1 ocorrência(s) exata(s) para \"Gosto que me enrosco\". Primeira ocorrência localizada na página física 8003.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_11&pesq=%22Gosto%20que%20me%20enrosco%22",
+      "bib": "030015_11",
+      "pagfis": "8003",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Gosto que me enrosco\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1990 a 1999) registra 2 ocorrência(s) exata(s) para \"Gosto que me enrosco\". Primeira ocorrência localizada na página física 10004.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_05&pesq=%22Gosto%20que%20me%20enrosco%22",
+      "bib": "154083_05",
+      "pagfis": "10004",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Gosto que me enrosco\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1990 a 1999) registra 1 ocorrência(s) exata(s) para \"Gosto que me enrosco\". Primeira ocorrência localizada na página física 16506.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_13&pesq=%22Gosto%20que%20me%20enrosco%22",
+      "bib": "100439_13",
+      "pagfis": "16506",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Gosto que me enrosco\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1990 a 1999) registra 20 ocorrência(s) exata(s) para \"Gosto que me enrosco\". Primeira ocorrência localizada na página física 8505.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_06&pesq=%22Gosto%20que%20me%20enrosco%22",
+      "bib": "112518_06",
+      "pagfis": "8505",
+      "ocorrencias_acervo": 20,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Gosto que me enrosco\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 19 ocorrência(s) exata(s) para \"Gosto que me enrosco\". Primeira ocorrência localizada na página física 538.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Gosto%20que%20me%20enrosco%22",
+      "bib": "004120",
+      "pagfis": "538",
+      "ocorrencias_acervo": 19,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "2º lugar em 1995",
+      "texto": "Classificação oficial de 2º lugar no carnaval de 1995. Pontuação final registrada: 299.5 pontos. Premiações no Estandarte de Ouro: 3."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Amplamente celebrado como um dos maiores sambas da década de 1990, 'Gosto que me enrosco' brilha pela simplicidade cristalina e pela melodia contagiante. A sucessão de imagens históricas na segunda parte flui com naturalidade absoluta, sem soar como lista escolar, e a retomada do 'Abram alas' no desfecho estabelece um arco perfeito entre o passado das primeiras marchas e a majestade portelense na Sapucaí."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "43 registros na imprensa da época",
+      "texto": "A busca pública por \"Gosto que me enrosco\" localizou 43 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1995)",
+      "texto": "Vice-campeã do Grupo Especial de 1995 com 299,5 pontos e 3 Estandartes de Ouro, a Portela emocionou a avenida celebrando o próprio carnaval carioca em 'Gosto que me enrosco'."
+    }
   ]
 }

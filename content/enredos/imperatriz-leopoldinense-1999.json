@@ -188,5 +188,148 @@
         "No desfecho, os compositores associam a longevidade da arte seiscentista à própria tradição do samba de raiz, legitimando a Imperatriz como guardiã dessa memória na avenida."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1999",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Imperatriz Leopoldinense no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1999",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Rosa Magalhães; compositores: César Som Livre, Waltinho Honorato, João Estevam e Eduardo Medrado; intérprete: Preto Jóia e Rixxa).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1999",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Brasil mostra a sua cara em... Theatrum Rerum Naturalium Brasiliae\"",
+      "descricao": "A Imperatriz Leopoldinense sagrou-se campeã do Grupo Especial de 1999, superando outras 13 agremiações ao somar 269,5 pontos na apuração oficial.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1999",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 14 escolas (Campeã), 269.5 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnaval 1999 no Sambódromo (02)",
+      "ano": 1999,
+      "legenda": "Carnaval 1999 no Sambódromo. Comissão de Frente da Imperatriz Leopoldinense. Coreógrafo Fábio de Mello.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Carnaval_1999_no_Samb%C3%B3dromo_%2802%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval_1999_no_Samb%C3%B3dromo_(02).jpg",
+      "credito": "Ana Lúcia Coentro from Rio / São Paulo, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Comissão de Frente da Imperatriz Leopoldinense",
+      "ano": 1999,
+      "legenda": "Tema: Carnaval Ano: 1999 Localização: Rio de Janeiro Foto: Marizilda Cruppe",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Comiss%C3%A3o_de_Frente_da_Imperatriz_Leopoldinense.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Comiss%C3%A3o_de_Frente_da_Imperatriz_Leopoldinense.jpg",
+      "credito": "Marizilda Cruppe from São Paulo, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Raul Gabriel Raul Gabriel no Templo Central de Imperatriz-MA",
+      "ano": 1999,
+      "legenda": "Raul Gabriel, born 1999-03-29",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Raul_Gabriel_Raul_Gabriel_no_Templo_Central_de_Imperatriz-MA.jpg/1280px-Raul_Gabriel_Raul_Gabriel_no_Templo_Central_de_Imperatriz-MA.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Raul_Gabriel_Raul_Gabriel_no_Templo_Central_de_Imperatriz-MA.jpg",
+      "credito": "Raulgabriel99",
+      "licenca": "CC BY-SA 4.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Brasil mostra a sua\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1990 a 1999) registra 28 ocorrência(s) exata(s) para \"Brasil mostra a sua\". Primeira ocorrência localizada na página física 11014.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_11&pesq=%22Brasil%20mostra%20a%20sua%22",
+      "bib": "030015_11",
+      "pagfis": "11014",
+      "ocorrencias_acervo": 28,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Brasil mostra a sua\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1990 a 1999) registra 10 ocorrência(s) exata(s) para \"Brasil mostra a sua\". Primeira ocorrência localizada na página física 13711.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_05&pesq=%22Brasil%20mostra%20a%20sua%22",
+      "bib": "154083_05",
+      "pagfis": "13711",
+      "ocorrencias_acervo": 10,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Brasil mostra a sua\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1990 a 1999) registra 8 ocorrência(s) exata(s) para \"Brasil mostra a sua\". Primeira ocorrência localizada na página física 17997.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_13&pesq=%22Brasil%20mostra%20a%20sua%22",
+      "bib": "100439_13",
+      "pagfis": "17997",
+      "ocorrencias_acervo": 8,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Brasil mostra a sua\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1990 a 1999) registra 4 ocorrência(s) exata(s) para \"Brasil mostra a sua\". Primeira ocorrência localizada na página física 7803.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_06&pesq=%22Brasil%20mostra%20a%20sua%22",
+      "bib": "112518_06",
+      "pagfis": "7803",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Brasil mostra a sua\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 4 ocorrência(s) exata(s) para \"Brasil mostra a sua\". Primeira ocorrência localizada na página física 179199.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Brasil%20mostra%20a%20sua%22",
+      "bib": "004120",
+      "pagfis": "179199",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Imperatriz Leopoldinense conquistou o título do carnaval de 1999. Pontuação final registrada: 269.5 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "De andamento fluente e desenho melódico elegante, o samba evita jargões herméticos apesar do título em latim do enredo. A opção por rimas suaves ('passarela/tela', 'cara/rara', 'florestas/festa', 'imortais/musicais') reforça a atmosfera pictórica e luminosa do desfile, culminando em um final curto e enfático que convoca a bateria e a comunidade."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "54 registros na imprensa da época",
+      "texto": "A busca pública por \"Brasil mostra a sua\" localizou 54 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Imperatriz Leopoldinense (1999)",
+      "texto": "Campeã do Grupo Especial de 1999 com 269,5 pontos, a Imperatriz Leopoldinense transformou o 'Theatrum Rerum Naturalium Brasiliae' em uma celebração pictórica da fauna, da flora e da arte no período nassoviano."
+    }
   ]
 }

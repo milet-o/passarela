@@ -203,5 +203,145 @@
         "No refrão final, o título da famosa canção de Chico Buarque (1981) é deslocado para designar carinhosamente o próprio artista desfilando na avenida."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1998",
+      "fase": "Contexto",
+      "titulo": "Era Sambódromo Clássica (1984-1999)",
+      "descricao": "Primeiras décadas da Passarela do Samba Professor Darcy Ribeiro (Marquês de Sapucaí). Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1998",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Alexandre Louzada; compositores: Nelson Dalla Rosa, Vila Boas, Carlinhos das Camisas e Nelson Csipai; intérprete: Jamelão e Eraldo Caê).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1998",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Chico Buarque da Mangueira\"",
+      "descricao": "A Estação Primeira de Mangueira conquistou o campeonato do Grupo Especial de 1998 com 270,0 pontos (dividindo o título com a Beija-Flor de Nilópolis), entre 14 escolas, e recebeu 3 Estandartes de Ouro.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1998",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 14 escolas (Campeã), 270.0 pontos, 3 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Carnaval do Rio 1998 - Mangueira",
+      "ano": 1998,
+      "legenda": "Carnaval do Rio 1998 - Mangueira (Foto: José Caldas)",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Carnaval_do_Rio_1998_-_Mangueira.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval_do_Rio_1998_-_Mangueira.jpg",
+      "credito": "José Caldas from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Chico na Mangueira (Carnaval 1998)",
+      "ano": 1998,
+      "legenda": "O cantor Chico Buarque, homenageado pela Mangueira, durante o Desfile das Escolas de Samba do Rio de Janeiro de 1998 no Sambódromo da Marquês de Sapucaí. (cc-by-sa-2.0)",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Chico_na_Mangueira_%28Carnaval_1998%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Chico_na_Mangueira_(Carnaval_1998).jpg",
+      "credito": "Rodrigo Propósito from Rio de Janeiro, Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sap...",
+      "ano": 1998,
+      "legenda": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1998",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1998.jpg/1280px-Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1998.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1998.jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sap...",
+      "ano": 1998,
+      "legenda": "Desfile da Escola de Samba Estação Primeira de Mangueira - Sambódromo da Marquês de Sapucaí, 1998",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1998_%282%29.jpg/1280px-Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1998_%282%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1998_(2).jpg",
+      "credito": "Armando Borges from New York, Brazil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Chico Buarque da Mangueira\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1990 a 1999) registra 26 ocorrência(s) exata(s) para \"Chico Buarque da Mangueira\". Primeira ocorrência localizada na página física 304194.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_11&pesq=%22Chico%20Buarque%20da%20Mangueira%22",
+      "bib": "030015_11",
+      "pagfis": "304194",
+      "ocorrencias_acervo": 26,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Chico Buarque da Mangueira\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1990 a 1999) registra 7 ocorrência(s) exata(s) para \"Chico Buarque da Mangueira\". Primeira ocorrência localizada na página física 43626.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_05&pesq=%22Chico%20Buarque%20da%20Mangueira%22",
+      "bib": "154083_05",
+      "pagfis": "43626",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1990 a 1999",
+      "manchete": "Busca indexada: \"Chico Buarque da Mangueira\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1990 a 1999) registra 5 ocorrência(s) exata(s) para \"Chico Buarque da Mangueira\". Primeira ocorrência localizada na página física 70658.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_13&pesq=%22Chico%20Buarque%20da%20Mangueira%22",
+      "bib": "100439_13",
+      "pagfis": "70658",
+      "ocorrencias_acervo": 5,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"Chico Buarque da Mangueira\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 3 ocorrência(s) exata(s) para \"Chico Buarque da Mangueira\". Primeira ocorrência localizada na página física 302074.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22Chico%20Buarque%20da%20Mangueira%22",
+      "bib": "004120",
+      "pagfis": "302074",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1998. Pontuação final registrada: 270.0 pontos. Premiações no Estandarte de Ouro: 3."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Um samba conciso, de apelo direto e grande força emotiva. A habilidade dos compositores está na costura de títulos e versos emblemáticos de Chico Buarque sem transformar a letra em um catálogo frio: cada citação se integra à rima e à narrativa. O verso 'Vai buarqueando com muito axé' sela a apropriação afetuosa do nome do artista pelo vocabulário da escola."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "41 registros na imprensa da época",
+      "texto": "A busca pública por \"Chico Buarque da Mangueira\" localizou 41 ocorrência(s) distribuída(s) em 4 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1998)",
+      "texto": "Campeã do Grupo Especial de 1998 com 270,0 pontos (título dividido) e 3 Estandartes de Ouro, a Estação Primeira de Mangueira celebrou a obra e a vida de Chico Buarque."
+    }
   ]
 }

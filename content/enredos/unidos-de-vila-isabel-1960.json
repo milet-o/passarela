@@ -112,5 +112,119 @@
         "O fecho em rima emparelhada (glória/história) cumpre a função clássica do samba-enredo tradicional: selar a imortalidade do homenageado na memória coletiva."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1960",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Unidos de Vila Isabel no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1960",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Gabriel do Nascimento; compositores: Geraldo Babão).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1960",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Poeta dos Escravos\"",
+      "descricao": "A Unidos de Vila Isabel conquistou o 1º lugar entre 17 agremiações no resultado de 1960 registrado na Galeria do Samba, somando 78,0 pontos.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1960",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 17 escolas (Campeã), 78.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Poeta dos Escravos\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1960 a 1969) registra 3 ocorrência(s) exata(s) para \"Poeta dos Escravos\". Primeira ocorrência localizada na página física 19956.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_08&pesq=%22Poeta%20dos%20Escravos%22",
+      "bib": "030015_08",
+      "pagfis": "19956",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Poeta dos Escravos\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1960 a 1969) registra 4 ocorrência(s) exata(s) para \"Poeta dos Escravos\". Primeira ocorrência localizada na página física 21128.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_02&pesq=%22Poeta%20dos%20Escravos%22",
+      "bib": "154083_02",
+      "pagfis": "21128",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Poeta dos Escravos\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1960 a 1969) registra 1 ocorrência(s) exata(s) para \"Poeta dos Escravos\". Primeira ocorrência localizada na página física 7717.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_10&pesq=%22Poeta%20dos%20Escravos%22",
+      "bib": "100439_10",
+      "pagfis": "7717",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Poeta dos Escravos\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1960 a 1969) registra 2 ocorrência(s) exata(s) para \"Poeta dos Escravos\". Primeira ocorrência localizada na página física 3976.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_03&pesq=%22Poeta%20dos%20Escravos%22",
+      "bib": "112518_03",
+      "pagfis": "3976",
+      "ocorrencias_acervo": 2,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Poeta dos Escravos\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1960 a 1969) registra 6 ocorrência(s) exata(s) para \"Poeta dos Escravos\". Primeira ocorrência localizada na página física 514.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_07&pesq=%22Poeta%20dos%20Escravos%22",
+      "bib": "089842_07",
+      "pagfis": "514",
+      "ocorrencias_acervo": 6,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Unidos de Vila Isabel conquistou o título do carnaval de 1960. Pontuação final registrada: 78.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Formado por uma única estrofe de doze versos, o samba utiliza rimas emparelhadas e alternadas de fácil memorização (pendão/escravidão, cativeiro/negreiro, glória/história). A intertextualidade com o \"auriverde pendão\" ancora a homenagem no próprio vocabulário de Castro Alves."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "16 registros na imprensa da época",
+      "texto": "A busca pública por \"Poeta dos Escravos\" localizou 16 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Unidos de Vila Isabel (1960)",
+      "texto": "Primeira colocada entre 17 escolas em 1960, com 78,0 pontos, a Unidos de Vila Isabel cantou a vida e a poesia abolicionista de Castro Alves."
+    }
   ]
 }

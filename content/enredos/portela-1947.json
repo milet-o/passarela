@@ -103,5 +103,95 @@
         "A repetição de 'asas' sintetiza tanto a aviação quanto o orgulho patriótico, encerrando o samba curto com leveza e vigor rítmico."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1947",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1947",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Euzébio e Lino Manuel; compositores: Alvaiade e Ventura).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1947",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Honra ao mérito\"",
+      "descricao": "A Portela venceu o Grupo Especial de 1947 com 39 pontos em disputa com 28 escolas, segundo os dados da Galeria do Samba, consolidando seu heptacampeonato consecutivo iniciado em 1941.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1947",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 28 escolas (Campeã), 39.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1940 a 1949",
+      "manchete": "Busca indexada: \"Honra ao mérito\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1940 a 1949) registra 35 ocorrência(s) exata(s) para \"Honra ao mérito\". Primeira ocorrência localizada na página física 684.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_06&pesq=%22Honra%20ao%20m%C3%A9rito%22",
+      "bib": "030015_06",
+      "pagfis": "684",
+      "ocorrencias_acervo": 35,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Correio da Manhã (RJ)",
+      "data": "Acervo 1940 a 1949",
+      "manchete": "Busca indexada: \"Honra ao mérito\"",
+      "resumo": "O acervo digitalizado de Correio da Manhã (RJ) (1940 a 1949) registra 49 ocorrência(s) exata(s) para \"Honra ao mérito\". Primeira ocorrência localizada na página física 2057.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=089842_05&pesq=%22Honra%20ao%20m%C3%A9rito%22",
+      "bib": "089842_05",
+      "pagfis": "2057",
+      "ocorrencias_acervo": 49,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1931 a 1949",
+      "manchete": "Busca indexada: \"Honra ao mérito\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1931 a 1949) registra 131 ocorrência(s) exata(s) para \"Honra ao mérito\". Primeira ocorrência localizada na página física 670.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_01&pesq=%22Honra%20ao%20m%C3%A9rito%22",
+      "bib": "112518_01",
+      "pagfis": "670",
+      "ocorrencias_acervo": 131,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1947. Pontuação final registrada: 39.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "A oitava concisa organiza-se em rimas pares e alternadas de fácil memorização ('imortais / Gerais', 'seduz / luz', 'primeira / brasileiras'). A repetição de 'asas, asas brasileiras' no verso final cria um desfecho eufórico e perfeitamente cantável."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "215 registros na imprensa da época",
+      "texto": "A busca pública por \"Honra ao mérito\" localizou 215 ocorrência(s) distribuída(s) em 3 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1947)",
+      "texto": "Campeã do Grupo Especial em 1947 com 39 pontos entre 28 escolas, a Portela conquistou seu heptacampeonato celebrando Alberto Santos Dumont, o 'Pai da Aviação'."
+    }
   ]
 }

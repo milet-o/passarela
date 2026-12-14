@@ -161,5 +161,63 @@
         "Em 1960, com a inauguração de Brasília e a mudança da capital federal, o antigo Distrito Federal transformou-se no Estado da Guanabara, existente até a fusão com o Estado do Rio de Janeiro em 1975."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1960",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Portela no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1960",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Djalma Wogel; compositores: Walter Rosa).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1960",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Rio, capital eterna do samba ou Rio, cidade eterna\"",
+      "descricao": "A Portela alcançou 100,0 pontos e conquistou o 1º lugar entre 12 escolas no Grupo Especial de 1960, integrando o grupo de agremiações vencedoras do apurado na Galeria do Samba.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1960",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 12 escolas (Campeã), 100.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile da Escola de Samba Portela (1960)",
+      "ano": 1960,
+      "legenda": "Desfile da Escola de Samba Portela (1960)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Desfile_da_Escola_de_Samba_Portela_%281960%29.jpg/1280px-Desfile_da_Escola_de_Samba_Portela_%281960%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_(1960).jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Portela conquistou o título do carnaval de 1960. Pontuação final registrada: 100.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Conciso e luminoso, o samba de Walter Rosa trabalha com vocativos e imagens de cartão-postal elevado ao lirismo (\"Rainha das paisagens\", \"Aquarela universal\"). A transição final para \"Lá lá lá...\" entrega à escola um desfecho fácil de sustentar em canto coletivo."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Portela (1960)",
+      "texto": "Campeã do Grupo Especial de 1960 (1º lugar entre 12 escolas, com 100,0 pontos), a Portela exaltou a história e a paisagem do Rio no momento em que a cidade se tornava Guanabara."
+    }
   ]
 }

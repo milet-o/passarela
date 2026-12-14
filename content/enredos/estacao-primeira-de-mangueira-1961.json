@@ -155,5 +155,71 @@
         "O encerramento reafirma o título afetivo e musical que sintetiza a identidade simbólica do Rio de Janeiro no imaginário brasileiro."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1961",
+      "fase": "Contexto",
+      "titulo": "Era Presidente Vargas (1952-1961)",
+      "descricao": "Desfiles na Avenida Presidente Vargas em fase de expansão cênica e musical. Desfile da Estação Primeira de Mangueira no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1961",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Hélio Turco, Pelado e Cícero; intérprete: José Bispo Clementino dos Santos (Jamelão)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1961",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Reminiscências do Rio Antigo\"",
+      "descricao": "A Estação Primeira de Mangueira conquistou o 1º lugar entre 11 escolas no Grupo Especial em 1961, totalizando 102,5 pontos.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1961",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 11 escolas (Campeã), 102.5 pontos.",
+      "destaque": true
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1960 a 1969",
+      "manchete": "Busca indexada: \"Reminiscências do Rio Antigo\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1960 a 1969) registra 1 ocorrência(s) exata(s) para \"Reminiscências do Rio Antigo\". Primeira ocorrência localizada na página física 127048.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_08&pesq=%22Reminisc%C3%AAncias%20do%20Rio%20Antigo%22",
+      "bib": "030015_08",
+      "pagfis": "127048",
+      "ocorrencias_acervo": 1,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Estação Primeira de Mangueira conquistou o título do carnaval de 1961. Pontuação final registrada: 102.5 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "O samba é um belo exemplo de concisão imagética. Cada verso acrescenta um detalhe visual ou sonoro — da luz tênue dos lampiões de gás aos pregões de rua — formando um panorama saudosista que culmina no fechamento grandiloquente de louvor à fundação do Rio."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "1 registros na imprensa da época",
+      "texto": "A busca pública por \"Reminiscências do Rio Antigo\" localizou 1 ocorrência(s) distribuída(s) em 1 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Estação Primeira de Mangueira (1961)",
+      "texto": "Campeã do Grupo Especial em 1961 com 102,5 pontos (1º de 11 escolas), a Mangueira exaltou a paisagem histórica e poética do Rio antigo com interpretação de Jamelão."
+    }
   ]
 }

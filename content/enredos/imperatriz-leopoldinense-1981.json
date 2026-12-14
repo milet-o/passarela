@@ -185,5 +185,148 @@
         "Fantasias tradicionais dos antigos bailes e carnavais de rua do Rio, evocadas para compor o imaginário romântico da festa."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1981",
+      "fase": "Contexto",
+      "titulo": "Era Pré-Sambódromo (1974-1983)",
+      "descricao": "Avenida Presidente Vargas e Marquês de Sapucaí antes da construção da passarela permanente. Desfile da Imperatriz Leopoldinense no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1981",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (carnavalesco(s): Arlindo Rodrigues; compositores: Gibi, Serjão e Zé Catimba; intérprete: Domingos da Costa Ferreira (Dominguinhos do Estácio)).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1981",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"O teu cabelo não nega\"",
+      "descricao": "A Imperatriz Leopoldinense conquistou o título do Grupo Especial de 1981 com 167,0 pontos, à frente de outras 9 escolas participantes.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1981",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 10 escolas (Campeã), 167.0 pontos, 1 Estandarte(s) de Ouro.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Imperatriz-1981-1",
+      "ano": 1981,
+      "legenda": "Imperatriz 1981 - Recortes de imagens Arquivo Pessoal.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Imperatriz-1981-1.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Imperatriz-1981-1.jpg",
+      "credito": "João Salgado",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Imperatriz-1981-2",
+      "ano": 1981,
+      "legenda": "Imperatriz 1981 - Recortes de imagens Arquivo Pessoal.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Imperatriz-1981-2.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Imperatriz-1981-2.jpg",
+      "credito": "João Salgado",
+      "licenca": "CC BY 2.0"
+    },
+    {
+      "titulo": "Imperatriz-1981-3",
+      "ano": 1981,
+      "legenda": "Imperatriz 1981 - Montagem de imagens Arquivo Pessoal.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Imperatriz-1981-3.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Imperatriz-1981-3.jpg",
+      "credito": "João Salgado",
+      "licenca": "CC BY 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"O teu cabelo não nega\"",
+      "resumo": "O acervo digitalizado de Jornal do Brasil (RJ) (1980 a 1989) registra 26 ocorrência(s) exata(s) para \"O teu cabelo não nega\". Primeira ocorrência localizada na página física 5512.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22O%20teu%20cabelo%20n%C3%A3o%20nega%22",
+      "bib": "030015_10",
+      "pagfis": "5512",
+      "ocorrencias_acervo": 26,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"O teu cabelo não nega\"",
+      "resumo": "O acervo digitalizado de Tribuna da Imprensa (RJ) (1980 a 1989) registra 4 ocorrência(s) exata(s) para \"O teu cabelo não nega\". Primeira ocorrência localizada na página física 12006.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22O%20teu%20cabelo%20n%C3%A3o%20nega%22",
+      "bib": "154083_04",
+      "pagfis": "12006",
+      "ocorrencias_acervo": 4,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"O teu cabelo não nega\"",
+      "resumo": "O acervo digitalizado de O Fluminense (RJ) (1980 a 1989) registra 13 ocorrência(s) exata(s) para \"O teu cabelo não nega\". Primeira ocorrência localizada na página física 1280.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22O%20teu%20cabelo%20n%C3%A3o%20nega%22",
+      "bib": "100439_12",
+      "pagfis": "1280",
+      "ocorrencias_acervo": 13,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"O teu cabelo não nega\"",
+      "resumo": "O acervo digitalizado de Jornal dos Sports (RJ) (1980 a 1989) registra 18 ocorrência(s) exata(s) para \"O teu cabelo não nega\". Primeira ocorrência localizada na página física 749.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22O%20teu%20cabelo%20n%C3%A3o%20nega%22",
+      "bib": "112518_05",
+      "pagfis": "749",
+      "ocorrencias_acervo": 18,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"O teu cabelo não nega\"",
+      "resumo": "O acervo digitalizado de Manchete (RJ) (1952 a 2007) registra 55 ocorrência(s) exata(s) para \"O teu cabelo não nega\". Primeira ocorrência localizada na página física 3186.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22O%20teu%20cabelo%20n%C3%A3o%20nega%22",
+      "bib": "004120",
+      "pagfis": "3186",
+      "ocorrencias_acervo": 55,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Imperatriz Leopoldinense conquistou o título do carnaval de 1981. Pontuação final registrada: 167.0 pontos. Premiações no Estandarte de Ouro: 1."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Curto, ligeiro e extremamente cantável, o samba parece herdar a leveza das próprias marchinhas que homenageia. As repetições 'Só da Lalá' e 'Lá, lá, lá lá, Lamartine' criam um efeito imediato de refrão de salão, enquanto a enumeração final ('Sonhar, sorrir / Cantar, sambar / E nunca mais ter fim') entrega um desfecho em crescendo."
+    },
+    {
+      "tag": "Hemeroteca Digital",
+      "titulo": "116 registros na imprensa da época",
+      "texto": "A busca pública por \"O teu cabelo não nega\" localizou 116 ocorrência(s) distribuída(s) em 5 periódico(s) digitalizado(s) pela Fundação Biblioteca Nacional."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Imperatriz Leopoldinense (1981)",
+      "texto": "Campeã do Grupo Especial em 1981 com 167,0 pontos (entre 10 escolas) e 1 Estandarte de Ouro, a Imperatriz Leopoldinense celebrou o repertório imortal de Lamartine Babo sob direção de Arlindo Rodrigues."
+    }
   ]
 }

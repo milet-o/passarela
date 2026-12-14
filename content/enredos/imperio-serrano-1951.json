@@ -168,5 +168,72 @@
         "Silas de Oliveira conduz toda a sequência histórica desde 1889 até culminar no nome de Vargas, apresentando-o como síntese de uma nova etapa para a República brasileira."
       ]
     }
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1951",
+      "fase": "Contexto",
+      "titulo": "Era Praça Onze & Av. Presidente Vargas (1936-1951)",
+      "descricao": "Consolidação dos desfiles oficiais e das grandes matrizes do samba carioca. Desfile da Império Serrano no Grupo Especial.",
+      "destaque": false
+    },
+    {
+      "data": "Pré-Carnaval 1951",
+      "fase": "Concepção",
+      "titulo": "Equipe e preparação do enredo",
+      "descricao": "Ficha criativa do desfile (compositores: Silas de Oliveira).",
+      "destaque": false
+    },
+    {
+      "data": "Carnaval 1951",
+      "fase": "Avenida",
+      "titulo": "Desfile de \"Sessenta e um anos de república\"",
+      "descricao": "O Império Serrano sagrou-se campeão em 1951 com 311 pontos entre 42 agremiações registradas no resultado listado pela Galeria do Samba, consolidando sua sequência vitoriosa na elite do carnaval carioca iniciada em 1948.",
+      "destaque": true
+    },
+    {
+      "data": "Apuração 1951",
+      "fase": "Resultado",
+      "titulo": "Campeã do carnaval",
+      "descricao": "Resultado oficial registrado no acervo: 1º lugar entre 42 escolas (Campeã), 311.0 pontos.",
+      "destaque": true
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Desfile da Escola de Samba Imperio Serrano (1951)",
+      "ano": 1951,
+      "legenda": "Desfile da Escola de Samba Imperio Serrano (1951)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Desfile_da_Escola_de_Samba_Imperio_Serrano_%281951%29.jpg/1280px-Desfile_da_Escola_de_Samba_Imperio_Serrano_%281951%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Imperio_Serrano_(1951).jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Desfile da Escola de Samba Imperio Serrano (1951) - 2",
+      "ano": 1951,
+      "legenda": "Desfile da Escola de Samba Imperio Serrano (1951)",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Desfile_da_Escola_de_Samba_Imperio_Serrano_%281951%29_-_2.jpg/1280px-Desfile_da_Escola_de_Samba_Imperio_Serrano_%281951%29_-_2.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Imperio_Serrano_(1951)_-_2.jpg",
+      "credito": "Eugênio H Silva from Brasil",
+      "licenca": "CC BY-SA 2.0"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Campeã na Avenida",
+      "texto": "A Império Serrano conquistou o título do carnaval de 1951. Pontuação final registrada: 311.0 pontos."
+    },
+    {
+      "tag": "Samba-Enredo",
+      "titulo": "Assinatura poética",
+      "texto": "Com 35 versos reunidos em uma única estrofe, a obra exibe a habilidade característica de Silas de Oliveira para encadear nomes próprios e datas dentro da métrica do samba. Rimas internas e assonâncias suavizam a aridez da lista presidencial, culminando em um final solene e otimista."
+    },
+    {
+      "tag": "Memória do Carnaval",
+      "titulo": "Império Serrano (1951)",
+      "texto": "Campeão da elite do carnaval carioca em 1951 com 311 pontos entre 42 escolas, o Império Serrano completou o tetracampeonato da agremiação com uma crônica política de Silas de Oliveira."
+    }
   ]
 }
