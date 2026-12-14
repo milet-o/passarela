@@ -608,70 +608,6 @@
     return names.map((nm) => makePersonChip(normPersonKey(nm), nm)).join(" ");
   }
 
-  function isVeryLightHex(hex) {
-    const clean = String(hex || "").replace("#", "").trim();
-    if (!/^[0-9a-f]{3}([0-9a-f]{3})?$/i.test(clean)) return true;
-    const full = clean.length === 3 ? clean.split("").map((c) => c + c).join("") : clean;
-    const r = parseInt(full.slice(0, 2), 16);
-    const g = parseInt(full.slice(2, 4), 16);
-    const b = parseInt(full.slice(4, 6), 16);
-    return (0.299 * r + 0.587 * g + 0.114 * b) > 210;
-  }
-
-  function resolveOrnamentColors(theme) {
-    const c1 = theme && theme.primary && !isVeryLightHex(theme.primary) ? theme.primary : "#c8102e";
-    let c2 = theme && theme.secondary ? theme.secondary : "";
-    if (!c2 || isVeryLightHex(c2)) {
-      c2 = theme && theme.accent && !isVeryLightHex(theme.accent) ? theme.accent : c1;
-    }
-    return { c1, c2 };
-  }
-
-  function renderClubOrnamentsHtml(theme, opts = {}) {
-    const isHistoric = Boolean(opts && opts.isHistoric);
-    const { c1, c2 } = resolveOrnamentColors(theme);
-    const gold = "#c69214";
-    const goldSoft = "#d9a426";
-
-    const sideSvg = (side) => `
-      <svg class="club-ornament-rail is-${side}" viewBox="0 0 96 680" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="${side === "left" ? "M18 0 C64 85, -8 175, 42 260 C82 328, 12 405, 50 490 C78 552, 16 620, 44 680" : "M78 0 C32 85, 104 175, 54 260 C14 328, 84 405, 46 490 C18 552, 80 620, 52 680"}" stroke="${c1}" stroke-width="2.5" stroke-linecap="round" opacity="0.34"/>
-        <path d="${side === "left" ? "M46 0 C8 110, 82 215, 30 330 C-6 410, 74 500, 26 610 C12 642, 32 666, 20 680" : "M50 0 C88 110, 14 215, 66 330 C102 410, 22 500, 70 610 C84 642, 64 666, 76 680"}" stroke="${c2}" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 5" opacity="0.28"/>
-        ${isHistoric ? `<path d="${side === "left" ? "M68 40 C26 145, 92 265, 48 390 C22 465, 86 555, 58 660" : "M28 40 C70 145, 4 265, 48 390 C74 465, 10 555, 38 660"}" stroke="${gold}" stroke-width="2" stroke-linecap="round" opacity="0.42"/>` : ""}
-        <!-- Estrelas de 4 pontas -->
-        <path d="M${side === "left" ? 60 : 36} 62 L${side === "left" ? 63 : 39} 72 L${side === "left" ? 73 : 49} 75 L${side === "left" ? 63 : 39} 78 L${side === "left" ? 60 : 36} 88 L${side === "left" ? 57 : 33} 78 L${side === "left" ? 47 : 23} 75 L${side === "left" ? 57 : 33} 72 Z" fill="${isHistoric ? gold : c1}" opacity="${isHistoric ? "0.48" : "0.34"}"/>
-        <path d="M${side === "left" ? 28 : 68} 196 L${side === "left" ? 30 : 70} 203 L${side === "left" ? 37 : 77} 205 L${side === "left" ? 30 : 70} 207 L${side === "left" ? 28 : 68} 214 L${side === "left" ? 26 : 66} 207 L${side === "left" ? 19 : 59} 205 L${side === "left" ? 26 : 66} 203 Z" fill="${c1}" opacity="0.3"/>
-        <path d="M${side === "left" ? 64 : 32} 348 L${side === "left" ? 66.5 : 34.5} 357 L${side === "left" ? 75.5 : 43.5} 359.5 L${side === "left" ? 66.5 : 34.5} 362 L${side === "left" ? 64 : 32} 371 L${side === "left" ? 61.5 : 29.5} 362 L${side === "left" ? 52.5 : 20.5} 359.5 L${side === "left" ? 61.5 : 29.5} 357 Z" fill="${isHistoric ? goldSoft : c2}" opacity="${isHistoric ? "0.45" : "0.28"}"/>
-        <path d="M${side === "left" ? 34 : 62} 516 L${side === "left" ? 36.5 : 64.5} 524 L${side === "left" ? 44.5 : 72.5} 526.5 L${side === "left" ? 36.5 : 64.5} 529 L${side === "left" ? 34 : 62} 537 L${side === "left" ? 31.5 : 59.5} 529 L${side === "left" ? 23.5 : 51.5} 526.5 L${side === "left" ? 31.5 : 59.5} 524 Z" fill="${c1}" opacity="0.3"/>
-        ${isHistoric ? `<path d="M${side === "left" ? 58 : 38} 608 L${side === "left" ? 60.5 : 40.5} 617 L${side === "left" ? 69.5 : 49.5} 619.5 L${side === "left" ? 60.5 : 40.5} 622 L${side === "left" ? 58 : 38} 631 L${side === "left" ? 55.5 : 35.5} 622 L${side === "left" ? 46.5 : 26.5} 619.5 L${side === "left" ? 55.5 : 35.5} 617 Z" fill="${gold}" opacity="0.46"/>` : ""}
-        <!-- Confetes discretos -->
-        <rect x="${side === "left" ? 22 : 68}" y="128" width="7" height="7" rx="1" transform="rotate(35 ${side === "left" ? 25.5 : 71.5} 131.5)" fill="${c2}" opacity="0.28"/>
-        <circle cx="${side === "left" ? 70 : 26}" cy="272" r="3.2" fill="${isHistoric ? gold : c1}" opacity="${isHistoric ? "0.42" : "0.26"}"/>
-        <rect x="${side === "left" ? 26 : 62}" y="428" width="6.5" height="6.5" rx="1" transform="rotate(20 ${side === "left" ? 29.2 : 65.2} 431.2)" fill="${c1}" opacity="0.26"/>
-        <circle cx="${side === "left" ? 66 : 30}" cy="466" r="2.8" fill="${c2}" opacity="0.26"/>
-        <circle cx="${side === "left" ? 24 : 72}" cy="592" r="3" fill="${isHistoric ? goldSoft : c1}" opacity="${isHistoric ? "0.42" : "0.24"}"/>
-      </svg>
-    `;
-
-    const heroBadgeSvg = `
-      <svg class="club-hero-ornament-svg" viewBox="0 0 180 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M10 56 C55 18, 108 62, 174 14" stroke="${c1}" stroke-width="2" stroke-linecap="round" opacity="0.32"/>
-        <path d="M36 66 C82 32, 128 60, 176 34" stroke="${c2}" stroke-width="1.4" stroke-dasharray="4 4" stroke-linecap="round" opacity="0.26"/>
-        ${isHistoric ? `<path d="M22 44 C70 8, 124 46, 176 6" stroke="${gold}" stroke-width="1.7" stroke-linecap="round" opacity="0.45"/>` : ""}
-        <path d="M148 16 L150.5 24 L158.5 26.5 L150.5 29 L148 37 L145.5 29 L137.5 26.5 L145.5 24 Z" fill="${isHistoric ? gold : c1}" opacity="${isHistoric ? "0.62" : "0.42"}"/>
-        <path d="M118 44 L119.5 49 L124.5 50.5 L119.5 52 L118 57 L116.5 52 L111.5 50.5 L116.5 49 Z" fill="${c1}" opacity="0.34"/>
-        ${isHistoric ? `<path d="M88 18 L89.8 23.5 L95.3 25.3 L89.8 27.1 L88 32.6 L86.2 27.1 L80.7 25.3 L86.2 23.5 Z" fill="${goldSoft}" opacity="0.56"/>` : ""}
-        <circle cx="164" cy="48" r="2.6" fill="${isHistoric ? gold : c2}" opacity="0.42"/>
-        <rect x="64" y="42" width="5.5" height="5.5" rx="1" transform="rotate(32 66.7 44.7)" fill="${c1}" opacity="0.28"/>
-      </svg>
-    `;
-
-    return {
-      pageOrnaments: `<div class="club-page-ornaments${isHistoric ? " is-historic" : ""}" aria-hidden="true">${sideSvg("left")}${sideSvg("right")}</div>`,
-      heroOrnament: `<div class="club-hero-ornament${isHistoric ? " is-historic" : ""}" aria-hidden="true">${heroBadgeSvg}</div>`,
-    };
-  }
-
   function renderFormPills(records) {
     if (!records || !records.length) return '<span class="pct-sub">Sem forma recente</span>';
     return `<div class="fm-form-strip">${records.map((r) => {
@@ -1175,10 +1111,7 @@
       `;
     }
 
-    const ornaments = renderClubOrnamentsHtml(theme, { isHistoric: false });
-
     return `
-      ${ornaments.pageOrnaments}
       <div class="fm-breadcrumb-bar enredo-breadcrumb-bar">
         <div class="enredo-breadcrumb-trail">
           ${profState.navStack.length ? '<button type="button" class="btn-secondary btn-sm" id="btnProfileBack">← Voltar</button>' : ""}
@@ -1196,7 +1129,6 @@
 
       <section class="fm-hero fm-hero-school" style="--club-primary:${theme.primary};--club-secondary:${theme.secondary};--club-accent:${theme.accent};">
         <div class="fm-hero-stripe"></div>
-        ${ornaments.heroOrnament}
         <div class="fm-hero-top">
           <div class="fm-hero-identity">
             <div class="fm-hero-crest">${renderClubCrestSvg(theme, 78, sc.slug, sc.name)}</div>
@@ -1402,7 +1334,6 @@
         container.innerHTML = window.SAMBAS_ENREDOS.renderEnredoView(rec, scObj, navInfo, {
           getSchoolTheme,
           renderClubCrestSvg,
-          renderClubOrnamentsHtml,
           makeSchoolChip,
           makePersonChipsFromRaw,
         });
@@ -1812,7 +1743,6 @@
     makeSchoolChip,
     makePersonChip,
     makePersonChipsFromRaw,
-    renderClubOrnamentsHtml,
     splitPersonNames,
     normPersonKey,
   };

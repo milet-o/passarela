@@ -2737,13 +2737,13 @@ a:hover {
 .form-low { background: var(--crimson-soft); border-color: rgba(200, 16, 46, 0.32); color: var(--crimson-hover); }
 .form-2027 { background: rgba(126, 34, 206, 0.12); border-color: rgba(126, 34, 206, 0.32); color: #6b21a8; }
 
-/* Dark-surface form pills inside .fm-hero */
-.fm-hero .form-win { background: rgba(230, 179, 46, 0.24); border-color: rgba(230, 179, 46, 0.65); color: #fde047; }
-.fm-hero .form-pod { background: rgba(38, 196, 133, 0.2); border-color: rgba(38, 196, 133, 0.55); color: #5eead4; }
-.fm-hero .form-top6 { background: rgba(56, 189, 248, 0.18); border-color: rgba(56, 189, 248, 0.45); color: #bae6fd; }
-.fm-hero .form-mid { background: rgba(148, 163, 184, 0.18); border-color: rgba(148, 163, 184, 0.35); color: #e2e8f0; }
-.fm-hero .form-low { background: rgba(224, 62, 82, 0.24); border-color: rgba(224, 62, 82, 0.55); color: #fecdd3; }
-.fm-hero .form-2027 { background: rgba(168, 85, 247, 0.24); border-color: rgba(168, 85, 247, 0.55); color: #e9d5ff; }
+/* Editorial form pills inside .fm-hero (light surface, high contrast, zero neon) */
+.fm-hero .form-win { background: #fef3c7; border-color: #d97706; color: #78350f; }
+.fm-hero .form-pod { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+.fm-hero .form-top6 { background: #f1f5f9; border-color: #94a3b8; color: #1e293b; }
+.fm-hero .form-mid { background: #f3f1ea; border-color: #c9c4b8; color: #52504b; }
+.fm-hero .form-low { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
+.fm-hero .form-2027 { background: #f3f1ea; border-color: #78716c; color: #1c1917; }
 
 .fm-subtabs {
   display: flex;
@@ -6203,7 +6203,7 @@ a:hover {
   color: #52504b;
 }
 
-/* ---------------- PADRONIZAÇÃO EDITORIAL CLARA DE ESCOLAS, PESSOAS & ADEREÇOS ---------------- */
+/* ---------------- PADRONIZAÇÃO EDITORIAL CLARA DE ESCOLAS & PESSOAS ---------------- */
 .fm-hero {
   --ink: #141414;
   --ink-muted: #52504b;
@@ -6218,12 +6218,35 @@ a:hover {
   background: #ffffff;
   color: #141414;
   border: 1px solid #c9c4b8;
+  border-left: 4px solid var(--club-primary, #c8102e);
   box-shadow: var(--shadow-sm);
 }
 
+.fm-hero.fm-hero-school .fm-hero-top {
+  background: linear-gradient(180deg, rgba(243, 241, 234, 0.72) 0%, #ffffff 100%);
+  background-color: color-mix(in srgb, var(--club-primary, #c8102e) 3%, #ffffff);
+}
+
+.fm-hero .enredo-school-parent-bar {
+  background: #f5f3ec;
+  background: color-mix(in srgb, var(--club-primary, #c8102e) 4%, #f5f3ec);
+  border-bottom: 1px solid #e2ded5;
+}
+
 .fm-hero.enredo-hero.is-historic {
-  border-color: #d6b669;
-  box-shadow: 0 2px 14px rgba(198, 146, 20, 0.1);
+  border-color: #caa34a;
+  border-left: 4px solid #b8860b;
+  box-shadow: inset 0 0 0 1px rgba(184, 134, 11, 0.2), var(--shadow-sm);
+}
+
+.fm-hero.enredo-hero.is-historic .enredo-school-parent-bar {
+  background: #faf6ec;
+  border-bottom-color: #e6d5a7;
+}
+
+.fm-hero.enredo-hero.is-historic .enredo-subarea-kicker::before {
+  content: "◆ ";
+  color: #b8860b;
 }
 
 .fm-hero-top,
@@ -6253,6 +6276,7 @@ a:hover {
 .fm-hero .fm-kpi-box {
   background: #f3f1ea;
   border: 1px solid #e2ded5;
+  border-top: 2px solid color-mix(in srgb, var(--club-primary, #c8102e) 45%, #d5d0c5);
 }
 
 .fm-hero .fm-kpi-box > span {
@@ -6304,65 +6328,7 @@ a:hover {
   color: #52504b;
 }
 
-/* Adereços laterais discretos da escola (e dourados nos históricos) */
-.club-page-ornaments {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  overflow: hidden;
-}
-
-.club-ornament-rail {
-  position: fixed;
-  top: 96px;
-  width: 92px;
-  height: calc(100vh - 110px);
-  pointer-events: none;
-}
-
-.club-ornament-rail.is-left {
-  left: 6px;
-}
-
-.club-ornament-rail.is-right {
-  right: 6px;
-}
-
-.club-hero-ornament {
-  position: absolute;
-  top: 6px;
-  right: 12px;
-  width: 176px;
-  height: 70px;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.club-hero-ornament-svg {
-  width: 100%;
-  height: 100%;
-  display: block;
-}
-
-/* Garante que o conteúdo principal fique acima dos fitilhos laterais */
-.main-content {
-  position: relative;
-  z-index: 1;
-}
-
-@media (max-width: 1280px) {
-  .club-page-ornaments {
-    display: none;
-  }
-}
-
 @media (max-width: 760px) {
-  .club-hero-ornament {
-    width: 120px;
-    height: 48px;
-    opacity: 0.7;
-  }
   .fm-hero .fm-subtabs {
     flex-wrap: nowrap;
     overflow-x: auto;
