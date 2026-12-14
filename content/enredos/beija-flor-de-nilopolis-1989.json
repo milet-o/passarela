@@ -10,10 +10,195 @@
     "A letra acompanha essa inversão carnavalesca com ironia cortante. O narrador assume a xepa e a condição de mendigo na vida real para se proclamar rei na folia, enquanto \"ratos\" e \"urubus\" encarnam os oportunistas que devoram o que sobra da população.",
     "A censura judicial à escultura do Cristo mendigo no abre-alas apenas ampliou a força política do desfile: coberto por plástico preto com a faixa \"Mesmo proibido, olhai por nós!\", o carro virou uma das imagens mais potentes da cultura brasileira do século XX."
   ],
-  "bastidores": "Com direção de Joãosinho Trinta, o samba de Betinho, Glyvaldo, Zé Maria e Osmar foi puxado por Neguinho da Beija-Flor, com bateria de Mestre Pelé e 1º casal Rosária e Marco Aurélio.",
+  "bastidores": "Com direção de Joãosinho Trinta, o samba de Betinho, Glyvaldo, Zé Maria e Osmar foi puxado por Neguinho da Beija-Flor, com bateria de Mestre Pelé e 1º casal Rosária e Marco Aurélio. A preparação enfrentou ação judicial movida pela Arquidiocese do Rio de Janeiro contra a exibição da escultura do Cristo mendigo no carro abre-alas.",
   "na_avenida": [
-    "A Beija-Flor terminou oficialmente em 2º lugar no Grupo Especial de 1989, empatada com a Imperatriz Leopoldinense em 210,0 pontos, perdendo apenas no critério de desempate.",
-    "A escola conquistou 4 Estandartes de Ouro naquele ano e manteve o desfile como referência incontornável de crítica social e linguagem visual no carnaval carioca."
+    "A Beija-Flor desfilou na Marquês de Sapucaí na segunda-feira de carnaval (6 de fevereiro de 1989), levando mendigos, sucata e uma comissão de frente que subvertia a expectativa de luxo da Avenida. O Cristo coberto por plástico preto provocou silêncio seguido de catarse nas arquibancadas.",
+    "Na apuração de 8 de fevereiro de 1989, a Beija-Flor terminou oficialmente em 2º lugar no Grupo Especial, empatada com a Imperatriz Leopoldinense em 210,0 pontos, perdendo o título apenas nos critérios de desempate.",
+    "Mesmo sem o troféu oficial, a escola conquistou 4 Estandartes de Ouro naquele ano e consolidou o desfile como referência incontornável de crítica social e linguagem visual no carnaval carioca."
+  ],
+  "linha_do_tempo": [
+    {
+      "data": "1988 - Jan/1989",
+      "fase": "Barracão",
+      "titulo": "Concepção de Joãosinho Trinta",
+      "descricao": "Após anos associados ao luxo barroco na Beija-Flor, Joãosinho Trinta propõe uma virada radical: transformar lixo, sucata e a realidade dos excluídos do Rio de Janeiro no eixo plástico e político do desfile de 1989.",
+      "destaque": false
+    },
+    {
+      "data": "Fev/1989",
+      "fase": "Justiça & Censura",
+      "titulo": "Liminar proíbe exibição do Cristo mendigo",
+      "descricao": "A Arquidiocese do Rio de Janeiro recorre à Justiça e obtém liminar impedindo a entrada da escultura do Cristo Redentor caracterizado como mendigo no carro abre-alas da escola de Nilópolis.",
+      "destaque": true
+    },
+    {
+      "data": "06/02/1989",
+      "fase": "Pré-desfile",
+      "titulo": "A resposta do plástico preto",
+      "descricao": "Para cumprir a ordem judicial sem desmanchar a alegoria, Joãosinho Trinta cobre a estátua com plástico preto e pendura a faixa: \"Mesmo proibido, olhai por nós!\". A censura acaba amplificando a força simbólica do carro.",
+      "destaque": true
+    },
+    {
+      "data": "06/02/1989",
+      "fase": "Avenida",
+      "titulo": "Desfile histórico na Marquês de Sapucaí",
+      "descricao": "A Beija-Flor cruza a Passarela do Samba com alas de mendigos, ratos, urubus e reaproveitamento visual, conduzida pela voz de Neguinho da Beija-Flor e pela bateria de Mestre Pelé.",
+      "destaque": true
+    },
+    {
+      "data": "08/02/1989",
+      "fase": "Apuração",
+      "titulo": "Empate em 210 pontos e vice-campeonato",
+      "descricao": "A escola soma 210,0 pontos, empatando com a campeã Imperatriz Leopoldinense, e fica oficialmente em 2º lugar nos critérios de desempate. Conquista 4 Estandartes de Ouro.",
+      "destaque": false
+    },
+    {
+      "data": "1989 - Atualidade",
+      "fase": "Legado",
+      "titulo": "Marco da crítica social no carnaval",
+      "descricao": "O desfile permanece entre os mais citados e estudados da história do carnaval brasileiro, influenciando enredos de denúncia social, estética do descarte e debates sobre liberdade artística.",
+      "destaque": false
+    }
+  ],
+  "galeria_historica": [
+    {
+      "titulo": "Beija-Flor na Marquês de Sapucaí (1989)",
+      "ano": 1989,
+      "legenda": "Registro fotográfico do desfile da Beija-Flor de Nilópolis na Passarela do Samba, em 6 de fevereiro de 1989.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Carnaval%2C_Rio%2C_1989%2C_Beija-Flor.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval,_Rio,_1989,_Beija-Flor.jpg",
+      "credito": "Ricardo Leoni",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Cortejo da Beija-Flor no Sambódromo (1989)",
+      "ano": 1989,
+      "legenda": "Outro ângulo do desfile de 1989 captado por Ricardo Leoni na manhã de 6 de fevereiro.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Carnaval%2C_Rio%2C_1989%2C_Beija-Flor_%28058533%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval,_Rio,_1989,_Beija-Flor_(058533).jpg",
+      "credito": "Ricardo Leoni",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Detalhe do desfile da Beija-Flor (1989)",
+      "ano": 1989,
+      "legenda": "Registro vertical do desfile de Ratos e Urubus na Marquês de Sapucaí em 1989.",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Carnaval%2C_Rio%2C_1989%2C_Beija-Flor_%28096425%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carnaval,_Rio,_1989,_Beija-Flor_(096425).jpg",
+      "credito": "Ricardo Leoni",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Avenida no Carnaval de 1989 (Orlando Abrunhosa)",
+      "ano": 1989,
+      "legenda": "Imagem da série histórica sobre o desfile das escolas de samba de 1989 na Sapucaí, focada na Beija-Flor.",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1989-BEIJA-FLOR%28170-9706%29.jpg/1280px-DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1989-BEIJA-FLOR%28170-9706%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:DESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1989-BEIJA-FLOR(170-9706).jpg",
+      "credito": "Orlando Abrunhosa",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Beija-Flor no Sambódromo (Armando Borges)",
+      "ano": 1989,
+      "legenda": "Fotografia de arquivo da passagem da Beija-Flor de Nilópolis pela Marquês de Sapucaí no Carnaval de 1989.",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Desfile_da_Escola_de_Samba_Beija-Flor_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1989.jpg/1280px-Desfile_da_Escola_de_Samba_Beija-Flor_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1989.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Beija-Flor_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD,_1989.jpg",
+      "credito": "Armando Borges",
+      "licenca": "CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Homenagem a Joãosinho Trinta e Ratos e Urubus (2010)",
+      "ano": 2010,
+      "legenda": "Em 2010, a Acadêmicos do Grande Rio homenageou Joãosinho Trinta e os 25 anos do Sambódromo com referência direta ao enredo de 1989.",
+      "imagem_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jo%C3%A3osinho_Trinta_the_%22King_of_Revelry.%22_%285190032078%29.jpg/1280px-Jo%C3%A3osinho_Trinta_the_%22King_of_Revelry.%22_%285190032078%29.jpg",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3osinho_Trinta_the_%22King_of_Revelry.%22_(5190032078).jpg",
+      "credito": "Carnaval.com Studios",
+      "licenca": "CC BY 2.0"
+    }
+  ],
+  "imprensa_historica": [
+    {
+      "jornal": "Jornal do Brasil (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"ratos e urubus\"",
+      "resumo": "O acervo digitalizado do Jornal do Brasil na década de 1980 registra 21 ocorrências exatas para a expressão \"ratos e urubus\". Primeira ocorrência localizada na página física 234996.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22ratos%20e%20urubus%22",
+      "bib": "030015_10",
+      "pagfis": "234996",
+      "ocorrencias_acervo": 21,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Tribuna da Imprensa (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"ratos e urubus\"",
+      "resumo": "Na Tribuna da Imprensa (RJ), a busca pública pela expressão \"ratos e urubus\" retorna 12 ocorrências no período 1980-1989, com primeiro registro na página física 38096.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=154083_04&pesq=%22ratos%20e%20urubus%22",
+      "bib": "154083_04",
+      "pagfis": "38096",
+      "ocorrencias_acervo": 12,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Manchete (RJ)",
+      "data": "Acervo 1952 a 2007",
+      "manchete": "Busca indexada: \"ratos e urubus\"",
+      "resumo": "A revista ilustrada Manchete reúne 8 ocorrências exatas para \"ratos e urubus\" na coleção digitalizada da Biblioteca Nacional, a partir da página física 255422.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=004120&pesq=%22ratos%20e%20urubus%22",
+      "bib": "004120",
+      "pagfis": "255422",
+      "ocorrencias_acervo": 8,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "O Fluminense (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"ratos e urubus\"",
+      "resumo": "O Fluminense (RJ) apresenta 7 ocorrências exatas para \"ratos e urubus\" na década de 1980, com primeiro registro na página física 24538.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=100439_12&pesq=%22ratos%20e%20urubus%22",
+      "bib": "100439_12",
+      "pagfis": "24538",
+      "ocorrencias_acervo": 7,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    },
+    {
+      "jornal": "Jornal dos Sports (RJ)",
+      "data": "Acervo 1980 a 1989",
+      "manchete": "Busca indexada: \"ratos e urubus\"",
+      "resumo": "O Jornal dos Sports (RJ) registra 3 ocorrências exatas para \"ratos e urubus\" no período 1980-1989, iniciando na página física 48321.",
+      "fonte_url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=112518_05&pesq=%22ratos%20e%20urubus%22",
+      "bib": "112518_05",
+      "pagfis": "48321",
+      "ocorrencias_acervo": 3,
+      "credito": "Hemeroteca Digital Brasileira / Fundação Biblioteca Nacional",
+      "tipo": "indice_hemeroteca"
+    }
+  ],
+  "legado_destaques": [
+    {
+      "tag": "Censura & Símbolo",
+      "titulo": "\"Mesmo proibido, olhai por nós!\"",
+      "texto": "A faixa colocada sobre o Cristo coberto por plástico preto transformou uma restrição judicial na imagem mais emblemática da história da Sapucaí."
+    },
+    {
+      "tag": "Resultado Oficial",
+      "titulo": "Empate em 210 pontos na apuração",
+      "texto": "Beija-Flor e Imperatriz Leopoldinense fecharam a apuração de 1989 empatadas em 210,0 pontos. O título ficou com a Imperatriz nos critérios de desempate."
+    },
+    {
+      "tag": "Premiação",
+      "titulo": "4 Estandartes de Ouro",
+      "texto": "A repercussão imediata junto à crítica rendeu à Beija-Flor quatro prêmios do Estandarte de Ouro, consolidando o impacto artístico do desfile."
+    },
+    {
+      "tag": "Memória Cultural",
+      "titulo": "Releituras em décadas seguintes",
+      "texto": "O imaginário de Ratos e Urubus seguiu vivo no carnaval, sendo revisitado em homenagens a Joãosinho Trinta e nos debates sobre crítica social na Avenida."
+    }
   ],
   "setores": [
     {
@@ -41,16 +226,20 @@
   "analise_samba": "Direto, nervoso e cheio de oralidade urbana (\"xepa\", \"xepei\", \"areia na farofa\", \"se ficar o rato pega, se cair o urubu come\"), o samba recusa o tom empolado dos enredos clássicos e entrega a fala exata de quem olha o país da sarjeta.",
   "fontes": [
     {
-      "label": "Ficha e letra — Galeria do Samba (Beija-Flor de Nilópolis, 1989)",
+      "label": "Ficha e letra - Galeria do Samba (Beija-Flor de Nilópolis, 1989)",
       "url": "https://www.galeriadosamba.com.br/escolas-de-samba/beija-flor-de-nilopolis/1989/"
     },
     {
-      "label": "Resultado oficial do Grupo Especial 1989 — Galeria do Samba",
+      "label": "Resultado oficial do Grupo Especial 1989 - Galeria do Samba",
       "url": "https://www.galeriadosamba.com.br/carnaval/1989/resultado/"
     },
     {
-      "label": "Acervo Beija-Flor — Sambario",
+      "label": "Acervo Beija-Flor - Sambario",
       "url": "https://www.sambariocarnaval.com/index.php?sambando=beijaflor#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Busca \"ratos e urubus\" no Jornal do Brasil (1980-1989) - Hemeroteca Digital BN",
+      "url": "https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=030015_10&pesq=%22ratos%20e%20urubus%22"
     }
   ],
   "secoes_letra": [
@@ -122,6 +311,26 @@
       "texto": ["Pergunta-chave do desfile de Joãosinho Trinta: a aparência do brilho no carnaval feita de sucata, lata e reaproveitamento."]
     },
     {
+      "id": "bf89-7",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "areia na farofa",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Oralidade e incômodo",
+      "texto": ["Expressão popular que resume o efeito do enredo na Sapucaí: um elemento inesperado que estraga a comodidade e obriga o espectador a encarar a desigualdade."]
+    },
+    {
+      "id": "bf89-8",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "o luxo e a pobreza",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O contraste estrutural do Rio de 1989",
+      "texto": ["No fim da década de 1980, marcada por hiperinflação e crise social, o enredo expõe o abismo entre o espetáculo opulento e a miséria urbana."]
+    },
+    {
       "id": "bf89-2",
       "secao_idx": 1,
       "linha_idx": 0,
@@ -142,6 +351,16 @@
       "texto": ["A essência do carnaval segundo Mikhail Bakhtin e Joãosinho Trinta: quem é excluído na vida cotidiana assume o trono simbólico nos dias de folia."]
     },
     {
+      "id": "bf89-9",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Sai do lixo a nobreza",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Subversão do luxo oficial",
+      "texto": ["Síntese plástica do desfile: o que a sociedade descarta vira matéria-prima para alegorias e fantasias de impacto monumental."]
+    },
+    {
       "id": "bf89-4",
       "secao_idx": 2,
       "linha_idx": 2,
@@ -160,6 +379,16 @@
       "categoria": "sinopse",
       "titulo": "Apelo por liberdade de expressão",
       "texto": ["Súplica do folião para manter intacto seu direito de imaginar e criticar, que ganhou ainda mais força diante da censura ao Cristo mendigo."]
+    },
+    {
+      "id": "bf89-10",
+      "secao_idx": 4,
+      "linha_idx": 2,
+      "match": "Beija-Flor tão linda",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Identidade nilopolitana",
+      "texto": ["Mesmo quebrando a própria fórmula de ouro e paetê que lhe dera títulos nos anos 1970 e 1980, a escola reafirma sua assinatura comunitária e estética."]
     },
     {
       "id": "bf89-6",

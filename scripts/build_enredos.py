@@ -232,6 +232,69 @@ def validate_enredo(
         if not isinstance(fh, dict) or not str(fh.get("url", "")).strip():
             errors.append(f"{path.name}: 'foto_historica' deve ser objeto com campo 'url' não-vazio.")
 
+    if "linha_do_tempo" in doc and doc["linha_do_tempo"] is not None:
+        tl = doc["linha_do_tempo"]
+        if not isinstance(tl, list):
+            errors.append(f"{path.name}: 'linha_do_tempo' deve ser lista de marcos.")
+        else:
+            for idx, item in enumerate(tl):
+                if not isinstance(item, dict):
+                    errors.append(f"{path.name}: linha_do_tempo[{idx}] deve ser objeto.")
+                    continue
+                for req in ("data", "fase", "titulo", "descricao"):
+                    if not str(item.get(req, "")).strip():
+                        errors.append(f"{path.name}: linha_do_tempo[{idx}] sem '{req}'.")
+                if "destaque" in item and not isinstance(item["destaque"], bool):
+                    errors.append(f"{path.name}: linha_do_tempo[{idx}].destaque deve ser booleano.")
+
+    if "imprensa_historica" in doc and doc["imprensa_historica"] is not None:
+        imp = doc["imprensa_historica"]
+        if not isinstance(imp, list):
+            errors.append(f"{path.name}: 'imprensa_historica' deve ser lista de registros.")
+        else:
+            for idx, item in enumerate(imp):
+                if not isinstance(item, dict):
+                    errors.append(f"{path.name}: imprensa_historica[{idx}] deve ser objeto.")
+                    continue
+                for req in ("jornal", "data", "manchete", "resumo", "fonte_url", "credito"):
+                    if not str(item.get(req, "")).strip():
+                        errors.append(f"{path.name}: imprensa_historica[{idx}] sem '{req}'.")
+                furl = str(item.get("fonte_url", "")).strip()
+                if furl and not re.match(r"^https?://", furl):
+                    errors.append(f"{path.name}: imprensa_historica[{idx}].fonte_url deve começar com http:// ou https://.")
+                if "ocorrencias_acervo" in item and item["ocorrencias_acervo"] is not None:
+                    if not isinstance(item["ocorrencias_acervo"], int) or item["ocorrencias_acervo"] < 0:
+                        errors.append(f"{path.name}: imprensa_historica[{idx}].ocorrencias_acervo deve ser inteiro >= 0.")
+
+    if "galeria_historica" in doc and doc["galeria_historica"] is not None:
+        gal = doc["galeria_historica"]
+        if not isinstance(gal, list):
+            errors.append(f"{path.name}: 'galeria_historica' deve ser lista de fotos.")
+        else:
+            for idx, item in enumerate(gal):
+                if not isinstance(item, dict):
+                    errors.append(f"{path.name}: galeria_historica[{idx}] deve ser objeto.")
+                    continue
+                for req in ("titulo", "legenda", "imagem_url", "credito"):
+                    if not str(item.get(req, "")).strip():
+                        errors.append(f"{path.name}: galeria_historica[{idx}] sem '{req}'.")
+                furl = str(item.get("fonte_url", "")).strip()
+                if furl and not re.match(r"^https?://", furl):
+                    errors.append(f"{path.name}: galeria_historica[{idx}].fonte_url deve começar com http:// ou https://.")
+
+    if "legado_destaques" in doc and doc["legado_destaques"] is not None:
+        leg = doc["legado_destaques"]
+        if not isinstance(leg, list):
+            errors.append(f"{path.name}: 'legado_destaques' deve ser lista de cards.")
+        else:
+            for idx, item in enumerate(leg):
+                if not isinstance(item, dict):
+                    errors.append(f"{path.name}: legado_destaques[{idx}] deve ser objeto.")
+                    continue
+                for req in ("titulo", "texto"):
+                    if not str(item.get(req, "")).strip():
+                        errors.append(f"{path.name}: legado_destaques[{idx}] sem '{req}'.")
+
     return doc, errors
 
 
@@ -297,6 +360,9 @@ def main() -> int:
             "annotated_lines": annotated_lines,
             "total_lines": total_lines,
             "glossario_ids": sorted(seen_gid_in_enredo),
+            "historico_enriquecido": bool(
+                doc.get("linha_do_tempo") or doc.get("imprensa_historica") or doc.get("galeria_historica")
+            ),
         }
 
     if all_errors:

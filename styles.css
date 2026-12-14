@@ -4988,3 +4988,558 @@ a:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------------- DOSSIÊ HISTÓRICO ENRIQUECIDO ---------------- */
+.enredo-status-pill.is-historic {
+  background: #1c1917;
+  color: #fde68a;
+  border-color: #92400e;
+}
+
+.enredo-historic-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.enredo-historic-head h2 {
+  margin: 0;
+}
+
+/* Linha do Tempo */
+.enredo-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 22px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.enredo-timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: var(--border-strong);
+}
+
+.enredo-tl-item {
+  position: relative;
+}
+
+.enredo-tl-dot {
+  position: absolute;
+  left: -21px;
+  top: 14px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 2.5px solid var(--ink-muted);
+}
+
+.enredo-tl-item.is-highlight .enredo-tl-dot {
+  background: var(--crimson);
+  border-color: var(--crimson);
+  box-shadow: 0 0 0 3px var(--crimson-soft);
+}
+
+.enredo-tl-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  background: var(--surface-alt);
+}
+
+.enredo-tl-item.is-highlight .enredo-tl-card {
+  background: #fffaf5;
+  border-color: rgba(200, 16, 46, 0.35);
+}
+
+.enredo-tl-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.enredo-tl-date {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--crimson);
+}
+
+.enredo-tl-phase {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--ink-muted);
+}
+
+.enredo-tl-card h3 {
+  margin: 0 0 4px;
+  font-size: 0.98rem;
+  color: var(--ink);
+}
+
+.enredo-tl-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+/* Galeria Histórica */
+.enredo-galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.enredo-gal-card {
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface-alt);
+  display: flex;
+  flex-direction: column;
+}
+
+.enredo-gal-img-btn {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: #141414;
+  position: relative;
+  cursor: zoom-in;
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.enredo-gal-img-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.enredo-gal-img-btn:hover img {
+  transform: scale(1.03);
+  opacity: 0.94;
+}
+
+.enredo-gal-zoom {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: rgba(15, 15, 15, 0.76);
+  padding: 3px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.02em;
+}
+
+.enredo-gal-meta {
+  padding: 11px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.enredo-gal-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.enredo-gal-top strong {
+  font-size: 0.9rem;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.enredo-gal-meta p {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  flex: 1;
+}
+
+.enredo-gal-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--border);
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+}
+
+.enredo-gal-credit {
+  min-width: 0;
+}
+
+.enredo-gal-license {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+.enredo-gal-foot a {
+  color: var(--crimson);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.enredo-gal-foot a:hover {
+  text-decoration: underline;
+}
+
+/* Imprensa Histórica / Hemeroteca */
+.enredo-imprensa-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.enredo-clipping-card {
+  background: #faf7f0;
+  border: 1px solid #d6cbb5;
+  border-top: 3px solid #2b2620;
+  border-radius: 4px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.enredo-clipping-masthead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #d6cbb5;
+}
+
+.enredo-clipping-paper {
+  display: block;
+  font-family: var(--font-serif, "Playfair Display", Georgia, serif);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+  color: #1f1b16;
+}
+
+.enredo-clipping-date {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  color: #6b6154;
+  margin-top: 2px;
+}
+
+.enredo-clipping-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #2b2620;
+  color: #faf7f0;
+  white-space: nowrap;
+}
+
+.enredo-clipping-thumb-btn {
+  appearance: none;
+  border: 1px solid #d6cbb5;
+  padding: 0;
+  background: #eae3d4;
+  cursor: zoom-in;
+  border-radius: 3px;
+  overflow: hidden;
+  max-height: 240px;
+}
+
+.enredo-clipping-thumb-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.enredo-clipping-headline {
+  margin: 0;
+  font-family: var(--font-serif, "Source Serif 4", Georgia, serif);
+  font-size: 1.05rem;
+  line-height: 1.3;
+  color: #1f1b16;
+}
+
+.enredo-clipping-summary {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #3f382f;
+  flex: 1;
+}
+
+.enredo-clipping-quote {
+  margin: 2px 0;
+  padding: 8px 12px;
+  border-left: 3px solid #92400e;
+  background: rgba(146, 64, 14, 0.06);
+  font-family: var(--font-serif, "Source Serif 4", Georgia, serif);
+  font-style: italic;
+  font-size: 0.86rem;
+  color: #2b2620;
+}
+
+.enredo-clipping-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #c8baa0;
+  font-size: 0.76rem;
+  color: #6b6154;
+}
+
+.enredo-clipping-link {
+  color: var(--crimson);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.enredo-clipping-link:hover {
+  text-decoration: underline;
+}
+
+/* Curiosidades & Legado */
+.enredo-legado-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.enredo-legado-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  background: var(--surface-alt);
+}
+
+.enredo-legado-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ochre-ink);
+  background: var(--ochre-soft);
+  padding: 2px 7px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+.enredo-legado-card h3 {
+  margin: 0 0 5px;
+  font-size: 0.96rem;
+  color: var(--ink);
+}
+
+.enredo-legado-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+/* Lightbox Modal */
+.enredo-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.enredo-lightbox.hidden {
+  display: none;
+}
+
+.enredo-lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(12, 12, 12, 0.86);
+}
+
+.enredo-lightbox-dialog {
+  position: relative;
+  z-index: 1;
+  max-width: 1080px;
+  width: 100%;
+  max-height: 92vh;
+  background: #18181b;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+}
+
+.enredo-lightbox-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+}
+
+.enredo-lightbox-img {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #09090b;
+  margin: 0 auto;
+}
+
+.enredo-lightbox-caption {
+  color: #f4f4f5;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  padding: 4px 6px 2px;
+}
+
+.enredo-lb-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.enredo-lb-counter {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: #a1a1aa;
+  white-space: nowrap;
+}
+
+.enredo-lightbox-caption p {
+  margin: 0 0 6px;
+  color: #d4d4d8;
+}
+
+.enredo-lb-foot {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: #a1a1aa;
+}
+
+.enredo-lb-foot a {
+  color: #fca5a5;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.enredo-lb-foot a:hover {
+  text-decoration: underline;
+}
+
+.enredo-lightbox-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(24, 24, 27, 0.85);
+  color: #ffffff;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.enredo-lightbox-nav {
+  position: absolute;
+  top: 42%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 40px;
+  height: 52px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(24, 24, 27, 0.82);
+  color: #ffffff;
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.enredo-lightbox-nav.is-prev {
+  left: 12px;
+}
+
+.enredo-lightbox-nav.is-next {
+  right: 12px;
+}
+
+@media (max-width: 1024px) {
+  .enredo-galeria-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .enredo-galeria-grid,
+  .enredo-imprensa-grid,
+  .enredo-legado-grid {
+    grid-template-columns: 1fr;
+  }
+  .enredo-lightbox {
+    padding: 10px;
+  }
+  .enredo-lightbox-nav {
+    width: 34px;
+    height: 44px;
+    font-size: 1.4rem;
+  }
+}

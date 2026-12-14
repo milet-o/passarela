@@ -35,6 +35,8 @@
     activeRec: null,
     activeDoc: null,
     activeTheme: null,
+    lightboxItems: [],
+    lightboxIdx: -1,
   };
 
   function findNthOccurrence(haystack, needle, n = 1) {
@@ -877,7 +879,173 @@
     // 5. Ficha Completa & Desempenho
     const fichaSection = renderFichaSection(doc, rec, helpers);
 
-    return sobreSection + setoresSection + avenidaSection + raioxSection + glossSection + fichaSection;
+    // 6. Seções Históricas Enriquecidas (opcionais)
+    const timelineSection = renderTimelineSectionHtml(doc);
+    const galeriaSection = renderGaleriaSectionHtml(doc);
+    const imprensaSection = renderImprensaSectionHtml(doc);
+    const legadoSection = renderLegadoSectionHtml(doc);
+
+    return (
+      sobreSection +
+      timelineSection +
+      galeriaSection +
+      imprensaSection +
+      setoresSection +
+      avenidaSection +
+      legadoSection +
+      raioxSection +
+      glossSection +
+      fichaSection
+    );
+  }
+
+  function renderTimelineSectionHtml(doc) {
+    const api = getApi();
+    const list = Array.isArray(doc?.linha_do_tempo) ? doc.linha_do_tempo : [];
+    if (!list.length) return "";
+
+    return `<section id="sec-cronologia" class="data-panel pad-panel mb-section enredo-section">
+      <div class="enredo-historic-head">
+        <h2>Linha do Tempo do Desfile</h2>
+        <span class="pct-sub">${list.length} marcos documentados</span>
+      </div>
+      <p class="panel-desc" style="margin-bottom:16px;">Principais acontecimentos da concepção no barracão até a apuração e o impacto cultural.</p>
+      <ol class="enredo-timeline">
+        ${list.map((item) => `<li class="enredo-tl-item${item.destaque ? " is-highlight" : ""}">
+          <span class="enredo-tl-dot" aria-hidden="true"></span>
+          <div class="enredo-tl-card">
+            <div class="enredo-tl-head">
+              <span class="enredo-tl-date">${api.escapeHtml(item.data || "")}</span>
+              <span class="enredo-tl-phase">${api.escapeHtml(item.fase || "")}</span>
+            </div>
+            <h3>${api.escapeHtml(item.titulo || "")}</h3>
+            <p>${api.escapeHtml(item.descricao || "")}</p>
+          </div>
+        </li>`).join("")}
+      </ol>
+    </section>`;
+  }
+
+  function renderGaleriaSectionHtml(doc) {
+    const api = getApi();
+    const list = Array.isArray(doc?.galeria_historica) ? doc.galeria_historica : [];
+    if (!list.length) return "";
+
+    const baseIdx = enrState.lightboxItems.length;
+    const cardsHtml = list.map((item, idx) => {
+      const lbIdx = baseIdx + idx;
+      enrState.lightboxItems.push({
+        url: item.imagem_url,
+        titulo: item.titulo || "",
+        legenda: item.legenda || "",
+        credito: item.credito || "",
+        licenca: item.licenca || "",
+        fonte_url: item.fonte_url || "",
+      });
+      return `<figure class="enredo-gal-card">
+        <button type="button" class="enredo-gal-img-btn" data-lightbox-open="${lbIdx}" aria-label="Ampliar imagem: ${api.escapeHtml(item.titulo || "")}">
+          <img src="${api.escapeHtml(item.imagem_url)}" alt="${api.escapeHtml(item.titulo || "")}" loading="lazy">
+          <span class="enredo-gal-zoom" aria-hidden="true">Ampliar</span>
+        </button>
+        <figcaption class="enredo-gal-meta">
+          <div class="enredo-gal-top">
+            <strong>${api.escapeHtml(item.titulo || "")}</strong>
+            ${item.ano ? `<span class="badge badge-grupo">${api.escapeHtml(String(item.ano))}</span>` : ""}
+          </div>
+          <p>${api.escapeHtml(item.legenda || "")}</p>
+          <div class="enredo-gal-foot">
+            <span class="enredo-gal-credit">${api.escapeHtml(item.credito || "")}${item.licenca ? ` · <span class="enredo-gal-license">${api.escapeHtml(item.licenca)}</span>` : ""}</span>
+            ${item.fonte_url ? `<a href="${api.escapeHtml(item.fonte_url)}" target="_blank" rel="noopener noreferrer">Fonte ↗</a>` : ""}
+          </div>
+        </figcaption>
+      </figure>`;
+    }).join("");
+
+    return `<section id="sec-galeria" class="data-panel pad-panel mb-section enredo-section">
+      <div class="enredo-historic-head">
+        <h2>Galeria Histórica</h2>
+        <span class="pct-sub">${list.length} registro(s) com licença aberta</span>
+      </div>
+      <p class="panel-desc" style="margin-bottom:14px;">Clique em qualquer fotografia para abrir em tela cheia. Todos os créditos e licenças originais são preservados.</p>
+      <div class="enredo-galeria-grid">${cardsHtml}</div>
+    </section>`;
+  }
+
+  function renderImprensaSectionHtml(doc) {
+    const api = getApi();
+    const list = Array.isArray(doc?.imprensa_historica) ? doc.imprensa_historica : [];
+    if (!list.length) return "";
+
+    const cardsHtml = list.map((item) => {
+      let thumbHtml = "";
+      if (item.imagem_url) {
+        const lbIdx = enrState.lightboxItems.length;
+        enrState.lightboxItems.push({
+          url: item.imagem_url,
+          titulo: `${item.jornal} (${item.data}) · ${item.manchete}`,
+          legenda: item.resumo || "",
+          credito: item.credito || "",
+          licenca: "",
+          fonte_url: item.fonte_url || "",
+        });
+        thumbHtml = `<button type="button" class="enredo-clipping-thumb-btn" data-lightbox-open="${lbIdx}" aria-label="Ampliar recorte: ${api.escapeHtml(item.manchete)}">
+          <img src="${api.escapeHtml(item.imagem_url)}" alt="${api.escapeHtml(item.manchete)}" loading="lazy">
+        </button>`;
+      }
+
+      const metaBits = [item.data];
+      if (item.edicao) metaBits.push(`Ed. ${item.edicao}`);
+      if (item.pagina) metaBits.push(`Pág. ${item.pagina}`);
+      if (item.bib) metaBits.push(`bib ${item.bib}`);
+
+      const ocBadge = typeof item.ocorrencias_acervo === "number" && item.ocorrencias_acervo > 0
+        ? `<span class="enredo-clipping-badge">${item.ocorrencias_acervo} ocorrências no acervo</span>`
+        : "";
+
+      return `<article class="enredo-clipping-card">
+        <div class="enredo-clipping-masthead">
+          <div>
+            <span class="enredo-clipping-paper">${api.escapeHtml(item.jornal)}</span>
+            <small class="enredo-clipping-date">${api.escapeHtml(metaBits.filter(Boolean).join(" · "))}</small>
+          </div>
+          ${ocBadge}
+        </div>
+        ${thumbHtml}
+        <h3 class="enredo-clipping-headline">${api.escapeHtml(item.manchete)}</h3>
+        <p class="enredo-clipping-summary">${api.escapeHtml(item.resumo)}</p>
+        ${item.trecho ? `<blockquote class="enredo-clipping-quote">“${api.escapeHtml(item.trecho)}”</blockquote>` : ""}
+        <div class="enredo-clipping-foot">
+          <span class="enredo-clipping-credit">${api.escapeHtml(item.credito)}</span>
+          <a href="${api.escapeHtml(item.fonte_url)}" target="_blank" rel="noopener noreferrer" class="enredo-clipping-link">${item.imagem_url ? "Ver original ↗" : "Consultar na Hemeroteca ↗"}</a>
+        </div>
+      </article>`;
+    }).join("");
+
+    return `<section id="sec-imprensa" class="data-panel pad-panel mb-section enredo-section">
+      <div class="enredo-historic-head">
+        <h2>Nos Jornais da Época</h2>
+        <span class="pct-sub">Índice verificado em acervos públicos</span>
+      </div>
+      <p class="panel-desc" style="margin-bottom:14px;">Registros localizados via busca pública na Hemeroteca Digital da Fundação Biblioteca Nacional e acervos abertos. As páginas digitalizadas da Biblioteca Nacional exigem verificação humana no site oficial, por isso os links abrem diretamente a edição ou busca correspondente.</p>
+      <div class="enredo-imprensa-grid">${cardsHtml}</div>
+    </section>`;
+  }
+
+  function renderLegadoSectionHtml(doc) {
+    const api = getApi();
+    const list = Array.isArray(doc?.legado_destaques) ? doc.legado_destaques : [];
+    if (!list.length) return "";
+
+    return `<section id="sec-legado" class="data-panel pad-panel mb-section enredo-section">
+      <h2>Curiosidades &amp; Legado</h2>
+      <div class="enredo-legado-grid">
+        ${list.map((item) => `<article class="enredo-legado-card">
+          ${item.tag ? `<span class="enredo-legado-tag">${api.escapeHtml(item.tag)}</span>` : ""}
+          <h3>${api.escapeHtml(item.titulo)}</h3>
+          <p>${api.escapeHtml(item.texto)}</p>
+        </article>`).join("")}
+      </div>
+    </section>`;
   }
 
   function renderFichaSection(doc, rec, helpers) {
@@ -967,6 +1135,8 @@
     enrState.activeTheme = theme;
     enrState.annById = new Map((activeDoc?.anotacoes || []).map((a) => [a.id, a]));
     enrState.orderedAnnIds = [];
+    enrState.lightboxItems = [];
+    enrState.lightboxIdx = -1;
 
     const compRaw = getDisplayCompositores(rec);
     const metaParts = [`${api.escapeHtml(rec.grupo || "Grupo Especial")} · ${rec.year}`];
@@ -984,13 +1154,18 @@
       : "";
 
     const hasAvenidaTab = Boolean(doc?.na_avenida && (typeof doc.na_avenida === "string" ? doc.na_avenida.trim() : Array.isArray(doc.na_avenida) && doc.na_avenida.length));
+    const hasHistoric = Boolean(doc?.linha_do_tempo?.length || doc?.galeria_historica?.length || doc?.imprensa_historica?.length);
     const autoAnnCount = activeDoc?.anotacoes?.length || 0;
     const subTabsHtml = doc
       ? `<nav class="fm-subtabs" aria-label="Seções do enredo">
           <button type="button" class="fm-subtab-btn active" data-enredo-scroll="sec-letra">Letra <span class="fm-subtab-count">${doc.anotacoes?.length || 0}</span></button>
           <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-sobre">Sobre o Enredo</button>
+          ${doc.linha_do_tempo?.length ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-cronologia">Cronologia <span class="fm-subtab-count">${doc.linha_do_tempo.length}</span></button>` : ""}
+          ${doc.galeria_historica?.length ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-galeria">Galeria <span class="fm-subtab-count">${doc.galeria_historica.length}</span></button>` : ""}
+          ${doc.imprensa_historica?.length ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-imprensa">Imprensa <span class="fm-subtab-count">${doc.imprensa_historica.length}</span></button>` : ""}
           ${doc.setores?.length ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-setores">Setores <span class="fm-subtab-count">${doc.setores.length}</span></button>` : ""}
           ${hasAvenidaTab ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-avenida">Na Avenida</button>` : ""}
+          ${doc.legado_destaques?.length ? `<button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-legado">Legado</button>` : ""}
           <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-raiox">Raio-X do Samba</button>
           <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-glossario">Glossário</button>
           <button type="button" class="fm-subtab-btn" data-enredo-scroll="sec-ficha">Ficha &amp; Dados</button>
@@ -1137,15 +1312,17 @@
     const backLabel = navInfo?.returnTabLabel ? `← Voltar para ${navInfo.returnTabLabel}` : "← Voltar";
     const enredoPath = `/enredo/${encodeURIComponent(rec.id)}`;
     const eraInfo = getCarnivalEra(rec.year);
+    const statusBadgeClass = hasHistoric ? "is-historic" : isEditorial ? "is-editorial" : "is-auto";
+    const statusBadgeLabel = hasHistoric ? "Dossiê histórico" : isEditorial ? "Dossiê editorial" : "Ficha + glossário automático";
     const temPillsHtml = temInfo
       ? `<div class="enredo-hero-badges">
-          <span class="enredo-status-pill ${isEditorial ? "is-editorial" : "is-auto"}">${isEditorial ? "Dossiê editorial" : "Ficha + glossário automático"}</span>
+          <span class="enredo-status-pill ${statusBadgeClass}">${statusBadgeLabel}</span>
           <span class="enredo-era-pill" title="${api.escapeHtml(eraInfo.palco)}">${api.escapeHtml(eraInfo.label)} (${api.escapeHtml(eraInfo.periodo)})</span>
           <button type="button" class="enredo-tem-pill" data-goto-tematica-tema="${api.escapeHtml(temInfo.tema_principal)}" title="Ver todos os enredos deste tema">${api.escapeHtml(temInfo.tema_principal)}</button>
           <button type="button" class="enredo-tem-pill is-layer" data-goto-tematica-camada="${api.escapeHtml(temInfo.camada_religiosa)}" title="Ver enredos nesta camada religiosa">${api.escapeHtml(temInfo.camada_religiosa)}</button>
         </div>`
       : `<div class="enredo-hero-badges">
-          <span class="enredo-status-pill ${isEditorial ? "is-editorial" : "is-auto"}">${isEditorial ? "Dossiê editorial" : "Ficha do acervo"}</span>
+          <span class="enredo-status-pill ${statusBadgeClass}">${hasHistoric ? "Dossiê histórico" : isEditorial ? "Dossiê editorial" : "Ficha do acervo"}</span>
           <span class="enredo-era-pill" title="${api.escapeHtml(eraInfo.palco)}">${api.escapeHtml(eraInfo.label)} (${api.escapeHtml(eraInfo.periodo)})</span>
         </div>`;
 
@@ -1200,6 +1377,19 @@
       <div id="enredoMobileSheet" class="enredo-mobile-sheet hidden" role="dialog" aria-modal="true" aria-label="Anotação do verso">
         <div id="enredoMobileSheetBody"></div>
       </div>
+
+      <div id="enredoLightbox" class="enredo-lightbox hidden" role="dialog" aria-modal="true" aria-label="Visualização ampliada">
+        <div class="enredo-lightbox-backdrop" data-lightbox-close></div>
+        <div class="enredo-lightbox-dialog">
+          <button type="button" class="enredo-lightbox-close" data-lightbox-close aria-label="Fechar imagem">×</button>
+          <button type="button" class="enredo-lightbox-nav is-prev" data-lightbox-step="-1" aria-label="Imagem anterior">‹</button>
+          <button type="button" class="enredo-lightbox-nav is-next" data-lightbox-step="1" aria-label="Próxima imagem">›</button>
+          <figure class="enredo-lightbox-figure">
+            <img id="enredoLightboxImg" class="enredo-lightbox-img" src="" alt="">
+            <figcaption id="enredoLightboxCaption" class="enredo-lightbox-caption"></figcaption>
+          </figure>
+        </div>
+      </div>
     `;
   }
 
@@ -1241,6 +1431,42 @@
     const backdrop = document.getElementById("enredoMobileBackdrop");
     if (sheet) sheet.classList.add("hidden");
     if (backdrop) backdrop.classList.add("hidden");
+  }
+
+  function renderLightboxItem(idx) {
+    const api = getApi();
+    const items = enrState.lightboxItems || [];
+    if (!items.length) return;
+    const normIdx = ((idx % items.length) + items.length) % items.length;
+    enrState.lightboxIdx = normIdx;
+    const item = items[normIdx];
+
+    const modal = document.getElementById("enredoLightbox");
+    const img = document.getElementById("enredoLightboxImg");
+    const cap = document.getElementById("enredoLightboxCaption");
+    if (!modal || !img || !cap) return;
+
+    img.src = item.url;
+    img.alt = item.titulo || "";
+    const meta = [item.credito, item.licenca].filter(Boolean).join(" · ");
+    cap.innerHTML = `
+      <div class="enredo-lb-top">
+        <strong>${api.escapeHtml(item.titulo || "")}</strong>
+        <span class="enredo-lb-counter">${normIdx + 1} / ${items.length}</span>
+      </div>
+      ${item.legenda ? `<p>${api.escapeHtml(item.legenda)}</p>` : ""}
+      <div class="enredo-lb-foot">
+        <span>${api.escapeHtml(meta)}</span>
+        ${item.fonte_url ? `<a href="${api.escapeHtml(item.fonte_url)}" target="_blank" rel="noopener noreferrer">Abrir fonte original ↗</a>` : ""}
+      </div>
+    `;
+    modal.classList.remove("hidden");
+  }
+
+  function closeLightbox() {
+    enrState.lightboxIdx = -1;
+    const modal = document.getElementById("enredoLightbox");
+    if (modal) modal.classList.add("hidden");
   }
 
   function selectAnnotation(annId, scrollToMark = false) {
@@ -1399,9 +1625,43 @@
           }
           return;
         }
+
+        const lbOpen = e.target.closest("[data-lightbox-open]");
+        if (lbOpen) {
+          const idx = Number(lbOpen.dataset.lightboxOpen);
+          if (!Number.isNaN(idx)) renderLightboxItem(idx);
+          return;
+        }
+
+        const lbStep = e.target.closest("[data-lightbox-step]");
+        if (lbStep) {
+          const delta = Number(lbStep.dataset.lightboxStep || 1);
+          if (enrState.lightboxIdx >= 0) renderLightboxItem(enrState.lightboxIdx + delta);
+          return;
+        }
+
+        const lbClose = e.target.closest("[data-lightbox-close]");
+        if (lbClose) {
+          closeLightbox();
+          return;
+        }
       });
 
       document.addEventListener("keydown", (e) => {
+        if (enrState.lightboxIdx >= 0) {
+          if (e.key === "Escape") {
+            closeLightbox();
+            return;
+          }
+          if (e.key === "ArrowLeft") {
+            renderLightboxItem(enrState.lightboxIdx - 1);
+            return;
+          }
+          if (e.key === "ArrowRight") {
+            renderLightboxItem(enrState.lightboxIdx + 1);
+            return;
+          }
+        }
         if (e.key === "Escape" && enrState.mobileSheetOpen) {
           closeMobileSheet();
         }
