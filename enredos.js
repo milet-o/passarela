@@ -1322,7 +1322,12 @@
           <span class="enredo-era-pill" title="${api.escapeHtml(eraInfo.palco)}">${api.escapeHtml(eraInfo.label)} (${api.escapeHtml(eraInfo.periodo)})</span>
         </div>`;
 
+    const ornaments = helpers.renderClubOrnamentsHtml
+      ? helpers.renderClubOrnamentsHtml(theme, { isHistoric: hasHistoric })
+      : { pageOrnaments: "", heroOrnament: "" };
+
     return `
+      ${ornaments.pageOrnaments}
       <div class="fm-breadcrumb-bar enredo-breadcrumb-bar">
         <div class="enredo-breadcrumb-trail">
           ${navInfo?.canGoBack ? `<button type="button" class="btn-secondary btn-sm" id="btnProfileBack">${api.escapeHtml(backLabel)}</button>` : ""}
@@ -1340,8 +1345,9 @@
         </div>
       </div>
 
-      <section class="fm-hero enredo-hero" style="--club-primary:${theme.primary};--club-secondary:${theme.secondary};--club-accent:${theme.accent};">
+      <section class="fm-hero enredo-hero${hasHistoric ? " is-historic" : ""}" style="--club-primary:${theme.primary};--club-secondary:${theme.secondary};--club-accent:${theme.accent};">
         <div class="fm-hero-stripe"></div>
+        ${ornaments.heroOrnament}
 
         <div class="enredo-school-parent-bar">
           <div class="enredo-school-parent-left">

@@ -6202,3 +6202,170 @@ a:hover {
   background: #e2ded5;
   color: #52504b;
 }
+
+/* ---------------- PADRONIZAÇÃO EDITORIAL CLARA DE ESCOLAS, PESSOAS & ADEREÇOS ---------------- */
+.fm-hero {
+  --ink: #141414;
+  --ink-muted: #52504b;
+  --ink-faint: #6f6c65;
+  --surface: #ffffff;
+  --surface-alt: #f3f1ea;
+  --surface-hover: #ece9df;
+  --border: #e2ded5;
+  --border-strong: #c9c4b8;
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  color: #141414;
+  border: 1px solid #c9c4b8;
+  box-shadow: var(--shadow-sm);
+}
+
+.fm-hero.enredo-hero.is-historic {
+  border-color: #d6b669;
+  box-shadow: 0 2px 14px rgba(198, 146, 20, 0.1);
+}
+
+.fm-hero-top,
+.enredo-school-parent-bar,
+.enredo-subarea-body,
+.fm-subtabs {
+  position: relative;
+  z-index: 1;
+}
+
+.fm-hero .fm-hero-crest {
+  background: #ffffff;
+  border: 1px solid #e2ded5;
+  box-shadow: 0 2px 8px rgba(20, 20, 20, 0.06);
+}
+
+.fm-hero .fm-hero-title {
+  color: #141414;
+}
+
+.fm-hero .hero-meta-line,
+.fm-hero .fm-color-inline,
+.fm-hero .fm-hero-sub {
+  color: #52504b;
+}
+
+.fm-hero .fm-kpi-box {
+  background: #f3f1ea;
+  border: 1px solid #e2ded5;
+}
+
+.fm-hero .fm-kpi-box > span {
+  color: #6f6c65;
+}
+
+.fm-hero .fm-kpi-box > strong {
+  color: #141414;
+}
+
+.fm-hero .fm-kpi-box > strong small {
+  color: #6f6c65;
+}
+
+.fm-hero .fm-subtabs {
+  background: #f3f1ea;
+  border-top: 1px solid #e2ded5;
+  flex-wrap: wrap;
+  overflow-x: visible;
+  scrollbar-width: none;
+  gap: 2px;
+  padding: 0 14px;
+}
+
+.fm-hero .fm-subtabs::-webkit-scrollbar {
+  display: none;
+}
+
+.fm-hero .fm-subtab-btn {
+  color: #52504b;
+  padding: 10px 11px;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.fm-hero .fm-subtab-btn:hover {
+  color: #141414;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.fm-hero .fm-subtab-btn.active {
+  color: #141414;
+  background: #ffffff;
+  border-bottom-color: var(--club-primary, #c8102e);
+}
+
+.fm-hero .fm-subtab-count {
+  background: #e2ded5;
+  color: #52504b;
+}
+
+/* Adereços laterais discretos da escola (e dourados nos históricos) */
+.club-page-ornaments {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.club-ornament-rail {
+  position: fixed;
+  top: 96px;
+  width: 92px;
+  height: calc(100vh - 110px);
+  pointer-events: none;
+}
+
+.club-ornament-rail.is-left {
+  left: 6px;
+}
+
+.club-ornament-rail.is-right {
+  right: 6px;
+}
+
+.club-hero-ornament {
+  position: absolute;
+  top: 6px;
+  right: 12px;
+  width: 176px;
+  height: 70px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.club-hero-ornament-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Garante que o conteúdo principal fique acima dos fitilhos laterais */
+.main-content {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 1280px) {
+  .club-page-ornaments {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .club-hero-ornament {
+    width: 120px;
+    height: 48px;
+    opacity: 0.7;
+  }
+  .fm-hero .fm-subtabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 0 10px;
+  }
+}
