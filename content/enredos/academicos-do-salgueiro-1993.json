@@ -1,0 +1,165 @@
+{
+  "id": "academicos-do-salgueiro-1993",
+  "status": "anotado",
+  "compositores_full": "Demá Chagas, Arizão, Celso Trindade, Bala, Guaracy e Quinho",
+  "subtitulo_editorial": "A travessia de Belém ao Rio que fez a Sapucaí explodir o coração",
+  "resumo_curto": "Inspirado na migração de passageiros nos antigos navios Ita do Norte ao Rio de Janeiro, o Salgueiro de Mário Borriello venceu o Carnaval de 1993 com 300,5 pontos e 4 Estandartes de Ouro em um dos desfiles mais cantados da história.",
+  "narrador": "Um viajante que se despede de Belém do Pará a bordo de um navio Ita, observando o Brasil passar de porto em porto até chegar ao carnaval carioca.",
+  "tese_ensaio": [
+    "\"Peguei um Ita no Norte\" transformou a migração interna brasileira em épico afetivo. A referência ao navio Ita — embarcações costeiras que ligavam o Norte e o Nordeste ao Rio de Janeiro na primeira metade do século XX — já estava no imaginário popular desde a canção de Dorival Caymmi.",
+    "Em vez de tratar a viagem como lista fria de estados, a letra escolhe a perspectiva íntima de quem parte deixando saudade em casa e carrega na bagagem a esperança de recomeçar no Rio. Cada porto funciona como vitrine de cultura, folclore e costumes brasileiros.",
+    "O refrão \"Explode coração / na maior felicidade\" rompeu qualquer solenidade e criou um dos momentos de comunhão mais célebres da história do Sambódromo, unindo simplicidade poética, andamento empolgante e resposta imediata da arquibancada."
+  ],
+  "bastidores": "Com carnavalesco Mário Borriello, bateria de Mestre Louro e 1º casal Taninha e Vanderli, o samba de Demá Chagas, Arizão, Celso Trindade, Bala, Guaracy e Quinho foi puxado pelo próprio Quinho na Avenida.",
+  "na_avenida": [
+    "O Acadêmicos do Salgueiro conquistou o título do Grupo Especial de 1993 com 300,5 pontos, levando 4 prêmios no Estandarte de Ouro.",
+    "Na planilha oficial de notas, a escola gabaritou Bateria, Samba-Enredo, Evolução, Enredo, Conjunto, Alegorias, Fantasias, Comissão de Frente e Mestre-Sala e Porta-Bandeira."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A partida de Belém no velho Ita",
+      "resumo": "Despedida emotiva da terra natal e embarque rumo ao Rio de Janeiro."
+    },
+    {
+      "numero": 2,
+      "titulo": "A travessia e a saudade",
+      "resumo": "O balanço das ondas entre a saudade do que fica e a expectativa do destino."
+    },
+    {
+      "numero": 3,
+      "titulo": "Escalas pelo Brasil e chegada ao Rio",
+      "resumo": "Cultura e folclore em cada porto até o encontro com a cidade do samba."
+    },
+    {
+      "numero": 4,
+      "titulo": "Explode coração",
+      "resumo": "Refrão-apoteose que consagrou o desfile na memória do carnaval."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nos movimentos da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O segredo de \"Peguei um Ita no Norte\" está na economia lexical e no pulso melódico: poucas frases, imagens imediatas e um refrão que convida toda a avenida a cantar em uníssono sem perder clareza rítmica.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Acadêmicos do Salgueiro, 1993)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-salgueiro/1993/"
+    },
+    {
+      "label": "Resultado oficial do Grupo Especial 1993 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1993/resultado/"
+    },
+    {
+      "label": "Acervo Salgueiro — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=salgueiro#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Lá vou eu...",
+        "Me levo pelo mar da sedução (sedução)",
+        "Sou mais um aventureiro",
+        "Rumo ao Rio de Janeiro",
+        "Adeus Belém do Pará",
+        "Um dia eu volto, meu pai",
+        "Não chore, pois vou sorrir",
+        "Felicidade, o velho Ita vai partir!"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Oi, no balanço das ondas, eu vou",
+        "No mar eu jogo a saudade, amor",
+        "O tempo traz esperança e ansiedade,",
+        "Vou navegando em busca da felicidade"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Em cada porto que passo",
+        "Eu vejo e retrato em fantasia",
+        "Cultura, folclore e hábitos",
+        "Com isso refaço minha alegria",
+        "Chego ao Rio de Janeiro",
+        "Terra do samba, da mulata e futebol",
+        "Vou vivendo o dia a dia",
+        "Embalado na magia",
+        "Do seu carnaval"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Explode coração",
+        "Na maior felicidade",
+        "É lindo meu Salgueiro",
+        "Contagiando e sacudindo esta cidade"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sal93-1",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Belém do Pará",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ponto de partida da rota dos Itas",
+      "texto": ["Belém funcionava como um dos principais portos de partida das linhas costeiras que ligavam o Norte ao Rio de Janeiro na primeira metade do século XX."]
+    },
+    {
+      "id": "sal93-2",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "velho Ita",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Os navios Ita",
+      "texto": ["Embarcações da Companhia Nacional de Navegação Costeira batizadas com nomes começando por \"Ita\" (Itaquera, Itapé, Itaimbé), imortalizadas por Dorival Caymmi em \"Peguei um Ita no Norte\"."]
+    },
+    {
+      "id": "sal93-3",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "saudade",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A travessia afetiva",
+      "texto": ["A letra destaca a dimensão emocional da migração interna: deixar a família para buscar oportunidade em outra região do país."]
+    },
+    {
+      "id": "sal93-4",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Cultura, folclore e hábitos",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Mosaico de portos brasileiros",
+      "texto": ["Resumo do trajeto alegórico do Salgueiro, que recriava manifestações culturais das escalas ao longo da costa brasileira."]
+    },
+    {
+      "id": "sal93-5",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Terra do samba, da mulata e futebol",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O Rio imaginado pelo viajante",
+      "texto": ["Síntese dos ícones cariocas que povoavam o imaginário de quem chegava à antiga capital federal pelo mar."]
+    },
+    {
+      "id": "sal93-6",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Explode coração",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Hino eterno do Salgueiro",
+      "texto": ["Um dos refrões mais populares da história dos desfiles, cantado até hoje em quadras e arquibancadas como marca registrada da Academia do Samba."]
+    }
+  ]
+}

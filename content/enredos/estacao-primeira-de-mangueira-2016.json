@@ -1,0 +1,225 @@
+{
+  "id": "estacao-primeira-de-mangueira-2016",
+  "status": "anotado",
+  "compositores_full": "Alemão do Cavaco, Almyr, Cadu, Lacyr D Mangueira, Paulinho Bandolim e Renan Brandão",
+  "subtitulo_editorial": "De Santo Amaro ao Teatro Opinião: a devoção e o palco de Maria Bethânia",
+  "resumo_curto": "Na estreia de Leandro Vieira como carnavalesco da Mangueira, a verde-e-rosa celebrou Maria Bethânia cruzando o Recôncavo Baiano, o sincretismo católico-candomblecista e o percurso teatral da cantora. A escola conquistou o título de 2016 com 269,8 pontos e 3 Estandartes de Ouro.",
+  "narrador": "A própria Maria Bethânia em primeira pessoa, entre a filha de Oyá que pede proteção no Recôncavo e a intérprete dramática que transforma a passarela em palco.",
+  "tese_ensaio": [
+    "Em \"Maria Bethânia: a menina dos olhos de Oyá\", Leandro Vieira construiu um desfile biográfico sem linearidade burocrática. O ponto de partida não é uma cronologia escolar, mas o modo como a cantora articula sagrado e cena, Recôncavo e cidade, recolhimento e tempestade.",
+    "A primeira parte da letra estabelece o território espiritual de Santo Amaro da Purificação: Oyá, Oxalá, Senhor do Bonfim, Rosário de Maria, mel, pitanga e dendê convivem na mesma frase. Essa costura traduz a própria religiosidade sincrética baiana que marca o repertório e a persona artística de Bethânia.",
+    "A virada central acontece no Teatro Opinião, no Rio de Janeiro, quando a cantora assume o lugar do irmão Caetano Veloso no show que projetou seu nome nacionalmente com \"Carcará\". A partir dali, o samba encadeia títulos e imagens da carreira (\"Abelha Rainha\", \"Fera Ferida\", \"Explode Coração\") até fundir a artista ao manto verde e rosa.",
+    "O refrão encerra a narrativa com a saudação que sintetiza proteção e identidade: \"Não mexe comigo, eu sou a menina de Oyá\". Na Sapucaí, o verso funcionou como grito de afirmação da escola que encerrava um jejum de 14 anos sem títulos."
+  ],
+  "bastidores": "Com assinatura de Leandro Vieira (em sua estreia no Grupo Especial pela Mangueira), o samba de Alemão do Cavaco, Almyr, Cadu, Lacyr D Mangueira, Paulinho Bandolim e Renan Brandão foi defendido por Ciganerey, com bateria dirigida por Vitor Art e Rodrigo Explosão e 1º casal Squel e Raphael Rodrigues.",
+  "na_avenida": [
+    "Na apuração oficial da LIESA em 2016, a Estação Primeira de Mangueira sagrou-se campeã do Grupo Especial com 269,8 pontos, superando a Unidos da Tijuca na última leitura.",
+    "A escola gabaritou Samba-Enredo (10,0), Enredo (10,0), Mestre-Sala e Porta-Bandeira (10,0), Harmonia (10,0) e Alegorias (10,0), levando também 3 prêmios no Estandarte de Ouro."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Saudação a Oyá e ao sagrado baiano",
+      "resumo": "Abertura em torno do vento de Oyá, da proteção de Oxalá e do sincretismo entre o Senhor do Bonfim, o Rosário de Maria e o xirê."
+    },
+    {
+      "numero": 2,
+      "titulo": "O dengo da baiana na Mangueira",
+      "resumo": "Passagem do tambor e da roda de samba baiana para o cortejo verde-e-rosa."
+    },
+    {
+      "numero": 3,
+      "titulo": "Do Teatro Opinião ao estrelato",
+      "resumo": "Evocação do show Opinião, da canção Carcará e de discos/clássicos que definem a trajetória dramática de Bethânia."
+    },
+    {
+      "numero": 4,
+      "titulo": "A menina de Oyá na Sapucaí",
+      "resumo": "Refrão de afirmação espiritual e pertencimento mangueirense."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nos movimentos da letra-fonte; não reproduz necessariamente a numeração oficial do livro abre-alas.",
+  "analise_samba": "Um samba de forte unidade imagética e melódica, que equilibra vocabulário ritual (Oyá, abebê, axé, Oxalá, dendê, xirê, saravá) com marcos objetivos da MPB (Teatro Opinião, Carcará, Fera Ferida). O fechamento em refrão curto e marcial potencializou a comunicação com a arquibancada.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Estação Primeira de Mangueira, 2016)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/2016/"
+    },
+    {
+      "label": "Resultado oficial do Grupo Especial 2016 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/"
+    },
+    {
+      "label": "Acervo Mangueira — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Raiou... Senhora mãe da tempestade",
+        "A sua força me invade, o vento sopra e anuncia",
+        "Oyá... Entrego a ti a minha fé",
+        "O abebé reluz axé",
+        "Fiz um pedido pro Bonfim abençoar",
+        "Oxalá, Xeu Êpa Babá!",
+        "Oh, Minha Santa, me proteja, me alumia",
+        "Trago no peito o Rosário de Maria",
+        "Sinto o perfume... Mel, pitanga e dendê",
+        "No embalo do xirê, começou a cantoria"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Vou no toque do tambor... ô ô",
+        "Deixo o samba me levar... Saravá!",
+        "É no dengo da baiana, meu sinhô",
+        "Que a Mangueira vai passar"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Voa, carcará! Leva meu dom ao Teatro Opinião",
+        "Faz da minha voz um retrato desse chão",
+        "Sonhei que nessa noite de magia",
+        "Em cena, encarno toda poesia",
+        "Sou abelha rainha, fera ferida, bordadeira da canção",
+        "De pé descalço, puxo o verso e abro a roda",
+        "Firmo na palma, no pandeiro e na viola",
+        "Sou trapezista num céu de lona verde e rosa",
+        "Que hoje brinca de viver a emoção",
+        "Explode coração"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Quem me chamou... Mangueira",
+        "Chegou a hora, não dá mais pra segurar",
+        "Quem me chamou... Chamou pra sambar",
+        "Não mexe comigo, eu sou a menina de Oyá",
+        "Não mexe comigo, eu sou a menina de Oyá"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "man16-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Senhora mãe da tempestade",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Oyá, senhora dos ventos e tempestades",
+      "texto": ["Epíteto de Oyá/Iansã, orixá ligada aos ventos, raios, tempestades e ao movimento — divindade regente de Maria Bethânia e eixo simbólico de todo o enredo."]
+    },
+    {
+      "id": "man16-2",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "abebé",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Abebê",
+      "glossario_id": "abebe",
+      "texto": ["Leque-espelho ritual associado a Oxum e Iemanjá, evocado aqui para ampliar o brilho das águas e do axé junto à força dos ventos de Oyá."]
+    },
+    {
+      "id": "man16-3",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Bonfim",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Nosso Senhor do Bonfim",
+      "texto": ["Referência central da fé católica e do sincretismo baiano em Salvador, associado a Oxalá nas religiões de matriz africana."]
+    },
+    {
+      "id": "man16-4",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Oxalá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Oxalá",
+      "glossario_id": "oxala",
+      "texto": ["Divindade da criação e da paz no panteão iorubá, saudada logo em seguida pela fórmula litúrgica \"Xeu Êpa Babá!\"."]
+    },
+    {
+      "id": "man16-5",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "dendê",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Dendê",
+      "glossario_id": "dende",
+      "texto": ["Óleo essencial à culinária baiana e às oferendas do candomblé, colocado aqui ao lado do mel e da pitanga como assinatura sensorial do Recôncavo."]
+    },
+    {
+      "id": "man16-6",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "xirê",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Xirê",
+      "glossario_id": "xire",
+      "texto": ["Roda ritual de danças e cânticos dedicados aos orixás no candomblé; no samba, funciona como ponte entre o terreiro e o desfile."]
+    },
+    {
+      "id": "man16-7",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Saravá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Saravá",
+      "glossario_id": "sarava",
+      "texto": ["Saudação afro-brasileira de respeito, proteção e energia positiva, muito presente tanto nos terreiros quanto no cancioneiro do samba."]
+    },
+    {
+      "id": "man16-8",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Teatro Opinião",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Show Opinião (1965)",
+      "texto": ["Em fevereiro de 1965, Bethânia substituiu Nara Leão no espetáculo Opinião, no Rio de Janeiro, e projetou nacionalmente sua interpretação marcante de \"Carcará\"."]
+    },
+    {
+      "id": "man16-9",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "abelha rainha, fera ferida",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Alusões à discografia de Bethânia",
+      "texto": ["O verso costura referências diretas a obras e canções icônicas da carreira de Maria Bethânia, como \"Fera Ferida\" (Roberto e Erasmo Carlos) e imagens de soberania feminina no palco."]
+    },
+    {
+      "id": "man16-10",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "Explode coração",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Explode Coração (Gonzaguinha)",
+      "texto": ["Citação direta de um dos maiores sucessos do repertório de Maria Bethânia, que também dialoga com o imaginário afetivo do próprio samba carioca."]
+    },
+    {
+      "id": "man16-11",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "menina de Oyá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação de proteção",
+      "texto": ["O refrão final condensa a devoção pessoal da homenageada na forma de verso-estribilho de fácil retenção popular."]
+    }
+  ]
+}

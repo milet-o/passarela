@@ -817,7 +817,7 @@
 1989,1980s,Grupo Especial,Caprichosos de Pilares,O que é bom todo mundo gosta,12,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),baixa,"letra: guine, negro"
 1989,1980s,Grupo Especial,Estação Primeira de Mangueira,Trinca de Reis,11,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, crianca, noite"
 1989,1980s,Grupo Especial,Estácio de Sá,"Um, dois, feijão com arroz",9,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: arroz, feijao"
-1989,1980s,Grupo Especial,Imperatriz Leopoldinense,"Liberdade, Liberdade, Abre as Asas sobre Nós",1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: liberdade
+1989,1980s,Grupo Especial,Imperatriz Leopoldinense,"Liberdade, Liberdade, Abre as Asas sobre Nós",1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),media,"dossiê: imigracao, republica, proclamacao da republica"
 1989,1980s,Grupo Especial,Império Serrano,"Jorge Amado, Axé Brasil",10,False,Homenagens & Biografias,Afro-brasileira (elemento secundário / sincretismo),alta,título: jorge amado
 1989,1980s,Grupo Especial,Mocidade Independente de Padre Miguel,"Elis, um Trem Chamado Emoção",7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: trem
 1989,1980s,Grupo Especial,Paraíso do Tuiuti,"Folclore, Tradição Popular",6,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: folclore
@@ -975,7 +975,7 @@
 1992,1990s,Série Prata,Unidos de Cosmos,Aonde o samba fala mais alto com portas abertas - Rubens Berardi,9,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: samba
 1992,1990s,Série Prata,União de Jacarepaguá,Mar de Ilusões,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: mar
 1993,1990s,Grupo Especial,Acadêmicos do Grande Rio,No mundo da lua,9,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: lua
-1993,1990s,Grupo Especial,Acadêmicos do Salgueiro,Peguei um Ita no Norte,1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: norte
+1993,1990s,Grupo Especial,Acadêmicos do Salgueiro,Peguei um Ita no Norte,1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,"título: norte | dossiê: nordeste, norte, porto"
 1993,1990s,Grupo Especial,Beija-Flor de Nilópolis,"Uni-duni-tê, a Beija-Flor escolheu: é você",3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, amor, cores, crianca"
 1993,1990s,Grupo Especial,Caprichosos de Pilares,Não existe pecado do lado de cá do Túnel Rebouças,13,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),auditado_manual,Sátira sobre a Zona Norte vs. Zona Sul do Rio de Janeiro.
 1993,1990s,Grupo Especial,Estação Primeira de Mangueira,Dessa fruta eu como até o caroço,5,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, cheiro, flores, lua"
@@ -1857,7 +1857,7 @@
 2010,2010s,Grupo Especial,Mocidade Independente de Padre Miguel,"Do paraíso de Deus ao paraíso da loucura, cada um sabe o que procura",7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: loucura
 2010,2010s,Grupo Especial,Paraíso do Tuiuti,"Eneida, o pierrôt está de volta!",12,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: pierrot
 2010,2010s,Grupo Especial,Portela,"Derrubando fronteiras, conquistando a liberdade... Rio de paz, em estado de graça!",9,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: liberdade, paz"
-2010,2010s,Grupo Especial,Unidos da Tijuca,É segredo!,1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: segredo
+2010,2010s,Grupo Especial,Unidos da Tijuca,É segredo!,1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: segredo | dossiê: ilusionismo, jogo, ouro"
 2010,2010s,Grupo Especial,Unidos de Vila Isabel,"Noël: a presença do ""Poeta da Vila""",4,False,Homenagens & Biografias,Laico (sem eixo religioso),auditado_manual,Homenagem ao compositor Noel Rosa.
 2010,2010s,Grupo Especial,Unidos do Porto da Pedra,Com que roupa... eu vou? Pro samba que você me convidou,10,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: samba
 2010,2010s,Grupo Especial,Unidos do Viradouro,"México, o paraíso das cores, sob o signo do Sol",12,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),auditado_manual,"Cultura, história e cores do México."
@@ -2256,7 +2256,7 @@
 2016,2010s,Grupo Especial,Acadêmicos do Grande Rio,"Fui no Itororó beber água, não achei. Mas achei a bela Santos, e por ela me apaixonei...",7,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),auditado_manual,Homenagem à cidade de Santos (SP).
 2016,2010s,Grupo Especial,Acadêmicos do Salgueiro,A Ópera dos Malandros,4,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: opera
 2016,2010s,Grupo Especial,Beija-Flor de Nilópolis,"Mineirinho genial! Nova Lima - Cidade natal. Marquês de Sapucaí, o poeta imortal!",5,False,"Arte, Literatura, Folclore & Carnaval",Cristã / Católica / Bíblica (elemento secundário),alta,"título: poeta, sapucai, marques de sapucai"
-2016,2010s,Grupo Especial,Estação Primeira de Mangueira,Maria Bethânia: a menina dos olhos de Oyá,1,True,Homenagens & Biografias,Afro-brasileira (elemento secundário / sincretismo),alta,"título: bethania, maria bethania"
+2016,2010s,Grupo Especial,Estação Primeira de Mangueira,Maria Bethânia: a menina dos olhos de Oyá,1,True,Homenagens & Biografias,Afro-brasileira (elemento secundário / sincretismo),alta,"título: bethania, maria bethania | dossiê: bethania, maria bethania"
 2016,2010s,Grupo Especial,Estácio de Sá,Salve Jorge! O guerreiro na fé,12,False,"Religiosidade Cristã, Bíblica & Fé Popular",Cristã / Católica / Bíblica (central),auditado_manual,"São Jorge Guerreiro na fé católica, com forte diálogo/sincretismo com Ogum ao longo do desfile."
 2016,2010s,Grupo Especial,Imperatriz Leopoldinense,"""É o amor, que mexe com a minha cabeça e me deixa assim"". Do sonho de um caipira, nascem os filhos do Brasil",6,False,Homenagens & Biografias,Laico (sem eixo religioso),auditado_manual,Homenagem à dupla Zezé Di Camargo & Luciano.
 2016,2010s,Grupo Especial,Mocidade Independente de Padre Miguel,"O Brasil de La Mancha: sou Miguel, Padre Miguel. Sou Cervantes, sou Quixote cavaleiro, Pixote brasileiro",10,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: padre miguel

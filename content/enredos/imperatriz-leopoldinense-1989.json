@@ -1,0 +1,172 @@
+{
+  "id": "imperatriz-leopoldinense-1989",
+  "status": "anotado",
+  "compositores_full": "Niltinho Tristeza, Preto Jóia, Vicentinho e Jurandir",
+  "subtitulo_editorial": "O centenário da República em desfile nota 10 absoluto",
+  "resumo_curto": "Celebrando os 100 anos da Proclamação da República, a Imperatriz Leopoldinense de Max Lopes conquistou o título de 1989 com 210 pontos e nota máxima em todos os 10 quesitos oficiais, embalada por um dos refrões mais cantados do Brasil.",
+  "narrador": "Uma voz épica e celebratória que convida o público a revisitar a passagem do Império à República sob o ideal de liberdade e igualdade.",
+  "tese_ensaio": [
+    "No ano do centenário da Proclamação da República (1889–1989), a Imperatriz Leopoldinense apostou em uma narrativa clara e elegante sobre o fim do Império e o nascimento da ordem republicana no Brasil.",
+    "A letra atravessa a decadência da corte imperial, a presença dos militares após a Guerra do Paraguai, o peso da imigração na cultura brasileira, a Abolição de 1888 e a noite de 15 de novembro de 1889, quando o marechal Deodoro da Fonseca proclamou a República.",
+    "Acima do enredo histórico, porém, sobreviveu o refrão \"Liberdade, liberdade, abra as asas sobre nós\" — uma citação que ultrapassou o Sambódromo e se tornou hino cívico popular em todo o país."
+  ],
+  "bastidores": "Desenvolvido por Max Lopes, o desfile teve direção de bateria de Beto, 1º casal Maria Helena e Chiquinho e interpretação marcante de Dominguinhos do Estácio para a obra de Niltinho Tristeza, Preto Jóia, Vicentinho e Jurandir.",
+  "na_avenida": [
+    "A Imperatriz Leopoldinense venceu o Carnaval de 1989 com 210,0 pontos — gabaritando os 10 quesitos oficiais da apuração (Bateria, Samba-Enredo, Harmonia, Evolução, Conjunto, Enredo, Fantasias, Comissão de Frente, Mestre-Sala e Porta-Bandeira e Alegorias).",
+    "A escola superou a Beija-Flor de Nilópolis nos critérios de desempate em uma das disputas mais lembradas da história da Sapucaí."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O ocaso do Império e a fidalguia",
+      "resumo": "Retrato da corte imperial no fim do século XIX, entre luxo e contradições sociais."
+    },
+    {
+      "numero": 2,
+      "titulo": "Guerra, imigração, Abolição e 15 de Novembro",
+      "resumo": "Os marcos históricos que antecederam e culminaram na Proclamação da República."
+    },
+    {
+      "numero": 3,
+      "titulo": "Liberdade, liberdade",
+      "resumo": "O refrão que sintetiza a esperança republicana de igualdade."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Construção de equilíbrio raro: estrofes narrativas precisas que cumprem todo o roteiro histórico sem perder fluidez rítmica, preparando um refrão de amplo alcance melódico e altíssima capacidade de canto coletivo.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Imperatriz Leopoldinense, 1989)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/1989/"
+    },
+    {
+      "label": "Resultado oficial do Grupo Especial 1989 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1989/resultado/"
+    },
+    {
+      "label": "Acervo Imperatriz Leopoldinense — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperatriz#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Vem ver, vem reviver comigo amor",
+        "O centenário em poesia",
+        "Nesta pátria mãe querida",
+        "O Império decadente",
+        "Muito rico, incoerente",
+        "Era fidalguia",
+        "Surgem os tamborins",
+        "Vem emoção",
+        "A bateria vem",
+        "No pique da canção",
+        "E a nobreza enfeita o luxo do salão",
+        "Vem viver o sonho que sonhei",
+        "Ao longe faz-se ouvir",
+        "Tem verde e branco por aí",
+        "Brilhando na Sapucaí"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Da guerra nunca mais",
+        "Esqueceremos o patrono, o duque imortal",
+        "A imigração floriu",
+        "De cultura o Brasil",
+        "A música encanta e povo canta assim",
+        "Pra Isabel, a heroína",
+        "Que assinou a lei divina",
+        "Negro dançou, comemorou",
+        "O fim da sina",
+        "Na noite quinze reluzente",
+        "Com a bravura finalmente",
+        "O marechal que proclamou",
+        "Foi presidente"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Liberdade, liberdade",
+        "Abra as asas sobre nós",
+        "E que a voz da igualdade",
+        "Seja sempre a nossa voz"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "imp89-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "O centenário",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Centenário da República (1889–1989)",
+      "texto": ["Em 1989, o Brasil celebrava cem anos da Proclamação da República, contexto histórico que motivou a escolha do enredo."]
+    },
+    {
+      "id": "imp89-2",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "fidalguia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A corte e a nobreza do Império",
+      "texto": ["Referência aos bailes e à ostentação da elite imperial brasileira na véspera do 15 de novembro, em contraste com a crise política e social."]
+    },
+    {
+      "id": "imp89-3",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "duque imortal",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Duque de Caxias",
+      "texto": ["Luís Alves de Lima e Silva, o Duque de Caxias, patrono do Exército Brasileiro e figura central nos conflitos do Império, especialmente a Guerra do Paraguai."]
+    },
+    {
+      "id": "imp89-4",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "A imigração floriu",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ciclo imigratório",
+      "texto": ["A chegada de imigrantes europeus e de outras origens no final do século XIX transformou a economia, a cultura e o trabalho urbano e rural no país."]
+    },
+    {
+      "id": "imp89-5",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "Isabel",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Princesa Isabel e a Lei Áurea",
+      "texto": ["Alusão à assinatura da Lei Áurea em 13 de maio de 1888, ponto retratado aqui dentro da perspectiva histórica tradicional de 1989."]
+    },
+    {
+      "id": "imp89-6",
+      "secao_idx": 1,
+      "linha_idx": 11,
+      "match": "O marechal que proclamou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Marechal Deodoro da Fonseca",
+      "texto": ["Líder da Proclamação da República em 15 de novembro de 1889 e primeiro presidente do Brasil."]
+    },
+    {
+      "id": "imp89-7",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Liberdade, liberdade",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O hino que transcendeu o carnaval",
+      "texto": ["Verso-refrão de repercussão nacional, inspirado no Hino da Proclamação da República, que se tornou símbolo de esperança e cidadania muito além da Marquês de Sapucaí."]
+    }
+  ]
+}

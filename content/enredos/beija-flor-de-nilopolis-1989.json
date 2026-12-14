@@ -1,0 +1,175 @@
+{
+  "id": "beija-flor-de-nilopolis-1989",
+  "status": "anotado",
+  "compositores_full": "Betinho, Glyvaldo, Zé Maria e Osmar",
+  "subtitulo_editorial": "O lixo, o Cristo censurado e o maior desfile sem título da Sapucaí",
+  "resumo_curto": "Assinado por Joãosinho Trinta, \"Ratos e Urubus, Larguem Minha Fantasia\" revolucionou a estética do carnaval com crítica social crua, mendigos na passarela e o icônico Cristo coberto por plástico preto. Foi vice-campeã de 1989 com 210 pontos e 4 Estandartes de Ouro.",
+  "narrador": "Um folião-mendigo que reivindica o direito de sonhar e desfilar no meio do lixo, da desigualdade e da hipocrisia social.",
+  "tese_ensaio": [
+    "\"Ratos e Urubus, Larguem Minha Fantasia\" é o grande choque estético do Sambódromo. Em vez de dourado e esplendor tradicional, Joãosinho Trinta levou o descarte, o resto e a periferia ao centro da Avenida, perguntando de forma direta: \"É ouro ou lata?\".",
+    "A letra acompanha essa inversão carnavalesca com ironia cortante. O narrador assume a xepa e a condição de mendigo na vida real para se proclamar rei na folia, enquanto \"ratos\" e \"urubus\" encarnam os oportunistas que devoram o que sobra da população.",
+    "A censura judicial à escultura do Cristo mendigo no abre-alas apenas ampliou a força política do desfile: coberto por plástico preto com a faixa \"Mesmo proibido, olhai por nós!\", o carro virou uma das imagens mais potentes da cultura brasileira do século XX."
+  ],
+  "bastidores": "Com direção de Joãosinho Trinta, o samba de Betinho, Glyvaldo, Zé Maria e Osmar foi puxado por Neguinho da Beija-Flor, com bateria de Mestre Pelé e 1º casal Rosária e Marco Aurélio.",
+  "na_avenida": [
+    "A Beija-Flor terminou oficialmente em 2º lugar no Grupo Especial de 1989, empatada com a Imperatriz Leopoldinense em 210,0 pontos, perdendo apenas no critério de desempate.",
+    "A escola conquistou 4 Estandartes de Ouro naquele ano e manteve o desfile como referência incontornável de crítica social e linguagem visual no carnaval carioca."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Ouro ou lata: a grande confusão",
+      "resumo": "Abertura que dissolve a fronteira entre luxo e pobreza sob o olhar irônico do carnaval."
+    },
+    {
+      "numero": 2,
+      "titulo": "O mendigo que é rei na folia",
+      "resumo": "Inversão social: a xepa e o lixo viram nobreza simbólica na Avenida."
+    },
+    {
+      "numero": 3,
+      "titulo": "Ratos e urubus",
+      "resumo": "Crítica direta aos parasitas sociais e políticos que se alimentam da miséria."
+    },
+    {
+      "numero": 4,
+      "titulo": "Saudação final",
+      "resumo": "Encerramento em evocação ritual e popular que fecha a cantoria da escola."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Direto, nervoso e cheio de oralidade urbana (\"xepa\", \"xepei\", \"areia na farofa\", \"se ficar o rato pega, se cair o urubu come\"), o samba recusa o tom empolado dos enredos clássicos e entrega a fala exata de quem olha o país da sarjeta.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Beija-Flor de Nilópolis, 1989)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/beija-flor-de-nilopolis/1989/"
+    },
+    {
+      "label": "Resultado oficial do Grupo Especial 1989 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1989/resultado/"
+    },
+    {
+      "label": "Acervo Beija-Flor — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=beijaflor#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Reluziu.. é ouro ou lata",
+        "Formou a grande confusão",
+        "Qual areia na farofa",
+        "E o luxo e a pobreza",
+        "No meu mundo de ilusão"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Xepa de lá pra cá xepei",
+        "Sou na vida um mendigo",
+        "Da folia eu sou rei"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Sai do lixo a nobreza",
+        "Euforia que consome",
+        "Se ficar o rato pega",
+        "Se cair o urubu come"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Vibra meu povo",
+        "Embala o corpo",
+        "A loucura é geral",
+        "Larguem minha fantasia",
+        "Que agonia... deixem-me",
+        "Mostrar meu carnaval"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Firme.. belo perfil",
+        "Alegria e manifestação",
+        "Eis a Beija-Flor tão linda",
+        "Derramando na avenida",
+        "Frutos de uma imaginação"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Leba, iaro, ôôôô",
+        "Ebó, iebará, laiá, laiá ô"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "bf89-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "é ouro ou lata",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Estética do lixo e do luxo",
+      "texto": ["Pergunta-chave do desfile de Joãosinho Trinta: a aparência do brilho no carnaval feita de sucata, lata e reaproveitamento."]
+    },
+    {
+      "id": "bf89-2",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Xepa",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Xepa",
+      "texto": ["Termo popular para as sobras de feira ou de comida; no samba, vira metáfora da sobrevivência cotidiana dos excluídos."]
+    },
+    {
+      "id": "bf89-3",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Sou na vida um mendigo",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Inversão carnavalesca",
+      "texto": ["A essência do carnaval segundo Mikhail Bakhtin e Joãosinho Trinta: quem é excluído na vida cotidiana assume o trono simbólico nos dias de folia."]
+    },
+    {
+      "id": "bf89-4",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Se ficar o rato pega",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Ratos e urubus",
+      "texto": ["Paráfrase irônica do ditado popular \"se ficar o bicho pega, se correr o bicho come\", redirecionada contra os oportunistas que vivem às custas do povo."]
+    },
+    {
+      "id": "bf89-5",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Larguem minha fantasia",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Apelo por liberdade de expressão",
+      "texto": ["Súplica do folião para manter intacto seu direito de imaginar e criticar, que ganhou ainda mais força diante da censura ao Cristo mendigo."]
+    },
+    {
+      "id": "bf89-6",
+      "secao_idx": 5,
+      "linha_idx": 1,
+      "match": "Ebó",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Fecho ritual afro-brasileiro",
+      "texto": ["Expressão de matriz iorubá presente nos versos finais da gravação/desfile como encerramento cadenciado da comunidade."]
+    }
+  ]
+}
