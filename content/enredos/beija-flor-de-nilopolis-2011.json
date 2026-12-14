@@ -1,0 +1,203 @@
+{
+  "id": "beija-flor-de-nilopolis-2011",
+  "status": "anotado",
+  "compositores_full": "Samir Trindade, Serginho Aguiar, JR. Beija-Flor, Sidney de Pilares, Jorginho Moreira, Théo M. Netto, Mourão e Cleber",
+  "subtitulo_editorial": "A trajetória afetiva e musical de Roberto Carlos traduzida em poesia e devoção",
+  "resumo_curto": "Campeã do Grupo Especial em 2011 com 299,8 pontos e 1 Estandarte de Ouro, a Beija-Flor de Nilópolis celebrou a vida, as canções e a fé de Roberto Carlos.",
+  "narrador": "Um fã e integrante da Beija-Flor que revive as memórias, estradas e canções do Rei, transformando o tributo em oração comunitária.",
+  "tese_ensaio": [
+    "Em \"A simplicidade de um rei\", a Beija-Flor optou por um recorte afetivo e íntimo para homenagear Roberto Carlos. Em vez de um inventário biográfico frio, o samba percorre marcos de memória coletiva: a infância em Cachoeiro de Itapemirim, a juventude embalada pela Jovem Guarda e pelo calhambeque, os amigos de fé e a devoção mariana que atravessa a carreira do cantor.",
+    "A costura poética incorpora títulos e bordões emblemáticos do repertório de Roberto Carlos como se fizessem parte de uma conversa cotidiana. O verso \"Como é grande o meu amor por você!\" explode no refrão central em diálogo direto com o nome da escola (\"O beijo na flor é só pra dizer\"), fundindo a língua da MPB romântica ao DNA passional de Nilópolis.",
+    "Na última parte, a narrativa amplia o foco para a natureza, o mar e a espiritualidade. As bênçãos \"de todas as Marias\" conduzem o desfile ao desfecho que define o enredo: celebrar o maior ídolo da música romântica brasileira sem perder de vista a humildade de origem."
+  ],
+  "bastidores": "Desenvolvido pela Comissão de Carnaval da Beija-Flor sob a presidência de Farid Abrahão David, o desfile contou com samba de Samir Trindade, Serginho Aguiar, JR. Beija-Flor, Sidney de Pilares, Jorginho Moreira, Théo M. Netto, Mourão e Cleber. O carro de som foi liderado por Neguinho da Beija-Flor, com bateria dos mestres Plínio e Binho e primeiro casal de mestre-sala e porta-bandeira Selminha Sorriso e Claudinho.",
+  "na_avenida": [
+    "A Beija-Flor conquistou o título do Grupo Especial de 2011 (1º lugar entre 12 escolas), atingindo 299,8 pontos e recebendo 1 Estandarte de Ouro.",
+    "A escola obteve nota máxima em Harmonia (10.0), Conjunto (10.0), Fantasias (10.0), Alegorias (10.0) e Enredo (10.0), além de Evolução (9.98), Bateria (9.98), Mestre-Sala e Porta-Bandeira (9.96), Comissão de Frente (9.96) e Samba-Enredo (9.94)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Saudade, Cachoeiro e Jovem Guarda",
+      "resumo": "A abertura revisita a infância em Cachoeiro de Itapemirim, o calhambeque, o rock da Jovem Guarda e os amigos de fé."
+    },
+    {
+      "numero": 2,
+      "titulo": "Declaração de amor no refrão central",
+      "resumo": "O refrão entrelaça o símbolo da Beija-Flor ao verso mais célebre do repertório romântico do homenageado."
+    },
+    {
+      "numero": 3,
+      "titulo": "Estradas, natureza e bênçãos marianas",
+      "resumo": "A terceira estrofe percorre o mar, a viola e a devoção religiosa, transformando o samba em oração."
+    },
+    {
+      "numero": 4,
+      "titulo": "A simplicidade do Rei",
+      "resumo": "O refrão final convoca a escola a celebrar publicamente a alegria e a singeleza da trajetória de Roberto Carlos."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um samba de forte apelo melódico e cadência serena, que aposta na memória emocional do público em vez de arroubos narrativos complexos. A integração natural de citações de Roberto Carlos dá unidade ao texto e favorece o canto em uníssono na Marquês de Sapucaí.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Beija-Flor de Nilópolis 2011",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/beija-flor-de-nilopolis/2011/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial Carnaval 2011",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2011/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Beija-Flor de Nilópolis",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=beijaflor#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "A saudade",
+        "Vem pra reviver o tempo que passou",
+        "Ah! Essa lembrança que ficou",
+        "Momentos que não esqueci",
+        "Eu cheio de fantasias na luz do Rei menino",
+        "Lá no seu Cachoeiro",
+        "E lá vou eu... De calhambeque a onda me levar",
+        "Na jovem guarda o rock a embalar... Vivendo a paixão",
+        "Amigos de fé guardei no coração"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Quando o amor invade a alma... É magia",
+        "É inspiração pra nossa canção... Poesia",
+        "O beijo na flor é só pra dizer",
+        "Como é grande o meu amor por você!"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Nas curvas dessa estrada a vida em canções",
+        "Chora viola! Nas veredas dos sertões",
+        "Lindo é ver a natureza",
+        "Por sua beleza clamou em seus versos",
+        "No mar navegam emoções",
+        "Sonhar faz bem aos corações",
+        "Na fé com o meu Rei seguindo",
+        "Outra vez estou aqui vivendo esse momento lindo",
+        "De todas as Marias vêm as bênçãos lá do céu",
+        "Do samba faço oração, poema, emoção!"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Meu Beija-Flor chegou a hora",
+        "De botar pra fora a felicidade",
+        "Da alegria de falar do Rei",
+        "E mostrar pro mundo essa simplicidade"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "bf11-1",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Cachoeiro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Cachoeiro de Itapemirim",
+      "texto": [
+        "Cidade capixaba onde nasceu Roberto Carlos, evocada no samba como ponto de origem afetiva da simplicidade celebrada pelo enredo."
+      ]
+    },
+    {
+      "id": "bf11-2",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "calhambeque",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O Calhambeque",
+      "texto": [
+        "Referência a um dos primeiros grandes sucessos da fase jovem de Roberto Carlos, símbolo do humor e da irreverência dos anos 1960."
+      ]
+    },
+    {
+      "id": "bf11-3",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "jovem guarda",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Jovem Guarda",
+      "texto": [
+        "Movimento cultural e musical brasileiro de meados da década de 1960 que misturou rock, pop romântico e estética juvenil, tendo Roberto Carlos como principal ícone."
+      ]
+    },
+    {
+      "id": "bf11-4",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Amigos de fé",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Eco de \"Amigo\"",
+      "texto": [
+        "A expressão remete diretamente à canção \"Amigo\", uma das parcerias mais conhecidas de Roberto Carlos e Erasmo Carlos sobre lealdade e irmandade."
+      ]
+    },
+    {
+      "id": "bf11-5",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "beijo na flor",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Duplo sentido com a escola",
+      "texto": [
+        "O verso alude ao nome da Beija-Flor de Nilópolis para servir de ponte entre a imagem romântica do enredo e a declaração de amor do refrão seguinte."
+      ]
+    },
+    {
+      "id": "bf11-6",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Como é grande o meu amor por você!",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Citação musical central",
+      "texto": [
+        "Título de um dos maiores clássicos de Roberto Carlos, encaixado integralmente no encerramento do refrão do meio."
+      ]
+    },
+    {
+      "id": "bf11-7",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "todas as Marias",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Devoção mariana",
+      "texto": [
+        "A imagem evoca a religiosidade católica muito presente na obra de Roberto Carlos, culminando no samba transformado em oração."
+      ]
+    },
+    {
+      "id": "bf11-8",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "simplicidade",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Conceito-chave do enredo",
+      "texto": [
+        "Palavra que fecha o refrão principal e retoma o título oficial do desfile, sintetizando o olhar humano escolhido pela Beija-Flor."
+      ]
+    }
+  ]
+}

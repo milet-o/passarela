@@ -1,0 +1,219 @@
+{
+  "id": "unidos-de-vila-isabel-2013",
+  "status": "anotado",
+  "compositores_full": "Martinho da Vila, Arlindo Cruz, André Diniz, Leonel e Tunico da Vila",
+  "subtitulo_editorial": "O cotidiano do campo e a hospitalidade brasileira celebrados pela safra histórica da Vila",
+  "resumo_curto": "Campeã do Grupo Especial em 2013 com 299,7 pontos e 2 Estandartes de Ouro, a Vila Isabel exaltou o trabalhador rural e a força agrícola do Brasil em um dos sambas mais cantados da década.",
+  "narrador": "Um trabalhador rural que narra seu dia do amanhecer à noite, dividindo o café, o feijão no fogão e a cantoria do arraiá com a comunidade.",
+  "tese_ensaio": [
+    "Em 2013, a Unidos de Vila Isabel transformou a vida agrária em crônica lírica da hospitalidade brasileira. Assinada por Rosa Magalhães, a proposta cênica ganha alma na letra que acompanha o ciclo completo de um dia na roça: o canto do galo, o sino da igreja, o preparo do café, a lida com a enxada e a reunião festiva à noite sob a luz do lampião.",
+    "A força do samba está na escolha de imagens simples e sensorialmente imediatas. O bolo de fubá, o convite para prosear e o gesto de pôr \"água no feijão\" condensam a ética da partilha popular, associando o ato de alimentar o mundo à generosidade cotidiana de quem recebe o compadre sem cerimônia.",
+    "Na reta final da letra, o espaço rural encontra naturalmente o universo urbano do bairro de Noel. A cantoria noturna convoca o \"povo do samba\", e a Vila se apresenta como \"chão da poesia, celeiro de bamba\", fechando o ciclo entre plantar e colher felicidade no arraiá."
+  ],
+  "bastidores": "Com carnavalesca Rosa Magalhães e presidência de Wilson Alves (Wilsinho), a Vila Isabel levou para a Sapucaí o samba de Martinho da Vila, Arlindo Cruz, André Diniz, Leonel e Tunico da Vila. O canto foi conduzido pelo intérprete Tinga, a bateria foi dirigida pelos mestres Paulinho e Wallan, e o primeiro casal de mestre-sala e porta-bandeira foi formado por Rute e Julinho.",
+  "na_avenida": [
+    "A Unidos de Vila Isabel sagrou-se campeã do Grupo Especial de 2013 (1º lugar entre 12 escolas) com 299,7 pontos e conquistou 2 Estandartes de Ouro na edição.",
+    "Na apuração dos quesitos, a escola gabaritou Harmonia (10.0), Conjunto (10.0), Mestre-Sala e Porta-Bandeira (10.0) e Evolução (10.0), registrando ainda Fantasias (9.97), Enredo (9.95), Comissão de Frente (9.95), Samba-Enredo (9.95), Alegorias (9.9) e Bateria (9.9)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Amanhecer e vocação para alimentar",
+      "resumo": "O galo, os passarinhos e o sino da igrejinha abrem o dia de trabalho no campo dedicado a semear o grão."
+    },
+    {
+      "numero": 2,
+      "titulo": "Hospitalidade no fogão a lenha",
+      "resumo": "A chegada do compadre transforma a cozinha em palco de acolhimento com água no feijão e bolo de fubá."
+    },
+    {
+      "numero": 3,
+      "titulo": "Do suor na enxada ao encontro com o samba",
+      "resumo": "O entardecer acende o lampião e aproxima a procissão da cantoria do povo da Vila Isabel."
+    },
+    {
+      "numero": 4,
+      "titulo": "Festa no arraiá: plantar e colher",
+      "resumo": "Os dois refrões finais espelham o ciclo agrícola, trocando \"plantar\" por \"colher\" felicidade ao som do fole."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A parceria aposta em oralidade acolhedora, rimas internas fluidas e progressão temporal clara da manhã à madrugada. O recurso mais refinado surge no desfecho: a repetição idêntica da estrofe final com a única troca verbal entre \"plantar\" e \"colher\", resumindo em um único gesto poético todo o ciclo do enredo.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Unidos de Vila Isabel 2013",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-de-vila-isabel/2013/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial Carnaval 2013",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2013/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Unidos de Vila Isabel",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=vilaisabel#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "O galo cantou",
+        "Com os passarinhos no esplendor da manhã",
+        "Agradeço a Deus por ver o dia raiar",
+        "O sino da igrejinha vem anunciar",
+        "Preparo o café, pego a viola, parceira de fé",
+        "Caminho da roça e semear o grão...",
+        "Saciar a fome com a plantação",
+        "É a lida...",
+        "Arar e cultivar o solo",
+        "Ver brotar o velho sonho",
+        "Alimentar o mundo, bem viver",
+        "A emoção vai florescer"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Ô muié, o cumpadi chegou",
+        "Puxa o banco e vem prosear",
+        "Bota água no feijão",
+        "Já tem lenha no fogão",
+        "Faz um bolo de fubá"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Pinga o suor na enxada",
+        "A terra é abençoada",
+        "Preciso investir, conhecer",
+        "Progredir, partilhar, proteger...",
+        "Cai a tarde, acendo a luz do lampião",
+        "A lua se ajeita, enfeita a procissão",
+        "De noite, vai ter cantoria",
+        "Está chegando o povo do samba",
+        "É a Vila, chão da poesia, celeiro de bamba",
+        "Vila, chão da poesia, celeiro de bamba"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Festa no arraiá,",
+        "É pra lá de bom",
+        "Ao som do fole, eu e você",
+        "A Vila vem plantar",
+        "Felicidade no amanhecer"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Festa no arraiá,",
+        "É pra lá de bom",
+        "Ao som do fole, eu e você",
+        "A Vila vem colher",
+        "Felicidade no amanhecer"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vi13-1",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "viola",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Viola caipira",
+      "texto": [
+        "Companheira inseparável do imaginário sertanejo e rural, a viola conecta o trabalho cotidiano no campo à tradição da cantoria popular brasileira."
+      ]
+    },
+    {
+      "id": "vi13-2",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "Alimentar o mundo",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Brasil celeiro do mundo",
+      "texto": [
+        "O verso sintetiza o eixo temático do enredo, projetando a produção agrícola brasileira como missão de abastecimento e bem-estar coletivo."
+      ]
+    },
+    {
+      "id": "vi13-3",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "água no feijão",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Ditado da hospitalidade",
+      "texto": [
+        "A expressão popular presente no título do enredo traduz a generosidade das casas brasileiras: sempre há espaço para mais um visitante à mesa."
+      ]
+    },
+    {
+      "id": "vi13-4",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "bolo de fubá",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Memória afetiva da cozinha",
+      "texto": [
+        "O milho transformado em fubá evoca o sabor doméstico da roça, reforçando a proximidade sensorial do refrão central com o público."
+      ]
+    },
+    {
+      "id": "vi13-5",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "lampião",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Transição para a noite",
+      "texto": [
+        "A luz do lampião marca a passagem do tempo no enredo, encerrando a faina diurna e preparando o cenário para a procissão e a festa."
+      ]
+    },
+    {
+      "id": "vi13-6",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "celeiro de bamba",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Identidade da Vila Isabel",
+      "texto": [
+        "O termo \"celeiro\" — antes ligado à agricultura — é ressignificado para exaltar a tradição poética e musical da Vila Isabel, bairro de Noel Rosa."
+      ]
+    },
+    {
+      "id": "vi13-7",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "arraiá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "arraia",
+      "titulo": "Arraiá",
+      "texto": [
+        "Designação popular das festas juninas e celebrações comunitárias ao ar livre, marcadas por danças, comidas típicas e música de sanfona."
+      ]
+    },
+    {
+      "id": "vi13-8",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "fole",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O som do fole",
+      "texto": [
+        "Referência à sanfona, instrumento emblemático das festividades rurais brasileiras, que na Sapucaí dialoga com a batida cadenciada do samba."
+      ]
+    }
+  ]
+}

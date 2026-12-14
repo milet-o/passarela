@@ -1,0 +1,231 @@
+{
+  "id": "portela-2012",
+  "status": "anotado",
+  "compositores_full": "Wanderley Monteiro, Luiz Carlos Máximo, Toninho Nascimento e Naldo",
+  "subtitulo_editorial": "O encontro luminoso entre Madureira e a Bahia que arrebatou cinco Estandartes de Ouro em 2012.",
+  "resumo_curto": "Sexta colocada no Grupo Especial em 2012 (297,2 pontos entre 13 escolas), a Portela foi a grande consagrada do Estandarte de Ouro daquele ano (5 prêmios) com um samba antológico sobre a fé popular baiana.",
+  "narrador": "Devoto e folião portelense que leva a proteção de Clara Guerreira e de seus guias até a Bahia.",
+  "tese_ensaio": [
+    "Com '...E o povo na rua cantando... É feito uma reza, um ritual...', a Portela retomou em 2012 a ponte afetiva e religiosa entre o Rio de Janeiro e a Bahia que já havia eternizado em 1984. Assinado por Paulo Menezes, o enredo celebra as festas populares de Salvador como espaços em que o sagrado e a folia se fundem nas ruas.",
+    "A letra conduz o ouvinte por uma peregrinação cheia de cheiro, cor e som: Senhor do Bonfim, patuá, água de cheiro, procissão dos navegantes, Iemanjá, gongá, samba de roda, abará, quindim, Pelourinho e Olodum aparecem costurados sob o manto azul e branco da Águia e a memória de Clara Nunes.",
+    "Embora tenha terminado em 6º lugar na classificação oficial (297,2 pontos), a Portela brilhou intensamente na recepção crítica e popular: conquistou 5 Estandartes de Ouro naquele carnaval e gabaritou Samba-Enredo e Mestre-Sala e Porta-Bandeira."
+  ],
+  "bastidores": "Enredo de Paulo Menezes; samba-enredo composto por Wanderley Monteiro, Luiz Carlos Máximo, Toninho Nascimento e Naldo; interpretação de Gilson da Conceição (Gilsinho); direção de bateria de Nilo Sérgio; primeiro casal de mestre-sala e porta-bandeira formado por Lucinha Nobre e Rogerinho; presidência de Nilo Figueiredo.",
+  "na_avenida": [
+    "A Portela encerrou o Grupo Especial de 2012 na 6ª posição, com 297,2 pontos entre 13 escolas, e foi destaque absoluto no Estandarte de Ouro com 5 prêmios conquistados.",
+    "No mapa oficial de notas, a escola gabaritou com 10,0 em Mestre-Sala e Porta-Bandeira e Samba-Enredo, obtendo ainda 9,93 em Evolução, 9,9 em Conjunto e Enredo, 9,88 em Harmonia, 9,85 em Comissão de Frente, 9,82 em Fantasias e Bateria, e 9,67 em Alegorias e Adereços."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Bonfim, patuá e Clara Guerreira",
+      "resumo": "Saudação ao Senhor do Bonfim e chegada à Bahia com água de cheiro, flores no mar e a proteção de Clara Nunes."
+    },
+    {
+      "numero": 2,
+      "titulo": "A procissão de Iemanjá",
+      "resumo": "Refrão lírico sobre a Procissão dos Navegantes e a devoção marítima a Iemanjá."
+    },
+    {
+      "numero": 3,
+      "titulo": "Gongá, ladeira e samba de roda",
+      "resumo": "A transição do tambor no terreiro e do andor no altar para a patuscada de rua e o samba de roda."
+    },
+    {
+      "numero": 4,
+      "titulo": "Sabores e indumentária da baiana",
+      "resumo": "A figura da iaiá de saia rendada em cetim traz o tempero da festa com abará e quindim."
+    },
+    {
+      "numero": 5,
+      "titulo": "O manto azul e branco na Ribeira e no Pelô",
+      "resumo": "Encerramento apoteótico que une Madureira, Pelourinho, capoeira, Olodum e Ribeira sob o manto da Portela."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba de Wanderley Monteiro, Luiz Carlos Máximo, Toninho Nascimento e Naldo é um dos mais celebrados do século XXI. Combina refinamento poético, andamento balançado e uma sequência de imagens sensoriais — do gongá ao andor, da Ribeira ao Pelô — que cria imediata comunhão emocional entre bateria, intérpretes e arquibancada.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 2012",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/2012/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial do Carnaval 2012",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2012/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Meu rei",
+        "Senhor do Bonfim alumia",
+        "Os caminhos da Portela",
+        "Que eu guardo no meu patuá",
+        "Eu vim com a proteção dos meus guias",
+        "Com Clara Guerreira à Bahia",
+        "Cheguei, eu cheguei pra festejar",
+        "Deixa levar, nos altares e terreiros",
+        "Tem jarro com água de cheiro",
+        "Vou jogar flores no mar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "No mar",
+        "Procissão dos Navegantes",
+        "Eu também sou almirante",
+        "De Nossa Senhora Iemanjá"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Vou no gongá",
+        "Bater tambor",
+        "Rezo no altar",
+        "Levo o andor",
+        "Vem chegando os batuqueiros",
+        "Desce a ladeira meu amor",
+        "Que a patuscada começou",
+        "Eu vim pra rua",
+        "Que o samba de roda chegou"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Iaiá",
+        "De saia rendada em cetim",
+        "Bota o tempero na festa",
+        "Oi, tem abará e quindim"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Portela cheia de encantos",
+        "Acolhe a Bahia em seu canto",
+        "De festas, rezas, rituais",
+        "Vestido de azul e branco",
+        "Eu venho estender o nosso manto",
+        "Aos meus santos do samba que são orixás"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Madureira sobe o Pelô... tem capoeira",
+        "Na batida do tambor... samba ioiô",
+        "Rola o toque de Olodum... lá na Ribeira",
+        "A Bahia me chamou"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt12-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Senhor do Bonfim",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Devoção do Bonfim",
+      "texto": [
+        "Símbolo máximo do sincretismo religioso baiano, associado a Jesus Cristo no catolicismo e a Oxalá no candomblé, cuja lavagem das escadarias abre o ciclo das festas populares em Salvador."
+      ]
+    },
+    {
+      "id": "pt12-2",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "patuá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "patua",
+      "titulo": "Patuá",
+      "texto": [
+        "Amuleto de proteção pessoal muito presente nas religiões de matriz africana e no imaginário popular brasileiro."
+      ]
+    },
+    {
+      "id": "pt12-3",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Clara Guerreira",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Memória de Clara Nunes",
+      "texto": [
+        "A presença de Clara Nunes funciona como elo direto entre este desfile de 2012 e o clássico 'Contos de Areia' de 1984."
+      ]
+    },
+    {
+      "id": "pt12-4",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Iemanjá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "iemanja",
+      "titulo": "Nossa Senhora Iemanjá",
+      "texto": [
+        "A expressão sintetiza o sincretismo entre o culto católico à Virgem dos Navegantes e a devoção a Iemanjá, rainha do mar."
+      ]
+    },
+    {
+      "id": "pt12-5",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "gongá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "gonga",
+      "titulo": "Gongá",
+      "texto": [
+        "Altar sagrado típico da umbanda e de outros cultos afro-brasileiros, aqui colocado em paralelo direto com o altar e o andor católicos."
+      ]
+    },
+    {
+      "id": "pt12-6",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "samba de roda",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Samba de roda do Recôncavo",
+      "texto": [
+        "Manifestação musical e coreográfica baiana de matriz africana, reconhecida como uma das raízes históricas do samba carioca."
+      ]
+    },
+    {
+      "id": "pt12-7",
+      "secao_idx": 4,
+      "linha_idx": 5,
+      "match": "santos do samba que são orixás",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Síntese poética do sincretismo",
+      "texto": [
+        "Verso-chave que resume o enredo: os padroeiros da festa popular habitam tanto o imaginário católico quanto o panteão dos orixás."
+      ]
+    },
+    {
+      "id": "pt12-8",
+      "secao_idx": 5,
+      "linha_idx": 0,
+      "match": "Madureira sobe o Pelô",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A ponte Rio–Bahia",
+      "texto": [
+        "Ao colocar Madureira subindo o Pelourinho, a letra aproxima simbolicamente o berço portelense do coração histórico de Salvador."
+      ]
+    }
+  ]
+}

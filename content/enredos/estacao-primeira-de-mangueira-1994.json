@@ -1,0 +1,210 @@
+{
+  "id": "estacao-primeira-de-mangueira-1994",
+  "status": "anotado",
+  "compositores_full": "Femando de Lima, David Corrêa, Carlos Sena e Paulinho de Carvalho",
+  "subtitulo_editorial": "O encontro da Verde e Rosa com a constelação baiana dos Doces Bárbaros",
+  "resumo_curto": "Décima primeira colocada no Grupo Especial de 1994 com 287,0 pontos, a Mangueira gabaritou Samba-Enredo e Evolução ao homenagear Caetano Veloso, Gilberto Gil, Maria Bethânia e Gal Costa.",
+  "narrador": "Um folião mangueirense que atravessa o imaginário místico de Salvador para aplaudir a música popular baiana no palco da Sapucaí.",
+  "tese_ensaio": [
+    "Em 1994, a Estação Primeira de Mangueira propôs um tributo afetivo a quatro dos maiores nomes da música popular brasileira — Caetano Veloso, Gilberto Gil, Maria Bethânia e Gal Costa — reunidos historicamente no grupo Doces Bárbaros. O enredo estabelece uma linhagem poética que nasce na religiosidade e na paisagem luminosa de São Salvador e desembarca no Carnaval carioca como celebração do cancioneiro nacional.",
+    "A letra estrutura-se em três planos articulados: primeiro, o chamado espiritual da Bahia, evocando orixás, berimbau, ganzá e capoeira; segundo, a consagração estética da Tropicália e da trajetória individual de cada homenageado por meio de referências diretas a espetáculos e canções emblemáticas; por fim, o convite coletivo ao cortejo no refrão-título, que funde o verso de Caetano Veloso ('Atrás do trio elétrico só não vai quem já morreu') ao manto verde e rosa.",
+    "Embora o desfile tenha enfrentado percalços em quesitos plásticos e fechado a apuração apenas na 11ª colocação, o samba permaneceu como um dos mais celebrados da década pela força melódica e pela imediata aderência popular na voz de Jamelão. O gabarito em Samba-Enredo e Evolução confirma que, na avenida, a comunhão entre a Verde e Rosa e o repertório baiano funcionou plenamente."
+  ],
+  "bastidores": "Carnavalesco: Ilvamar Magalhães. Compositores: Femando de Lima, David Corrêa, Carlos Sena e Paulinho de Carvalho. Intérprete: José Bispo Clementino dos Santos (Jamelão). Direção de bateria: Alcir Explosão e Taranta. Casal de mestre-sala e porta-bandeira: Ircléia e Marquinho. Presidente: Roberto Firmino dos Santos.",
+  "na_avenida": [
+    "A Estação Primeira de Mangueira terminou o Grupo Especial de 1994 na 11ª posição entre 16 escolas, com 287,0 pontos e nenhum Estandarte de Ouro.",
+    "Apesar da colocação modesta — fortemente pressionada por Alegorias e Adereços (8,83) e notas 9,33 em Comissão de Frente, Fantasias, Conjunto e Harmonia —, a agremiação alcançou nota máxima (10,0) em dois quesitos fundamentais de pista: Evolução e Samba-Enredo. Também obteve 9,83 em Mestre-Sala e Porta-Bandeira e em Bateria, além de 9,5 em Enredo."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A bênção de São Salvador",
+      "resumo": "Abertura dedicada à luz, aos orixás e ao misticismo baiano que enviam suas estrelas ao encontro da Mangueira."
+    },
+    {
+      "numero": 2,
+      "titulo": "Roda de capoeira e percussão",
+      "resumo": "Refrão curto que sintetiza a sonoridade afro-baiana com berimbau, ganzá e verso para iaiá."
+    },
+    {
+      "numero": 3,
+      "titulo": "A constelação da Tropicália e dos Doces Bárbaros",
+      "resumo": "Homenagem direta a Caetano, Gil, Bethânia e Gal por meio de espetáculos e clássicos de seus repertórios."
+    },
+    {
+      "numero": 4,
+      "titulo": "O cortejo verde e rosa",
+      "resumo": "Refrão final que adapta a célebre frase do trio elétrico para a identidade da Mangueira."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba de Femando de Lima, David Corrêa, Carlos Sena e Paulinho de Carvalho destaca-se pela fluidez narrativa e pela habilidade em costurar títulos de músicas e marcos culturais sem engessar a melodia. O refrão principal tem enorme poder de canto coletivo, garantindo nota máxima em Samba-Enredo mesmo em um desfile de desempenho irregular no conjunto plástico.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Estação Primeira de Mangueira 1994",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/1994/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1994",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1994/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-Enredo da Mangueira",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Bahia é luz",
+        "De poeta ao luar",
+        "Misticismo de um povo",
+        "Salve todos orixás",
+        "Quem me mandou",
+        "Estrelas de lá",
+        "Foi São Salvador",
+        "Pra noite brilhar",
+        "Mangueira!",
+        "Jogando flores pelo mar",
+        "Se encantou com a musa",
+        "Que a Bahia dá"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Obá berimbau ganzá",
+        "Ô capoeira joga um verso pra iaiá"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Caetano e Gil, ô",
+        "Com a Tropicália no olhar",
+        "Doces bárbaros ensinando",
+        "A brisa a bailar",
+        "A meiguice de uma voz",
+        "Uma canção",
+        "No teatro Opinião",
+        "Bethânia Explode Coração",
+        "Domingo no parque amor",
+        "Alegria alegria eu vou",
+        "A flor na festa do interior",
+        "Seu nome é Gal",
+        "Aplausos ao cancioneiro",
+        "É carnaval é Rio de Janeiro"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Me leva que eu vou",
+        "Sonho meu",
+        "Atrás da verde-e-rosa",
+        "Só não vai quem já morreu"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "mg94-1",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "orixás",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação ao panteão afro-baiano",
+      "texto": [
+        "A invocação dos orixás abre o enredo sob a proteção espiritual de Salvador, vinculando a musicalidade dos homenageados às raízes religiosas de matriz africana."
+      ]
+    },
+    {
+      "id": "mg94-2",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Jogando flores pelo mar",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Oferenda simbólica às águas",
+      "texto": [
+        "A imagem alude às tradicionais oferendas lançadas ao mar nas festas baianas, saudando a conexão entre a Bahia e o Rio de Janeiro."
+      ]
+    },
+    {
+      "id": "mg94-3",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "ganzá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Ganzá",
+      "texto": [
+        "Instrumento de percussão tipo chocalho cilíndrico, usado na marcação rítmica de samba, choro e manifestações afro-brasileiras."
+      ],
+      "glossario_id": "ganza"
+    },
+    {
+      "id": "mg94-4",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Tropicália",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Tropicália (Tropicalismo)",
+      "texto": [
+        "Movimento cultural brasileiro do final da década de 1960 liderado por artistas como Caetano Veloso e Gilberto Gil, que fundiu rock, cultura pop e raízes brasileiras."
+      ],
+      "glossario_id": "tropicalia"
+    },
+    {
+      "id": "mg94-5",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Doces bárbaros",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Os Doces Bárbaros (1976)",
+      "texto": [
+        "Grupo formado por Caetano Veloso, Gilberto Gil, Maria Bethânia e Gal Costa em 1976 para celebrar dez anos de carreira com turnê e álbum duplo marcantes."
+      ]
+    },
+    {
+      "id": "mg94-6",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "teatro Opinião",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A projeção de Bethânia no Opinião",
+      "texto": [
+        "Em 1965, no Rio de Janeiro, Maria Bethânia ganhou projeção nacional ao substituir Nara Leão no espetáculo 'Opinião', marcando a chegada decisiva da geração baiana ao eixo cultural carioca."
+      ]
+    },
+    {
+      "id": "mg94-7",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Domingo no parque",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Diálogo entre repertórios clássicos",
+      "texto": [
+        "A estrofe encadeia referências diretas a canções consagradas dos homenageados, como 'Explode Coração' (Bethânia), 'Domingo no Parque' (Gil), 'Alegria, Alegria' (Caetano) e 'Festa do Interior' (Gal)."
+      ]
+    },
+    {
+      "id": "mg94-8",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Atrás da verde-e-rosa",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A paráfrase mangueirense",
+      "texto": [
+        "O refrão adapta o famoso verso de Caetano Veloso ('Atrás do trio elétrico só não vai quem já morreu') para as cores da Estação Primeira, selando o abraço entre o Carnaval de Salvador e o samba do Rio."
+      ]
+    }
+  ]
+}

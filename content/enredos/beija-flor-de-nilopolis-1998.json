@@ -1,0 +1,211 @@
+{
+  "id": "beija-flor-de-nilopolis-1998",
+  "status": "anotado",
+  "compositores_full": "Alencar de Oliveira, Wilsinho Paz, Noel Costa, Baby e Marcão",
+  "subtitulo_editorial": "Mitologia amazônica, pajelança cabocla e o campeonato da Beija-Flor em 1998",
+  "resumo_curto": "Campeã do Grupo Especial de 1998 com 270,0 pontos (título dividido) e 1 Estandarte de Ouro, a Beija-Flor de Nilópolis apresentou o universo mítico dos Caruanas e o folclore do Pará.",
+  "narrador": "Um narrador-iniciado que relata o mito de criação das águas e assume a voz de um Caruana em ritual de pajelança e cura.",
+  "tese_ensaio": [
+    "Em 1998, a Beija-Flor de Nilópolis inaugurou uma nova fase criativa sob o comando de uma Comissão de Carnaval, levando à Sapucaí o enredo 'O mundo místico dos Caruanas nas águas do Patu-Anu'. A proposta mergulhou nas cosmologias amazônicas e paraenses, transformando seres encantados, rituais de cura e manifestações folclóricas da Ilha de Marajó em espetáculo visual e rítmico.",
+    "A narrativa da letra segue uma progressão mítica bem demarcada. No início, o samba apresenta a cosmogonia das águas primordiais, o surgimento do 'girador' — entidade criadora — e as sete cidades governadas por Auí, de onde brotam fauna, flora e mineral. Em seguida, a voz poética encarna o próprio Caruana ('Sou Caruana, eu sou'), afirmando sua missão de paz, sabedoria, proteção e cura.",
+    "Na parte final, o mito se transforma em rito e festa popular. A invocação ao pajé, a 'barca encantada', o embate simbólico com Anhangá e a oferenda às águas desembocam diretamente na celebração da cultura paraense: carimbó, lundu, siriá, marujada e vaquejada. Assim, a escola funde a ancestralidade espiritual da Amazônia com o pulso coletivo do desfile nilopolitano."
+  ],
+  "bastidores": "Desfile concebido pela Comissão de Carnaval da Beija-Flor, sob presidência de Farid Abrahão David. O samba-enredo foi assinado por Alencar de Oliveira, Wilsinho Paz, Noel Costa, Baby e Marcão, na voz de Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor). A bateria foi comandada por Plínio e Paulinho Botelho, e o primeiro casal de mestre-sala e porta-bandeira foi Selminha Sorriso e Claudinho.",
+  "na_avenida": [
+    "A Beija-Flor de Nilópolis conquistou o título do Grupo Especial de 1998 com 270,0 pontos (em campeonato dividido com a Mangueira), entre 14 escolas, além de conquistar 1 Estandarte de Ouro.",
+    "Nas notas oficiais, a agremiação gabaritou fantasias, alegorias e adereços, evolução, harmonia e bateria (todos com 10,0), registrando ainda 9,9 em enredo e samba-enredo, 9,8 em mestre-sala e porta-bandeira e 9,7 em comissão de frente."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Saudação à Beija-Flor e ao Patu-Anu",
+      "resumo": "Chamada inicial que apresenta o tema místico dos Caruanas e convoca a força do samba nilopolitano."
+    },
+    {
+      "numero": 2,
+      "titulo": "A Cosmogonia de Auí",
+      "resumo": "O tempo primordial das águas, a ação do girador criador e o surgimento dos seres viventes nas sete cidades."
+    },
+    {
+      "numero": 3,
+      "titulo": "A Voz do Caruana",
+      "resumo": "Refrão em primeira pessoa que declara a missão curadora, protetora e pacificadora das entidades das águas."
+    },
+    {
+      "numero": 4,
+      "titulo": "Pajelança e Folclore do Pará",
+      "resumo": "Ritual de proteção contra Anhangá e desaguadouro nas danças tradicionais marajoaras e paraenses."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba destaca-se pela densidade narrativa das estrofes longas combinada ao impacto invocatório dos refrões. A alternância entre o relato mítico em terceira pessoa e a incorporação em primeira pessoa ('Sou Caruana, eu sou') confere teatralidade ao canto de Neguinho da Beija-Flor. No trecho final, a enumeração rítmica de manifestações paraenses (carimbó, lundu, siriá, marujada e vaquejada) acelera o balanço e amplia o apelo popular na avenida.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Beija-Flor 1998",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/beija-flor-de-nilopolis/1998/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1998",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1998/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Beija-Flor de Nilópolis",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=beijaflor#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Beija-Flor",
+        "E o mundo místico dos Caruanas",
+        "Nas águas do Patu-Anu",
+        "Mostra a força do teu samba"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Contam que no início do mundo",
+        "Somente água existia aqui",
+        "Assim surgiu o girador, ser criador",
+        "Das sete cidades governadas por Auí",
+        "Em sua curiosidade, aliada à coragem",
+        "Com seu povo o fundo foi tragado",
+        "O que lá existia aflorou, o criador semeou",
+        "Surgindo os seres viventes em geral",
+        "E de Auí se deu a flora, fauna e mineral"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Sou Caruana, eu sou",
+        "Patu-Anu nasceu do girador, obá",
+        "Eu trago a paz, sabedoria e proteção",
+        "Curar o mundo é minha missão"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Pajé, a pajelança está formada",
+        "Eu vou na barca encantada",
+        "Anhangá representa o mal",
+        "Invoque a energia de Auí",
+        "Pra vida sempre existir",
+        "Oferenda ao mar pra isentar a dor",
+        "Com a proteção dos caruanas Beija-Flor",
+        "A pajelança hoje é cabocla",
+        "Na Ilha de Marajó, vou dançar o carimbó",
+        "Lundu e siriá, marujada e vaquejada",
+        "Minha escola vem mostrar",
+        "O folclore que encanta",
+        "O estado do Pará"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "bf98-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Caruanas",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Caruana",
+      "texto": [
+        "Entidades encantadas ligadas às águas e às matas na tradição espiritual amazônica e na pajelança cabocla, invocadas para proteção e cura."
+      ],
+      "glossario_id": "caruana"
+    },
+    {
+      "id": "bf98-2",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Patu-Anu",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "As águas míticas",
+      "texto": [
+        "Topônimo e elemento central da narrativa do enredo, remetendo às águas sagradas de onde emerge o universo mítico dos Caruanas."
+      ]
+    },
+    {
+      "id": "bf98-3",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "girador",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Girador",
+      "texto": [
+        "No mito narrado pelo enredo, força ou entidade criadora primordial associada ao movimento que gera o mundo a partir das águas."
+      ],
+      "glossario_id": "girador"
+    },
+    {
+      "id": "bf98-4",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "pajelança",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Ritual amazônico de cura",
+      "texto": [
+        "Prática espiritual sincrética da Amazônia que reúne tradições indígenas e caboclas sob a condução do pajé, combinando cantos, defumações e invocação dos encantados."
+      ]
+    },
+    {
+      "id": "bf98-5",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Anhangá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Anhanga",
+      "texto": [
+        "Figura da mitologia tupi associada às forças temidas da mata e, em leituras sincréticas como a do samba, simbolizando o polo do mal a ser afastado pelo ritual."
+      ],
+      "glossario_id": "anhanga"
+    },
+    {
+      "id": "bf98-6",
+      "secao_idx": 3,
+      "linha_idx": 8,
+      "match": "Ilha de Marajó",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Berço cultural paraense",
+      "texto": [
+        "Maior arquipélago fluviomarítimo do mundo, situado no Pará, famoso pela herança arqueológica marajoara e pelas fortes tradições musicais e coreográficas."
+      ]
+    },
+    {
+      "id": "bf98-7",
+      "secao_idx": 3,
+      "linha_idx": 9,
+      "match": "Lundu",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Lundu",
+      "texto": [
+        "Dança e gênero musical de matriz afro-brasileira que ganhou expressão própria em regiões do Pará, como a Ilha de Marajó, integrando o repertório folclórico evocado pela escola."
+      ],
+      "glossario_id": "lundu"
+    },
+    {
+      "id": "bf98-8",
+      "secao_idx": 3,
+      "linha_idx": 9,
+      "match": "siriá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Siriá",
+      "texto": [
+        "Dança e ritmo tradicional do Pará, de forte herança africana e indígena, associado ao cotidiano ribeirinho e às festividades populares do estado."
+      ],
+      "glossario_id": "siria"
+    }
+  ]
+}

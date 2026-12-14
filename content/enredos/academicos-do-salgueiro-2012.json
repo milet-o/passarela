@@ -1,0 +1,209 @@
+{
+  "id": "academicos-do-salgueiro-2012",
+  "status": "anotado",
+  "compositores_full": "Marcelo Motta, Tico do Gato, Ribeirinho, Dilson Marimba, Domingos PS e Diego Tavares",
+  "subtitulo_editorial": "O vice-campeonato salgueirense celebrando o cordel, os repentistas e a mitologia do sertão.",
+  "resumo_curto": "Vice-campeão do Grupo Especial em 2012 (299,7 pontos entre 13 escolas), o Acadêmicos do Salgueiro encantou a Sapucaí com 'Cordel branco e encarnado', unindo literatura popular nordestina e teatro alegórico.",
+  "narrador": "Trovador e poeta popular nordestino que chega à Academia do Samba para versar o seu cordel.",
+  "tese_ensaio": [
+    "Em 2012, Renato Lage e Márcia Lage levaram ao Salgueiro o universo da literatura de cordel em 'Cordel branco e encarnado'. O título traduz diretamente as cores da escola para a estética dos folhetos de feira e da xilogravura popular, celebrando a força oral e imaginativa do Nordeste brasileiro.",
+    "A letra incorpora gírias e expressões regionais ('cabra da peste', 'minha fia', 'cadim', 'Vixe Maria', 'avexe') para dar voz a um trovador errante que narra tanto histórias encantadas — como os Doze Pares de França e a viagem da ave encantada — quanto figuras históricas e religiosas do sertão, entre elas Lampião, Antônio Conselheiro e Padre Cícero.",
+    "Na avenida, o desfile foi impecável na disputa pelo título, terminando com 299,7 pontos em 2º lugar no Grupo Especial (gabaritando Harmonia e Enredo e ficando com notas altíssimas nos demais oito quesitos)."
+  ],
+  "bastidores": "Enredo de Renato Lage e Márcia Lage; samba-enredo composto por Marcelo Motta, Tico do Gato, Ribeirinho, Dilson Marimba, Domingos PS e Diego Tavares; interpretação de Quinho, Serginho do Porto e Leonardo Bessa; direção de bateria de Marco Antônio da Silva (Marcão); primeiro casal de mestre-sala e porta-bandeira formado por Gleice Simpatia e Sidcley; presidência de Regina Celi Fernandes.",
+  "na_avenida": [
+    "O Acadêmicos do Salgueiro conquistou o 2º lugar no Grupo Especial de 2012 com 299,7 pontos entre 13 escolas, ficando muito próximo do título (sem Estandarte de Ouro registrado na edição).",
+    "No mapa oficial de notas, a escola gabaritou com 10,0 em Harmonia e Enredo, registrando 9,97 em Fantasias, 9,95 em Conjunto, Evolução, Alegorias e Adereços, Comissão de Frente, Bateria e Samba-Enredo, além de 9,93 em Mestre-Sala e Porta-Bandeira."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O trovador na feira e os romances de cavalaria",
+      "resumo": "O narrador se apresenta como cabra da peste e traz ao Salgueiro os folhetos, os Doze Pares do imperador e lendas de encantamento."
+    },
+    {
+      "numero": 2,
+      "titulo": "Lampião e Antônio Conselheiro",
+      "resumo": "Refrão direto e vibrante dedicado a dois dos maiores ícones históricos e míticos do sertão nordestino."
+    },
+    {
+      "numero": 3,
+      "titulo": "Repente, assombração e fé no Padinho",
+      "resumo": "O verso do repente afasta o mal e invoca Padre Cícero antes de coroar os trovadores do Salgueiro no carnaval."
+    },
+    {
+      "numero": 4,
+      "titulo": "Cordel branco e encarnado",
+      "resumo": "Encerramento de afirmação salgueirense que funde a identidade da escola à poesia popular."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba-enredo se destaca pelo ritmo picado e declamatório, que evoca a métrica dos repentistas sem perder o balanço da bateria de Marcão. O uso bem dosado de expressões coloquiais nordestinas entre aspas reforça o caráter teatral e popular da composição.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Acadêmicos do Salgueiro 2012",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-salgueiro/2012/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial do Carnaval 2012",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2012/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Acadêmicos do Salgueiro",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=salgueiro#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Sou \"cabra da peste\"",
+        "Oh minha \"fia\", eu vim de longe pro Salgueiro",
+        "Em trovas, errante, guardei",
+        "Rainhas e reis e até heróico bandoleiro",
+        "Na feira vi o meu reinado que surgia",
+        "Qual folhetim, mais um \"cadim, Vixe Maria!\"",
+        "Os doze do imperador",
+        "Que conquistou o romanceiro popular",
+        "Viagem na barca, a ave encantada",
+        "Amor que vence na lenda",
+        "Mistério pairando no ar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Cabra macho justiceiro",
+        "Virgulino, é Lampião!",
+        "Salve, Antônio Conselheiro",
+        "O profeta do sertão"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Vá de retro, sai assombração",
+        "Volta pra ilusão do além",
+        "No repente do verso",
+        "O \"bicho\" perverso não pega ninguém",
+        "Oh meu \"Padinho\", venha me abençoar",
+        "Meu santo é forte, desse \"cão\" vai me apartar",
+        "Quero chegar ao céu num sonho divinal...",
+        "É carnaval! É carnaval!",
+        "Salgueiro, teus trovadores são poetas da canção",
+        "Traz sua côrte, é dia de coroação",
+        "Não se \"avexe\" não"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Salgueiro é amor que mora no peito",
+        "Com todo respeito, o rei da folia",
+        "Eu sou o cordel branco e encarnado",
+        "\"Danado\" pra versar na Academia"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sg12-1",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "Os doze do imperador",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Os Doze Pares de França",
+      "texto": [
+        "Referência à 'História do Imperador Carlos Magno e os Doze Pares de França', uma das narrativas medievais mais reeditadas e adaptadas pela literatura de cordel nordestina."
+      ]
+    },
+    {
+      "id": "sg12-2",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Lampião",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Virgulino Ferreira da Silva, o Lampião",
+      "texto": [
+        "Célebre líder cangaceiro do início do século XX, cuja trajetória ambígua entre bandoleiro e figura lendária alimentou dezenas de folhetos de cordel."
+      ]
+    },
+    {
+      "id": "sg12-3",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Antônio Conselheiro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O líder de Canudos",
+      "texto": [
+        "Líder messiânico da comunidade de Canudos, no sertão da Bahia, retratado no imaginário popular e na literatura de cordel como profeta sertanejo."
+      ]
+    },
+    {
+      "id": "sg12-4",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "sertão",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "sertao",
+      "titulo": "Sertão",
+      "texto": [
+        "Paisagem física e simbólica central da cultura nordestina, associada à seca, à resistência, à fé popular e à criação literária dos trovadores."
+      ]
+    },
+    {
+      "id": "sg12-5",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "repente",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "repente",
+      "titulo": "Repente",
+      "texto": [
+        "Arte nordestina do verso improvisado e rimado, frequentemente acompanhado de viola, que dialoga diretamente com a tradição do cordel e com a oralidade do samba."
+      ]
+    },
+    {
+      "id": "sg12-6",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Padinho",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Padre Cícero (Padinho Ciço)",
+      "texto": [
+        "Referência devocional a Padre Cícero Romão Batista, figura religiosa central de Juazeiro do Norte (CE), reverenciado por romeiros em todo o Nordeste."
+      ]
+    },
+    {
+      "id": "sg12-7",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "cordel branco e encarnado",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "As cores do Salgueiro",
+      "texto": [
+        "'Encarnado' é forma tradicional e popular para designar o vermelho, fundindo a paleta do Salgueiro (vermelho e branco) à linguagem dos cordelistas."
+      ]
+    },
+    {
+      "id": "sg12-8",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Academia",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "academia-do-samba",
+      "titulo": "Academia do Samba",
+      "texto": [
+        "Epíteto histórico do Acadêmicos do Salgueiro, que aqui ganha duplo sentido ao remeter tanto à escola quanto à 'academia' dos poetas populares."
+      ]
+    }
+  ]
+}

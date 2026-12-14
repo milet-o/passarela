@@ -1,0 +1,236 @@
+{
+  "id": "portela-2014",
+  "status": "anotado",
+  "compositores_full": "Toninho Nascimento, Luiz Carlos Máximo, Waguinho, Edson Alves e J. Amaral",
+  "subtitulo_editorial": "Do cais do Valongo à Glória de São Sebastião, a Avenida Rio Branco vista como rio de memória",
+  "resumo_curto": "Terceira colocada do Grupo Especial em 2014 com 299,0 pontos e 1 Estandarte de Ouro, a Portela percorreu a história da Avenida Rio Branco unindo herança afro-carioca, malandragem e resistência política.",
+  "narrador": "Um carioca portelense que navega pela história da Avenida Rio Branco como quem percorre um rio de mar a mar, saudando o santo padroeiro e seu terreiro.",
+  "tese_ensaio": [
+    "Em \"Um Rio de mar a mar: do Valongo à Glória de São Sebastião\", Alexandre Louzada e a Portela propuseram uma leitura histórica e poética da região central do Rio de Janeiro. A abertura fixa o ponto de partida na memória afro-atlântica: o cais do Valongo, porto de chegada de povos de Angola, Benin e Congo, berço do semba, da capoeira e da roda de jongo.",
+    "Em seguida, a narrativa atravessa as reformas urbanas do início do século XX — o célebre \"bota-abaixo\" que abriu a Avenida Rio Branco — sem apagar a cultura popular que ocupou o novo cenário. O carioca de terno de linho e chapéu panamá convive com os teatros, as praças e os episódios de insurreição, da Revolta da Chibata às passeatas por democracia e liberdade.",
+    "Na reta final, a metonímia da Avenida como curso d'água transforma-se em celebração da própria identidade carioca: um peito como \"porto aberto\", o balanço de \"mar a mar, mareia\" e a bênção final de São Sebastião sobre o tambor do terreiro da Portela."
+  ],
+  "bastidores": "Desenvolvido pelo carnavalesco Alexandre Louzada sob a presidência de Serginho Procópio, o desfile contou com samba de Toninho Nascimento, Luiz Carlos Máximo, Waguinho, Edson Alves e J. Amaral. Na Avenida, o canto foi conduzido por Wantuir, Richahs, Rogerinho e Cremilson, com bateria de mestre Nilo Sérgio e primeiro casal Danielle Nascimento e Diogo Jesus.",
+  "na_avenida": [
+    "A Portela alcançou o 3º lugar no Grupo Especial de 2014 (entre 12 escolas), somando 299,0 pontos e conquistando 1 Estandarte de Ouro.",
+    "A agremiação gabaritou Samba-Enredo (10.0) e Conjunto (10.0), registrando ainda Evolução (9.97), Fantasias (9.95), Mestre-Sala e Porta-Bandeira (9.95), Enredo (9.93), Harmonia (9.93), Bateria (9.93), Alegorias (9.88) e Comissão de Frente (9.82)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Do cais do Valongo ao jongo",
+      "resumo": "A abertura evoca a chegada dos povos africanos, o semba, a capoeira e a roda de jongo rumo a São Sebastião."
+    },
+    {
+      "numero": 2,
+      "titulo": "O bota-abaixo e a malandragem",
+      "resumo": "As reformas urbanas encontram a elegância popular do carioca de terno de linho e chapéu panamá."
+    },
+    {
+      "numero": 3,
+      "titulo": "Palcos, praças e lutas na Rio Branco",
+      "resumo": "A Avenida desfila música, teatro e resistência política, da Revolta da Chibata às passeatas."
+    },
+    {
+      "numero": 4,
+      "titulo": "De mar a mar no terreiro portelense",
+      "resumo": "Os refrões finais celebram a hospitalidade carioca e pedem a proteção do padroeiro sobre o axé da Portela."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Obra-prima de concisão e swing da geração recente de compositores portelenses. A metáfora aquática (\"Rio\", \"correnteza\", \"desaguar\", \"porto aberto\", \"mar a mar, mareia\") costura com elegância cinco séculos de história urbana, enquanto a alternância de cadências transforma o refrão do \"bota abaixo\" e o refrão final em momentos de pura explosão na Sapucaí.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 2014",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/2014/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial Carnaval 2014",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "O canto do cais do Valongo ôôôôôôô",
+        "Que veio de Angola, Benin e do Congo",
+        "Tem semba, capoeira e oração",
+        "O Rio sai da roda de jongo e vai desaguar",
+        "Na glória de São Sebastião"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Oi, bota abaixo, sinhô",
+        "Oi, bota abaixo, sinhá",
+        "Lá vem o Rio de terno de linho",
+        "E chapéu panamá"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "A correnteza",
+        "De um Rio Branco é que traz",
+        "A arte do canto e a dança",
+        "De todos os sons musicais",
+        "O teatro da vida não sai de cartaz",
+        "A ilusão é uma atriz",
+        "Se exibindo na praça linda e feliz",
+        "Eu vou",
+        "Da Revolta da Chibata",
+        "Ao sonho que faz passeata",
+        "Seguindo a canção triunfal"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Nesse Rio que vem e que vai",
+        "Traço o meu destino",
+        "E viro menino pra brincar de carnaval"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Sou carioca, meu jeito é de quem",
+        "Vem com o sorriso do samba que a gente tem",
+        "Meu peito é um porto aberto",
+        "Pra te receber meu bem"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Vou de mar a mar, mareia",
+        "Vou de mar a mar, mareia, mareou",
+        "Iluminai o tambor do meu terreiro",
+        "Ó santo padroeiro",
+        "O axé da Portela chegou!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt14-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "cais do Valongo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Cais do Valongo",
+      "texto": [
+        "Antigo porto de desembarque de africanos escravizados na zona portuária do Rio de Janeiro, hoje sítio arqueológico reconhecido como Patrimônio Mundial."
+      ]
+    },
+    {
+      "id": "pt14-2",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "semba",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Semba",
+      "texto": [
+        "Gênero musical e dança tradicional de Angola, amplamente reconhecido como uma das matrizes históricas que ajudaram a formar o samba brasileiro."
+      ]
+    },
+    {
+      "id": "pt14-3",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "jongo",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "jongo",
+      "titulo": "Jongo",
+      "texto": [
+        "Dança e canto de matriz africana trazidos por povos bantos, preservados no Sudeste brasileiro e fundamentais na formação cultural do Rio e das escolas de samba."
+      ]
+    },
+    {
+      "id": "pt14-4",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "São Sebastião",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "sao-sebastiao",
+      "titulo": "São Sebastião",
+      "texto": [
+        "Padroeiro da cidade do Rio de Janeiro, sincretizado com Oxóssi nas religiões de matriz africana e invocado na abertura e no encerramento do samba."
+      ]
+    },
+    {
+      "id": "pt14-5",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "bota abaixo",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "bota-abaixo",
+      "titulo": "Bota-Abaixo",
+      "texto": [
+        "Apelido popular das grandes demolições e reformas urbanas promovidas no Rio de Janeiro pelo prefeito Pereira Passos no início do século XX."
+      ]
+    },
+    {
+      "id": "pt14-6",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "chapéu panamá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "panama",
+      "titulo": "Chapéu Panamá",
+      "texto": [
+        "Acessório clássico da indumentária carioca e da figura do malandro, associado ao linho branco e à boemia elegante do Centro do Rio."
+      ]
+    },
+    {
+      "id": "pt14-7",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Revolta da Chibata",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "revolta-da-chibata",
+      "titulo": "Revolta da Chibata",
+      "texto": [
+        "Levante de marinheiros ocorrido no Rio de Janeiro em 1910, liderado por João Cândido contra os castigos corporais na Marinha brasileira."
+      ]
+    },
+    {
+      "id": "pt14-8",
+      "secao_idx": 5,
+      "linha_idx": 2,
+      "match": "terreiro",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "terreiro",
+      "titulo": "Terreiro",
+      "texto": [
+        "Espaço sagrado e comunitário das religiões afro-brasileiras e, por extensão no vocabulário do samba, o próprio chão de encontro da escola."
+      ]
+    },
+    {
+      "id": "pt14-9",
+      "secao_idx": 5,
+      "linha_idx": 4,
+      "match": "Portela",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O axé da Portela",
+      "texto": [
+        "A última palavra do samba afirma a chegada da tradicional agremiação de Oswaldo Cruz e Madureira, unindo sua história ao coração do Rio de Janeiro."
+      ]
+    }
+  ]
+}

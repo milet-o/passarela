@@ -1,0 +1,207 @@
+{
+  "id": "estacao-primeira-de-mangueira-1984",
+  "status": "anotado",
+  "compositores_full": "Jurandir, Hélio Turco, Comprido, Arroz e Jajá",
+  "subtitulo_editorial": "O histórico supercampeonato da Mangueira na inauguração da Sapucaí em louvor a Braguinha.",
+  "resumo_curto": "Campeã do Grupo Especial em 1984 (208,0 pontos entre 14 escolas) e consagrada com 4 Estandartes de Ouro, a Mangueira celebrou João de Barro (Braguinha) no ano inaugural do Sambódromo da Marquês de Sapucaí.",
+  "narrador": "Sambista mangueirense que convida o público a reviver as canções, marchinhas e personagens de Braguinha.",
+  "tese_ensaio": [
+    "No ano em que o Rio de Janeiro inaugurou a Passarela do Samba na Marquês de Sapucaí, a Estação Primeira de Mangueira apostou na memória afetiva da música popular brasileira ao homenagear Carlos Alberto Ferreira Braga, o Braguinha (também conhecido como João de Barro).",
+    "A letra do samba constrói um verdadeiro pot-pourri poético de sucessos que atravessam gerações: de 'As Pastorinhas' e 'Carinhoso' a 'Laura', 'Festa de São João', 'Pierrô Apaixonado' e 'Balancê', transformando o repertório do compositor em roteiro vivo de desfile.",
+    "Sob a assinatura de Max Lopes e a voz de Jamelão, a escola conquistou o primeiro lugar no Grupo Especial com 208,0 pontos — em um carnaval marcado pelo formato de duas noites que também deu título à Portela — e arrebatou 4 Estandartes de Ouro."
+  ],
+  "bastidores": "Enredo de Max Lopes; samba-enredo composto por Jurandir, Hélio Turco, Comprido, Arroz e Jajá; interpretação de José Bispo Clementino dos Santos (Jamelão); direção de bateria de Taranta; primeiro casal de mestre-sala e porta-bandeira formado por Mocinha e Delegado; presidência de Djalma dos Santos.",
+  "na_avenida": [
+    "A Mangueira alcançou o 1º lugar no Grupo Especial de 1984 com 208,0 pontos (entre 14 escolas) e conquistou 4 Estandartes de Ouro.",
+    "No mapa oficial de notas, a verde e rosa gabaritou oito dos dez quesitos com nota 10,0: Bateria, Samba-Enredo, Harmonia, Evolução, Enredo, Fantasias, Mestre-Sala e Porta-Bandeira e Alegorias e Adereços, obtendo 9,5 em Conjunto e 9,5 em Comissão de Frente."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Pastorinhas, Rio e Paquetá",
+      "resumo": "Abertura lírica que apresenta Braguinha como pássaro cantor e revisita a bela época carioca, Paquetá e 'Carinhoso'."
+    },
+    {
+      "numero": 2,
+      "titulo": "Canções de saudade e São João",
+      "resumo": "Homenagem às músicas juninas e românticas, lembrando Laura, a fogueira e Mané Fogueteiro."
+    },
+    {
+      "numero": 3,
+      "titulo": "O carnaval dos antigos bailes",
+      "resumo": "Arlequim, pierrô e colombina dividem espaço com a mulata e a lourinha dos olhos de cristal."
+    },
+    {
+      "numero": 4,
+      "titulo": "O refrão do balancê",
+      "resumo": "O famoso bis em torno de 'Balancê' empolga a avenida e encerra o samba com euforia."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba-enredo de 1984 é uma aula de citação musical e fluidez narrativa. Ao costurar títulos e personagens das composições de Braguinha dentro de uma melodia leve e nostálgica, os autores entregam um canto imediato que culmina no refrão 'É no balancê... Balancê', feito sob medida para arrepiar o público na Sapucaí.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Estação Primeira de Mangueira 1984",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/1984/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial do Carnaval 1984",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1984/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Estação Primeira de Mangueira",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Vem...",
+        "Ouvir de novo meu cantar",
+        "Vem ouvir as pastorinhas",
+        "A luz de um pássaro cantor",
+        "Yes, nós temos Braguinha",
+        "Bela época",
+        "Quando o poeta floresceu",
+        "Oh! Meu Rio",
+        "Então cantando amanheceu",
+        "Num fim de semana em Paquetá",
+        "Ouvi Carinhoso, amei ao luar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Laura... Que não sai da minha mente",
+        "Morena, a saudade mata a gente",
+        "Hoje tem fogueira",
+        "Viva São João",
+        "Mané Fogueteiro",
+        "Vai soltar balão"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Carnaval!",
+        "O povo vibra de alegria",
+        "Ao cantar a tua poesia",
+        "Será... que tudo já mudou",
+        "Onde andará o arlequim tão sonhador",
+        "Chora, pierrô... chora",
+        "Que a tua colombina foi embora",
+        "Samba... a mulata é a tal",
+        "Salve a lourinha",
+        "Dos olhos claros de cristal"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "É no balancê... Balancê)",
+        "Eu quero ver balançar)",
+        "É no balanço) BIS",
+        "Que a Mangueira vai passar)"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "mg84-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "pastorinhas",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "As Pastorinhas",
+      "texto": [
+        "Alusão à célebre marchinha 'As Pastorinhas', composta por Braguinha em parceria com Noel Rosa, presença obrigatória no cancioneiro carnavalesco brasileiro."
+      ]
+    },
+    {
+      "id": "mg84-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Yes, nós temos Braguinha",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Trocadilho com 'Yes, Nós Temos Bananas'",
+      "texto": [
+        "O título do enredo brinca com a famosa marchinha 'Yes, Nós Temos Bananas', um dos maiores êxitos de João de Barro (Braguinha) e Alberto Ribeiro."
+      ]
+    },
+    {
+      "id": "mg84-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Paquetá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ilha de Paquetá",
+      "texto": [
+        "Cenário bucólico da Baía de Guanabara evocado por 'Fim de Semana em Paquetá', música que marcou o repertório romântico ligado ao compositor."
+      ]
+    },
+    {
+      "id": "mg84-4",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "Carinhoso",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Carinhoso",
+      "texto": [
+        "Braguinha escreveu a célebre letra para a melodia de Pixinguinha, transformando 'Carinhoso' em um dos maiores clássicos da música brasileira."
+      ]
+    },
+    {
+      "id": "mg84-5",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Laura",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Laura",
+      "texto": [
+        "Personagem-título de outra marchinha romântica de sucesso na voz de intérpretes clássicos da era do rádio, associada à obra de Braguinha."
+      ]
+    },
+    {
+      "id": "mg84-6",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "pierrô",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Pierrô e Colombina",
+      "texto": [
+        "Personagens tradicionais da commedia dell'arte incorporados às marchinhas de carnaval, especialmente em 'Pierrô Apaixonado' (Braguinha e Noel Rosa)."
+      ]
+    },
+    {
+      "id": "mg84-7",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "lourinha",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A lourinha dos olhos claros",
+      "texto": [
+        "Referência a 'Touradas em Madri' e às figuras femininas líricas das marchinhas de Braguinha, evocando o brilho dos antigos salões carnavalescos."
+      ]
+    },
+    {
+      "id": "mg84-8",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "balancê",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O refrão de 'Balancê'",
+      "texto": [
+        "Inspirado na marchinha 'Balancê', de Braguinha e Alberto Ribeiro, o refrão se tornou um dos momentos mais marcantes da história da Mangueira na Sapucaí."
+      ]
+    }
+  ]
+}

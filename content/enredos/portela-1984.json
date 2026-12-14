@@ -1,0 +1,220 @@
+{
+  "id": "portela-1984",
+  "status": "anotado",
+  "compositores_full": "Dedé da Portela e Norival Reis",
+  "subtitulo_editorial": "O canto azul e branco que uniu os orixás da Bahia, Clara Nunes e a saga vitoriosa da Águia.",
+  "resumo_curto": "Campeã do Grupo Especial em 1984 (203,0 pontos entre 14 escolas), a Portela emocionou a inauguração da Sapucaí com 'Contos de Areia', celebrando os orixás, Paulo da Portela, Natal e Clara Nunes.",
+  "narrador": "Sambista portelense que reverencia a ancestralidade afro-baiana e os grandes ícones da própria escola.",
+  "tese_ensaio": [
+    "Em 1984, ano inaugural da Passarela do Samba na Marquês de Sapucaí, a Portela entrou na avenida sob forte carga emocional com 'Contos de Areia', título emprestado do grande sucesso da cantora Clara Nunes, falecida no ano anterior. O enredo de Edmundo Braga e Paulino Espírito Santo transformou o desfile em rito de saudade, fé e reafirmação da escola.",
+    "A narrativa costura a espiritualidade afro-brasileira à própria mitologia portelense: Paulo da Portela surge como figura fundadora associada a Oranian, Natal da Portela recebe saudação de Oxóssi, a Águia é celebrada como símbolo de sorte e vitórias, e Clara Guerreira aparece anunciada por Iansã e pela trovoada.",
+    "Com 203,0 pontos, a Portela dividiu o topo do Grupo Especial de 1984 no formato que consagrou campeãs as vencedoras de cada noite de desfile, eternizando um dos sambas mais cultuados da história da agremiação de Madureira e Oswaldo Cruz."
+  ],
+  "bastidores": "Enredo de Edmundo Braga e Paulino Espírito Santo; samba-enredo composto por Dedé da Portela e Norival Reis; interpretação de Sílvio Pereira da Silva (Silvinho da Portela); direção de bateria de Marçal; primeiro casal de mestre-sala e porta-bandeira formado por Regina e Paulo Roberto; presidência de Carlos Teixeira Martins.",
+  "na_avenida": [
+    "No Grupo Especial de 1984, a Portela alcançou o 1º lugar (com 203,0 pontos entre 14 escolas), sem premiação registrada no Estandarte de Ouro naquela edição.",
+    "Nas notas dos quesitos oficiais, a escola gabaritou com 10,0 em Bateria, Samba-Enredo, Comissão de Frente e Mestre-Sala e Porta-Bandeira, somando ainda 9,5 em Harmonia, Evolução, Conjunto, Fantasias e Alegorias e Adereços, e 9,0 em Enredo."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Bahia, orixás e Paulo da Portela",
+      "resumo": "O samba une a aquarela baiana ao ABC dos orixás, apresentando Paulo Benjamim de Oliveira como criador do mundo azul e branco."
+    },
+    {
+      "numero": 2,
+      "titulo": "Saudação a Oxóssi e Natal",
+      "resumo": "Refrão de forte cadência religiosa que irmana o orixá caçador ao lendário patrono portelense."
+    },
+    {
+      "numero": 3,
+      "titulo": "A Águia e as vinte vitórias",
+      "resumo": "A metáfora do jogo do bicho exalta a Águia como símbolo de sorte e comemora a hegemonia histórica da Portela."
+    },
+    {
+      "numero": 4,
+      "titulo": "Clara Guerreira e Iansã",
+      "resumo": "O cheiro de mato, a terra molhada e a trovoada anunciam Clara Nunes sob o brado de saudação a Iansã."
+    },
+    {
+      "numero": 5,
+      "titulo": "Poesia em tempo de carnaval",
+      "resumo": "Fecho lírico que exalta a ginga do estandarte e a arte derramada pela Portela na avenida."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinado por Dedé da Portela e Norival Reis, o samba é uma obra-prima de concisão e força ritual. As mudanças de clima entre as estrofes — da louvação solene a Paulo da Portela ao brado 'Epa-hei! Iansã Epa-hei!' — dão à composição um dramatismo raro, que atravessou décadas como hino afetivo da escola.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1984",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1984/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial do Carnaval 1984",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1984/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Bahia é um encanto a mais",
+        "Visão de aquarela",
+        "E no ABC dos orixás",
+        "Oranian é Paulo da Portela",
+        "Um mundo azul e branco",
+        "O Deus negro fez nascer",
+        "Paulo Benjamim de Oliveira",
+        "Fez esse mundo crescer"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Okê, okê Oxossi",
+        "Faz nossa gente sambar",
+        "Okê, okê Natal",
+        "Portela é canto no ar"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Jogo feito, banca forte",
+        "Qual foi o bicho que deu?",
+        "Deu Águia, símbolo da sorte",
+        "Pois vintes vezes venceu"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "É cheiro de mato",
+        "É terra molhada",
+        "É Clara Guerreira",
+        "Lá vem trovoada"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Epa-hei! Iansã Epa-hei!"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Na ginga do estandarte",
+        "Portela derrama arte",
+        "Neste enredo sem igual",
+        "Faz da vida poesia",
+        "E canta sua alegria",
+        "Em tempo de carnaval"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt84-1",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Paulo da Portela",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "paulo-da-portela",
+      "titulo": "Paulo da Portela",
+      "texto": [
+        "Um dos maiores fundadores e líderes históricos da Portela, Paulo Benjamim de Oliveira foi figura decisiva na afirmação cultural e social das escolas de samba no Rio de Janeiro."
+      ]
+    },
+    {
+      "id": "pt84-2",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Deus negro",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Mitificação do fundador",
+      "texto": [
+        "A letra eleva Paulo da Portela à condição mítica de criador do universo azul e branco, conectando-o à linhagem sagrada dos orixás."
+      ]
+    },
+    {
+      "id": "pt84-3",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Oxossi",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "oxossi",
+      "titulo": "Okê, okê Oxóssi",
+      "texto": [
+        "Saudação tradicional a Oxóssi, orixá da caça e das matas nas religiões de matriz africana, reverenciado aqui na abertura da louvação."
+      ]
+    },
+    {
+      "id": "pt84-4",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Natal",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Natal da Portela",
+      "texto": [
+        "Natalino José do Nascimento, patrono histórico da Portela, figura inseparável da memória popular de Oswaldo Cruz e Madureira."
+      ]
+    },
+    {
+      "id": "pt84-5",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Águia",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A Águia, símbolo da escola",
+      "texto": [
+        "O verso cruza a simbologia da Águia portelense com a linguagem popular do jogo do bicho ('Jogo feito, banca forte'), celebrando as vinte conquistas anteriores da escola."
+      ]
+    },
+    {
+      "id": "pt84-6",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Clara Guerreira",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Homenagem a Clara Nunes",
+      "texto": [
+        "Madrinha e símbolo maior da Portela na música brasileira, Clara Nunes faleceu em 1983. O enredo de 1984 herda o título de um de seus grandes sucessos, 'Contos de Areia'."
+      ]
+    },
+    {
+      "id": "pt84-7",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "Epa-hei! Iansã Epa-hei!",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação a Iansã",
+      "texto": [
+        "'Epa-hei!' é a saudação tradicional a Iansã, orixá dos ventos, das tempestades e dos raios — fortemente associada à trajetória artística e religiosa de Clara Nunes."
+      ]
+    },
+    {
+      "id": "pt84-8",
+      "secao_idx": 5,
+      "linha_idx": 0,
+      "match": "estandarte",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A ginga do estandarte",
+      "texto": [
+        "Emblema do pavilhão e da tradição das agremiações cariocas, o estandarte sintetiza aqui a elegância histórica da Portela na avenida."
+      ]
+    }
+  ]
+}

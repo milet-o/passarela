@@ -1,0 +1,218 @@
+{
+  "id": "unidos-da-tijuca-2012",
+  "status": "anotado",
+  "compositores_full": "Vadinho, Josemar Manfredini, Jorge Calado, Silas Augusto e Cesinha",
+  "subtitulo_editorial": "O cortejo da realeza pela cultura nordestina para coroar Luiz Gonzaga na Sapucaí",
+  "resumo_curto": "Campeã do Grupo Especial em 2012 com 299,9 pontos e 1 Estandarte de Ouro, a Unidos da Tijuca coroou o centenário de Luiz Gonzaga com um cortejo lúdico pela cultura do sertão.",
+  "narrador": "Um viajante encantado que acompanha a chegada da realeza ao sertão nordestino, costura canções de Luiz Gonzaga e anuncia a coroação na Avenida.",
+  "tese_ensaio": [
+    "No ano do centenário de Luiz Gonzaga, a Unidos da Tijuca levou para a Marquês de Sapucaí uma corte imaginária que desembarca no Brasil para render tributo ao Rei do Baião. O samba transforma essa fábula em um mosaico de citações musicais gonzaguianas: \"Lua\", \"Chuva, sol\", \"Xote das Meninas\", \"Triste Partida\", \"Saudades do meu São João\", \"Respeita Januário\", \"Numa serenata\" e \"Asa Branca\" aparecem costuradas com naturalidade à narrativa.",
+    "Mais do que listar clássicos, a letra constrói uma cartografia afetiva do Nordeste. O barro modelado na feira, a renda da \"muié rendá\", o mandacaru, a devoção ao padim, a travessia do Rio São Francisco e a presença de figuras literárias como a vida Severina formam um retrato amplo da resistência e da inventividade cultural sertaneja.",
+    "Na conclusão, a narrativa aproxima dois símbolos de soberania: a \"Asa Branca\" de Gonzaga encontra o pavão da Unidos da Tijuca. Esse encontro final sela a aliança entre a música nordestina e o samba carioca, convertendo o desfile em cerimônia popular de coroação."
+  ],
+  "bastidores": "Com carnavalesco Paulo Barros e presidência de José Fernando Horta de Sousa Vieira, a Unidos da Tijuca apresentou samba de Vadinho, Josemar Manfredini, Jorge Calado, Silas Augusto e Cesinha. A interpretação foi de Bruno Ribas, com bateria regida por mestre Casagrande e primeiro casal de mestre-sala e porta-bandeira Giovanna e Marquinhos.",
+  "na_avenida": [
+    "A Unidos da Tijuca conquistou o título do Grupo Especial de 2012 (1º lugar entre 13 escolas), atingindo impressionantes 299,9 pontos e levando 1 Estandarte de Ouro.",
+    "A escola gabaritou Mestre-Sala e Porta-Bandeira (10.0), Comissão de Frente (10.0) e Harmonia (10.0). Nos demais quesitos, obteve Conjunto (9.97), Evolução (9.97), Bateria (9.97), Enredo (9.97), Samba-Enredo (9.97), Alegorias (9.95) e Fantasias (9.93)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A chegada da realeza ao sertão",
+      "resumo": "Sob a luz da lua, a corte se encanta com o artesanato, as feiras, as rendas e o barro nordestinos."
+    },
+    {
+      "numero": 2,
+      "titulo": "Mandacaru, xote e devoção",
+      "resumo": "O refrão central reúne a flora resistente, a dança do arrasta-pé e a fé sertaneja no padim."
+    },
+    {
+      "numero": 3,
+      "titulo": "Mosaico de clássicos e folclore",
+      "resumo": "As águas do São Francisco e as festas juninas embalam homenagens a Januário e ao cancioneiro de Gonzaga."
+    },
+    {
+      "numero": 4,
+      "titulo": "Asa Branca encontra o pavão",
+      "resumo": "O refrão final anuncia o encontro simbólico entre Luiz Gonzaga e o pavilhão da Unidos da Tijuca."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um exercício engenhoso de intertextualidade musical: as aspas na letra preservam títulos e versos célebres do repertório de Luiz Gonzaga, criando efeito de reconhecimento imediato no público sem sacrificar a métrica e o balanço do samba-enredo. O resultado equilibra sofisticação referencial e canto vibrante.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Unidos da Tijuca 2012",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-da-tijuca/2012/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial Carnaval 2012",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2012/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Unidos da Tijuca",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=unidostijuca#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Nessa viagem arretada",
+        "\"Lua\" clareia a inspiração",
+        "Vejo a realeza encantada",
+        "Com as belezas do sertão!",
+        "\"Chuva, sol\" Meu olhar",
+        "Brilhou em terra distante",
+        "Ai que visão deslumbrante, se avexe não!",
+        "Muié rendá é rendeira",
+        "E no tempero da feira",
+        "O barro, o mestre, a criação!"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Mandacaru a flor do cangaço...",
+        "Tem \"xote menina\" nesse arrasta pé",
+        "Oh! Meu padim, santo abençoado",
+        "É promessa eu pago, me guia na fé"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Em cada estação, a \"triste partida\"",
+        "Eu vi no caminho vida Severina",
+        "À margem do Chico espantei o mal",
+        "Bordando o folclore raiz cultural...",
+        "Simbora que a noite já vem, \"saudades do meu São João\"",
+        "\"Respeita véio Januário, seus oito baixo tinhoso que só\"",
+        "\"Numa serenata\" feliz vou cantar",
+        "No meu pé de serra festejo ao luar...",
+        "Tijuca a luz do arauto anuncia",
+        "Na carruagem da folia, hoje tem coroação!"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "A minha emoção vai te convidar",
+        "Canta Tijuca vem comemorar",
+        "\"Inté Asa Branca\" encontra o pavão",
+        "Pra coroar o \"rei do sertão\""
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "ut12-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Lua",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Luar do Sertão / Lua",
+      "texto": [
+        "A imagem destacada entre aspas inaugura a série de referências diretas ao universo poético de Luiz Gonzaga, cuja obra consagrou a noite iluminada do sertão."
+      ]
+    },
+    {
+      "id": "ut12-2",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "sertão",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "sertao",
+      "titulo": "Sertão",
+      "texto": [
+        "Território físico e simbólico do interior nordestino, marcado pela paisagem semiárida, por forte religiosidade popular e por rica tradição musical e artesanal."
+      ]
+    },
+    {
+      "id": "ut12-3",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Muié rendá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "As rendeiras nordestinas",
+      "texto": [
+        "Referência ao ofício tradicional das rendeiras e à cantiga popular ligada ao imaginário do cangaço, incorporada ao mosaico cultural da feira sertaneja."
+      ]
+    },
+    {
+      "id": "ut12-4",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Mandacaru",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "mandacaru",
+      "titulo": "Mandacaru",
+      "texto": [
+        "Cacto emblemático da caatinga nordestina, símbolo de resistência à seca e personagem recorrente no cancioneiro de Luiz Gonzaga."
+      ]
+    },
+    {
+      "id": "ut12-5",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "padim",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Padim Ciço",
+      "texto": [
+        "Tratamento carinhoso dado pelos romeiros ao Padre Cícero Romão Batista, figura central da religiosidade popular nordestina em Juazeiro do Norte."
+      ]
+    },
+    {
+      "id": "ut12-6",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "vida Severina",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Eco de João Cabral",
+      "texto": [
+        "A expressão evoca o clássico poema \"Morte e Vida Severina\", de João Cabral de Melo Neto, ampliando o diálogo do samba com a literatura nordestina."
+      ]
+    },
+    {
+      "id": "ut12-7",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Chico",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Rio São Francisco",
+      "texto": [
+        "Carinhosamente chamado de Velho Chico, o rio é eixo vital e cultural do Nordeste, cercado por lendas e tradições ribeirinhas."
+      ]
+    },
+    {
+      "id": "ut12-8",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "véio Januário",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Januário dos Santos",
+      "texto": [
+        "Pai de Luiz Gonzaga e célebre tocador de sanfona de oito baixos em Exu (PE), homenageado diretamente na citação à canção \"Respeita Januário\"."
+      ]
+    },
+    {
+      "id": "ut12-9",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "pavão",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Símbolo da Unidos da Tijuca",
+      "texto": [
+        "O pavão, ave-símbolo da agremiação do Borel, encontra a Asa Branca de Gonzaga para selar a homenagem e a coroação no desfecho do desfile."
+      ]
+    }
+  ]
+}

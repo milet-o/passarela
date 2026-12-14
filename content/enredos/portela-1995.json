@@ -1,0 +1,201 @@
+{
+  "id": "portela-1995",
+  "status": "anotado",
+  "compositores_full": "Noca da Portela, Colombo e Gelson",
+  "subtitulo_editorial": "Um clássico da Sapucaí em homenagem à história do carnaval carioca",
+  "resumo_curto": "Vice-campeã do Grupo Especial de 1995 com 299,5 pontos e 3 Estandartes de Ouro, a Portela emocionou a avenida celebrando o próprio carnaval carioca em 'Gosto que me enrosco'.",
+  "narrador": "Um sambista portelense apaixonado que convoca a memória do carnaval carioca da Praça Onze e abre alas para a passagem triunfal da Portela.",
+  "tese_ensaio": [
+    "No carnaval de 1995, a Portela apresentou um enredo metalinguístico e afetivo: 'Gosto que me enrosco', assinado pelo carnavalesco José Félix. Em vez de recorrer a um tema distante, a escola de Madureira celebrou a própria genealogia da festa carioca — de seus antecedentes populares e bailes de salão até o esplendor contemporâneo dos desfiles.",
+    "A letra do samba é um modelo de síntese e emoção. A primeira estrofe estabelece a vocação festiva do Rio de Janeiro, evoca a chegada histórica do carnaval pelo mar e invoca Zé Pereira batendo seu bumbo para fazer Madureira sonhar. Em seguida, o refrão central — curto, sedutor e imediato — converte o título do enredo em declaração de amor: 'Gosto que me enrosco de você, amor'.",
+    "Na segunda parte, o samba percorre o mapa nostálgico da folia carioca: Praça Onze, Deixa Falar, ranchos, blocos, cordões, Pierrô e Colombina, confete, serpentina, bondes e as antigas Sociedades Carnavalescas. Todo esse repertório afetivo deságua no fecho apoteótico em que a Portela pede passagem como 'voz que não se cala', consagrando um dos maiores desfiles da história moderna da azul e branco."
+  ],
+  "bastidores": "Carnavalesco: José Félix. Presidência: Luís Carlos Scafura. Samba-enredo composto por Noca da Portela, Colombo e Gelson, defendido na avenida por Rixxa e Carlinhos de Pilares. Bateria dirigida por Mug da Portela e primeiro casal de mestre-sala e porta-bandeira formado por Andréia Machado e Jerônimo.",
+  "na_avenida": [
+    "A Portela conquistou o vice-campeonato do Grupo Especial de 1995 com 299,5 pontos — apenas meio ponto atrás da campeã Imperatriz Leopoldinense — entre 18 escolas, arrebatando 3 Estandartes de Ouro.",
+    "Na apuração oficial, a águia de Madureira gabaritou sete dos dez quesitos (mestre-sala e porta-bandeira, comissão de frente, fantasias, enredo, harmonia, samba-enredo e bateria), obtendo 9,9 em alegorias e adereços, 9,9 em conjunto e 9,8 em evolução."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O Rio Abre as Portas pra Folia",
+      "resumo": "A chegada do carnaval pelo mar, a raiz poética do samba e o bumbo de Zé Pereira anunciando Madureira."
+    },
+    {
+      "numero": 2,
+      "titulo": "Declaração de Amor",
+      "resumo": "Refrão central que transforma o título do enredo em enlaço passional e perfume de carnaval."
+    },
+    {
+      "numero": 3,
+      "titulo": "Nostalgia da Praça Onze",
+      "resumo": "Evocação do Deixa Falar, ranchos, blocos, cordões, Pierrô e Colombina, confete, serpentina, bondes e Sociedades."
+    },
+    {
+      "numero": 4,
+      "titulo": "A Passagem da Portela",
+      "resumo": "O fecho em forma de marcha-enredo que pede passagem para a voz eterna da azul e branco."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Amplamente celebrado como um dos maiores sambas da década de 1990, 'Gosto que me enrosco' brilha pela simplicidade cristalina e pela melodia contagiante. A sucessão de imagens históricas na segunda parte flui com naturalidade absoluta, sem soar como lista escolar, e a retomada do 'Abram alas' no desfecho estabelece um arco perfeito entre o passado das primeiras marchas e a majestade portelense na Sapucaí.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1995",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1995/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1995",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1995/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "É carnaval",
+        "O Rio abre as portas pra folia",
+        "É tempo de sambar",
+        "Mostrar ao mundo a nossa alegria",
+        "Veio bailando pelo mar",
+        "E de lá pra cá nasceu essa magia",
+        "Samba, que me faz feliz",
+        "Em sua raiz tem arte e poesia",
+        "Bate o bumbo, lá vem Zé Pereira",
+        "E faz Madureira de novo sonhar",
+        "A Portela não é brincadeira",
+        "Sacode a poeira, faz o povo delirar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Gosto que me enrosco de você, amor",
+        "Me joga seu perfume, hoje eu tô que tô"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Praça Onze, berço das nossas fantasias",
+        "Deixa Falar deixou no peito a nostalgia",
+        "Dos ranchos, blocos e cordões",
+        "Dos mascarados nos salões",
+        "Pierrot beijando a Colombina",
+        "Chuva de confete e serpentina",
+        "Dos bondes ficou a saudade",
+        "Ah! Que saudade do luxo das Sociedades"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Abram alas, deixa a Portela passar",
+        "É voz que não se cala",
+        "É canto de alegria no ar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt95-1",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Zé Pereira",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Tradição do bumbo carnavalesco",
+      "texto": [
+        "Referência ao sapateiro português José Nogueira de Azevedo Paredes, que no século XIX popularizou no Rio de Janeiro o cortejo de tambores e bumbos conhecido como Zé Pereira."
+      ]
+    },
+    {
+      "id": "pt95-2",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Madureira",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Território da águia",
+      "texto": [
+        "Bairro da Zona Norte carioca associado historicamente à identidade da Portela e ao coração cultural do subúrbio do Rio."
+      ]
+    },
+    {
+      "id": "pt95-3",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Gosto que me enrosco",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O título como refrão passional",
+      "texto": [
+        "A expressão popular que dá nome ao enredo resume a entrega sensual e lúdica do folião ao carnaval e à própria escola."
+      ]
+    },
+    {
+      "id": "pt95-4",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Praça Onze",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Berço do carnaval carioca",
+      "texto": [
+        "Antiga praça da região central do Rio onde se consolidaram o samba urbano e os primeiros desfiles das escolas antes das reformas urbanísticas da década de 1940."
+      ]
+    },
+    {
+      "id": "pt95-5",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Deixa Falar",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Pioneirismo das escolas de samba",
+      "texto": [
+        "Bloco carnavalesco fundado no Estácio em 1928, tradicionalmente lembrado na historiografia da folia como marco inaugural da expressão 'escola de samba'."
+      ]
+    },
+    {
+      "id": "pt95-6",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "ranchos, blocos e cordões",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Genealogia da festa de rua",
+      "texto": [
+        "Agremiações populares que antecederam e influenciaram a estrutura organizacional, musical e alegórica das escolas de samba cariocas."
+      ]
+    },
+    {
+      "id": "pt95-7",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Pierrot beijando a Colombina",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Ícones dos bailes de salão",
+      "texto": [
+        "Personagens clássicos da commedia dell'arte italiana que se tornaram símbolos românticos e recorrentes das marchinhas e fantasias do carnaval brasileiro."
+      ]
+    },
+    {
+      "id": "pt95-8",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "Sociedades",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "As Grandes Sociedades",
+      "texto": [
+        "Clubes carnavalescos fundados a partir do século XIX que introduziram no Rio os préstitos alegóricos luxuosos e a sátira política nos carros."
+      ]
+    }
+  ]
+}

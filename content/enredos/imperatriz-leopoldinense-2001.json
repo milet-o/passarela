@@ -1,0 +1,203 @@
+{
+  "id": "imperatriz-leopoldinense-2001",
+  "status": "anotado",
+  "compositores_full": "Guga, Tuninho Professor e Marquinho Lessa",
+  "subtitulo_editorial": "Com nota 10 em todos os quesitos, a Imperatriz faz a rota histórica da cana-de-açúcar e da cachaça em desfile impecável",
+  "resumo_curto": "Campeã absoluta do Grupo Especial em 2001 com 300,0 pontos (nota 10 em todos os dez quesitos) e 1 Estandarte de Ouro, a Imperatriz Leopoldinense celebrou a cana-de-açúcar e a aguardente brasileira.",
+  "narrador": "Brincante leopoldinense que acompanha a travessia mundial da cana-de-açúcar até sua consagração nas festas, na história e no samba brasileiro.",
+  "tese_ensaio": [
+    "No carnaval de 2001, a carnavalesca Rosa Magalhães transformou um produto agrícola central da história brasileira — a cana-de-açúcar — em um enredo elegante, bem-humorado e erudito. A letra do samba acompanha esse trajeto global desde o cultivo propagado pelos árabes, passando pelo fracasso na Europa e pelo luxo veneziano, até o encontro definitivo com o solo fértil do Brasil colonial.",
+    "A narrativa então desloca o olhar do açúcar exportado para a cachaça popular. Dos engenhos da Bahia e de Pernambuco ao mercado do ouro em Paraty, a aguardente atravessa garimpos e conspirações políticas como a Inconfidência Mineira. O salto afetivo final é primoroso: a cachaça vira homenagem a Carlos Cachaça, cofundador da Mangueira, selando a fraternidade entre coirmãs do carnaval carioca.",
+    "Na Marquês de Sapucaí, a Imperatriz Leopoldinense viveu uma noite histórica de perfeição técnica. A escola conquistou o tricampeonato consecutivo com 300,0 pontos possíveis — gabaritando literalmente todos os dez quesitos do regulamento — e ainda levou um Estandarte de Ouro."
+  ],
+  "bastidores": "Assinado pela carnavalesca Rosa Magalhães sob presidência de Wagner Tavares de Araújo. O samba-enredo foi composto por Guga, Tuninho Professor e Marquinho Lessa e defendido por Paulo Costa Alves (Paulinho Mocidade). A bateria foi comandada por Beto e Paulão, e o casal de mestre-sala e porta-bandeira foi Maria Helena e Chiquinho.",
+  "na_avenida": [
+    "A Imperatriz Leopoldinense sagrou-se campeã do Grupo Especial de 2001, entre 14 escolas, alcançando a pontuação máxima de 300,0 pontos e conquistando 1 Estandarte de Ouro.",
+    "No mapa oficial de notas, a agremiação obteve 10,0 em todos os dez quesitos avaliados: Mestre-Sala e Porta-Bandeira, Comissão de Frente, Fantasias, Alegorias, Conjunto, Enredo, Evolução, Harmonia, Samba-Enredo e Bateria."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Rota antiga da cana até o Brasil",
+      "resumo": "Acompanha o percurso árabe, a passagem por Veneza e a implantação dos engenhos coloniais na Bahia e em Pernambuco."
+    },
+    {
+      "numero": 2,
+      "titulo": "A doçura no ritmo do ganzá",
+      "resumo": "O refrão central convoca o balanço doce e percussivo da cana moída na pancada do ganzá."
+    },
+    {
+      "numero": 3,
+      "titulo": "Paraty, Inconfidência e Carlos Cachaça",
+      "resumo": "Mostra a aguardente nos caminhos do ouro, na política mineira e como tributo afetivo ao baluarte mangueirense."
+    },
+    {
+      "numero": 4,
+      "titulo": "Brinde verde-e-branco",
+      "resumo": "O refrão final oferece a cachaça com as cores da Imperatriz e transforma o gesto popular de brindar em chegada triunfal."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba é um modelo de leveza, inteligência narrativa e malemolência. Em vez de recorrer a hipérboles solenes, os compositores constroem cenas enxutas e irônicas ('Apesar dos cruzados plantarem / A cana na Europa não vingou', 'Pra garimpar, birita tem'), rematadas por um refrão final contagiante que se vale da expressão popular 'Passa a régua e dá pro santo'.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Imperatriz Leopoldinense 2001",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/2001/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 2001",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2001/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da Imperatriz",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperatriz#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Cana-caiana,",
+        "Cultura que o árabe propagou",
+        "Apesar dos cruzados plantarem,",
+        "A cana na Europa não vingou",
+        "Mas conta a história que em Veneza",
+        "O açúcar foi pra mesa da nobreza",
+        "Virou negócio no Brasil, trazida de além-mar",
+        "E, nesta terra, o que se planta dá",
+        "Gira o engenho pra sinhô, Bahia faz girar",
+        "E, em Pernambuco, o escravo vai cantar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Quero vê descê o suco até melá",
+        "Na pancada doce do ganzá"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Pinga...",
+        "Olha a cana virando aguardente",
+        "No mercado do ouro atraente",
+        "Paraty espalhou a bebida",
+        "Pra garimpar, birita tem",
+        "Na Inconfidência foi preferida",
+        "Pra festejar, o que é que tem?",
+        "Tem Carlos Cachaça, não leve a mal",
+        "Taí a verde-e-rosa em meu carnaval"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Vem provar minha cachaça, amor ô, ô, ô, ô",
+        "O sabor é verde-e-branco",
+        "Passa a régua e dá pro santo",
+        "Que a Imperatriz chegou"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "il01-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Cana-caiana",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Variedade tradicional de cana",
+      "texto": [
+        "A cana-caiana é uma das variedades mais conhecidas na história da lavoura brasileira, abrindo o desfile e o próprio título do enredo."
+      ]
+    },
+    {
+      "id": "il01-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Veneza",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O açúcar como artigo de luxo",
+      "texto": [
+        "Na Idade Média e no Renascimento, Veneza controlou grande parte do comércio europeu de açúcar vindo do Mediterrâneo oriental, vendendo-o como especiaria rara às elites."
+      ]
+    },
+    {
+      "id": "il01-3",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Gira",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Gira",
+      "texto": [
+        "No verso, o verbo evoca o movimento circular das moendas do engenho e também reverbera o léxico ritual de giro e transe presente na cultura afro-brasileira."
+      ],
+      "glossario_id": "gira"
+    },
+    {
+      "id": "il01-4",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "ganzá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Ganzá",
+      "texto": [
+        "Instrumento de percussão em forma de tubo metálico preenchido com sementes ou esferas, muito presente no coco, no maracatu e no samba nordestino e carioca."
+      ],
+      "glossario_id": "ganza"
+    },
+    {
+      "id": "il01-5",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "Paraty",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Paraty e a rota do ouro",
+      "texto": [
+        "Cidade portuária fluminense que se tornou entreposto fundamental na ligação entre Minas Gerais e o Atlântico e centro célebre de produção artesanal de cachaça."
+      ]
+    },
+    {
+      "id": "il01-6",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Inconfidência",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Inconfidência Mineira",
+      "texto": [
+        "Movimento conspiratório ocorrido em Minas Gerais no final do século XVIII; o samba lembra a presença da aguardente brasileira como bebida cotidiana e de brindes naquele contexto."
+      ]
+    },
+    {
+      "id": "il01-7",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "Carlos Cachaça",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Homenagem a Carlos Cachaça",
+      "texto": [
+        "Carlos Moreira de Castro, um dos fundadores e grandes poetas da Estação Primeira de Mangueira. Seu apelido permite ao samba encerrar a estrofe em gesto gentil à coirmã verde-e-rosa."
+      ]
+    },
+    {
+      "id": "il01-8",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Passa a régua e dá pro santo",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Expressão popular de botequim",
+      "texto": [
+        "Dito cotidiano ligado ao ato de nivelar o copo e verter um gole em homenagem ao santo. No refrão final, mistura irreverência, religiosidade popular e triunfo."
+      ]
+    }
+  ]
+}

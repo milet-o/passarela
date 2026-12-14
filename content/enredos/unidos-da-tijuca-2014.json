@@ -1,0 +1,206 @@
+{
+  "id": "unidos-da-tijuca-2014",
+  "status": "anotado",
+  "compositores_full": "Gustavinho Oliveira, Fadico, Caio Alves e Rafael dos Santos",
+  "subtitulo_editorial": "Da agilidade animal às pistas de Fórmula 1, a velocidade conduz à homenagem a Ayrton Senna",
+  "resumo_curto": "Campeã do Grupo Especial em 2014 com 299,4 pontos, a Unidos da Tijuca celebrou o universo da velocidade até consagrar Ayrton Senna na reta final do desfile.",
+  "narrador": "Um torcedor e narrador tijucano que acompanha a largada, percorre as múltiplas expressões da velocidade e anuncia a chegada do campeão.",
+  "tese_ensaio": [
+    "Em \"Acelera, Tijuca\", Paulo Barros propôs um enredo de ritmo vertiginoso que organiza a noção de velocidade em camadas distintas: da natureza animal à era da internet, da cultura pop televisiva às pistas do automobilismo. O samba acompanha essa progressão como uma corrida narrada ao vivo, na qual cada estrofe funciona como uma nova volta rumo à linha de chegada.",
+    "A letra recorre a referências populares imediatas para sustentar a leveza e a comunicabilidade do tema. A menção ao pit stop, à \"corrida maluca\" com o vigarista que roda na pista e ao calhambeque criam um painel acessível e visualmente traduzível na Avenida, preparando o terreno para a virada emotiva da última parte.",
+    "O clímax dramático reserva o ponto alto do enredo para Ayrton Senna, tratado como \"gênio talento imortal\" que traz a bandeira do país. Ao transformar a competição em metáfora da própria disputa carnavalesca, o samba alinha a ambiguidade festiva do esporte à busca pelo campeonato da Unidos da Tijuca."
+  ],
+  "bastidores": "Assinado pelo carnavalesco Paulo Barros sob a presidência de José Fernando Horta de Sousa Vieira, o desfile contou com samba de Gustavinho Oliveira, Fadico, Caio Alves e Rafael dos Santos. O intérprete Tinga estreou a condução vocal do carro de som tijucano, apoiado pela bateria de mestre Casagrande e pelo primeiro casal de mestre-sala e porta-bandeira Rute e Julinho.",
+  "na_avenida": [
+    "A Unidos da Tijuca conquistou o título do Grupo Especial de 2014 (1º lugar entre 12 escolas), com 299,4 pontos no total final. A escola não levou Estandarte de Ouro naquela edição, mas sustentou regularidade decisiva ao longo da apuração.",
+    "O quesito mais alto da agremiação na planilha foi Samba-Enredo (9.83), seguido por Mestre-Sala e Porta-Bandeira (9.78), Enredo (9.72), Evolução (9.72) e Bateria (9.72), além de Conjunto (9.68), Fantasias (9.65), Harmonia (9.65), Alegorias (9.62) e Comissão de Frente (9.60)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Largada: da natureza à era digital",
+      "resumo": "O samba anuncia a partida e percorre formas de velocidade que vão da agilidade animal até a internet e os boxes do automobilismo."
+    },
+    {
+      "numero": 2,
+      "titulo": "A corrida maluca no samba",
+      "resumo": "O refrão do meio brinca com personagens de trapaça e humor, mantendo a cadência leve da disputa na pista."
+    },
+    {
+      "numero": 3,
+      "titulo": "Limites superados e a chegada do gênio",
+      "resumo": "Atletas e memórias motorizadas abrem passagem para a consagração de Ayrton Senna com a bandeira brasileira."
+    },
+    {
+      "numero": 4,
+      "titulo": "Bandeirada final da Tijuca",
+      "resumo": "O refrão principal convoca a comunidade a acelerar rumo à vitória em nome do ídolo nacional."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba aposta em construção linear e altamente cinética, com verbos de comando e movimento (\"Libere\", \"Acelera\", \"Voando baixo\") que empurram a melodia para a frente. O vocabulário mistura jargão esportivo, humor coloquial e apelo patriótico, garantindo leitura instantânea mesmo em andamento acelerado.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Unidos da Tijuca 2014",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-da-tijuca/2014/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial Carnaval 2014",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Unidos da Tijuca",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=unidostijuca#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Vai começar",
+        "Libere a pista para a emoção",
+        "Foi dada a partida, prepare o seu coração",
+        "Tijuca, a hora chegou",
+        "Quem será o vencedor?",
+        "Dos animais, agilidade",
+        "A inspirar velocidade",
+        "Impressionante a ousadia",
+        "A internet ultrapassou a energia",
+        "A equipe anunciou, no pit stop o piloto parou"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "E lá vão eles na pura cadência do samba",
+        "Numa corrida maluca repleta de bambas",
+        "Tentando trapacear, deu mole, rodou na pista",
+        "Ficou pra trás o vigarista"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Rompendo barreiras, superam limites",
+        "Atletas buscando o primeiro lugar",
+        "Quando de repente pisando no breque",
+        "Vi no calhambeque alguém acenar",
+        "Na última volta do meu carnaval",
+        "Desponta um gênio talento imortal",
+        "Trazendo nas mãos a bandeira do nosso país",
+        "Na reta, a consagração",
+        "O tema a emocionar",
+        "Lá vem o campeão",
+        "Voando baixo pra vitória alcançar"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Acelera Tijuca, eu vou com você",
+        "Nosso lema é vencer",
+        "Guiando o futuro que um sonho construiu",
+        "Ayrton Senna do Brasil"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "ut14-1",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Dos animais, agilidade",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Velocidade na natureza",
+      "texto": [
+        "O enredo abre sua investigação sobre a velocidade observando o reino animal como primeira referência de agilidade e deslocamento rápido."
+      ]
+    },
+    {
+      "id": "ut14-2",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "A internet",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Velocidade contemporânea",
+      "texto": [
+        "A passagem do mundo físico para o digital traduz a aceleração tecnológica como novo paradigma de tempo na sociedade contemporânea."
+      ]
+    },
+    {
+      "id": "ut14-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "pit stop",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Léxico das pistas",
+      "texto": [
+        "O anglicismo do automobilismo insere a sonoridade das transmissões de corrida dentro da métrica tradicional do samba-enredo."
+      ]
+    },
+    {
+      "id": "ut14-4",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "corrida maluca",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Referência à cultura pop",
+      "texto": [
+        "A expressão evoca as corridas caricatas da animação clássica, dialogando com o humor e a teatralidade característicos dos enredos de Paulo Barros."
+      ]
+    },
+    {
+      "id": "ut14-5",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "repente",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "repente",
+      "titulo": "Repente",
+      "texto": [
+        "No texto do samba, aparece dentro da locução \"de repente\" para marcar uma mudança súbita de ritmo; no glossário cultural, remete também ao canto improvisado nordestino."
+      ]
+    },
+    {
+      "id": "ut14-6",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "calhambeque",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Memória motorizada",
+      "texto": [
+        "O automóvel antigo simboliza o imaginário romântico e popular das estradas brasileiras, criando contraste afetivo com os carros de competição."
+      ]
+    },
+    {
+      "id": "ut14-7",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "talento imortal",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Clímax elegíaco",
+      "texto": [
+        "Sem ainda pronunciar o nome do homenageado, a estrofe prepara o ápice emocional do samba por meio de um epíteto que antecede o refrão final."
+      ]
+    },
+    {
+      "id": "ut14-8",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Ayrton Senna",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Homenagem a Ayrton Senna",
+      "texto": [
+        "Tricampeão mundial de Fórmula 1 falecido em 1994, Ayrton Senna é o nome que encerra o refrão principal, unindo memória esportiva e orgulho nacional no desfile de 2014."
+      ]
+    }
+  ]
+}

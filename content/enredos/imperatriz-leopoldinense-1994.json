@@ -1,0 +1,203 @@
+{
+  "id": "imperatriz-leopoldinense-1994",
+  "status": "anotado",
+  "compositores_full": "Marcio André, Alvinho, Aranha e Alexandre da Imperatriz",
+  "subtitulo_editorial": "O encontro entre a corte francesa e o Brasil indígena na passarela de Rosa Magalhães",
+  "resumo_curto": "Campeã do Grupo Especial de 1994 com 298,5 pontos e 3 Estandartes de Ouro, a Imperatriz Leopoldinense recriou a célebre festa brasileira oferecida à corte francesa em Ruão, no século XVI.",
+  "narrador": "Um indígena brasileiro transportado para a corte francesa de Ruão, que narra com orgulho e lirismo a encenação de sua própria cultura diante da nobreza europeia.",
+  "tese_ensaio": [
+    "Em 1994, sob a direção artística de Rosa Magalhães, a Imperatriz Leopoldinense levou à Marquês de Sapucaí um dos capítulos mais singulares da história cultural do contato entre a América e a Europa: a entrada triunfal de Henrique II e Catarina de Médicis na cidade de Ruão, em 1550, quando marinheiros franceses e dezenas de indígenas brasileiros encenaram uma aldeia às margens do rio Sena. O samba transforma esse episódio diplomático e espetacular em alegoria de encontro civilizatório, invertendo o olhar colonial ao conceder a voz narrativa ao próprio índio.",
+    "A construção poética da letra contrapõe a suntuosidade da corte europeia à autenticidade da floresta, sem cair em maniqueísmo. Ao dizer que chega \"enfeitando esta festa\" e que leva \"a magia da floresta\", o eu lírico assume o papel de protagonista estético do cortejo renascentista. A língua francesa surge pontualmente em refrão e versos-chave — \"Mon amour, c'est si beau\", \"Fraternité, liberté\" — não como submissão ao modelo europeu, mas como ponte sonora que costura os dois mundos dentro da cadência do samba.",
+    "No desfecho, o enredo salta do século XVI para a filosofia iluminista e para o ideário republicano francês. A referência ao \"bom selvagem\" conecta a festa de Ruão aos ensaios de Michel de Montaigne e, mais adiante, à tradição crítica que alimentou os lemas de igualdade e liberdade. Na avenida, a metáfora se fecha na síntese do próprio Carnaval: o guerreiro livre que colore a cidade e transforma a memória histórica em celebração popular."
+  ],
+  "bastidores": "Carnavalesca: Rosa Magalhães. Compositores: Marcio André, Alvinho, Aranha e Alexandre da Imperatriz. Intérprete: Amauri de Paula (Preto Jóia). Direção de bateria: Alberto Guimarães (Beto). Casal de mestre-sala e porta-bandeira: Maria Helena e Chiquinho. Presidente: Marcos José Lourenço Drumond.",
+  "na_avenida": [
+    "A Imperatriz Leopoldinense conquistou o título de campeã do Grupo Especial de 1994, superando outras 15 agremiações ao somar 298,5 pontos. A escola ainda arrematou 3 prêmios Estandarte de Ouro no ano, consolidando a força do projeto visual e técnico de Rosa Magalhães naquela década.",
+    "Na apuração oficial, a verde e branca de Ramos gabaritou (nota 10,0) seis dos dez quesitos: Comissão de Frente, Fantasias, Alegorias e Adereços, Conjunto, Harmonia e Bateria. As menores perdas vieram em Samba-Enredo (9,67), além de pequenas frações em Mestre-Sala e Porta-Bandeira, Enredo e Evolução (todos com 9,83)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A chegada da floresta a Ruão",
+      "resumo": "O narrador se apresenta como força da natureza que leva cor, poesia e fantasia à corte francesa."
+    },
+    {
+      "numero": 2,
+      "titulo": "O encanto bilíngue da dança",
+      "resumo": "Refrão curto que funde expressões francesas e nomes indígenas em ritmo de festa."
+    },
+    {
+      "numero": 3,
+      "titulo": "O Brasil encenado no Sena",
+      "resumo": "Descrição da festa em Ruão, com índios e marujos, e a conexão com o ideário do bom selvagem e da Revolução Francesa."
+    },
+    {
+      "numero": 4,
+      "titulo": "Afirmação final do guerreiro livre",
+      "resumo": "Encerramento em primeira pessoa exaltando força, liberdade e o próprio Carnaval."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinado por Marcio André, Alvinho, Aranha e Alexandre da Imperatriz, o samba aposta em uma melodia elegante e bem desenhada, perfeitamente alinhada ao requinte plástico de Rosa Magalhães. A alternância de versos curtos em português com interpolações francesas cria um balanço singular, culminando na retomada rítmica do último refrão, que resolve a narrativa histórica com impacto popular.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Imperatriz Leopoldinense 1994",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/1994/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1994",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1994/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-Enredo da Imperatriz Leopoldinense",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperatriz#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Hoje, vou colorir toda cidade",
+        "De alma pintada eu vou",
+        "Sou da Corte, a fantasia",
+        "Trago um mundo novo de esplendor",
+        "A magia da floresta, levei",
+        "Enfeitando esta festa, cheguei",
+        "Puro na emoção",
+        "Simples na paixão",
+        "Sonho e poesia em Ruão"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Mon amour, c'est si beau",
+        "Esse jogo, essa dança",
+        "Tabajet, tupinambaux"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "E lá nas margens do Sena",
+        "O Brasil, a imagem de nudez e coragem",
+        "Índios, marujos, enfim",
+        "Misturavam-se assim",
+        "Na mais rica paisagem",
+        "E a platéia no bis",
+        "Com a Imperatriz a delirar",
+        "Na França o bom selvagem",
+        "Deu o tom de igualdade",
+        "Fraternité, liberté"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Sou índio, sou forte",
+        "Sou filho da sorte",
+        "Sou natural",
+        "Sou guerreiro, sou a luz da liberdade",
+        "Carnaval"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "il94-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "De alma pintada",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A pintura corporal como identidade",
+      "texto": [
+        "A imagem remete à pintura corporal indígena, mas a desloca para o plano interior ('alma'), reforçando a pureza e a autenticidade do narrador diante da corte europeia."
+      ]
+    },
+    {
+      "id": "il94-2",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Ruão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A festa brasileira de Ruão (1550)",
+      "texto": [
+        "Cidade da Normandia onde, em outubro de 1550, foi organizada uma grande celebração para a entrada real de Henrique II e Catarina de Médicis. Cerca de cinquenta indígenas brasileiros e dezenas de marinheiros franceses encenaram a vida cotidiana em uma aldeia montada às margens do rio Sena."
+      ]
+    },
+    {
+      "id": "il94-3",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Mon amour, c'est si beau",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Bilinguismo como ponte sonora",
+      "texto": [
+        "A expressão francesa ('Meu amor, é tão belo') traduz o deslumbramento da plateia europeia e funciona como recurso de musicalidade, integrando o francês ao balanço sincopado do samba."
+      ]
+    },
+    {
+      "id": "il94-4",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Tabajet, tupinambaux",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Tupinambás e tabajaras afrancesados",
+      "texto": [
+        "O verso estiliza em grafia afrancesada os nomes dos povos tabajara e tupinambá, que participaram do imaginário da festa descrita no título do enredo."
+      ]
+    },
+    {
+      "id": "il94-5",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "margens do Sena",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O cenário fluvial da encenação",
+      "texto": [
+        "As margens do rio Sena em Ruão serviram de palco à reconstrução cenográfica da aldeia brasileira, completa com árvores pintadas, redes e combates simulados entre grupos indígenas."
+      ]
+    },
+    {
+      "id": "il94-6",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "Imperatriz",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Metaliguagem da agremiação",
+      "texto": [
+        "Ao fundir a plateia renascentista com o delírio provocado pela própria Imperatriz Leopoldinense, o samba cria um duplo plano temporal entre o século XVI e a Sapucaí de 1994."
+      ]
+    },
+    {
+      "id": "il94-7",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "bom selvagem",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O mito do bom selvagem",
+      "texto": [
+        "Conceito filosófico europeu que ganhou força a partir de relatos sobre os povos americanos — incluindo o ensaio 'Dos Canibais', de Montaigne, inspirado no encontro de Ruão — e que mais tarde influenciaria o pensamento iluminista."
+      ]
+    },
+    {
+      "id": "il94-8",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "Fraternité, liberté",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ecos do lema republicano francês",
+      "texto": [
+        "Os compositores vinculam o encontro de culturas ao ideário de fraternidade e liberdade associado à Revolução Francesa, encerrando a estrofe com uma ponte conceitual entre a América indígena e a modernidade política europeia."
+      ]
+    }
+  ]
+}
