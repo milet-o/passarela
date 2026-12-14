@@ -363,6 +363,9 @@ def main() -> int:
             "historico_enriquecido": bool(
                 doc.get("linha_do_tempo") or doc.get("imprensa_historica") or doc.get("galeria_historica")
             ),
+            "fotos_count": len(doc.get("galeria_historica") or []),
+            "imprensa_count": len(doc.get("imprensa_historica") or []),
+            "timeline_count": len(doc.get("linha_do_tempo") or []),
         }
 
     if all_errors:

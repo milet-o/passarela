@@ -5580,3 +5580,226 @@ a:hover {
     font-size: 1.4rem;
   }
 }
+
+/* ---------------- VITRINE DE ENREDOS HISTÓRICOS (ABA ENREDOS) ---------------- */
+.tem-historic-showcase {
+  padding: 20px 22px;
+  border-top: 3px solid #92400e;
+  background: linear-gradient(180deg, #fffdf8 0%, var(--surface) 140px);
+}
+
+.tem-hist-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.tem-hist-kicker {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #fde68a;
+  color: #1c1917;
+  margin-bottom: 6px;
+}
+
+.tem-hist-header h2 {
+  margin: 0 0 4px;
+  font-size: 1.35rem;
+}
+
+.tem-hist-search-wrap {
+  min-width: 260px;
+  flex: 0 1 320px;
+}
+
+.tem-hist-search-wrap input {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.88rem;
+}
+
+.tem-hist-decade-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.tem-hist-pill {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.15s ease;
+}
+
+.tem-hist-pill span {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  opacity: 0.78;
+}
+
+.tem-hist-pill:hover {
+  border-color: #92400e;
+  color: #1c1917;
+}
+
+.tem-hist-pill.active {
+  background: #1c1917;
+  border-color: #1c1917;
+  color: #fde68a;
+}
+
+.tem-hist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.tem-hist-card {
+  appearance: none;
+  text-align: left;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 13px 14px;
+  background: var(--surface);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.tem-hist-card:hover {
+  border-color: #92400e;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(28, 25, 23, 0.08);
+}
+
+.tem-hist-card.is-flagship {
+  background: #fffaf0;
+  border-color: #d97706;
+}
+
+.tem-hist-top {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.76rem;
+}
+
+.tem-hist-year {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--crimson);
+}
+
+.tem-hist-school {
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.tem-hist-pos {
+  margin-left: auto;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+  border: 1px solid var(--border);
+}
+
+.tem-hist-pos.is-champ {
+  background: var(--ochre-soft);
+  color: var(--ochre-ink);
+  border-color: rgba(154, 99, 0, 0.35);
+}
+
+.tem-hist-title {
+  margin: 0;
+  font-family: var(--font-serif, "Source Serif 4", Georgia, serif);
+  font-size: 0.98rem;
+  line-height: 1.28;
+  color: var(--ink);
+}
+
+.tem-hist-sub {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.38;
+  color: var(--ink-muted);
+  flex: 1;
+}
+
+.tem-hist-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 2px;
+}
+
+.tem-hist-chip {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+  border: 1px solid var(--border);
+}
+
+.tem-hist-chip.is-flagship {
+  background: #fde68a;
+  color: #1c1917;
+  border-color: #f59e0b;
+}
+
+.tem-hist-foot {
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 1024px) {
+  .tem-hist-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .tem-historic-showcase {
+    padding: 16px;
+  }
+  .tem-hist-grid {
+    grid-template-columns: 1fr;
+  }
+  .tem-hist-search-wrap {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+}

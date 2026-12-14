@@ -54,6 +54,10 @@
     onlyDossier: false,
     onlyChamps: false,
     onlyManual: false,
+    onlyHistoric: false,
+    histDecade: "",
+    histQuery: "",
+    histShowAll: false,
     sort: "year_desc",
     page: 1,
     chartMode: "religioso", // religioso | temas
@@ -162,6 +166,7 @@
       if (temState.onlyDossier && !r.has_dossier) return false;
       if (temState.onlyChamps && !r.is_campea) return false;
       if (temState.onlyManual && r.confianca !== "auditado_manual") return false;
+      if (temState.onlyHistoric && !window.ENREDOS_EDITORIAL?.index?.[r.id]?.historico_enriquecido) return false;
       if (qNorm) {
         const hay = normSearch(`${r.enredo} ${r.school} ${r.tema_principal} ${r.camada_religiosa} ${r.justificativa || ""}`);
         if (!hay.includes(qNorm)) return false;
@@ -399,6 +404,130 @@
         })
         .join("")}
     </div>`;
+  }
+
+  const HIST_DECADE_BUCKETS = [
+    { key: "", label: "Todos" },
+    { key: "2000s", label: "2000s", match: (y) => y >= 2000 && y <= 2009 },
+    { key: "1990s", label: "1990s", match: (y) => y >= 1990 && y <= 1999 },
+    { key: "1980s", label: "1980s", match: (y) => y >= 1980 && y <= 1989 },
+    { key: "1970s", label: "1970s", match: (y) => y >= 1970 && y <= 1979 },
+    { key: "1960s", label: "1960s", match: (y) => y >= 1960 && y <= 1969 },
+    { key: "1950s", label: "1950s", match: (y) => y >= 1950 && y <= 1959 },
+    { key: "1930s_40s", label: "1930s–40s", match: (y) => y >= 1930 && y <= 1949 },
+  ];
+
+  function getHistoricEntries(data) {
+    const edIdx = window.ENREDOS_EDITORIAL?.index || {};
+    const list = (data.enredos || [])
+      .filter((r) => Boolean(edIdx[r.id]?.historico_enriquecido))
+      .map((r) => ({ rec: r, meta: edIdx[r.id] }));
+
+    list.sort((a, b) => {
+      if (a.rec.id === "beija-flor-de-nilopolis-1989") return -1;
+      if (b.rec.id === "beija-flor-de-nilopolis-1989") return 1;
+      return b.rec.year - a.rec.year || a.rec.school.localeCompare(b.rec.school, "pt-BR");
+    });
+    return list;
+  }
+
+  function renderHistoricGridHtml(entries) {
+    const qNorm = normSearch(temState.histQuery.trim());
+    const bucket = HIST_DECADE_BUCKETS.find((b) => b.key === temState.histDecade);
+    const filtered = entries.filter(({ rec, meta }) => {
+      if (bucket && bucket.match && !bucket.match(rec.year)) return false;
+      if (qNorm) {
+        const hay = normSearch(`${rec.enredo} ${rec.school} ${rec.year} ${meta.subtitulo_editorial || ""}`);
+        if (!hay.includes(qNorm)) return false;
+      }
+      return true;
+    });
+
+    const isFiltered = Boolean(temState.histDecade || qNorm);
+    const limit = isFiltered || temState.histShowAll ? filtered.length : 12;
+    const visible = filtered.slice(0, limit);
+
+    if (!visible.length) {
+      return `<p class="empty-cell" style="padding:18px 0;">Nenhum dossiê histórico encontrado para esse filtro.</p>`;
+    }
+
+    const cardsHtml = visible
+      .map(({ rec, meta }) => {
+        const isFlagship = rec.id === "beija-flor-de-nilopolis-1989";
+        const badges = [];
+        if (isFlagship) badges.push('<span class="tem-hist-chip is-flagship">Modelo-base</span>');
+        if (meta.fotos_count > 0) badges.push(`<span class="tem-hist-chip">${meta.fotos_count} foto${meta.fotos_count > 1 ? "s" : ""}</span>`);
+        if (meta.imprensa_count > 0) badges.push(`<span class="tem-hist-chip">${meta.imprensa_count} jornal${meta.imprensa_count > 1 ? "is" : ""}</span>`);
+        if (meta.ann_count > 0) badges.push(`<span class="tem-hist-chip">${meta.ann_count} notas</span>`);
+
+        const posLabel = rec.is_campea ? "Campeã" : rec.posicao != null ? `${rec.posicao}º lugar` : "";
+
+        return `<button type="button" class="tem-hist-card${isFlagship ? " is-flagship" : ""}" data-open-enredo="${esc(rec.id)}">
+          <div class="tem-hist-top">
+            <span class="tem-hist-year">${rec.year}</span>
+            <span class="tem-hist-school">${esc(rec.school)}</span>
+            ${posLabel ? `<span class="tem-hist-pos${rec.is_campea ? " is-champ" : ""}">${esc(posLabel)}</span>` : ""}
+          </div>
+          <h3 class="tem-hist-title">${esc(rec.enredo)}</h3>
+          ${meta.subtitulo_editorial ? `<p class="tem-hist-sub">${esc(meta.subtitulo_editorial)}</p>` : ""}
+          <div class="tem-hist-badges">${badges.join("")}</div>
+        </button>`;
+      })
+      .join("");
+
+    const footerHtml =
+      !isFiltered && filtered.length > 12
+        ? `<div class="tem-hist-foot">
+            <button type="button" class="btn-secondary" id="btnTemHistToggleAll">
+              ${temState.histShowAll ? "Recolher vitrine (mostrar 12)" : `Ver todos os ${filtered.length} dossiês históricos`}
+            </button>
+          </div>`
+        : isFiltered
+          ? `<div class="tem-hist-foot"><span class="pct-sub">Mostrando ${filtered.length} de ${entries.length} dossiês históricos</span></div>`
+          : "";
+
+    return `<div class="tem-hist-grid">${cardsHtml}</div>${footerHtml}`;
+  }
+
+  function buildHistoricShowcaseHtml(data) {
+    const entries = getHistoricEntries(data);
+    if (!entries.length) return "";
+
+    const totalFotos = entries.reduce((acc, x) => acc + (x.meta.fotos_count || 0), 0);
+    const totalImprensa = entries.reduce((acc, x) => acc + (x.meta.imprensa_count || 0), 0);
+
+    const pillsHtml = HIST_DECADE_BUCKETS.map((b) => {
+      const cnt = b.match ? entries.filter((x) => b.match(x.rec.year)).length : entries.length;
+      if (b.key && cnt === 0) return "";
+      const active = temState.histDecade === b.key ? "active" : "";
+      return `<button type="button" class="tem-hist-pill ${active}" data-hist-decade="${esc(b.key)}">${esc(b.label)} <span>${cnt}</span></button>`;
+    }).join("");
+
+    return `<article class="data-panel tem-panel-gap tem-historic-showcase" id="temHistoricShowcase">
+      <header class="tem-hist-header">
+        <div>
+          <span class="tem-hist-kicker">Acervo Especial · 1932–2009</span>
+          <h2>Enredos Históricos</h2>
+          <p class="panel-desc">Explore todos os <strong>${entries.length}</strong> dossiês históricos enriquecidos com linha do tempo, <strong>${fmtInt(totalFotos)}</strong> fotos de licença aberta e <strong>${fmtInt(totalImprensa)}</strong> registros na Hemeroteca Digital.</p>
+        </div>
+        <div class="tem-hist-search-wrap">
+          <input type="search" id="temHistSearch" value="${esc(temState.histQuery)}" placeholder="Buscar nos históricos (ex.: Ratos, Kizomba, Aquarela…)" autocomplete="off">
+        </div>
+      </header>
+      <div class="tem-hist-decade-pills" role="group" aria-label="Filtrar enredos históricos por década">
+        ${pillsHtml}
+      </div>
+      <div id="temHistoricGridWrap">${renderHistoricGridHtml(entries)}</div>
+    </article>`;
+  }
+
+  function updateHistoricShowcase(container, data) {
+    const wrap = container.querySelector("#temHistoricGridWrap");
+    if (!wrap) return;
+    wrap.innerHTML = renderHistoricGridHtml(getHistoricEntries(data));
+    container.querySelectorAll("[data-hist-decade]").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.histDecade === temState.histDecade);
+    });
   }
 
   function buildLensesComparisonHtml(data) {
@@ -758,6 +887,7 @@
       if (temState.onlyDossier) parts.push("Com dossiê");
       if (temState.onlyChamps) parts.push("Campeãs");
       if (temState.onlyManual) parts.push("Auditados");
+      if (temState.onlyHistoric) parts.push("Dossiês históricos");
       activeFilterPill.textContent = parts.length ? parts.join(" · ") : "Overall (1932–2027)";
     }
 
@@ -777,6 +907,7 @@
     if (temState.onlyDossier) p.set("dossie", "1");
     if (temState.onlyChamps) p.set("campeas", "1");
     if (temState.onlyManual) p.set("auditados", "1");
+    if (temState.onlyHistoric) p.set("historico", "1");
     const s = p.toString();
     return s ? `?${s}` : "";
   }
@@ -810,6 +941,7 @@
     temState.onlyDossier = params.get("dossie") === "1";
     temState.onlyChamps = params.get("campeas") === "1";
     temState.onlyManual = params.get("auditados") === "1";
+    temState.onlyHistoric = params.get("historico") === "1";
     temState.page = 1;
     if (!lens && !params.get("grupo") && !params.get("decada") && !params.get("ano")) {
       temState.presetLens = "geral_1932_2027";
@@ -879,6 +1011,8 @@
       </header>
 
       <section id="temKpiStrip" class="kpi-strip tem-kpi-strip" aria-label="Resumo do recorte temático"></section>
+
+      ${buildHistoricShowcaseHtml(data)}
 
       <article class="data-panel tem-panel-gap">
         <header class="panel-header">
@@ -1037,6 +1171,10 @@
                 <input type="checkbox" id="temOptManual" ${temState.onlyManual ? "checked" : ""}>
                 <span>Auditados manualmente (${fmtInt(data.meta.total_auditados_manual)})</span>
               </label>
+              <label class="toggle-chip">
+                <input type="checkbox" id="temOptHistoric" ${temState.onlyHistoric ? "checked" : ""}>
+                <span>Dossiês históricos (${getHistoricEntries(data).length})</span>
+              </label>
             </div>
           </div>
         </div>
@@ -1138,6 +1276,17 @@
     bindCheck("#temOptDossier", "onlyDossier");
     bindCheck("#temOptChamps", "onlyChamps");
     bindCheck("#temOptManual", "onlyManual");
+    bindCheck("#temOptHistoric", "onlyHistoric");
+
+    const histSearchEl = container.querySelector("#temHistSearch");
+    if (histSearchEl) {
+      let hTimer = null;
+      histSearchEl.addEventListener("input", (e) => {
+        temState.histQuery = e.target.value;
+        clearTimeout(hTimer);
+        hTimer = setTimeout(() => updateHistoricShowcase(container, data), 100);
+      });
+    }
 
     const resetBtn = container.querySelector("#btnTemResetFilters");
     if (resetBtn) {
@@ -1156,6 +1305,7 @@
           onlyDossier: false,
           onlyChamps: false,
           onlyManual: false,
+          onlyHistoric: false,
           sort: "year_desc",
           page: 1,
           expandedRowId: null,
@@ -1189,6 +1339,24 @@
       const presetBtn = e.target.closest("[data-preset-lens]");
       if (presetBtn) {
         applyPresetLens(presetBtn.dataset.presetLens);
+        return;
+      }
+
+      const histDecBtn = e.target.closest("[data-hist-decade]");
+      if (histDecBtn) {
+        temState.histDecade = histDecBtn.dataset.histDecade;
+        updateHistoricShowcase(container, getData());
+        return;
+      }
+
+      const histToggleBtn = e.target.closest("#btnTemHistToggleAll");
+      if (histToggleBtn) {
+        temState.histShowAll = !temState.histShowAll;
+        updateHistoricShowcase(container, getData());
+        if (!temState.histShowAll) {
+          const showcase = container.querySelector("#temHistoricShowcase");
+          if (showcase) showcase.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
         return;
       }
 
