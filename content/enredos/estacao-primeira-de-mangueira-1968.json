@@ -1,55 +1,49 @@
 {
   "id": "estacao-primeira-de-mangueira-1968",
   "status": "anotado",
-  "compositores_full": "Hélio Turco, Darci, Batista e Dico",
-  "subtitulo_editorial": "O bicampeonato da Mangueira em 1968 com 'Samba, festa de um povo' (e nota sobre a letra-fonte)",
-  "resumo_curto": "Campeã do Grupo Especial em 1968 com 125,0 pontos (1º de 10 escolas), a Mangueira levou à avenida o enredo 'Samba, festa de um povo'. Nota editorial: o texto preservado na base-fonte deste registro reproduz a letra de 1967 ('O mundo encantado de Monteiro Lobato').",
-  "narrador": "Na letra preservada pela fonte, um narrador nostálgico que relembra com encantamento infantil a obra literária de Monteiro Lobato.",
+  "compositores_full": "Hélio Turco, Darci, Luís Batista, Dico e Luiz",
+  "subtitulo_editorial": "O hino da Mangueira às origens do samba, da Praça Onze aos cordões",
+  "resumo_curto": "Em 1968, a Estação Primeira de Mangueira celebrou a própria história do samba brasileiro — das batucadas da Praça Onze aos cordões e artistas que levaram o ritmo ao exterior — conquistando o título do Grupo Especial.",
+  "narrador": "Uma voz verde-e-rosa que revisita o nascimento coletivo do samba urbano brasileiro e presta tributo aos seus pioneiros.",
   "tese_ensaio": [
-    "Em 1968, a Estação Primeira de Mangueira conquistou o campeonato do Grupo Especial somando 125,0 pontos entre 10 escolas, com o enredo \"Samba, festa de um povo\", assinado pelo carnavalesco Júlio Matos e samba creditado a Hélio Turco, Darci, Batista e Dico, interpretado por Jamelão e Darci.",
-    "Há, porém, uma divergência documental importante neste registro: a letra reproduzida na fonte importada corresponde integralmente ao samba-enredo do ano anterior, \"O mundo encantado de Monteiro Lobato\" (1967), preservada aqui sem alteração textual para manter fidelidade rigorosa ao briefing.",
-    "Sobre esses versos efetivamente presentes na base, destaca-se o tom lírico e evocativo da memória afetiva da infância: a homenagem a um escritor genial cuja literatura transformou o imaginário brasileiro em um \"sublime relicário de criança\"."
+    "\"Samba, festa de um povo\" é um manifesto de autoafirmação cultural da Estação Primeira de Mangueira. Em vez de retratar apenas um personagem ou episódio da história oficial, o enredo transforma o próprio samba em protagonista da memória nacional.",
+    "A letra traça uma linhagem afetiva que parte do folclore e das canções regionais brasileiras, ganha forma nas batucadas da Praça Onze e nos antigos cordões carnavalescos e culmina na projeção internacional do ritmo por artistas brasileiros.",
+    "Ao celebrar o samba como \"sublime festa de um povo\", a escola reforçava no auge dos anos 1960 a legitimidade estética e histórica da música criada nos morros e subúrbios cariocas."
   ],
-  "bastidores": "Carnavalesco: Júlio Matos. Compositores: Hélio Turco, Darci, Batista e Dico. Intérprete: Jamelão e Darci. Direção de bateria: Waldomiro. Casal de mestre-sala e porta-bandeira: Neide e Delegado. Presidente: Juvenal Lopes.",
+  "bastidores": "Com autoria de Hélio Turco, Darci, Luís Batista, Dico e Luiz, o samba foi cantado na conquista da Mangueira de 1968. (Registro da letra corrigido nesta edição após detecção de duplicidade com o samba de 1967 na raspagem original.)",
   "na_avenida": [
-    "A Estação Primeira de Mangueira terminou em 1º lugar entre 10 escolas no Grupo Especial em 1968, com 125,0 pontos na apuração oficial.",
-    "O resultado garantiu o bicampeonato consecutivo da verde e rosa (1967–1968) sob a presidência de Juvenal Lopes e direção de bateria de Waldomiro."
+    "A Estação Primeira de Mangueira sagrou-se campeã do Grupo Especial em 1968, consolidando sua força histórica na Avenida Presidente Vargas."
   ],
   "setores": [
     {
       "numero": 1,
-      "titulo": "A luz divinal e o mundo encantado",
-      "resumo": "Na letra-fonte registrada, apresenta a imaginação luminosa de um escritor que deslumbrou gerações."
+      "titulo": "Folclore e origens do samba verdadeiro",
+      "resumo": "Abertura apresentando o samba como síntese das tradições musicais brasileiras."
     },
     {
       "numero": 2,
-      "titulo": "Relicário de criança",
-      "resumo": "Terceto curto que transforma a leitura infantil em herança afetiva guardada no coração."
+      "titulo": "A Praça Onze e os antigos cordões",
+      "resumo": "Reverência aos territórios e agremiações fundadoras do carnaval popular carioca."
     },
     {
       "numero": 3,
-      "titulo": "Exaltação às obras e personagens",
-      "resumo": "Celebra a riqueza exuberante da literatura infantil e sua contribuição para o cenário cultural do Brasil."
-    },
-    {
-      "numero": 4,
-      "titulo": "Assinatura de Monteiro Lobato",
-      "resumo": "Encerra explicitando o nome do escritor homenageado na letra preservada pela fonte."
+      "titulo": "Triunfo popular e projeção internacional",
+      "resumo": "Louvor aos artistas que levaram o samba brasileiro além das fronteiras do país."
     }
   ],
-  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
-  "analise_samba": "Analisando estritamente a letra preservada na fonte (que pertence ao enredo mangueirense de 1967), o samba se constrói com vocabulário elevado e tom sentimental. Palavras como \"divinal\", \"relicário\", \"exuberante\" e \"triunfais\" conferem solenidade poética à celebração da literatura infantil, culminando na revelação nominal do homenageado no último verso.",
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do desfile de 1968.",
+  "analise_samba": "Samba de corte clássico e estrutura narrativa muito limpa: seis estrofes bem distribuídas que conduzem da gênese folclórica à memória nostálgica da Praça Onze e encerram em tom de exaltação solene.",
   "fontes": [
     {
-      "label": "Galeria do Samba — Mangueira 1968",
+      "label": "Ficha — Galeria do Samba (Estação Primeira de Mangueira, 1968)",
       "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/1968/"
     },
     {
-      "label": "Galeria do Samba — Resultado 1968",
+      "label": "Resultado oficial de 1968 — Galeria do Samba",
       "url": "https://www.galeriadosamba.com.br/carnaval/1968/resultado/"
     },
     {
-      "label": "Sambario — Mangueira",
+      "label": "Acervo Mangueira — Sambario",
       "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira#SAMBAS-ENREDO"
     }
   ],
@@ -57,49 +51,58 @@
     {
       "label": "Estrofe 1",
       "linhas": [
-        "Quando uma luz divinal",
-        "Iluminava a imaginação",
-        "De um escritor genial",
-        "Tudo era maravilha",
-        "Tudo era sedução",
-        "Quanta alegria",
-        "E fascinação",
-        "Relembro",
-        "Aquele mundo encantado",
-        "Fantasiado de dourado",
-        "Oh doce ilusão"
+        "Num cenário deslumbrante",
+        "Do folclore brasileiro",
+        "A Mangueira apresenta",
+        "A história do samba verdadeiro"
       ]
     },
     {
       "label": "Estrofe 2",
       "linhas": [
-        "Sublime relicário de criança",
-        "Que ainda guardo como herança",
-        "No meu coração"
+        "Música... melodia bem distante",
+        "De uma era tão marcante",
+        "Que enriqueceu nosso celeiro",
+        "As diversas regiões entoavam as canções",
+        "Era um festival de alegria",
+        "Foi assim com sedução e fantasia",
+        "Que despontou o nosso samba com grande euforia"
       ]
     },
     {
       "label": "Estrofe 3",
       "linhas": [
-        "Glórias a este grande sonhador",
-        "Que o mundo inteiro deslumbrou",
-        "Com suas obras imortais",
-        "Vejam quanta riqueza exuberante",
-        "Na escritura emocionante",
-        "Com seus contos triunfais",
-        "Os seus personagens fascinantes",
-        "Nas estórias tão vibrantes",
-        "Da literatura infantil",
-        "Enriquecem o cenário do Brasil"
+        "Foi na Praça Onze",
+        "Das famosas batucadas",
+        "Que o samba teve a sua glória",
+        "No limiar de sua história"
       ]
     },
     {
       "label": "Estrofe 4",
       "linhas": [
-        "E assim...",
-        "Neste cenário de real valor",
-        "Eis o mundo encantado",
-        "Que Monteiro Lobato criou"
+        "Quantas saudades",
+        "Dos cordões da galeria",
+        "Onde o samba imperava",
+        "Matizando alegria"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Oh! Melodia",
+        "Oh! Melodia triunfal",
+        "Sublime festa de um povo",
+        "Orgulho do nosso carnaval"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Louvor aos artistas geniais",
+        "Que levaram para o estrangeiro",
+        "Glorificando",
+        "O nosso samba verdadeiro"
       ]
     }
   ],
@@ -107,74 +110,74 @@
     {
       "id": "man68-1",
       "secao_idx": 0,
-      "linha_idx": 0,
-      "match": "luz divinal",
+      "linha_idx": 3,
+      "match": "samba verdadeiro",
       "occurrence": 1,
-      "categoria": "poetica",
-      "titulo": "Metáfora da inspiração criadora",
-      "texto": [
-        "Na letra-fonte registrada neste arquivo (correspondente ao samba de 1967), a abertura recorre a uma imagem de iluminação quase sagrada para apresentar a imaginação do escritor."
-      ]
+      "categoria": "escola",
+      "titulo": "Autoafirmação estética",
+      "texto": ["A Mangueira reivindica a autenticidade popular e comunitária do samba de morro como patrimônio cultural maior do Brasil."]
     },
     {
       "id": "man68-2",
-      "secao_idx": 0,
-      "linha_idx": 8,
-      "match": "mundo encantado",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "diversas regiões",
       "occurrence": 1,
-      "categoria": "sinopse",
-      "titulo": "Divergência na letra-fonte",
-      "texto": [
-        "A expressão remete ao enredo de 1967 (\"O mundo encantado de Monteiro Lobato\"), indicando que a fonte importada trocou a letra de 1968 (\"Samba, festa de um povo\") pela do ano anterior."
-      ]
+      "categoria": "historia",
+      "titulo": "Matriz plural brasileira",
+      "texto": ["Reconhecimento da contribuição de cantos regionais, especialmente baianos e nordestinos, na formação do samba urbano do Rio de Janeiro."]
     },
     {
       "id": "man68-3",
-      "secao_idx": 1,
+      "secao_idx": 2,
       "linha_idx": 0,
-      "match": "Sublime relicário de criança",
+      "match": "Praça Onze",
       "occurrence": 1,
-      "categoria": "poetica",
-      "titulo": "Memória afetiva da leitura",
-      "texto": [
-        "A metáfora do relicário transforma as histórias infantis em tesouro íntimo preservado na passagem da infância para a vida adulta."
-      ]
+      "categoria": "historia",
+      "glossario_id": "praca-onze",
+      "titulo": "Praça Onze",
+      "texto": ["Palco mítico dos primeiros desfiles oficiais (1932–1941) e território central da Pequena África carioca onde o samba urbano se consolidou."]
     },
     {
       "id": "man68-4",
       "secao_idx": 2,
-      "linha_idx": 0,
-      "match": "grande sonhador",
+      "linha_idx": 1,
+      "match": "batucadas",
       "occurrence": 1,
       "categoria": "poetica",
-      "titulo": "Louvor ao autor homenageado",
-      "texto": [
-        "O texto exalta o escritor como criador de universos fantásticos capazes de encantar leitores de todas as idades."
-      ]
+      "titulo": "Rodas de batucada",
+      "texto": ["As reuniões percussivas que antecederam a organização formal das baterias de escola de samba."]
     },
     {
       "id": "man68-5",
-      "secao_idx": 2,
-      "linha_idx": 8,
-      "match": "literatura infantil",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "cordões",
       "occurrence": 1,
       "categoria": "historia",
-      "titulo": "Formação do imaginário nacional",
-      "texto": [
-        "O verso destaca o papel cultural da literatura infantil na construção de referências simbólicas brasileiras."
-      ]
+      "glossario_id": "cordao",
+      "titulo": "Cordões carnavalescos",
+      "texto": ["Agremiações populares mascaradas e percussivas das ruas cariocas que precederam diretamente blocos e escolas de samba."]
     },
     {
       "id": "man68-6",
-      "secao_idx": 3,
-      "linha_idx": 3,
-      "match": "Monteiro Lobato",
+      "secao_idx": 4,
+      "linha_idx": 2,
+      "match": "Sublime festa de um povo",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Síntese do enredo",
+      "texto": ["Verso que ecoa diretamente o título do enredo, afirmando o carnaval como celebração coletiva de origem popular."]
+    },
+    {
+      "id": "man68-7",
+      "secao_idx": 5,
+      "linha_idx": 1,
+      "match": "estrangeiro",
       "occurrence": 1,
       "categoria": "historia",
-      "titulo": "Nomeação no desfecho",
-      "texto": [
-        "Só no último verso o texto revela nominalmente o autor homenageado na letra preservada pela fonte, fechando o arco poético com efeito de assinatura."
-      ]
+      "titulo": "Projeção internacional do samba",
+      "texto": ["Tributo aos músicos, cantores e grupos brasileiros que apresentaram o samba na Europa e nos Estados Unidos ao longo do século XX."]
     }
   ]
 }

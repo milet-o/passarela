@@ -217,6 +217,21 @@ def validate_enredo(
         if gid and gid not in glossario:
             errors.append(f"{path.name} [{aid}]: glossario_id '{gid}' não existe em content/glossario.json.")
 
+    if "youtube_id" in doc and doc["youtube_id"] is not None:
+        yt_id = str(doc["youtube_id"]).strip()
+        if yt_id and not re.fullmatch(r"[A-Za-z0-9_-]{11}", yt_id):
+            errors.append(f"{path.name}: 'youtube_id' inválido ('{yt_id}').")
+
+    if "audio_oficial_url" in doc and doc["audio_oficial_url"] is not None:
+        aurl = str(doc["audio_oficial_url"]).strip()
+        if aurl and not re.match(r"^https?://", aurl):
+            errors.append(f"{path.name}: 'audio_oficial_url' deve começar com http:// ou https://.")
+
+    if "foto_historica" in doc and doc["foto_historica"] is not None:
+        fh = doc["foto_historica"]
+        if not isinstance(fh, dict) or not str(fh.get("url", "")).strip():
+            errors.append(f"{path.name}: 'foto_historica' deve ser objeto com campo 'url' não-vazio.")
+
     return doc, errors
 
 

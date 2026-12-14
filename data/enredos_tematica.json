@@ -122,94 +122,94 @@
       }
     },
     "grupo_especial_1932_2027": {
-      "n": 904,
+      "n": 940,
       "temas": {
         "Religiosidade de Matriz Africana": {
           "count": 33,
-          "pct": 3.65
+          "pct": 3.51
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
           "count": 15,
-          "pct": 1.66
+          "pct": 1.6
         },
         "Outras Mitologias & Espiritualidades": {
           "count": 21,
-          "pct": 2.32
+          "pct": 2.23
         },
         "História & Cultura Afro-Brasileira (Laica)": {
           "count": 53,
-          "pct": 5.86
+          "pct": 5.64
         },
         "História do Brasil & Povos Originários": {
-          "count": 45,
-          "pct": 4.98
+          "count": 49,
+          "pct": 5.21
         },
         "Homenagens & Biografias": {
-          "count": 83,
-          "pct": 9.18
+          "count": 92,
+          "pct": 9.79
         },
         "Regiões, Cidades & Países": {
-          "count": 111,
-          "pct": 12.28
+          "count": 118,
+          "pct": 12.55
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 153,
-          "pct": 16.92
+          "count": 161,
+          "pct": 17.13
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 390,
-          "pct": 43.14
+          "count": 398,
+          "pct": 42.34
         }
       },
       "camadas": {
         "Afro-brasileira (central)": {
           "count": 33,
-          "pct": 3.65
+          "pct": 3.51
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 53,
-          "pct": 5.86
+          "count": 54,
+          "pct": 5.74
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 15,
-          "pct": 1.66
+          "pct": 1.6
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
-          "count": 20,
-          "pct": 2.21
+          "count": 21,
+          "pct": 2.23
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 47,
-          "pct": 5.2
+          "count": 49,
+          "pct": 5.21
         },
         "Laico (sem eixo religioso)": {
-          "count": 736,
-          "pct": 81.42
+          "count": 768,
+          "pct": 81.7
         }
       },
       "afro_estrito": {
         "count": 33,
-        "pct": 3.65
+        "pct": 3.51
       },
       "afro_amplo": {
-        "count": 86,
-        "pct": 9.51
+        "count": 87,
+        "pct": 9.26
       },
       "crista_estrito": {
         "count": 15,
-        "pct": 1.66
+        "pct": 1.6
       },
       "crista_amplo": {
-        "count": 35,
-        "pct": 3.87
+        "count": 36,
+        "pct": 3.83
       },
       "outras_esp": {
-        "count": 47,
-        "pct": 5.2
+        "count": 49,
+        "pct": 5.21
       },
       "laico": {
-        "count": 736,
-        "pct": 81.42
+        "count": 768,
+        "pct": 81.7
       }
     },
     "grupo_especial_1984_2027": {
@@ -1582,7 +1582,7 @@
       }
     },
     "1940s": {
-      "n": 16,
+      "n": 18,
       "temas": {
         "Religiosidade de Matriz Africana": {
           "count": 0,
@@ -1590,7 +1590,7 @@
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
           "count": 1,
-          "pct": 6.25
+          "pct": 5.56
         },
         "Outras Mitologias & Espiritualidades": {
           "count": 0,
@@ -1602,23 +1602,23 @@
         },
         "História do Brasil & Povos Originários": {
           "count": 2,
-          "pct": 12.5
+          "pct": 11.11
         },
         "Homenagens & Biografias": {
-          "count": 2,
-          "pct": 12.5
+          "count": 3,
+          "pct": 16.67
         },
         "Regiões, Cidades & Países": {
-          "count": 2,
-          "pct": 12.5
+          "count": 3,
+          "pct": 16.67
         },
         "Arte, Literatura, Folclore & Carnaval": {
           "count": 7,
-          "pct": 43.75
+          "pct": 38.89
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
           "count": 2,
-          "pct": 12.5
+          "pct": 11.11
         }
       },
       "camadas": {
@@ -1632,7 +1632,7 @@
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 1,
-          "pct": 6.25
+          "pct": 5.56
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
           "count": 0,
@@ -1643,8 +1643,8 @@
           "pct": 0.0
         },
         "Laico (sem eixo religioso)": {
-          "count": 15,
-          "pct": 93.75
+          "count": 17,
+          "pct": 94.44
         }
       },
       "afro_estrito": {
@@ -1657,23 +1657,23 @@
       },
       "crista_estrito": {
         "count": 1,
-        "pct": 6.25
+        "pct": 5.56
       },
       "crista_amplo": {
         "count": 1,
-        "pct": 6.25
+        "pct": 5.56
       },
       "outras_esp": {
         "count": 0,
         "pct": 0.0
       },
       "laico": {
-        "count": 15,
-        "pct": 93.75
+        "count": 17,
+        "pct": 94.44
       }
     },
     "1950s": {
-      "n": 38,
+      "n": 48,
       "temas": {
         "Religiosidade de Matriz Africana": {
           "count": 0,
@@ -1681,7 +1681,7 @@
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
           "count": 1,
-          "pct": 2.63
+          "pct": 2.08
         },
         "Outras Mitologias & Espiritualidades": {
           "count": 0,
@@ -1689,128 +1689,128 @@
         },
         "História & Cultura Afro-Brasileira (Laica)": {
           "count": 3,
-          "pct": 7.89
-        },
-        "História do Brasil & Povos Originários": {
-          "count": 8,
-          "pct": 21.05
-        },
-        "Homenagens & Biografias": {
-          "count": 3,
-          "pct": 7.89
-        },
-        "Regiões, Cidades & Países": {
-          "count": 2,
-          "pct": 5.26
-        },
-        "Arte, Literatura, Folclore & Carnaval": {
-          "count": 9,
-          "pct": 23.68
-        },
-        "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 12,
-          "pct": 31.58
-        }
-      },
-      "camadas": {
-        "Afro-brasileira (central)": {
-          "count": 0,
-          "pct": 0.0
-        },
-        "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 1,
-          "pct": 2.63
-        },
-        "Cristã / Católica / Bíblica (central)": {
-          "count": 1,
-          "pct": 2.63
-        },
-        "Cristã / Católica / Bíblica (elemento secundário)": {
-          "count": 0,
-          "pct": 0.0
-        },
-        "Outras espiritualidades / Mitologias": {
-          "count": 0,
-          "pct": 0.0
-        },
-        "Laico (sem eixo religioso)": {
-          "count": 36,
-          "pct": 94.74
-        }
-      },
-      "afro_estrito": {
-        "count": 0,
-        "pct": 0.0
-      },
-      "afro_amplo": {
-        "count": 1,
-        "pct": 2.63
-      },
-      "crista_estrito": {
-        "count": 1,
-        "pct": 2.63
-      },
-      "crista_amplo": {
-        "count": 1,
-        "pct": 2.63
-      },
-      "outras_esp": {
-        "count": 0,
-        "pct": 0.0
-      },
-      "laico": {
-        "count": 36,
-        "pct": 94.74
-      }
-    },
-    "1960s": {
-      "n": 55,
-      "temas": {
-        "Religiosidade de Matriz Africana": {
-          "count": 1,
-          "pct": 1.82
-        },
-        "Religiosidade Cristã, Bíblica & Fé Popular": {
-          "count": 0,
-          "pct": 0.0
-        },
-        "Outras Mitologias & Espiritualidades": {
-          "count": 0,
-          "pct": 0.0
-        },
-        "História & Cultura Afro-Brasileira (Laica)": {
-          "count": 4,
-          "pct": 7.27
+          "pct": 6.25
         },
         "História do Brasil & Povos Originários": {
           "count": 10,
-          "pct": 18.18
+          "pct": 20.83
         },
         "Homenagens & Biografias": {
           "count": 8,
-          "pct": 14.55
+          "pct": 16.67
         },
         "Regiões, Cidades & Países": {
-          "count": 12,
-          "pct": 21.82
+          "count": 2,
+          "pct": 4.17
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 12,
-          "pct": 21.82
+          "count": 11,
+          "pct": 22.92
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 8,
-          "pct": 14.55
+          "count": 13,
+          "pct": 27.08
+        }
+      },
+      "camadas": {
+        "Afro-brasileira (central)": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "Afro-brasileira (elemento secundário / sincretismo)": {
+          "count": 1,
+          "pct": 2.08
+        },
+        "Cristã / Católica / Bíblica (central)": {
+          "count": 1,
+          "pct": 2.08
+        },
+        "Cristã / Católica / Bíblica (elemento secundário)": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "Outras espiritualidades / Mitologias": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "Laico (sem eixo religioso)": {
+          "count": 46,
+          "pct": 95.83
+        }
+      },
+      "afro_estrito": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "afro_amplo": {
+        "count": 1,
+        "pct": 2.08
+      },
+      "crista_estrito": {
+        "count": 1,
+        "pct": 2.08
+      },
+      "crista_amplo": {
+        "count": 1,
+        "pct": 2.08
+      },
+      "outras_esp": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "laico": {
+        "count": 46,
+        "pct": 95.83
+      }
+    },
+    "1960s": {
+      "n": 65,
+      "temas": {
+        "Religiosidade de Matriz Africana": {
+          "count": 1,
+          "pct": 1.54
+        },
+        "Religiosidade Cristã, Bíblica & Fé Popular": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "Outras Mitologias & Espiritualidades": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "História & Cultura Afro-Brasileira (Laica)": {
+          "count": 4,
+          "pct": 6.15
+        },
+        "História do Brasil & Povos Originários": {
+          "count": 11,
+          "pct": 16.92
+        },
+        "Homenagens & Biografias": {
+          "count": 10,
+          "pct": 15.38
+        },
+        "Regiões, Cidades & Países": {
+          "count": 15,
+          "pct": 23.08
+        },
+        "Arte, Literatura, Folclore & Carnaval": {
+          "count": 14,
+          "pct": 21.54
+        },
+        "Sociedade, Ciência, Cotidiano & Fantasia": {
+          "count": 10,
+          "pct": 15.38
         }
       },
       "camadas": {
         "Afro-brasileira (central)": {
           "count": 1,
-          "pct": 1.82
+          "pct": 1.54
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 1,
-          "pct": 1.82
+          "count": 2,
+          "pct": 3.08
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 0,
@@ -1825,17 +1825,17 @@
           "pct": 0.0
         },
         "Laico (sem eixo religioso)": {
-          "count": 53,
-          "pct": 96.36
+          "count": 62,
+          "pct": 95.38
         }
       },
       "afro_estrito": {
         "count": 1,
-        "pct": 1.82
+        "pct": 1.54
       },
       "afro_amplo": {
-        "count": 2,
-        "pct": 3.64
+        "count": 3,
+        "pct": 4.62
       },
       "crista_estrito": {
         "count": 0,
@@ -1850,190 +1850,190 @@
         "pct": 0.0
       },
       "laico": {
-        "count": 53,
-        "pct": 96.36
+        "count": 62,
+        "pct": 95.38
       }
     },
     "1970s": {
-      "n": 87,
+      "n": 97,
       "temas": {
         "Religiosidade de Matriz Africana": {
           "count": 5,
-          "pct": 5.75
+          "pct": 5.15
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
           "count": 2,
-          "pct": 2.3
+          "pct": 2.06
         },
         "Outras Mitologias & Espiritualidades": {
           "count": 3,
-          "pct": 3.45
+          "pct": 3.09
         },
         "História & Cultura Afro-Brasileira (Laica)": {
           "count": 4,
-          "pct": 4.6
+          "pct": 4.12
         },
         "História do Brasil & Povos Originários": {
-          "count": 2,
-          "pct": 2.3
+          "count": 3,
+          "pct": 3.09
         },
         "Homenagens & Biografias": {
-          "count": 2,
-          "pct": 2.3
+          "count": 3,
+          "pct": 3.09
         },
         "Regiões, Cidades & Países": {
-          "count": 11,
-          "pct": 12.64
+          "count": 13,
+          "pct": 13.4
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 16,
-          "pct": 18.39
+          "count": 19,
+          "pct": 19.59
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 42,
-          "pct": 48.28
+          "count": 45,
+          "pct": 46.39
         }
       },
       "camadas": {
         "Afro-brasileira (central)": {
           "count": 5,
-          "pct": 5.75
+          "pct": 5.15
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
           "count": 2,
-          "pct": 2.3
+          "pct": 2.06
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 2,
-          "pct": 2.3
+          "pct": 2.06
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
-          "count": 1,
-          "pct": 1.15
+          "count": 2,
+          "pct": 2.06
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 6,
-          "pct": 6.9
+          "count": 7,
+          "pct": 7.22
         },
         "Laico (sem eixo religioso)": {
-          "count": 71,
-          "pct": 81.61
+          "count": 79,
+          "pct": 81.44
         }
       },
       "afro_estrito": {
         "count": 5,
-        "pct": 5.75
+        "pct": 5.15
       },
       "afro_amplo": {
         "count": 7,
-        "pct": 8.05
+        "pct": 7.22
       },
       "crista_estrito": {
         "count": 2,
-        "pct": 2.3
+        "pct": 2.06
       },
       "crista_amplo": {
-        "count": 3,
-        "pct": 3.45
+        "count": 4,
+        "pct": 4.12
       },
       "outras_esp": {
-        "count": 6,
-        "pct": 6.9
+        "count": 7,
+        "pct": 7.22
       },
       "laico": {
-        "count": 71,
-        "pct": 81.61
+        "count": 79,
+        "pct": 81.44
       }
     },
     "1980s": {
-      "n": 139,
+      "n": 143,
       "temas": {
         "Religiosidade de Matriz Africana": {
           "count": 4,
-          "pct": 2.88
+          "pct": 2.8
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
           "count": 2,
-          "pct": 1.44
+          "pct": 1.4
         },
         "Outras Mitologias & Espiritualidades": {
           "count": 3,
-          "pct": 2.16
+          "pct": 2.1
         },
         "História & Cultura Afro-Brasileira (Laica)": {
           "count": 12,
-          "pct": 8.63
+          "pct": 8.39
         },
         "História do Brasil & Povos Originários": {
           "count": 2,
-          "pct": 1.44
+          "pct": 1.4
         },
         "Homenagens & Biografias": {
           "count": 11,
-          "pct": 7.91
+          "pct": 7.69
         },
         "Regiões, Cidades & Países": {
-          "count": 11,
-          "pct": 7.91
+          "count": 12,
+          "pct": 8.39
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 14,
-          "pct": 10.07
+          "count": 15,
+          "pct": 10.49
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 80,
-          "pct": 57.55
+          "count": 82,
+          "pct": 57.34
         }
       },
       "camadas": {
         "Afro-brasileira (central)": {
           "count": 4,
-          "pct": 2.88
+          "pct": 2.8
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
           "count": 4,
-          "pct": 2.88
+          "pct": 2.8
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 2,
-          "pct": 1.44
+          "pct": 1.4
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
           "count": 3,
-          "pct": 2.16
+          "pct": 2.1
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 5,
-          "pct": 3.6
+          "count": 6,
+          "pct": 4.2
         },
         "Laico (sem eixo religioso)": {
-          "count": 121,
-          "pct": 87.05
+          "count": 124,
+          "pct": 86.71
         }
       },
       "afro_estrito": {
         "count": 4,
-        "pct": 2.88
+        "pct": 2.8
       },
       "afro_amplo": {
         "count": 8,
-        "pct": 5.76
+        "pct": 5.59
       },
       "crista_estrito": {
         "count": 2,
-        "pct": 1.44
+        "pct": 1.4
       },
       "crista_amplo": {
         "count": 5,
-        "pct": 3.6
+        "pct": 3.5
       },
       "outras_esp": {
-        "count": 5,
-        "pct": 3.6
+        "count": 6,
+        "pct": 4.2
       },
       "laico": {
-        "count": 121,
-        "pct": 87.05
+        "count": 124,
+        "pct": 86.71
       }
     },
     "1990s": {
@@ -3273,6 +3273,23 @@
       "justificativa": "título: sao francisco"
     },
     {
+      "id": "imperio-serrano-1948",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1948,
+      "decade": "1940s",
+      "grupo": "Grupo Especial",
+      "enredo": "Homenagem a Antônio Castro Alves",
+      "posicao": 1,
+      "is_campea": true,
+      "is_podio": true,
+      "has_dossier": true,
+      "tema_principal": "Homenagens & Biografias",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: homenagem, castro alves | dossiê: castro alves"
+    },
+    {
       "id": "portela-1948",
       "school_slug": "portela",
       "school": "Portela",
@@ -3358,23 +3375,6 @@
       "justificativa": "letra: abolicao, pretos, lei aurea"
     },
     {
-      "id": "imperio-serrano-1948",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1948,
-      "decade": "1940s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Homenagem a Antônio Castro Alves",
-      "posicao": 1,
-      "is_campea": true,
-      "is_podio": true,
-      "has_dossier": true,
-      "tema_principal": "Homenagens & Biografias",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: homenagem, castro alves | dossiê: castro alves"
-    },
-    {
       "id": "estacao-primeira-de-mangueira-1949",
       "school_slug": "estacao-primeira-de-mangueira",
       "school": "Estação Primeira de Mangueira",
@@ -3390,6 +3390,23 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "media",
       "justificativa": "dossiê: mangueira, para, oswaldo cruz"
+    },
+    {
+      "id": "imperio-serrano-1949",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1949,
+      "decade": "1940s",
+      "grupo": "Grupo Especial",
+      "enredo": "Exaltação à Tiradentes",
+      "posicao": 1,
+      "is_campea": true,
+      "is_podio": true,
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "baixa",
+      "justificativa": "título: tiradentes | dossiê: carioca, tiradentes"
     },
     {
       "id": "portela-1949",
@@ -3443,23 +3460,6 @@
       "justificativa": "título: aviacao"
     },
     {
-      "id": "imperio-serrano-1949",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1949,
-      "decade": "1940s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Exaltação à Tiradentes",
-      "posicao": 1,
-      "is_campea": true,
-      "is_podio": true,
-      "has_dossier": true,
-      "tema_principal": "Regiões, Cidades & Países",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "título: tiradentes | dossiê: carioca, tiradentes"
-    },
-    {
       "id": "estacao-primeira-de-mangueira-1950",
       "school_slug": "estacao-primeira-de-mangueira",
       "school": "Estação Primeira de Mangueira",
@@ -3475,6 +3475,23 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: educacao, saude, transporte | dossiê: ciencia, educacao, energia"
+    },
+    {
+      "id": "imperio-serrano-1950",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1950,
+      "decade": "1950s",
+      "grupo": "Grupo Especial",
+      "enredo": "Batalha Naval do Riachuelo",
+      "posicao": 1,
+      "is_campea": true,
+      "is_podio": true,
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "baixa",
+      "justificativa": "dossiê: carnaval, samba, versos"
     },
     {
       "id": "portela-1950",
@@ -3596,23 +3613,6 @@
       "justificativa": "título: centenario de, rui barbosa"
     },
     {
-      "id": "imperio-serrano-1950",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1950,
-      "decade": "1950s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Batalha Naval do Riachuelo",
-      "posicao": 1,
-      "is_campea": true,
-      "is_podio": true,
-      "has_dossier": true,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "dossiê: carnaval, samba, versos"
-    },
-    {
       "id": "imperio-da-tijuca-1950",
       "school_slug": "imperio-da-tijuca",
       "school": "Império da Tijuca",
@@ -3645,6 +3645,23 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: democracia, orgulho, politica"
+    },
+    {
+      "id": "imperio-serrano-1951",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1951,
+      "decade": "1950s",
+      "grupo": "Grupo Especial",
+      "enredo": "Sessenta e um anos de república",
+      "posicao": 1,
+      "is_campea": true,
+      "is_podio": true,
+      "has_dossier": true,
+      "tema_principal": "História do Brasil & Povos Originários",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "media",
+      "justificativa": "título: republica | dossiê: republica"
     },
     {
       "id": "portela-1951",
@@ -3749,23 +3766,6 @@
       "justificativa": "letra: dia"
     },
     {
-      "id": "imperio-serrano-1951",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1951,
-      "decade": "1950s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Sessenta e um anos de república",
-      "posicao": 1,
-      "is_campea": true,
-      "is_podio": true,
-      "has_dossier": true,
-      "tema_principal": "História do Brasil & Povos Originários",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: republica | dossiê: republica"
-    },
-    {
       "id": "estacao-primeira-de-mangueira-1952",
       "school_slug": "estacao-primeira-de-mangueira",
       "school": "Estação Primeira de Mangueira",
@@ -3781,6 +3781,23 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "título: poeta"
+    },
+    {
+      "id": "imperio-serrano-1952",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1952,
+      "decade": "1950s",
+      "grupo": "Grupo Especial",
+      "enredo": "Ana Néri ou Homenagem à medicina brasileira",
+      "posicao": null,
+      "is_campea": false,
+      "is_podio": false,
+      "has_dossier": false,
+      "tema_principal": "Homenagens & Biografias",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: homenagem"
     },
     {
       "id": "portela-1952",
@@ -3834,21 +3851,21 @@
       "justificativa": "título: bandeirantes"
     },
     {
-      "id": "imperio-serrano-1952",
+      "id": "imperio-serrano-1953",
       "school_slug": "imperio-serrano",
       "school": "Império Serrano",
-      "year": 1952,
+      "year": 1953,
       "decade": "1950s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Ana Néri ou Homenagem à medicina brasileira",
-      "posicao": null,
+      "grupo": "Grupo Especial",
+      "enredo": "O último baile da corte imperial",
+      "posicao": 2,
       "is_campea": false,
-      "is_podio": false,
+      "is_podio": true,
       "has_dossier": false,
-      "tema_principal": "Homenagens & Biografias",
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: homenagem"
+      "justificativa": "título: baile"
     },
     {
       "id": "portela-1953",
@@ -3883,23 +3900,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "título: santos dumont"
-    },
-    {
-      "id": "imperio-serrano-1953",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1953,
-      "decade": "1950s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "O último baile da corte imperial",
-      "posicao": 2,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: baile"
     },
     {
       "id": "academicos-do-salgueiro-1954",
@@ -3953,6 +3953,23 @@
       "justificativa": "dossiê: arquitetura, avenida, carnaval"
     },
     {
+      "id": "imperio-serrano-1954",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1954,
+      "decade": "1950s",
+      "grupo": "Grupo Especial",
+      "enredo": "O Guarani de Carlos Gomes",
+      "posicao": 2,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Homenagens & Biografias",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "media",
+      "justificativa": "título: carlos gomes"
+    },
+    {
       "id": "portela-1954",
       "school_slug": "portela",
       "school": "Portela",
@@ -3985,23 +4002,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: homenagem, centenario de"
-    },
-    {
-      "id": "imperio-serrano-1954",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1954,
-      "decade": "1950s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "O Guarani de Carlos Gomes",
-      "posicao": 2,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Homenagens & Biografias",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: carlos gomes"
     },
     {
       "id": "academicos-do-salgueiro-1955",
@@ -4038,6 +4038,23 @@
       "justificativa": "título: natureza, quatro estacoes"
     },
     {
+      "id": "imperio-serrano-1955",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1955,
+      "decade": "1950s",
+      "grupo": "Grupo Especial",
+      "enredo": "Exaltação a Caxias",
+      "posicao": 1,
+      "is_campea": true,
+      "is_podio": true,
+      "has_dossier": true,
+      "tema_principal": "Homenagens & Biografias",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: exaltacao a | dossiê: biografia, exaltacao a, silas de oliveira"
+    },
+    {
       "id": "portela-1955",
       "school_slug": "portela",
       "school": "Portela",
@@ -4070,23 +4087,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: verde"
-    },
-    {
-      "id": "imperio-serrano-1955",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1955,
-      "decade": "1950s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Exaltação a Caxias",
-      "posicao": 1,
-      "is_campea": true,
-      "is_podio": true,
-      "has_dossier": true,
-      "tema_principal": "Homenagens & Biografias",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: exaltacao a | dossiê: biografia, exaltacao a, silas de oliveira"
     },
     {
       "id": "unidos-do-cabucu-1955",
@@ -4138,6 +4138,23 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: getulio, getulio vargas"
+    },
+    {
+      "id": "imperio-serrano-1956",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1956,
+      "decade": "1950s",
+      "grupo": "Grupo Especial",
+      "enredo": "Caçador de esmeraldas ou Sonho das esmeraldas",
+      "posicao": 1,
+      "is_campea": true,
+      "is_podio": true,
+      "has_dossier": true,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: sonho | dossiê: eram, sonho, sonhos"
     },
     {
       "id": "portela-1956",
@@ -4225,23 +4242,6 @@
       "justificativa": "título: d joao"
     },
     {
-      "id": "imperio-serrano-1956",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1956,
-      "decade": "1950s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Caçador de esmeraldas ou Sonho das esmeraldas",
-      "posicao": 1,
-      "is_campea": true,
-      "is_podio": true,
-      "has_dossier": true,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: sonho | dossiê: eram, sonho, sonhos"
-    },
-    {
       "id": "unidos-do-cabucu-1956",
       "school_slug": "unidos-do-cabucu",
       "school": "Unidos do Cabuçu",
@@ -4308,6 +4308,23 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: alegria, cor, eletricidade, futuro"
+    },
+    {
+      "id": "imperio-serrano-1957",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1957,
+      "decade": "1950s",
+      "grupo": "Grupo Especial",
+      "enredo": "D. João VI ou Brasil Império",
+      "posicao": 2,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "História do Brasil & Povos Originários",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: d joao"
     },
     {
       "id": "mocidade-independente-de-padre-miguel-1957",
@@ -4429,23 +4446,6 @@
       "justificativa": "título: homenagem"
     },
     {
-      "id": "imperio-serrano-1957",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1957,
-      "decade": "1950s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "D. João VI ou Brasil Império",
-      "posicao": 2,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "História do Brasil & Povos Originários",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: d joao"
-    },
-    {
       "id": "caprichosos-de-pilares-1957",
       "school_slug": "caprichosos-de-pilares",
       "school": "Caprichosos de Pilares",
@@ -4512,6 +4512,23 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: poema"
+    },
+    {
+      "id": "imperio-serrano-1958",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1958,
+      "decade": "1950s",
+      "grupo": "Grupo Especial",
+      "enredo": "Exaltação à Bárbara Heliodora",
+      "posicao": 2,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Homenagens & Biografias",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: exaltacao a"
     },
     {
       "id": "mocidade-independente-de-padre-miguel-1958",
@@ -4616,23 +4633,6 @@
       "justificativa": "título: cabral"
     },
     {
-      "id": "imperio-serrano-1958",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1958,
-      "decade": "1950s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Exaltação à Bárbara Heliodora",
-      "posicao": 2,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Homenagens & Biografias",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: exaltacao a"
-    },
-    {
       "id": "caprichosos-de-pilares-1958",
       "school_slug": "caprichosos-de-pilares",
       "school": "Caprichosos de Pilares",
@@ -4699,6 +4699,23 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: cabral, coroa, descobrimento, independencia"
+    },
+    {
+      "id": "imperio-serrano-1959",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1959,
+      "decade": "1950s",
+      "grupo": "Grupo Especial",
+      "enredo": "Brasil Holandês, homenagem a João Maurício de Nassau",
+      "posicao": 3,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Homenagens & Biografias",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: homenagem"
     },
     {
       "id": "mocidade-independente-de-padre-miguel-1959",
@@ -4820,23 +4837,6 @@
       "justificativa": "título: exaltacao a"
     },
     {
-      "id": "imperio-serrano-1959",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1959,
-      "decade": "1950s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Brasil Holandês, homenagem a João Maurício de Nassau",
-      "posicao": 3,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Homenagens & Biografias",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: homenagem"
-    },
-    {
       "id": "unidos-de-padre-miguel-1959",
       "school_slug": "unidos-de-padre-miguel",
       "school": "Unidos de Padre Miguel",
@@ -4922,6 +4922,23 @@
       "justificativa": "título: homenagem"
     },
     {
+      "id": "imperio-serrano-1960",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1960,
+      "decade": "1960s",
+      "grupo": "Grupo Especial",
+      "enredo": "Medalhas e brasões",
+      "posicao": 1,
+      "is_campea": true,
+      "is_podio": true,
+      "has_dossier": true,
+      "tema_principal": "Homenagens & Biografias",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "baixa",
+      "justificativa": "dossiê: silas de oliveira, mano decio"
+    },
+    {
       "id": "portela-1960",
       "school_slug": "portela",
       "school": "Portela",
@@ -4971,23 +4988,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: bahia, pernambuco, sul, rio de janeiro"
-    },
-    {
-      "id": "imperio-serrano-1960",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1960,
-      "decade": "1960s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Medalhas e brasões",
-      "posicao": 1,
-      "is_campea": true,
-      "is_podio": true,
-      "has_dossier": true,
-      "tema_principal": "Homenagens & Biografias",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "dossiê: silas de oliveira, mano decio"
     },
     {
       "id": "uniao-da-ilha-do-governador-1960",
@@ -5073,6 +5073,23 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "dossiê: agua, ouro, petroleo"
+    },
+    {
+      "id": "imperio-serrano-1961",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1961,
+      "decade": "1960s",
+      "grupo": "Grupo Especial",
+      "enredo": "Movimentos revolucionários e Independência do Brasil - Inconfidência Mineira",
+      "posicao": 4,
+      "is_campea": false,
+      "is_podio": false,
+      "has_dossier": false,
+      "tema_principal": "História do Brasil & Povos Originários",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: inconfidencia, independencia"
     },
     {
       "id": "portela-1961",
@@ -5177,23 +5194,6 @@
       "justificativa": "título: centenario de, rui barbosa"
     },
     {
-      "id": "imperio-serrano-1961",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1961,
-      "decade": "1960s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Movimentos revolucionários e Independência do Brasil - Inconfidência Mineira",
-      "posicao": 4,
-      "is_campea": false,
-      "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "História do Brasil & Povos Originários",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: inconfidencia, independencia"
-    },
-    {
       "id": "caprichosos-de-pilares-1961",
       "school_slug": "caprichosos-de-pilares",
       "school": "Caprichosos de Pilares",
@@ -5296,6 +5296,23 @@
       "justificativa": "título: carlos gomes"
     },
     {
+      "id": "imperio-serrano-1962",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1962,
+      "decade": "1960s",
+      "grupo": "Grupo Especial",
+      "enredo": "Rio dos vice-reis",
+      "posicao": 2,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "baixa",
+      "justificativa": "letra: natureza"
+    },
+    {
       "id": "portela-1962",
       "school_slug": "portela",
       "school": "Portela",
@@ -5311,23 +5328,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "media",
       "justificativa": "dossiê: homenagem, ze keti"
-    },
-    {
-      "id": "imperio-serrano-1962",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1962,
-      "decade": "1960s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Rio dos vice-reis",
-      "posicao": 2,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: natureza"
     },
     {
       "id": "uniao-da-ilha-do-governador-1962",
@@ -5449,6 +5449,23 @@
       "justificativa": "letra: brasilia, goias, para, salvador"
     },
     {
+      "id": "imperio-serrano-1963",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1963,
+      "decade": "1960s",
+      "grupo": "Grupo Especial",
+      "enredo": "Rio de ontem e de hoje ou Exaltação a Mem de Sá",
+      "posicao": 3,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Homenagens & Biografias",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: exaltacao a"
+    },
+    {
       "id": "portela-1963",
       "school_slug": "portela",
       "school": "Portela",
@@ -5481,23 +5498,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: independencia, d pedro"
-    },
-    {
-      "id": "imperio-serrano-1963",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1963,
-      "decade": "1960s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Rio de ontem e de hoje ou Exaltação a Mem de Sá",
-      "posicao": 3,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Homenagens & Biografias",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: exaltacao a"
     },
     {
       "id": "independentes-do-leblon-1963",
@@ -5602,6 +5602,23 @@
       "justificativa": "título: santos"
     },
     {
+      "id": "imperio-serrano-1964",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1964,
+      "decade": "1960s",
+      "grupo": "Grupo Especial",
+      "enredo": "Aquarela Brasileira",
+      "posicao": 4,
+      "is_campea": false,
+      "is_podio": false,
+      "has_dossier": false,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: aquarela"
+    },
+    {
       "id": "portela-1964",
       "school_slug": "portela",
       "school": "Portela",
@@ -5651,23 +5668,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: baile"
-    },
-    {
-      "id": "imperio-serrano-1964",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1964,
-      "decade": "1960s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Aquarela Brasileira",
-      "posicao": 4,
-      "is_campea": false,
-      "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: aquarela"
     },
     {
       "id": "lins-imperial-1964",
@@ -5789,6 +5789,23 @@
       "justificativa": "título: rio de janeiro"
     },
     {
+      "id": "imperio-serrano-1965",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1965,
+      "decade": "1960s",
+      "grupo": "Grupo Especial",
+      "enredo": "Cinco bailes tradicionais na história do Rio",
+      "posicao": 2,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "media",
+      "justificativa": "título: bailes"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1965",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -5855,23 +5872,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: arariboia, indio, republica, dom joao"
-    },
-    {
-      "id": "imperio-serrano-1965",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1965,
-      "decade": "1960s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Cinco bailes tradicionais na história do Rio",
-      "posicao": 2,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: bailes"
     },
     {
       "id": "sao-clemente-1965",
@@ -5959,6 +5959,23 @@
       "justificativa": "letra: d pedro, d joao, princesa isabel, familia real"
     },
     {
+      "id": "imperio-serrano-1966",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1966,
+      "decade": "1960s",
+      "grupo": "Grupo Especial",
+      "enredo": "Glória e graças da Bahia",
+      "posicao": 3,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Regiões, Cidades & Países",
+      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+      "confianca": "alta",
+      "justificativa": "título: bahia"
+    },
+    {
       "id": "portela-1966",
       "school_slug": "portela",
       "school": "Portela",
@@ -5991,23 +6008,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: colonial, independencia, republica, tiradentes"
-    },
-    {
-      "id": "imperio-serrano-1966",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1966,
-      "decade": "1960s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Glória e graças da Bahia",
-      "posicao": 3,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
-      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
-      "confianca": "alta",
-      "justificativa": "título: bahia"
     },
     {
       "id": "sao-clemente-1966",
@@ -6095,6 +6095,23 @@
       "justificativa": "título: olavo bilac"
     },
     {
+      "id": "imperio-serrano-1967",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1967,
+      "decade": "1960s",
+      "grupo": "Grupo Especial",
+      "enredo": "São Paulo, chapadão de glórias",
+      "posicao": 2,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Regiões, Cidades & Países",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: sao paulo"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1967",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -6144,23 +6161,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: carnaval"
-    },
-    {
-      "id": "imperio-serrano-1967",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1967,
-      "decade": "1960s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "São Paulo, chapadão de glórias",
-      "posicao": 2,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: sao paulo"
     },
     {
       "id": "unidos-de-padre-miguel-1967",
@@ -6279,7 +6279,7 @@
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: samba | dossiê: avenida, carnavalesco, samba"
+      "justificativa": "título: samba | dossiê: cordoes, folclore, ritmo"
     },
     {
       "id": "imperatriz-leopoldinense-1968",
@@ -6297,6 +6297,23 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: bahia"
+    },
+    {
+      "id": "imperio-serrano-1968",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1968,
+      "decade": "1960s",
+      "grupo": "Grupo Especial",
+      "enredo": "Pernambuco, Leão do Norte",
+      "posicao": 2,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Regiões, Cidades & Países",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: norte, pernambuco"
     },
     {
       "id": "mocidade-independente-de-padre-miguel-1968",
@@ -6433,23 +6450,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: melodia, samba"
-    },
-    {
-      "id": "imperio-serrano-1968",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1968,
-      "decade": "1960s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Pernambuco, Leão do Norte",
-      "posicao": 2,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: norte, pernambuco"
     },
     {
       "id": "sao-clemente-1968",
@@ -6605,6 +6605,23 @@
       "justificativa": "letra: amor, dia, doces, floresta"
     },
     {
+      "id": "imperio-serrano-1969",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1969,
+      "decade": "1960s",
+      "grupo": "Grupo Especial",
+      "enredo": "Heróis da liberdade",
+      "posicao": 4,
+      "is_campea": false,
+      "is_podio": false,
+      "has_dossier": false,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: liberdade"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1969",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -6756,23 +6773,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: gabriela"
-    },
-    {
-      "id": "imperio-serrano-1969",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1969,
-      "decade": "1960s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Heróis da liberdade",
-      "posicao": 4,
-      "is_campea": false,
-      "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: liberdade"
     },
     {
       "id": "lins-imperial-1969",
@@ -6945,6 +6945,23 @@
       "justificativa": "título: bahia, franca"
     },
     {
+      "id": "imperio-serrano-1970",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1970,
+      "decade": "1970s",
+      "grupo": "Grupo Especial",
+      "enredo": "Arte em tom maior",
+      "posicao": 8,
+      "is_campea": false,
+      "is_podio": false,
+      "has_dossier": false,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: arte"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1970",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -7096,23 +7113,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: caruaru"
-    },
-    {
-      "id": "imperio-serrano-1970",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1970,
-      "decade": "1970s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Arte em tom maior",
-      "posicao": 8,
-      "is_campea": false,
-      "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: arte"
     },
     {
       "id": "imperio-da-tijuca-1970",
@@ -7353,6 +7353,23 @@
       "justificativa": "título: ouro"
     },
     {
+      "id": "imperio-serrano-1971",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1971,
+      "decade": "1970s",
+      "grupo": "Grupo Especial",
+      "enredo": "Nordeste, seu povo, seu canto, sua gente",
+      "posicao": 3,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Regiões, Cidades & Países",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: nordeste"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1971",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -7504,23 +7521,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: leste, norte, oeste, sul"
-    },
-    {
-      "id": "imperio-serrano-1971",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1971,
-      "decade": "1970s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Nordeste, seu povo, seu canto, sua gente",
-      "posicao": 3,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: nordeste"
     },
     {
       "id": "lins-imperial-1971",
@@ -7812,6 +7812,23 @@
       "justificativa": "letra: amor, cor, dia, noite"
     },
     {
+      "id": "imperio-serrano-1972",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1972,
+      "decade": "1970s",
+      "grupo": "Grupo Especial",
+      "enredo": "Alô, alô, taí Carmem Miranda",
+      "posicao": 1,
+      "is_campea": true,
+      "is_podio": true,
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "media",
+      "justificativa": "dossiê: carnaval, carnavalesca, pandeiro"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1972",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -7980,23 +7997,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: sul, rio grande do sul"
-    },
-    {
-      "id": "imperio-serrano-1972",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1972,
-      "decade": "1970s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Alô, alô, taí Carmem Miranda",
-      "posicao": 1,
-      "is_campea": true,
-      "is_podio": true,
-      "has_dossier": true,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "dossiê: carnaval, carnavalesca, pandeiro"
     },
     {
       "id": "lins-imperial-1972",
@@ -8305,6 +8305,23 @@
       "justificativa": "título: carnaval"
     },
     {
+      "id": "imperio-serrano-1973",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1973,
+      "decade": "1970s",
+      "grupo": "Grupo Especial",
+      "enredo": "Viagem encantada Pindorama adentro",
+      "posicao": 2,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "baixa",
+      "justificativa": "título: viagem"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1973",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -8456,23 +8473,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "título: lamartine babo"
-    },
-    {
-      "id": "imperio-serrano-1973",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1973,
-      "decade": "1970s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Viagem encantada Pindorama adentro",
-      "posicao": 2,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "título: viagem"
     },
     {
       "id": "imperio-do-maranga-1973",
@@ -8764,6 +8764,23 @@
       "justificativa": "título: silas de oliveira"
     },
     {
+      "id": "imperio-serrano-1974",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1974,
+      "decade": "1970s",
+      "grupo": "Grupo Especial",
+      "enredo": "Dona Santa, rainha do maracatu",
+      "posicao": 3,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Homenagens & Biografias",
+      "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
+      "confianca": "media",
+      "justificativa": "título: rainha do"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1974",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -8932,23 +8949,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: alegria, clima, mulher"
-    },
-    {
-      "id": "imperio-serrano-1974",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1974,
-      "decade": "1970s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Dona Santa, rainha do maracatu",
-      "posicao": 3,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Homenagens & Biografias",
-      "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
-      "confianca": "media",
-      "justificativa": "título: rainha do"
     },
     {
       "id": "imperio-da-tijuca-1974",
@@ -9223,6 +9223,23 @@
       "justificativa": "letra: alucinacao, amor, tempo, tempo de"
     },
     {
+      "id": "imperio-serrano-1975",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1975,
+      "decade": "1970s",
+      "grupo": "Grupo Especial",
+      "enredo": "Zaquia Jorge, a vedete do subúrbio, estrela de Madureira",
+      "posicao": 3,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Regiões, Cidades & Países",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: madureira, suburbio"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1975",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -9425,23 +9442,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: pedra"
-    },
-    {
-      "id": "imperio-serrano-1975",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1975,
-      "decade": "1970s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Zaquia Jorge, a vedete do subúrbio, estrela de Madureira",
-      "posicao": 3,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: madureira, suburbio"
     },
     {
       "id": "imperio-da-tijuca-1975",
@@ -9716,6 +9716,23 @@
       "justificativa": "letra: dia, esperanca, sabor, sonhos"
     },
     {
+      "id": "imperio-serrano-1976",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1976,
+      "decade": "1970s",
+      "grupo": "Grupo Especial",
+      "enredo": "A lenda das sereias, rainhas do mar",
+      "posicao": 7,
+      "is_campea": false,
+      "is_podio": false,
+      "has_dossier": false,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "camada_religiosa": "Outras espiritualidades / Mitologias",
+      "confianca": "media",
+      "justificativa": "título: mar"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1976",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -9867,23 +9884,6 @@
       "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
       "confianca": "baixa",
       "justificativa": "título: negra"
-    },
-    {
-      "id": "imperio-serrano-1976",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1976,
-      "decade": "1970s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "A lenda das sereias, rainhas do mar",
-      "posicao": 7,
-      "is_campea": false,
-      "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Outras espiritualidades / Mitologias",
-      "confianca": "media",
-      "justificativa": "título: mar"
     },
     {
       "id": "imperio-do-maranga-1976",
@@ -10209,6 +10209,23 @@
       "justificativa": "letra: borboletas, cores, mulheres, ouro"
     },
     {
+      "id": "imperio-serrano-1977",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1977,
+      "decade": "1970s",
+      "grupo": "Grupo Especial",
+      "enredo": "Brasil, berço dos imigrantes",
+      "posicao": 6,
+      "is_campea": false,
+      "is_podio": false,
+      "has_dossier": false,
+      "tema_principal": "História do Brasil & Povos Originários",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "media",
+      "justificativa": "título: imigrantes"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1977",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -10377,23 +10394,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: amor, dia, dinheiro, gato"
-    },
-    {
-      "id": "imperio-serrano-1977",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1977,
-      "decade": "1970s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Brasil, berço dos imigrantes",
-      "posicao": 6,
-      "is_campea": false,
-      "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "História do Brasil & Povos Originários",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: imigrantes"
     },
     {
       "id": "imperio-do-maranga-1977",
@@ -10634,6 +10634,23 @@
       "justificativa": "título: crianca"
     },
     {
+      "id": "imperio-serrano-1978",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1978,
+      "decade": "1970s",
+      "grupo": "Grupo Especial",
+      "enredo": "Oscarito, carnaval e samba, uma chanchada no asfalto",
+      "posicao": 7,
+      "is_campea": false,
+      "is_podio": false,
+      "has_dossier": false,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "alta",
+      "justificativa": "título: carnaval, samba"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1978",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -10768,23 +10785,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: eram, lua, luz, verde"
-    },
-    {
-      "id": "imperio-serrano-1978",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1978,
-      "decade": "1970s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Oscarito, carnaval e samba, uma chanchada no asfalto",
-      "posicao": 7,
-      "is_campea": false,
-      "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: carnaval, samba"
     },
     {
       "id": "imperio-do-maranga-1978",
@@ -11059,6 +11059,23 @@
       "justificativa": "título: arco iris"
     },
     {
+      "id": "imperio-serrano-1979",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1979,
+      "decade": "1970s",
+      "grupo": "Grupo Especial",
+      "enredo": "Municipal maravilhoso, 70 anos de glória",
+      "posicao": 2,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "baixa",
+      "justificativa": "letra: alegria, fantasia, ilusao, paz"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1979",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -11210,23 +11227,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: sol"
-    },
-    {
-      "id": "imperio-serrano-1979",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1979,
-      "decade": "1970s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Municipal maravilhoso, 70 anos de glória",
-      "posicao": 2,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: alegria, fantasia, ilusao, paz"
     },
     {
       "id": "imperio-da-tijuca-1979",
@@ -11586,6 +11586,23 @@
       "justificativa": "dossiê: candomble, cao, sincretismo"
     },
     {
+      "id": "imperio-serrano-1980",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1980,
+      "decade": "1980s",
+      "grupo": "Grupo Especial",
+      "enredo": "Império das ilusões - Atlântida, eldorado, sonho e aventura",
+      "posicao": 5,
+      "is_campea": false,
+      "is_podio": false,
+      "has_dossier": false,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "camada_religiosa": "Outras espiritualidades / Mitologias",
+      "confianca": "alta",
+      "justificativa": "título: aventura, sonho"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1980",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -11737,23 +11754,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: escola, fantasia, ilusao, som"
-    },
-    {
-      "id": "imperio-serrano-1980",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1980,
-      "decade": "1980s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Império das ilusões - Atlântida, eldorado, sonho e aventura",
-      "posicao": 5,
-      "is_campea": false,
-      "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Outras espiritualidades / Mitologias",
-      "confianca": "alta",
-      "justificativa": "título: aventura, sonho"
     },
     {
       "id": "tupy-de-bras-de-pina-1980",
@@ -12062,6 +12062,23 @@
       "justificativa": "dossiê: carnaval, carnavalesca, gibi"
     },
     {
+      "id": "imperio-serrano-1981",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1981,
+      "decade": "1980s",
+      "grupo": "Grupo Especial",
+      "enredo": "Na terra do pau-brasil, nem tudo Caminha viu",
+      "posicao": 10,
+      "is_campea": false,
+      "is_podio": false,
+      "has_dossier": false,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "baixa",
+      "justificativa": "letra: florestas, natureza, ouro"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1981",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -12281,23 +12298,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
       "justificativa": "título: sonho"
-    },
-    {
-      "id": "imperio-serrano-1981",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1981,
-      "decade": "1980s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Na terra do pau-brasil, nem tudo Caminha viu",
-      "posicao": 10,
-      "is_campea": false,
-      "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: florestas, natureza, ouro"
     },
     {
       "id": "imperio-de-campo-grande-1981",
@@ -12810,6 +12810,23 @@
       "justificativa": "letra: lua, natureza, som"
     },
     {
+      "id": "imperio-serrano-1982",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1982,
+      "decade": "1980s",
+      "grupo": "Grupo Especial",
+      "enredo": "Bum-bum paticumbum prugurundum",
+      "posicao": 1,
+      "is_campea": true,
+      "is_podio": true,
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "media",
+      "justificativa": "dossiê: carnaval, cuica, samba"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1982",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -12995,23 +13012,6 @@
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
       "justificativa": "letra: fantasia, mar, peixe, sonhar"
-    },
-    {
-      "id": "imperio-serrano-1982",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1982,
-      "decade": "1980s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Bum-bum paticumbum prugurundum",
-      "posicao": 1,
-      "is_campea": true,
-      "is_podio": true,
-      "has_dossier": true,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "dossiê: carnaval, cuica, samba"
     },
     {
       "id": "independentes-de-cordovil-1982",
@@ -13388,6 +13388,23 @@
       "justificativa": "título: chica da silva"
     },
     {
+      "id": "imperio-serrano-1983",
+      "school_slug": "imperio-serrano",
+      "school": "Império Serrano",
+      "year": 1983,
+      "decade": "1980s",
+      "grupo": "Grupo Especial",
+      "enredo": "Mãe baiana mãe",
+      "posicao": 3,
+      "is_campea": false,
+      "is_podio": true,
+      "has_dossier": false,
+      "tema_principal": "Regiões, Cidades & Países",
+      "camada_religiosa": "Laico (sem eixo religioso)",
+      "confianca": "media",
+      "justificativa": "título: baiana"
+    },
+    {
       "id": "mocidade-independente-de-padre-miguel-1983",
       "school_slug": "mocidade-independente-de-padre-miguel",
       "school": "Mocidade Independente de Padre Miguel",
@@ -13573,23 +13590,6 @@
       "camada_religiosa": "Outras espiritualidades / Mitologias",
       "confianca": "baixa",
       "justificativa": "título: carnaval"
-    },
-    {
-      "id": "imperio-serrano-1983",
-      "school_slug": "imperio-serrano",
-      "school": "Império Serrano",
-      "year": 1983,
-      "decade": "1980s",
-      "grupo": "Série Ouro / Acesso",
-      "enredo": "Mãe baiana mãe",
-      "posicao": 3,
-      "is_campea": false,
-      "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: baiana"
     },
     {
       "id": "sao-clemente-1983",

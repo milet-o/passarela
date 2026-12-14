@@ -469,6 +469,134 @@
     </section>`;
   }
 
+  // ---------------- FRENTES 3 & 4: ERA DO DESFILE + MÍDIA ----------------
+  function getCarnivalEra(year) {
+    const y = Number(year) || 0;
+    if (y <= 1941) {
+      return {
+        label: "Praça Onze",
+        periodo: "1932–1941",
+        palco: "Praça Onze (Centro / Cidade Nova)",
+        resumo: "Fase inaugural dos concursos oficiais das escolas de samba. Letras curtas, fortes raízes nos ranchos e cordões e consolidação da UGES como entidade organizadora.",
+      };
+    }
+    if (y <= 1945) {
+      return {
+        label: "Estado Novo & Presidente Vargas",
+        periodo: "1942–1945",
+        palco: "Av. Presidente Vargas / Praça Onze",
+        resumo: "Durante o Estado Novo e a Segunda Guerra Mundial, os desfiles passam a receber maior enquadramento oficial, com estímulo a enredos cívicos e históricos.",
+      };
+    }
+    if (y <= 1961) {
+      return {
+        label: "Consolidação & Escolas de Ouro",
+        periodo: "1946–1961",
+        palco: "Av. Presidente Vargas / Av. Rio Branco",
+        resumo: "Reorganização institucional (FBES/AESCRJ), afirmação do samba-enredo narrativo e ascensão de baluartes como Silas de Oliveira, Mano Décio e Zé Kéti.",
+      };
+    }
+    if (y <= 1975) {
+      return {
+        label: "Revolução Salgueirense",
+        periodo: "1962–1975",
+        palco: "Av. Presidente Vargas / Av. Antônio Carlos",
+        resumo: "A chegada de Fernando Pamplona, Arlindo Rodrigues e Joãosinho Trinta abre espaço para protagonistas negros, cultura regional e modernização plástica. Em 1972 nasce o Estandarte de Ouro.",
+      };
+    }
+    if (y <= 1983) {
+      return {
+        label: "Superalegorias & Pré-Sambódromo",
+        periodo: "1976–1983",
+        palco: "Marquês de Sapucaí (arquibancadas tubulares)",
+        resumo: "Crescimento monumental das alegorias, profissionalização dos carnavalescos e consolidação da Marquês de Sapucaí antes da construção da passarela definitiva.",
+      };
+    }
+    if (y <= 1999) {
+      return {
+        label: "Era Sambódromo Clássica",
+        periodo: "1984–1999",
+        palco: "Sambódromo (Marquês de Sapucaí)",
+        resumo: "Inauguração da Passarela do Samba de Oscar Niemeyer e criação da LIESA em 1984. Era dos desfiles icônicos na TV aberta e da consagração de escolas e sambas clássicos.",
+      };
+    }
+    if (y <= 2014) {
+      return {
+        label: "Espetáculo Cênico Contemporâneo",
+        periodo: "2000–2014",
+        palco: "Sambódromo / Cidade do Samba (2006)",
+        resumo: "Fortalecimento do espetáculo teatral e das comissões de frente coreografadas, construção da Cidade do Samba e profissionalização crescente dos quesitos.",
+      };
+    }
+    return {
+      label: "Nova Curadoria & Afro-Narrativas",
+      periodo: "2015–2027",
+      palco: "Sambódromo (Marquês de Sapucaí)",
+      resumo: "Retomada forte de enredos críticos, históricos, literários e de ancestralidade afro-indígena, combinada à sofisticação plástica contemporânea e novo formato de 3 noites.",
+    };
+  }
+
+  function renderEraContextHtml(rec) {
+    const api = getApi();
+    const era = getCarnivalEra(rec.year);
+    return `<section id="sec-era" class="enredo-era-card mb-section">
+      <div class="enredo-era-head">
+        <span class="enredo-era-tag">Era do Desfile · ${api.escapeHtml(era.periodo)}</span>
+        <strong>${api.escapeHtml(era.label)}</strong>
+        <span class="enredo-era-palco">${api.escapeHtml(era.palco)}</span>
+      </div>
+      <p>${api.escapeHtml(era.resumo)}</p>
+    </section>`;
+  }
+
+  function renderMediaSectionHtml(doc, rec) {
+    const api = getApi();
+    const ytId = doc?.youtube_id ? String(doc.youtube_id).trim() : "";
+    const audioUrl = (doc?.audio_oficial_url ? String(doc.audio_oficial_url).trim() : "") || (rec?.audio_url ? String(rec.audio_url).trim() : "");
+    const photo = doc?.foto_historica && doc.foto_historica.url ? doc.foto_historica : null;
+
+    if (!ytId && !photo && !audioUrl) return "";
+
+    const ytHtml = ytId
+      ? `<div class="enredo-yt-wrap" data-yt-id="${api.escapeHtml(ytId)}">
+          <button type="button" class="enredo-yt-facade" data-yt-play="${api.escapeHtml(ytId)}" aria-label="Reproduzir vídeo de ${api.escapeHtml(rec.enredo)}">
+            <img src="https://img.youtube.com/vi/${encodeURIComponent(ytId)}/hqdefault.jpg" alt="${api.escapeHtml(doc.youtube_titulo || rec.enredo)}" loading="lazy">
+            <span class="enredo-yt-play" aria-hidden="true">▶</span>
+            <span class="enredo-yt-meta">
+              <strong>${api.escapeHtml(doc.youtube_titulo || `${rec.school} (${rec.year}) — ${rec.enredo}`)}</strong>
+              ${doc.youtube_canal ? `<small>${api.escapeHtml(doc.youtube_canal)}</small>` : `<small>Clique para carregar o vídeo</small>`}
+            </span>
+          </button>
+        </div>`
+      : "";
+
+    const photoHtml = photo
+      ? `<figure class="enredo-photo-figure">
+          <img src="${api.escapeHtml(photo.url)}" alt="${api.escapeHtml(photo.legenda || rec.enredo)}" loading="lazy">
+          ${(photo.legenda || photo.credito) ? `<figcaption>
+            ${photo.legenda ? `<span>${api.escapeHtml(photo.legenda)}</span>` : ""}
+            ${photo.credito ? `<small>Crédito: ${photo.fonte_url ? `<a href="${api.escapeHtml(photo.fonte_url)}" target="_blank" rel="noopener noreferrer">${api.escapeHtml(photo.credito)}</a>` : api.escapeHtml(photo.credito)}</small>` : ""}
+          </figcaption>` : ""}
+        </figure>`
+      : "";
+
+    const audioHtml = audioUrl
+      ? `<div class="enredo-audio-card">
+          <span>Gravação / áudio de referência</span>
+          <audio controls preload="none" src="${api.escapeHtml(audioUrl)}"></audio>
+        </div>`
+      : "";
+
+    return `<section id="sec-midia" class="data-panel pad-panel mb-section enredo-section">
+      <h2>Mídia &amp; Memória</h2>
+      <div class="enredo-media-grid${photoHtml && ytHtml ? " has-two" : ""}">
+        ${ytHtml}
+        ${photoHtml}
+      </div>
+      ${audioHtml}
+    </section>`;
+  }
+
   function renderLyricSections(doc, rec) {
     const api = getApi();
     if (!doc || !Array.isArray(doc.secoes_letra) || !doc.secoes_letra.length) {
@@ -883,6 +1011,8 @@
           <p class="enredo-loading-msg">Carregando dossiê completo, letra e notas de contexto (${rec.year})…</p>
         </section>
         ${renderAutoRaioXHtml(rec, null, helpers)}
+        ${renderMediaSectionHtml(null, rec)}
+        ${renderEraContextHtml(rec)}
         ${renderFichaSection(null, rec, helpers)}
         ${renderContinuousNavHtml(rec, schoolObj)}
       `;
@@ -920,6 +1050,8 @@
           </div>
         </section>
         ${renderDossierSections(doc, rec, helpers)}
+        ${renderMediaSectionHtml(doc, rec)}
+        ${renderEraContextHtml(rec)}
         ${renderContinuousNavHtml(rec, schoolObj)}
       `;
     } else if (autoDoc && autoDoc.anotacoes.length > 0) {
@@ -979,6 +1111,8 @@
         </section>
         ${renderAutoRaioXHtml(rec, autoDoc, helpers)}
         ${autoGlossSection}
+        ${renderMediaSectionHtml(null, rec)}
+        ${renderEraContextHtml(rec)}
         ${renderFichaSection(null, rec, helpers)}
         ${renderContinuousNavHtml(rec, schoolObj)}
       `;
@@ -993,6 +1127,8 @@
           ${lyricsHtml}
         </section>
         ${renderAutoRaioXHtml(rec, null, helpers)}
+        ${renderMediaSectionHtml(null, rec)}
+        ${renderEraContextHtml(rec)}
         ${renderFichaSection(null, rec, helpers)}
         ${renderContinuousNavHtml(rec, schoolObj)}
       `;
@@ -1000,14 +1136,17 @@
 
     const backLabel = navInfo?.returnTabLabel ? `← Voltar para ${navInfo.returnTabLabel}` : "← Voltar";
     const enredoPath = `/enredo/${encodeURIComponent(rec.id)}`;
+    const eraInfo = getCarnivalEra(rec.year);
     const temPillsHtml = temInfo
       ? `<div class="enredo-hero-badges">
           <span class="enredo-status-pill ${isEditorial ? "is-editorial" : "is-auto"}">${isEditorial ? "Dossiê editorial" : "Ficha + glossário automático"}</span>
+          <span class="enredo-era-pill" title="${api.escapeHtml(eraInfo.palco)}">${api.escapeHtml(eraInfo.label)} (${api.escapeHtml(eraInfo.periodo)})</span>
           <button type="button" class="enredo-tem-pill" data-goto-tematica-tema="${api.escapeHtml(temInfo.tema_principal)}" title="Ver todos os enredos deste tema">${api.escapeHtml(temInfo.tema_principal)}</button>
           <button type="button" class="enredo-tem-pill is-layer" data-goto-tematica-camada="${api.escapeHtml(temInfo.camada_religiosa)}" title="Ver enredos nesta camada religiosa">${api.escapeHtml(temInfo.camada_religiosa)}</button>
         </div>`
       : `<div class="enredo-hero-badges">
           <span class="enredo-status-pill ${isEditorial ? "is-editorial" : "is-auto"}">${isEditorial ? "Dossiê editorial" : "Ficha do acervo"}</span>
+          <span class="enredo-era-pill" title="${api.escapeHtml(eraInfo.palco)}">${api.escapeHtml(eraInfo.label)} (${api.escapeHtml(eraInfo.periodo)})</span>
         </div>`;
 
     return `
@@ -1248,6 +1387,16 @@
           }
           getApi()?.switchTab("enredos");
           window.scrollTo({ top: 0, behavior: "smooth" });
+          return;
+        }
+
+        const ytBtn = e.target.closest("[data-yt-play]");
+        if (ytBtn) {
+          const ytId = ytBtn.dataset.ytPlay;
+          const wrap = ytBtn.closest(".enredo-yt-wrap");
+          if (ytId && wrap) {
+            wrap.innerHTML = `<iframe class="enredo-yt-iframe" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytId)}?autoplay=1&rel=0" title="Vídeo do enredo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+          }
           return;
         }
       });

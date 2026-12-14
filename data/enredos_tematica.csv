@@ -35,18 +35,19 @@
 1947,1940s,Grupo de Avaliação / Outros,Depois eu digo,Carnaval da paz,3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),media,título: paz
 1947,1940s,Grupo de Avaliação / Outros,Prazer da Serrinha,Os Bandeirantes,6,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: bandeirantes
 1948,1940s,Grupo Especial,Estação Primeira de Mangueira,Vale de São Francisco,4,False,"Religiosidade Cristã, Bíblica & Fé Popular",Cristã / Católica / Bíblica (central),alta,título: sao francisco
+1948,1940s,Grupo Especial,Império Serrano,Homenagem a Antônio Castro Alves,1,True,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: homenagem, castro alves | dossiê: castro alves"
 1948,1940s,Grupo Especial,Portela,Exaltação à Redentora,3,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: exaltacao a
 1948,1940s,Grupo de Avaliação / Outros,Aprendizes de Lucas,"Carlos Gomes, o imortal",13,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: carlos gomes
 1948,1940s,Grupo de Avaliação / Outros,Mocidade de Um Paraíso,Querido Brasil,32,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: cores, verde"
 1948,1940s,Grupo de Avaliação / Outros,Prazer da Serrinha,Glória aos volantes brasileiros,8,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: para, vitoria"
 1948,1940s,Grupo de Avaliação / Outros,Unidos da Capela,Treze de Maio,15,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),baixa,"letra: abolicao, pretos, lei aurea"
-1948,1940s,Série Ouro / Acesso,Império Serrano,Homenagem a Antônio Castro Alves,1,True,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: homenagem, castro alves | dossiê: castro alves"
 1949,1940s,Grupo Especial,Estação Primeira de Mangueira,Apologia aos mestres,1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),media,"dossiê: mangueira, para, oswaldo cruz"
+1949,1940s,Grupo Especial,Império Serrano,Exaltação à Tiradentes,1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"título: tiradentes | dossiê: carioca, tiradentes"
 1949,1940s,Grupo Especial,Portela,O despertar de um gigante,2,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: cabral, pedro alvares cabral"
 1949,1940s,Grupo Especial,Unidos da Tijuca,Proclamação da República,6,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,"título: republica, proclamacao da republica"
 1949,1940s,Grupo de Avaliação / Outros,União Primeira,Homenagem aos heróis da aviação brasileira,21,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,título: aviacao
-1949,1940s,Série Ouro / Acesso,Império Serrano,Exaltação à Tiradentes,1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"título: tiradentes | dossiê: carioca, tiradentes"
 1950,1950s,Grupo Especial,Estação Primeira de Mangueira,"Plano Salte - Saúde, lavoura, transporte e educação",1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: educacao, saude, transporte | dossiê: ciencia, educacao, energia"
+1950,1950s,Grupo Especial,Império Serrano,Batalha Naval do Riachuelo,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),baixa,"dossiê: carnaval, samba, versos"
 1950,1950s,Grupo Especial,Portela,Riquezas do Brasil,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: ouro, petroleo, ouro e prata"
 1950,1950s,Grupo de Avaliação / Outros,Aprendizes de Lucas,Uma festa na Igreja do Bonfim (Exaltação à Bahia),2,False,Homenagens & Biografias,Cristã / Católica / Bíblica (elemento secundário),baixa,título: exaltacao a
 1950,1950s,Grupo de Avaliação / Outros,Azul e Branco do Salgueiro,Sob o império da lei - Homenagem a Rui Barbosa,7,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: homenagem, rui barbosa"
@@ -54,48 +55,48 @@
 1950,1950s,Grupo de Avaliação / Outros,Independentes do Leblon,Iracema,8,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),baixa,título: iracema
 1950,1950s,Grupo de Avaliação / Outros,União de Vaz Lobo,Isto é Brasil,15,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: cabral, independencia, ipiranga, d pedro"
 1950,1950s,Grupo de Avaliação / Outros,Índios do Acaú,Centenário de Rui Barbosa,6,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: centenario de, rui barbosa"
-1950,1950s,Série Ouro / Acesso,Império Serrano,Batalha Naval do Riachuelo,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),baixa,"dossiê: carnaval, samba, versos"
 1950,1950s,Série Prata,Império da Tijuca,Primeiro governador do Brasil,5,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: bahia, guanabara, para, portugal"
 1951,1950s,Grupo Especial,Estação Primeira de Mangueira,Unidade nacional,3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: democracia, orgulho, politica"
+1951,1950s,Grupo Especial,Império Serrano,Sessenta e um anos de república,1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),media,título: republica | dossiê: republica
 1951,1950s,Grupo Especial,Portela,A volta do filho pródigo,1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),media,"dossiê: getulio, republica, getulio vargas"
 1951,1950s,Grupo de Avaliação / Outros,Aprendizes de Lucas,Festa da Uva - Homenagem ao Rio Grande do Sul,2,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,"título: sul, rio grande do sul"
 1951,1950s,Grupo de Avaliação / Outros,Não é o que dizem,Retirada da Laguna,16,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,classificação geral / sem termo dominante
 1951,1950s,Grupo de Avaliação / Outros,Unidos do Grajaú,Os bandeirantes,8,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),media,título: bandeirantes
 1951,1950s,Grupo de Avaliação / Outros,União de Vaz Lobo,Homenagem aos soldados do fogo,10,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,título: fogo
 1951,1950s,Grupo de Avaliação / Outros,Índios do Acaú,Batalha do Tuiuti,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,letra: dia
-1951,1950s,Série Ouro / Acesso,Império Serrano,Sessenta e um anos de república,1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),media,título: republica | dossiê: republica
 1952,1950s,Grupo Especial,Estação Primeira de Mangueira,Sonhos de um poeta - visões de Gonçalves Dias,,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),baixa,título: poeta
+1952,1950s,Grupo Especial,Império Serrano,Ana Néri ou Homenagem à medicina brasileira,,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: homenagem
 1952,1950s,Grupo Especial,Portela,Brasil de ontem,,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),baixa,"letra: escravo, escravos"
 1952,1950s,Grupo de Avaliação / Outros,Unidos dos Arcos,Glórias imortais,25,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,classificação geral / sem termo dominante
 1952,1950s,Grupo de Avaliação / Outros,Índios do Acaú,Bandeirantes,,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: bandeirantes
-1952,1950s,Série Ouro / Acesso,Império Serrano,Ana Néri ou Homenagem à medicina brasileira,,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: homenagem
+1953,1950s,Grupo Especial,Império Serrano,O último baile da corte imperial,2,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: baile
 1953,1950s,Grupo Especial,Portela,Seis Datas Magnas,1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"dossiê: independencia, republica, tiradentes"
 1953,1950s,Grupo Especial,Unidos da Tijuca,"Também temos nossos heróis : Caxias, Barroso e Santos Dumont",5,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,título: santos dumont
-1953,1950s,Série Ouro / Acesso,Império Serrano,O último baile da corte imperial,2,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: baile
 1954,1950s,Grupo Especial,Acadêmicos do Salgueiro,Uma romaria na Bahia,3,False,"Religiosidade Cristã, Bíblica & Fé Popular",Cristã / Católica / Bíblica (central),baixa,título: romaria
 1954,1950s,Grupo Especial,Beija-Flor de Nilópolis,O caçador de esmeraldas,1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"dossiê: nilopolis, para, sertao"
 1954,1950s,Grupo Especial,Estação Primeira de Mangueira,Rio antigo e moderno,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),baixa,"dossiê: arquitetura, avenida, carnaval"
+1954,1950s,Grupo Especial,Império Serrano,O Guarani de Carlos Gomes,2,False,Homenagens & Biografias,Laico (sem eixo religioso),media,título: carlos gomes
 1954,1950s,Grupo Especial,Portela,São Paulo quatrocentão (O despertar do gigante),4,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: sao paulo
 1954,1950s,Grupo Especial,Unidos da Tijuca,400 anos de lutas e glórias - Homenagem ao 4º Centenário de São Paulo,11,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: homenagem, centenario de"
-1954,1950s,Série Ouro / Acesso,Império Serrano,O Guarani de Carlos Gomes,2,False,Homenagens & Biografias,Laico (sem eixo religioso),media,título: carlos gomes
 1955,1950s,Grupo Especial,Acadêmicos do Salgueiro,Epopéia do samba,4,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: samba
 1955,1950s,Grupo Especial,Estação Primeira de Mangueira,As quatro estações do ano ou Cânticos à natureza,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: natureza, quatro estacoes"
+1955,1950s,Grupo Especial,Império Serrano,Exaltação a Caxias,1,True,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: exaltacao a | dossiê: biografia, exaltacao a, silas de oliveira"
 1955,1950s,Grupo Especial,Portela,Uma festa junina no mês de fevereiro,3,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: festa junina
 1955,1950s,Grupo de Avaliação / Outros,Filhos do Deserto,Inferno Verde,9,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: verde
-1955,1950s,Série Ouro / Acesso,Império Serrano,Exaltação a Caxias,1,True,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: exaltacao a | dossiê: biografia, exaltacao a, silas de oliveira"
 1955,1950s,Série Prata,Unidos do Cabuçu,A queda da Monarquia,13,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,classificação geral / sem termo dominante
 1956,1950s,Grupo Especial,Acadêmicos do Salgueiro,"Brasil, fonte das artes ou A riqueza das artes no Brasil",4,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: artes
 1956,1950s,Grupo Especial,Estação Primeira de Mangueira,Exaltação a Getúlio Vargas - Emancipação Nacional Brasil,3,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,"título: getulio, getulio vargas"
+1956,1950s,Grupo Especial,Império Serrano,Caçador de esmeraldas ou Sonho das esmeraldas,1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: sonho | dossiê: eram, sonho, sonhos"
 1956,1950s,Grupo Especial,Portela,Gigante pela própria natureza,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: natureza
 1956,1950s,Grupo Especial,Unidos da Tijuca,Inferno verde,6,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: verde
 1956,1950s,Grupo de Avaliação / Outros,Aprendizes de Lucas,Paisagens do Sul,5,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: sul
 1956,1950s,Grupo de Avaliação / Outros,Filhos do Deserto,"Exaltação a Catulo, Luar do Sertão",9,False,Homenagens & Biografias,Laico (sem eixo religioso),media,título: exaltacao a
 1956,1950s,Grupo de Avaliação / Outros,Unidos da Congonha,A corte de D. João VI,15,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: d joao
-1956,1950s,Série Ouro / Acesso,Império Serrano,Caçador de esmeraldas ou Sonho das esmeraldas,1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: sonho | dossiê: eram, sonho, sonhos"
 1956,1950s,Série Prata,Unidos do Cabuçu,O primeiro centenário do Corpo de Bombeiros,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: dia, orgulho, tempo"
 1957,1950s,Grupo Especial,Acadêmicos do Salgueiro,Navio negreiro,4,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),alta,título: navio negreiro
 1957,1950s,Grupo Especial,Beija-Flor de Nilópolis,Riquezas áureas do Brasil,10,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: cafe, diamante, natureza"
 1957,1950s,Grupo Especial,Estação Primeira de Mangueira,Brasil rumo ao progresso,3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, cor, eletricidade, futuro"
+1957,1950s,Grupo Especial,Império Serrano,D. João VI ou Brasil Império,2,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: d joao
 1957,1950s,Grupo Especial,Mocidade Independente de Padre Miguel,O baile das rosas,5,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: baile
 1957,1950s,Grupo Especial,Paraíso do Tuiuti,Meus Sonhos de Criança,17,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: crianca, sonhos"
 1957,1950s,Grupo Especial,Portela,Legados de D. João VI,1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,"título: d joao | dossiê: d joao, familia real"
@@ -103,22 +104,22 @@
 1957,1950s,Grupo Especial,Unidos de Vila Isabel,O Último Baile da Ilha Fiscal,16,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: baile
 1957,1950s,Grupo de Avaliação / Outros,Aprendizes da Boca do Mato,Carlos Gomes,7,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: carlos gomes
 1957,1950s,Grupo de Avaliação / Outros,Aprendizes de Lucas,Homenagem à Imprensa,5,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: homenagem
-1957,1950s,Série Ouro / Acesso,Império Serrano,D. João VI ou Brasil Império,2,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: d joao
 1957,1950s,Série Prata,Caprichosos de Pilares,Exaltação ao General Osório,8,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,classificação geral / sem termo dominante
 1957,1950s,Série Prata,Unidos do Cabuçu,Sinfonia do Trabalho,12,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),media,título: trabalho
 1958,1950s,Grupo Especial,Acadêmicos do Salgueiro,Um século e meio de progresso a serviço do Brasil - Homenagem ao Corpo de Fuzileiros Navais,4,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: homenagem
 1958,1950s,Grupo Especial,Estação Primeira de Mangueira,Poema inolvidável ou Canção do Exílio,3,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: poema
+1958,1950s,Grupo Especial,Império Serrano,Exaltação à Bárbara Heliodora,2,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: exaltacao a
 1958,1950s,Grupo Especial,Mocidade Independente de Padre Miguel,Apoteose do samba,1,True,"Arte, Literatura, Folclore & Carnaval",Afro-brasileira (elemento secundário / sincretismo),alta,"título: apoteose, samba | dossiê: apoteose, carnaval, melodia"
 1958,1950s,Grupo Especial,Portela,Vultos e efemérides do Brasil,1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),media,"dossiê: descobrimento, inconfidencia, independencia"
 1958,1950s,Grupo Especial,Unidos da Tijuca,Negro na Senzala,11,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),alta,"título: negro, senzala"
 1958,1950s,Grupo Especial,Unidos de Vila Isabel,Riquezas do Brasil,5,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: natureza, orgulho"
 1958,1950s,Grupo de Avaliação / Outros,Tupy de Brás de Pina,Inconfidência Mineira,8,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: inconfidencia
 1958,1950s,Grupo de Avaliação / Outros,Unidos da Capela,"Brasil, de Cabral a Pedro",5,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: cabral
-1958,1950s,Série Ouro / Acesso,Império Serrano,Exaltação à Bárbara Heliodora,2,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: exaltacao a
 1958,1950s,Série Prata,Caprichosos de Pilares,Exaltação à música brasileira,15,False,Homenagens & Biografias,Laico (sem eixo religioso),media,título: exaltacao a
 1958,1950s,Série Prata,Unidos do Cabuçu,Aí vem a Marinha e seu patrono,14,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: lisboa, salvador"
 1959,1950s,Grupo Especial,Acadêmicos do Salgueiro,Viagem pitoresca através do Brasil - Debret,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: viagem
 1959,1950s,Grupo Especial,Estação Primeira de Mangueira,O Brasil através dos tempos,4,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: cabral, coroa, descobrimento, independencia"
+1959,1950s,Grupo Especial,Império Serrano,"Brasil Holandês, homenagem a João Maurício de Nassau",3,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: homenagem
 1959,1950s,Grupo Especial,Mocidade Independente de Padre Miguel,Os vultos que ficaram na história,5,False,Homenagens & Biografias,Laico (sem eixo religioso),baixa,"letra: carlos gomes, rui barbosa, olavo bilac"
 1959,1950s,Grupo Especial,Portela,"Brasil, Panteon de Glórias",1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),media,"dossiê: colonial, feb, segunda guerra"
 1959,1950s,Grupo de Avaliação / Outros,Aprendizes da Boca do Mato,Machado de Assis,2,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),alta,título: machado de assis
@@ -126,36 +127,35 @@
 1959,1950s,Grupo de Avaliação / Outros,Unidos da Favela,Quatro vultos da Bahia,21,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: bahia
 1959,1950s,Grupo de Avaliação / Outros,Unidos da Piedade,Noite de núpcias,6,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: noite
 1959,1950s,Grupo de Avaliação / Outros,Unidos do Coqueiro,Exaltação a Barão de Mauá,8,False,Homenagens & Biografias,Laico (sem eixo religioso),media,título: exaltacao a
-1959,1950s,Série Ouro / Acesso,Império Serrano,"Brasil Holandês, homenagem a João Maurício de Nassau",3,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: homenagem
 1959,1950s,Série Ouro / Acesso,Unidos de Padre Miguel,Lampião,1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: lampiao
 1959,1950s,Série Prata,Unidos do Cabuçu,Coroação de D. Pedro I,14,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: d pedro
 1960,1960s,Grupo Especial,Acadêmicos do Salgueiro,Quilombo dos Palmares,1,True,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),alta,"título: palmares, quilombo, quilombo dos palmares | dossiê: escravidao, negro, negros"
 1960,1960s,Grupo Especial,Estação Primeira de Mangueira,Carnaval de Todos os Tempos ou Glória ao Samba,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: carnaval, samba | dossiê: carnaval, carnavalesca, melodia"
 1960,1960s,Grupo Especial,Imperatriz Leopoldinense,Homenagem à Academia Brasileira de Letras,6,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: homenagem
+1960,1960s,Grupo Especial,Império Serrano,Medalhas e brasões,1,True,Homenagens & Biografias,Laico (sem eixo religioso),baixa,"dossiê: silas de oliveira, mano decio"
 1960,1960s,Grupo Especial,Portela,"Rio, capital eterna do samba ou Rio, cidade eterna",1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"dossiê: brasilia, guanabara, para"
 1960,1960s,Grupo Especial,Unidos de Vila Isabel,Poeta dos Escravos,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,"título: poeta | dossiê: literatura, poema, poesia"
 1960,1960s,Grupo de Avaliação / Outros,Unidos da Capela,Produtos e Costumes de Nossa Terra,1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: bahia, pernambuco, sul, rio de janeiro"
-1960,1960s,Série Ouro / Acesso,Império Serrano,Medalhas e brasões,1,True,Homenagens & Biografias,Laico (sem eixo religioso),baixa,"dossiê: silas de oliveira, mano decio"
 1960,1960s,Série Ouro / Acesso,União da Ilha do Governador,Homenagem às Forças Armadas,3,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: homenagem
 1960,1960s,Série Prata,União de Jacarepaguá,A um passo da glória,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: cafe, mercado, orgulho"
 1961,1960s,Grupo Especial,Acadêmicos do Salgueiro,Vida e obra do Aleijadinho,2,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: aleijadinho, vida e obra"
 1961,1960s,Grupo Especial,Estação Primeira de Mangueira,Reminiscências do Rio Antigo,1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),media,"dossiê: carioca, mangueira"
 1961,1960s,Grupo Especial,Imperatriz Leopoldinense,Riquezas e maravilhas do Brasil,1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"dossiê: agua, ouro, petroleo"
+1961,1960s,Grupo Especial,Império Serrano,Movimentos revolucionários e Independência do Brasil - Inconfidência Mineira,4,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,"título: inconfidencia, independencia"
 1961,1960s,Grupo Especial,Portela,Jóias das lendas brasileiras,3,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,título: lendas
 1961,1960s,Grupo Especial,Unidos da Tijuca,Leilão de Escravos,7,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),alta,título: escravos
 1961,1960s,Grupo de Avaliação / Outros,Aprendizes de Lucas,Nos tempos de Aleijadinho,6,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: aleijadinho
 1961,1960s,Grupo de Avaliação / Outros,Filhos do Deserto,Homenagem a Santos Dumont,5,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: homenagem, santos dumont"
 1961,1960s,Grupo de Avaliação / Outros,Tupy de Brás de Pina,Seca no Nordeste,2,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: nordeste
 1961,1960s,Grupo de Avaliação / Outros,Unidos da Capela,Centenário de Rui Barbosa,5,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: centenario de, rui barbosa"
-1961,1960s,Série Ouro / Acesso,Império Serrano,Movimentos revolucionários e Independência do Brasil - Inconfidência Mineira,4,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,"título: inconfidencia, independencia"
 1961,1960s,Série Prata,Caprichosos de Pilares,Coroação de D. Pedro II,9,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: d pedro
 1961,1960s,Série Prata,União de Jacarepaguá,D. João VI no Brasil,8,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: d joao
 1962,1960s,Grupo Especial,Acadêmicos do Salgueiro,O Descobrimento do Brasil,3,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: descobrimento
 1962,1960s,Grupo Especial,Beija-Flor de Nilópolis,Dia do Fico,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: dia
 1962,1960s,Grupo Especial,Estação Primeira de Mangueira,Casa grande e senzala,4,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,título: casa grande
 1962,1960s,Grupo Especial,Imperatriz Leopoldinense,"Rio no século XVIII, Apoteose a Carlos Gomes de Andrade, o Conde de Bobadela",5,False,Homenagens & Biografias,Laico (sem eixo religioso),media,título: carlos gomes
+1962,1960s,Grupo Especial,Império Serrano,Rio dos vice-reis,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,letra: natureza
 1962,1960s,Grupo Especial,Portela,Rugendas ou Viagens pitorescas através do Brasil,1,True,Homenagens & Biografias,Laico (sem eixo religioso),media,"dossiê: homenagem, ze keti"
-1962,1960s,Série Ouro / Acesso,Império Serrano,Rio dos vice-reis,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,letra: natureza
 1962,1960s,Série Ouro / Acesso,União da Ilha do Governador,Homenagem a Catulo da Paixão Cearense,14,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: homenagem
 1962,1960s,Série Prata,São Clemente,Riquezas do Brasil,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: cafe, natureza, orgulho, ouro"
 1962,1960s,Série Prata,Unidos do Cabuçu,A glória e os amores de D. Pedro I,7,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: d pedro
@@ -163,19 +163,19 @@
 1963,1960s,Grupo Especial,Beija-Flor de Nilópolis,Ceci e Peri,10,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,"título: ceci, peri"
 1963,1960s,Grupo Especial,Estação Primeira de Mangueira,Exaltação à Bahia,2,False,Homenagens & Biografias,Laico (sem eixo religioso),media,título: exaltacao a
 1963,1960s,Grupo Especial,Imperatriz Leopoldinense,As Três Capitais,3,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: brasilia, goias, para, salvador"
+1963,1960s,Grupo Especial,Império Serrano,Rio de ontem e de hoje ou Exaltação a Mem de Sá,3,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: exaltacao a
 1963,1960s,Grupo Especial,Portela,Barão de Mauá e suas realizações ou Barão de Mauá e sua época,4,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: maua
 1963,1960s,Grupo de Avaliação / Outros,Aprendizes de Lucas,Páginas da história,8,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: independencia, d pedro"
-1963,1960s,Série Ouro / Acesso,Império Serrano,Rio de ontem e de hoje ou Exaltação a Mem de Sá,3,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: exaltacao a
 1963,1960s,Série Ouro / Acesso,Independentes do Leblon,Brasil turístico,5,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: bahia, corcovado, guanabara, lisboa"
 1963,1960s,Série Prata,São Clemente,Rio de Antanho,3,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: rio de janeiro, cidade maravilhosa"
 1963,1960s,Série Prata,Unidos do Cabuçu,Os heróis de Vila Rica,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: dia, eram, liberdade, noite"
 1964,1960s,Grupo Especial,Acadêmicos do Salgueiro,Chico-Rei,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: dia, liberdade, luz, mercado"
 1964,1960s,Grupo Especial,Estação Primeira de Mangueira,Histórias de um preto velho,3,False,Religiosidade de Matriz Africana,Afro-brasileira (central),alta,título: preto velho
 1964,1960s,Grupo Especial,Imperatriz Leopoldinense,"A Favorita do Imperador, Marquesa de Santos",2,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: santos
+1964,1960s,Grupo Especial,Império Serrano,Aquarela Brasileira,4,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: aquarela
 1964,1960s,Grupo Especial,Portela,O segundo casamento de D. Pedro I,1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: d pedro | dossiê: d pedro
 1964,1960s,Grupo de Avaliação / Outros,Acadêmicos do Engenho de Dentro,Bravura de Poti,,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,classificação geral / sem termo dominante
 1964,1960s,Série Ouro / Acesso,Caprichosos de Pilares,O último baile da corte imperial,10,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: baile
-1964,1960s,Série Ouro / Acesso,Império Serrano,Aquarela Brasileira,4,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: aquarela
 1964,1960s,Série Ouro / Acesso,Lins Imperial,O sonho das esmeraldas,9,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: sonho
 1964,1960s,Série Prata,São Clemente,Rio dos Vices Reis,1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: eram, mar, natureza"
 1964,1960s,Série Prata,Unidos do Cabuçu,Brasil de norte a sul,10,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,"título: norte, sul, de norte a sul"
@@ -183,36 +183,37 @@
 1965,1960s,Grupo Especial,Acadêmicos do Salgueiro,História do Carnaval Carioca - Eneida,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: carnaval | dossiê: bailes, blocos, carnaval"
 1965,1960s,Grupo Especial,Estação Primeira de Mangueira,Rio através dos séculos,4,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: guanabara, rio de janeiro"
 1965,1960s,Grupo Especial,Imperatriz Leopoldinense,Homenagem ao Brasil no IV Centenário do Rio de Janeiro,10,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: rio de janeiro
+1965,1960s,Grupo Especial,Império Serrano,Cinco bailes tradicionais na história do Rio,2,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,título: bailes
 1965,1960s,Grupo Especial,Mocidade Independente de Padre Miguel,"Parabéns pra Você, Rio (4º Centenário)",6,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: arariboia, dom pedro, floriano peixoto"
 1965,1960s,Grupo Especial,Portela,"Histórias e tradições do Rio quatrocentão, do morro Cara de Cão à Praça Onze",3,False,"Arte, Literatura, Folclore & Carnaval",Afro-brasileira (elemento secundário / sincretismo),baixa,título: praca onze
 1965,1960s,Grupo de Avaliação / Outros,Aprendizes de Lucas,Progresso e tradições do Rio,7,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: guanabara, rio de janeiro"
 1965,1960s,Série Ouro / Acesso,Acadêmicos de Santa Cruz,"Rio, quatro séculos de glórias",1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: arariboia, indio, republica, dom joao"
-1965,1960s,Série Ouro / Acesso,Império Serrano,Cinco bailes tradicionais na história do Rio,2,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,título: bailes
 1965,1960s,Série Ouro / Acesso,São Clemente,Relíquias e Memórias do Rio,3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: luz, tempo"
 1965,1960s,Série Prata,União de Jacarepaguá,"Carnaval, alegria do Rio",9,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,título: alegria
 1966,1960s,Grupo Especial,Acadêmicos do Salgueiro,Os amores célebres do Brasil,5,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: colonia, independencia, moema"
 1966,1960s,Grupo Especial,Estação Primeira de Mangueira,Exaltação a Villa-Lobos,2,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: exaltacao a, villa lobos"
 1966,1960s,Grupo Especial,Imperatriz Leopoldinense,Monarquia e esplendor da história,2,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: d pedro, d joao, princesa isabel, familia real"
+1966,1960s,Grupo Especial,Império Serrano,Glória e graças da Bahia,3,False,"Regiões, Cidades & Países",Afro-brasileira (elemento secundário / sincretismo),alta,título: bahia
 1966,1960s,Grupo Especial,Portela,Memórias de um sargento de milícias,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,"dossiê: avenida, romance, samba"
 1966,1960s,Grupo Especial,Unidos de Vila Isabel,Três Épocas do Brasil,4,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: colonial, independencia, republica, tiradentes"
-1966,1960s,Série Ouro / Acesso,Império Serrano,Glória e graças da Bahia,3,False,"Regiões, Cidades & Países",Afro-brasileira (elemento secundário / sincretismo),alta,título: bahia
 1966,1960s,Série Ouro / Acesso,São Clemente,Apoteose ao Folclore Brasileiro,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: apoteose, folclore"
 1966,1960s,Série Prata,Acadêmicos de Santa Cruz,Epopéia de uma raça,9,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),baixa,"letra: africana, dandara, escravidao, luanda"
 1967,1960s,Grupo Especial,Acadêmicos do Salgueiro,História da liberdade no Brasil,3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: liberdade
 1967,1960s,Grupo Especial,Estação Primeira de Mangueira,O mundo encantado de Monteiro Lobato,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,"dossiê: avenida, carnavalesco, contos"
 1967,1960s,Grupo Especial,Imperatriz Leopoldinense,A vida poética de Olavo Bilac,9,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: olavo bilac
+1967,1960s,Grupo Especial,Império Serrano,"São Paulo, chapadão de glórias",2,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: sao paulo
 1967,1960s,Grupo Especial,Mocidade Independente de Padre Miguel,O teatro brasileiro através dos tempos,7,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: teatro
 1967,1960s,Grupo Especial,Portela,Tal dia é o batizado,6,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: dia
 1967,1960s,Grupo Especial,Unidos de Vila Isabel,Carnaval das ilusões,4,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: carnaval
-1967,1960s,Série Ouro / Acesso,Império Serrano,"São Paulo, chapadão de glórias",2,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: sao paulo
 1967,1960s,Série Ouro / Acesso,Unidos de Padre Miguel,O penacho do capitão-mor,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, escola, fantasia, flores"
 1967,1960s,Série Ouro / Acesso,Unidos do Jacarezinho,Exaltação a Frei Caneca,1,True,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: exaltacao a
 1967,1960s,Série Prata,Império da Tijuca,O reino encantado de Vicente Guimarães,8,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: amor, crianca, fantasia, felicidade"
 1967,1960s,Série Prata,São Clemente,Festas e tradições populares do Brasil,10,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: bahia, nordeste, para, sergipe"
 1967,1960s,Série Prata,Unidos de Lucas,Festas tradicionais do Rio de Janeiro,5,False,"Regiões, Cidades & Países",Cristã / Católica / Bíblica (elemento secundário),alta,título: rio de janeiro
 1968,1960s,Grupo Especial,Acadêmicos do Salgueiro,"Dona Beja, a feiticeira de Araxá",3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,letra: flores
-1968,1960s,Grupo Especial,Estação Primeira de Mangueira,"Samba, festa de um povo",1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: samba | dossiê: avenida, carnavalesco, samba"
+1968,1960s,Grupo Especial,Estação Primeira de Mangueira,"Samba, festa de um povo",1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: samba | dossiê: cordoes, folclore, ritmo"
 1968,1960s,Grupo Especial,Imperatriz Leopoldinense,Bahia em festa,2,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: bahia
+1968,1960s,Grupo Especial,Império Serrano,"Pernambuco, Leão do Norte",2,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,"título: norte, pernambuco"
 1968,1960s,Grupo Especial,Mocidade Independente de Padre Miguel,Viagem pitoresca através do Brasil,6,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: viagem
 1968,1960s,Grupo Especial,Portela,O tronco do ipê,4,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),baixa,"letra: carnaval, literatura, quadrilha, casa grande"
 1968,1960s,Grupo Especial,Unidos de Vila Isabel,Quatro séculos de modas e costumes,8,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: bahia, carioca, gaucho, norte"
@@ -221,7 +222,6 @@
 1968,1960s,Série Ouro / Acesso,Caprichosos de Pilares,Brasil em plena primavera,13,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: primavera
 1968,1960s,Série Ouro / Acesso,Em Cima da Hora,"Anita Garibaldi, amor e revolução",1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: amor
 1968,1960s,Série Ouro / Acesso,Estácio de Sá,Uma visita ao Museu Imperial,7,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),baixa,"letra: melodia, samba"
-1968,1960s,Série Ouro / Acesso,Império Serrano,"Pernambuco, Leão do Norte",2,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,"título: norte, pernambuco"
 1968,1960s,Série Ouro / Acesso,São Clemente,Vultos da cultura imperial,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: aguia, ciencia, tempo"
 1968,1960s,Série Ouro / Acesso,Unidos do Cabuçu,A primazia da Bahia,14,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: bahia
 1968,1960s,Série Prata,Império da Tijuca,Exaltação a Cândido Portinari,10,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: portinari, exaltacao a, candido portinari"
@@ -231,6 +231,7 @@
 1969,1960s,Grupo Especial,Beija-Flor de Nilópolis,O paquete do exílio,9,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: alagoas, para"
 1969,1960s,Grupo Especial,Estação Primeira de Mangueira,Mercadores e suas tradições,2,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: bandeirantes, colonial, pioneiros"
 1969,1960s,Grupo Especial,Imperatriz Leopoldinense,"Brasil, flor amorosa de três raças",8,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: amor, dia, doces, floresta"
+1969,1960s,Grupo Especial,Império Serrano,Heróis da liberdade,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: liberdade
 1969,1960s,Grupo Especial,Mocidade Independente de Padre Miguel,Vida e glória de Francisco Adolfo Varnhagen,7,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: natal, porto, porto seguro, rio de janeiro"
 1969,1960s,Grupo Especial,Paraíso do Tuiuti,O mundo da poesia de Olavo Bilac,3,False,Homenagens & Biografias,Laico (sem eixo religioso),media,título: olavo bilac
 1969,1960s,Grupo Especial,Portela,Treze naus,3,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: cabral, pedro alvares cabral"
@@ -240,7 +241,6 @@
 1969,1960s,Série Ouro / Acesso,Acadêmicos de Santa Cruz,O Rio dos Vice-Reis,1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: cunha, inconfidencia, independencia, tiradentes"
 1969,1960s,Série Ouro / Acesso,Em Cima da Hora,Ouro escravo,10,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),baixa,título: escravo
 1969,1960s,Série Ouro / Acesso,Estácio de Sá,"Gabriela, cravo e canela",6,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: gabriela
-1969,1960s,Série Ouro / Acesso,Império Serrano,Heróis da liberdade,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: liberdade
 1969,1960s,Série Ouro / Acesso,Lins Imperial,A imperatriz das rosas,6,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, cor"
 1969,1960s,Série Ouro / Acesso,Unidos do Jacarezinho,Vila Rica do Pilar,2,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: colonial, inconfidencia"
 1969,1960s,Série Ouro / Acesso,União de Jacarepaguá,Memórias históricas do Primeiro lmpério,4,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: coroa, independencia, ipiranga, d pedro"
@@ -251,6 +251,7 @@
 1970,1970s,Grupo Especial,Acadêmicos do Salgueiro,"Praça Onze, carioca da gema",2,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,título: praca onze
 1970,1970s,Grupo Especial,Estação Primeira de Mangueira,Um cântico à natureza,3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: natureza
 1970,1970s,Grupo Especial,Imperatriz Leopoldinense,"Oropa, França e Bahia",6,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,"título: bahia, franca"
+1970,1970s,Grupo Especial,Império Serrano,Arte em tom maior,8,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: arte
 1970,1970s,Grupo Especial,Mocidade Independente de Padre Miguel,O meu pé de laranja lima,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, crianca, criancas, esperanca"
 1970,1970s,Grupo Especial,Paraíso do Tuiuti,"Alencar, Patriarca da Literatura Brasileira",7,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: literatura
 1970,1970s,Grupo Especial,Portela,Lendas e mistérios da Amazônia,1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Outras espiritualidades / Mitologias,media,"dossiê: amor, escola, espaco"
@@ -260,7 +261,6 @@
 1970,1970s,Série Bronze,Capricho do Centenário,"Marquesa de Santos, que reinou pela graça",9,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),auditado_manual,"Marquesa de Santos, figura histórica do Primeiro Reinado."
 1970,1970s,Série Ouro / Acesso,Em Cima da Hora,O mundo maravilhoso de Debret,8,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: indio, d joao"
 1970,1970s,Série Ouro / Acesso,Estácio de Sá,Terra de Caruaru,7,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: caruaru
-1970,1970s,Série Ouro / Acesso,Império Serrano,Arte em tom maior,8,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: arte
 1970,1970s,Série Ouro / Acesso,Império da Tijuca,Segredos e encantos da Bahia,1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),media,título: bahia
 1970,1970s,Série Ouro / Acesso,Lins Imperial,Memórias da rua do Ouvidor,4,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: carioca, para, paris, portugal"
 1970,1970s,Série Ouro / Acesso,São Clemente,Histórias fantásticas,9,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: cavalo, passaro, sorte"
@@ -275,6 +275,7 @@
 1971,1970s,Grupo Especial,Beija-Flor de Nilópolis,"Carnaval, sublime ilusão",7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),media,título: ilusao
 1971,1970s,Grupo Especial,Estação Primeira de Mangueira,Os modernos bandeirantes,4,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: bandeirantes
 1971,1970s,Grupo Especial,Imperatriz Leopoldinense,"Barra de ouro, barra de rio, barra de saia",7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: ouro
+1971,1970s,Grupo Especial,Império Serrano,"Nordeste, seu povo, seu canto, sua gente",3,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: nordeste
 1971,1970s,Grupo Especial,Mocidade Independente de Padre Miguel,Rapsódia de saudades,9,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),baixa,"letra: melodia, musica, poema, poesia"
 1971,1970s,Grupo Especial,Paraíso do Tuiuti,"Rio, carnaval e batucada",6,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: carnaval
 1971,1970s,Grupo Especial,Portela,Lapa em três tempos,2,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: lapa
@@ -284,7 +285,6 @@
 1971,1970s,Série Ouro / Acesso,Cartolinhas de Caxias,Viagem ao Norte e Nordeste Brasileiro,16,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,"título: nordeste, norte"
 1971,1970s,Série Ouro / Acesso,Em Cima da Hora,Este Rio que eu amo,1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: copacabana, corcovado, ipanema, maracana"
 1971,1970s,Série Ouro / Acesso,Estácio de Sá,Roteiro turístico através do Brasil,6,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: leste, norte, oeste, sul"
-1971,1970s,Série Ouro / Acesso,Império Serrano,"Nordeste, seu povo, seu canto, sua gente",3,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: nordeste
 1971,1970s,Série Ouro / Acesso,Lins Imperial,Casa grande e senzala,3,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,título: casa grande
 1971,1970s,Série Ouro / Acesso,São Clemente,O Beijo de Três Saudades,5,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),baixa,"letra: africa, chibata, negros"
 1971,1970s,Série Ouro / Acesso,Tupy de Brás de Pina,São Francisco a caminho do sertão,4,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),auditado_manual,Rio São Francisco e o sertão.
@@ -302,6 +302,7 @@
 1972,1970s,Grupo Especial,Beija-Flor de Nilópolis,Bahia dos meus amores,6,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: bahia
 1972,1970s,Grupo Especial,Estação Primeira de Mangueira,Carnaval dos carnavais,2,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: carnavais, carnaval"
 1972,1970s,Grupo Especial,Imperatriz Leopoldinense,Martim Cererê,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: amor, cor, dia, noite"
+1972,1970s,Grupo Especial,Império Serrano,"Alô, alô, taí Carmem Miranda",1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,"dossiê: carnaval, carnavalesca, pandeiro"
 1972,1970s,Grupo Especial,Mocidade Independente de Padre Miguel,Rainha mestiça em tempo de lundu,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: tempo, tempo de"
 1972,1970s,Grupo Especial,Paraíso do Tuiuti,Sempre Brasil (Brasil de ponta a ponta),3,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),media,"letra: bahia, gaucho, nordeste, salvador"
 1972,1970s,Grupo Especial,Portela,"Ilu Ayê, a terra da vida",3,False,Religiosidade de Matriz Africana,Afro-brasileira (central),alta,título: aye
@@ -312,7 +313,6 @@
 1972,1970s,Série Ouro / Acesso,Caprichosos de Pilares,"Brasil, a flor que desabrocha",11,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: brasilia, corcovado, guanabara, para"
 1972,1970s,Série Ouro / Acesso,Em Cima da Hora,"Bahia, berço do Brasil",8,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: bahia
 1972,1970s,Série Ouro / Acesso,Estácio de Sá,O Rio Grande do Sul na festa do Preto Forro,9,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,"título: sul, rio grande do sul"
-1972,1970s,Série Ouro / Acesso,Império Serrano,"Alô, alô, taí Carmem Miranda",1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,"dossiê: carnaval, carnavalesca, pandeiro"
 1972,1970s,Série Ouro / Acesso,Lins Imperial,"Salve, salve Independência",4,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,título: independencia
 1972,1970s,Série Ouro / Acesso,São Clemente,Dança de um Povo Livre,5,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: danca
 1972,1970s,Série Ouro / Acesso,Tupy de Brás de Pina,"Chiquinha Gonzaga, alma cantante do Brasil",1,True,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: chiquinha gonzaga
@@ -331,6 +331,7 @@
 1973,1970s,Grupo Especial,Beija-Flor de Nilópolis,Educação para o desenvolvimento,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,título: educacao
 1973,1970s,Grupo Especial,Estação Primeira de Mangueira,Lendas do Abaeté,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: lendas | dossiê: avenida, carnavalesco, folclorico"
 1973,1970s,Grupo Especial,Imperatriz Leopoldinense,ABC do carnaval,5,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: carnaval
+1973,1970s,Grupo Especial,Império Serrano,Viagem encantada Pindorama adentro,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,título: viagem
 1973,1970s,Grupo Especial,Mocidade Independente de Padre Miguel,Rio Zé Pereira,7,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),baixa,"letra: carnaval, entrudo"
 1973,1970s,Grupo Especial,Paraíso do Tuiuti,Os imortais da música brasileira,5,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: musica
 1973,1970s,Grupo Especial,Portela,"Pasárgada, o amigo do rei",4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, ilusao, mar, tempo"
@@ -340,7 +341,6 @@
 1973,1970s,Série Ouro / Acesso,Caprichosos de Pilares,Aclamação e coroação de D. Pedro I,13,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: d pedro
 1973,1970s,Série Ouro / Acesso,Em Cima da Hora,O saber poético da literatura de cordel,6,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: cordel, literatura"
 1973,1970s,Série Ouro / Acesso,Estácio de Sá,"Trá, lá, lá, um hino ao carnaval brasileiro de Lamartine Babo",1,True,Homenagens & Biografias,Laico (sem eixo religioso),baixa,título: lamartine babo
-1973,1970s,Série Ouro / Acesso,Império Serrano,Viagem encantada Pindorama adentro,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,título: viagem
 1973,1970s,Série Ouro / Acesso,Império do Marangá,Os Imortais da Música - Aquarela do Brasil,14,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: aquarela, musica"
 1973,1970s,Série Ouro / Acesso,Independentes de Cordovil,Festival do cinema brasileiro,10,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: cinema
 1973,1970s,Série Ouro / Acesso,Lins Imperial,Bahia de Jorge Amado,3,False,Homenagens & Biografias,Laico (sem eixo religioso),media,título: jorge amado
@@ -358,6 +358,7 @@
 1974,1970s,Grupo Especial,Beija-Flor de Nilópolis,Brasil ano 2000,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: ciencia, comunicacao, petroleo"
 1974,1970s,Grupo Especial,Estação Primeira de Mangueira,Mangueira em tempo de folclore,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: tempo, tempo de"
 1974,1970s,Grupo Especial,Imperatriz Leopoldinense,"Réquiem por um sambista, Silas de Oliveira",6,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: silas de oliveira
+1974,1970s,Grupo Especial,Império Serrano,"Dona Santa, rainha do maracatu",3,False,Homenagens & Biografias,Cristã / Católica / Bíblica (elemento secundário),media,título: rainha do
 1974,1970s,Grupo Especial,Mocidade Independente de Padre Miguel,A Festa do Divino,5,False,"Religiosidade Cristã, Bíblica & Fé Popular",Cristã / Católica / Bíblica (central),alta,título: festa do divino
 1974,1970s,Grupo Especial,Paraíso do Tuiuti,"Olimpíadas, festa de um povo",12,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: olimpiadas
 1974,1970s,Grupo Especial,Portela,O mundo melhor de Pixinguinha,2,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),baixa,título: pixinguinha
@@ -368,7 +369,6 @@
 1974,1970s,Série Ouro / Acesso,Arranco,Estrela Dalva,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, brilho, escola, paz"
 1974,1970s,Série Ouro / Acesso,Em Cima da Hora,Festa dos deuses afro-brasileiros,8,False,Religiosidade de Matriz Africana,Afro-brasileira (central),baixa,"letra: batuque, cao, iemanja, oxala"
 1974,1970s,Série Ouro / Acesso,Estácio de Sá,Heroínas dos romances brasileiros,9,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, clima, mulher"
-1974,1970s,Série Ouro / Acesso,Império Serrano,"Dona Santa, rainha do maracatu",3,False,Homenagens & Biografias,Cristã / Católica / Bíblica (elemento secundário),media,título: rainha do
 1974,1970s,Série Ouro / Acesso,Império da Tijuca,Minas de prata,3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: amor, aventura, ilusao, luxo"
 1974,1970s,Série Ouro / Acesso,Independentes de Cordovil,Festas tradicionais da Bahia,5,False,"Regiões, Cidades & Países",Afro-brasileira (elemento secundário / sincretismo),alta,título: bahia
 1974,1970s,Série Ouro / Acesso,Lins Imperial,Cobra Norato,6,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: agua, floresta, noite, passaros"
@@ -385,6 +385,7 @@
 1975,1970s,Grupo Especial,Beija-Flor de Nilópolis,O grande decênio,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: comercio, educacao, industria, mar"
 1975,1970s,Grupo Especial,Estação Primeira de Mangueira,Imagens poéticas de Jorge de Lima,2,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),baixa,"letra: escravos, negra, palmares, quilombo"
 1975,1970s,Grupo Especial,Imperatriz Leopoldinense,A morte da porta-estandarte,8,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alucinacao, amor, tempo, tempo de"
+1975,1970s,Grupo Especial,Império Serrano,"Zaquia Jorge, a vedete do subúrbio, estrela de Madureira",3,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,"título: madureira, suburbio"
 1975,1970s,Grupo Especial,Mocidade Independente de Padre Miguel,O mundo fantástico do Uirapurú,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, amor, azar, floresta"
 1975,1970s,Grupo Especial,Paraíso do Tuiuti,Obra e Vida de Cecília Meireles,7,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,título: cecilia meireles
 1975,1970s,Grupo Especial,Portela,"Macunaíma, herói de nossa gente",5,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: macunaima
@@ -397,7 +398,6 @@
 1975,1970s,Série Ouro / Acesso,Em Cima da Hora,Personagens marcantes dos carnavais cariocas,12,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: carnavais
 1975,1970s,Série Ouro / Acesso,Estácio de Sá,A festa do Círio de Nazaré,10,False,"Religiosidade Cristã, Bíblica & Fé Popular",Cristã / Católica / Bíblica (central),alta,"título: cirio, cirio de nazare"
 1975,1970s,Série Ouro / Acesso,Foliões de Botafogo,Glória em pedra-sabão,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: pedra
-1975,1970s,Série Ouro / Acesso,Império Serrano,"Zaquia Jorge, a vedete do subúrbio, estrela de Madureira",3,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,"título: madureira, suburbio"
 1975,1970s,Série Ouro / Acesso,Império da Tijuca,"Muiraquitã, o amuleto do amor",3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: amor
 1975,1970s,Série Ouro / Acesso,Independentes de Cordovil,O mestiço predestinado,15,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,"letra: colonial, familia real"
 1975,1970s,Série Ouro / Acesso,Lins Imperial,Dona Flor e seus dois maridos,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: dona flor
@@ -414,6 +414,7 @@
 1976,1970s,Grupo Especial,Beija-Flor de Nilópolis,Sonhar com rei dá leão,1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: leao, sonhar | dossiê: aguas, bichos, borboleta"
 1976,1970s,Grupo Especial,Estação Primeira de Mangueira,No reino da Mãe do Ouro,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: ouro
 1976,1970s,Grupo Especial,Imperatriz Leopoldinense,Por mares nunca dantes navegados,8,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: dia, esperanca, sabor, sonhos"
+1976,1970s,Grupo Especial,Império Serrano,"A lenda das sereias, rainhas do mar",7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Outras espiritualidades / Mitologias,media,título: mar
 1976,1970s,Grupo Especial,Mocidade Independente de Padre Miguel,Mãe menininha do Gantois,3,False,Religiosidade de Matriz Africana,Afro-brasileira (central),alta,título: mae menininha
 1976,1970s,Grupo Especial,Portela,O Homem do Pacoval,4,False,Outras Mitologias & Espiritualidades,Outras espiritualidades / Mitologias,baixa,"letra: iara, magia, misterios"
 1976,1970s,Grupo Especial,Unidos da Tijuca,No mundo encantado dos deuses afro-brasileiros,4,False,Religiosidade de Matriz Africana,Afro-brasileira (central),baixa,"letra: exu, gira, iansa, iemanja"
@@ -423,7 +424,6 @@
 1976,1970s,Série Ouro / Acesso,Arranco,"Piaburú, o caminho da montanha do sol",5,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: sol
 1976,1970s,Série Ouro / Acesso,Em Cima da Hora,Os sertões,13,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: os sertoes
 1976,1970s,Série Ouro / Acesso,Estácio de Sá,Arte negra na legendária Bahia,10,False,História & Cultura Afro-Brasileira (Laica),Afro-brasileira (elemento secundário / sincretismo),baixa,título: negra
-1976,1970s,Série Ouro / Acesso,Império Serrano,"A lenda das sereias, rainhas do mar",7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Outras espiritualidades / Mitologias,media,título: mar
 1976,1970s,Série Ouro / Acesso,Império do Marangá,Glórias do Teatro Municipal,6,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: teatro
 1976,1970s,Série Ouro / Acesso,Independentes de Cordovil,"Recordar é viver, o passado manda lembrança",11,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, escola, sonhos, tempo"
 1976,1970s,Série Ouro / Acesso,Independentes do Zumbi,Símbolos e cenários do carnaval carioca,14,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),baixa,título: carnaval
@@ -443,6 +443,7 @@
 1977,1970s,Grupo Especial,Beija-Flor de Nilópolis,Vovó e o rei da saturnália na corte egipciana,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,"dossiê: baile, carnavais, carnaval"
 1977,1970s,Grupo Especial,Estação Primeira de Mangueira,"Parapanã, o segredo do amor",7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: amor, segredo"
 1977,1970s,Grupo Especial,Imperatriz Leopoldinense,Viagens fantásticas às terras de Ibirapitanga,9,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: borboletas, cores, mulheres, ouro"
+1977,1970s,Grupo Especial,Império Serrano,"Brasil, berço dos imigrantes",6,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),media,título: imigrantes
 1977,1970s,Grupo Especial,Mocidade Independente de Padre Miguel,Samba marca registrada,8,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: samba
 1977,1970s,Grupo Especial,Paraíso do Tuiuti,Brasil caboclo,17,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: nordeste, para"
 1977,1970s,Grupo Especial,Portela,Festa da aclamação,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, amor, cor, dia"
@@ -453,7 +454,6 @@
 1977,1970s,Série Ouro / Acesso,Em Cima da Hora,"Heitor dos Prazeres, um artista carioca",11,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: carioca
 1977,1970s,Série Ouro / Acesso,Estácio de Sá,"Alô, alô, Brasil, 40 anos de Rádio Nacional",10,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: radio
 1977,1970s,Série Ouro / Acesso,Foliões de Botafogo,O cortiço,12,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: amor, dia, dinheiro, gato"
-1977,1970s,Série Ouro / Acesso,Império Serrano,"Brasil, berço dos imigrantes",6,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),media,título: imigrantes
 1977,1970s,Série Ouro / Acesso,Império do Marangá,Lenda do Arco-Íris,6,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: arco iris
 1977,1970s,Série Ouro / Acesso,Independentes de Cordovil,Manjares do céu e da terra,14,False,Religiosidade de Matriz Africana,Afro-brasileira (central),baixa,"letra: exu, iansa, iemanja, obaluae"
 1977,1970s,Série Ouro / Acesso,São Clemente,Acredite se quiser,10,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: cavalo, cores, doce, fantasia"
@@ -468,6 +468,7 @@
 1978,1970s,Grupo Especial,Beija-Flor de Nilópolis,A criação do mundo na tradição nagô,1,True,Religiosidade de Matriz Africana,Afro-brasileira (central),media,"dossiê: obatala, odudua, olorun"
 1978,1970s,Grupo Especial,Estação Primeira de Mangueira,Dos carroceiros do Imperador ao Palácio do Samba,2,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: samba
 1978,1970s,Grupo Especial,Imperatriz Leopoldinense,Vamos brincar de ser criança,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: crianca
+1978,1970s,Grupo Especial,Império Serrano,"Oscarito, carnaval e samba, uma chanchada no asfalto",7,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: carnaval, samba"
 1978,1970s,Grupo Especial,Mocidade Independente de Padre Miguel,Brasiliana,3,False,"Religiosidade Cristã, Bíblica & Fé Popular",Cristã / Católica / Bíblica (central),baixa,"letra: cristaos, procissao, romaria, santa"
 1978,1970s,Grupo Especial,Portela,Mulher à brasileira,5,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: mulher
 1978,1970s,Grupo Especial,Unidos de Vila Isabel,"Dique, um mar de amor",8,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: amor, mar"
@@ -476,7 +477,6 @@
 1978,1970s,Série Ouro / Acesso,Arranco,Sonho infantil,10,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: sonho
 1978,1970s,Série Ouro / Acesso,Caprichosos de Pilares,Festa da uva no Rio Grande do Sul,6,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,"título: sul, rio grande do sul"
 1978,1970s,Série Ouro / Acesso,Estácio de Sá,Céu de Orestes no chão de estrelas,1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: eram, lua, luz, verde"
-1978,1970s,Série Ouro / Acesso,Império Serrano,"Oscarito, carnaval e samba, uma chanchada no asfalto",7,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: carnaval, samba"
 1978,1970s,Série Ouro / Acesso,Império do Marangá,Salamanca do Jarau,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, amor, fantasia, felicidade"
 1978,1970s,Série Ouro / Acesso,São Clemente,Apoteose ao Teatro de Revista,9,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,"título: apoteose, revista, teatro"
 1978,1970s,Série Ouro / Acesso,Tupy de Brás de Pina,"Manôa, um sonho dourado",13,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: sonho
@@ -493,6 +493,7 @@
 1979,1970s,Grupo Especial,Beija-Flor de Nilópolis,O paraíso da loucura,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: loucura
 1979,1970s,Grupo Especial,Estação Primeira de Mangueira,Avatar e a Selva Transformou-se em Ouro,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: ouro
 1979,1970s,Grupo Especial,Imperatriz Leopoldinense,"Oxumaré, a lenda do arco-íris",7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Afro-brasileira (elemento secundário / sincretismo),media,título: arco iris
+1979,1970s,Grupo Especial,Império Serrano,"Municipal maravilhoso, 70 anos de glória",2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, fantasia, ilusao, paz"
 1979,1970s,Grupo Especial,Mocidade Independente de Padre Miguel,O descobrimento do Brasil,1,True,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,"título: descobrimento | dossiê: cabral, caravelas, descobrimento"
 1979,1970s,Grupo Especial,Portela,"Incrível, fantástico, extraordinário",3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, doce, feira, ilusao"
 1979,1970s,Grupo Especial,Unidos da Tijuca,Brasil canta e dança,3,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: danca
@@ -502,7 +503,6 @@
 1979,1970s,Série Ouro / Acesso,Arranco,Quem conta um conto aumenta um ponto,4,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,título: conto
 1979,1970s,Série Ouro / Acesso,Em Cima da Hora,Do astro rei à rainha das flores,10,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: flores
 1979,1970s,Série Ouro / Acesso,Estácio de Sá,"Das trevas ao sol, uma odisséia dos Karajás",8,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: sol
-1979,1970s,Série Ouro / Acesso,Império Serrano,"Municipal maravilhoso, 70 anos de glória",2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, fantasia, ilusao, paz"
 1979,1970s,Série Ouro / Acesso,Império da Tijuca,As três mulheres do rei,1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Afro-brasileira (elemento secundário / sincretismo),alta,título: mulheres
 1979,1970s,Série Ouro / Acesso,Império do Marangá,Os verdes mares de Iracema,4,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),baixa,título: iracema
 1979,1970s,Série Ouro / Acesso,Lins Imperial,A guerra do reino divino,2,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,"letra: nordeste, nordestino, para, portugal"
@@ -524,6 +524,7 @@
 1980,1980s,Grupo Especial,Beija-Flor de Nilópolis,"O sol da meia-noite, uma viagem ao país das maravilhas",1,True,"Sociedade, Ciência, Cotidiano & Fantasia",Outras espiritualidades / Mitologias,alta,"título: noite, sol, viagem | dossiê: floresta, noite, ouro"
 1980,1980s,Grupo Especial,Estação Primeira de Mangueira,Coisas Nossas,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: comida, cores, dia, fantasia"
 1980,1980s,Grupo Especial,Imperatriz Leopoldinense,O Que é Que a Bahia Tem,1,True,Religiosidade de Matriz Africana,Afro-brasileira (central),baixa,"dossiê: candomble, cao, sincretismo"
+1980,1980s,Grupo Especial,Império Serrano,"Império das ilusões - Atlântida, eldorado, sonho e aventura",5,False,"Sociedade, Ciência, Cotidiano & Fantasia",Outras espiritualidades / Mitologias,alta,"título: aventura, sonho"
 1980,1980s,Grupo Especial,Mocidade Independente de Padre Miguel,Tropicália Maravilha,2,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: tropicalia
 1980,1980s,Grupo Especial,Portela,Hoje tem marmelada,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,"dossiê: avenida, circo, desfile"
 1980,1980s,Grupo Especial,Unidos da Tijuca,Delmiro Gouveia,1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),media,"dossiê: nordestino, para, recife"
@@ -533,7 +534,6 @@
 1980,1980s,Série Ouro / Acesso,Arranco,O Guarani - José de Alencar,2,False,Homenagens & Biografias,Laico (sem eixo religioso),baixa,título: jose de alencar
 1980,1980s,Série Ouro / Acesso,Em Cima da Hora,"Bahia, Bahia, tradicional Bahia",5,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: bahia
 1980,1980s,Série Ouro / Acesso,Estácio de Sá,Deixa falar,6,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: escola, fantasia, ilusao, som"
-1980,1980s,Série Ouro / Acesso,Império Serrano,"Império das ilusões - Atlântida, eldorado, sonho e aventura",5,False,"Sociedade, Ciência, Cotidiano & Fantasia",Outras espiritualidades / Mitologias,alta,"título: aventura, sonho"
 1980,1980s,Série Ouro / Acesso,Tupy de Brás de Pina,"Samba, sinfonia de uma raça",8,False,"Arte, Literatura, Folclore & Carnaval",Afro-brasileira (elemento secundário / sincretismo),alta,"título: samba, sinfonia"
 1980,1980s,Série Ouro / Acesso,Unidos da Ponte,Maravilhosa Marajó,10,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),alta,título: marajo
 1980,1980s,Série Ouro / Acesso,Unidos de Bangu,"A Lenda de Juparanã, a lagoa encantada",6,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: lenda
@@ -552,6 +552,7 @@
 1981,1980s,Grupo Especial,Beija-Flor de Nilópolis,"Carnaval do Brasil, a oitava das sete maravilhas do mundo",2,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,título: carnaval
 1981,1980s,Grupo Especial,Estação Primeira de Mangueira,De Nonô a JK,4,False,História do Brasil & Povos Originários,Laico (sem eixo religioso),alta,título: jk
 1981,1980s,Grupo Especial,Imperatriz Leopoldinense,O teu cabelo não nega,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,"dossiê: carnaval, carnavalesca, gibi"
+1981,1980s,Grupo Especial,Império Serrano,"Na terra do pau-brasil, nem tudo Caminha viu",10,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: florestas, natureza, ouro"
 1981,1980s,Grupo Especial,Mocidade Independente de Padre Miguel,"Abram alas para a folia, aí vem a Mocidade",6,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),baixa,título: folia
 1981,1980s,Grupo Especial,Portela,"Das maravilhas do mar, fez-se o esplendor de uma noite",3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: mar, noite"
 1981,1980s,Grupo Especial,Unidos da Tijuca,"Macobeba - O que dá pra rir, dá pra chorar",8,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: dia, dinheiro, mar, monstro"
@@ -565,7 +566,6 @@
 1981,1980s,Série Ouro / Acesso,Em Cima da Hora,Boi-bumbá com abóbora,2,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: boi bumba
 1981,1980s,Série Ouro / Acesso,Estácio de Sá,"Quem diria, da monarquia à boemia ao esplendor da Praça Tiradentes",1,True,"Regiões, Cidades & Países",Laico (sem eixo religioso),baixa,título: tiradentes
 1981,1980s,Série Ouro / Acesso,Foliões de Botafogo,O sonho das esmeraldas,8,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: sonho
-1981,1980s,Série Ouro / Acesso,Império Serrano,"Na terra do pau-brasil, nem tudo Caminha viu",10,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: florestas, natureza, ouro"
 1981,1980s,Série Ouro / Acesso,Império de Campo Grande,O maravilhoso mundo de Mestre Vitalino,10,False,Homenagens & Biografias,Laico (sem eixo religioso),alta,"título: vitalino, mestre vitalino"
 1981,1980s,Série Ouro / Acesso,Independentes de Cordovil,Além da imaginação,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: imaginacao
 1981,1980s,Série Ouro / Acesso,São Clemente,Assim dança o Brasil,3,False,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),alta,título: danca
@@ -596,6 +596,7 @@
 1982,1980s,Grupo Especial,Beija-Flor de Nilópolis,O olho azul da serpente,6,False,Outras Mitologias & Espiritualidades,Outras espiritualidades / Mitologias,baixa,"letra: bruxa, bruxaria, magia"
 1982,1980s,Grupo Especial,Estação Primeira de Mangueira,As mil e uma noites cariocas,4,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: imaginacao, loucura, lua, mar"
 1982,1980s,Grupo Especial,Imperatriz Leopoldinense,Onde canta o sabiá,3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: lua, natureza, som"
+1982,1980s,Grupo Especial,Império Serrano,Bum-bum paticumbum prugurundum,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,"dossiê: carnaval, cuica, samba"
 1982,1980s,Grupo Especial,Mocidade Independente de Padre Miguel,O velho Chico,7,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: agua, alegria, crianca, doce"
 1982,1980s,Grupo Especial,Paraíso do Tuiuti,Alegria,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: alegria
 1982,1980s,Grupo Especial,Portela,Meu Brasil brasileiro,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: amor, lua, noite, semente"
@@ -607,7 +608,6 @@
 1982,1980s,Série Ouro / Acesso,Arranco,Como vencer na vida sem fazer força,11,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: alegria, borboleta, fantasia, ilusao"
 1982,1980s,Série Ouro / Acesso,Em Cima da Hora,"Popô, papá, bubu, babá",4,False,"Religiosidade Cristã, Bíblica & Fé Popular",Cristã / Católica / Bíblica (central),alta,título: papa
 1982,1980s,Série Ouro / Acesso,Estácio de Sá,Onde há rede há renda,12,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: fantasia, mar, peixe, sonhar"
-1982,1980s,Série Ouro / Acesso,Império Serrano,Bum-bum paticumbum prugurundum,1,True,"Arte, Literatura, Folclore & Carnaval",Laico (sem eixo religioso),media,"dossiê: carnaval, cuica, samba"
 1982,1980s,Série Ouro / Acesso,Independentes de Cordovil,Festa das três raças,9,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: amor, paz, sol, trabalho"
 1982,1980s,Série Ouro / Acesso,São Clemente,As intocáveis tempestades de Dam,3,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: agua, aguas, cores, dia"
 1982,1980s,Série Ouro / Acesso,Tupy de Brás de Pina,"Sobrenatural de Almeida, dramaturgo do mundo cão",10,False,"Sociedade, Ciência, Cotidiano & Fantasia",Afro-brasileira (elemento secundário / sincretismo),baixa,título: cao
@@ -630,6 +630,7 @@
 1983,1980s,Grupo Especial,Beija-Flor de Nilópolis,A grande constelação das estrelas negras,1,True,História & Cultura Afro-Brasileira (Laica),Outras espiritualidades / Mitologias,media,"título: negras | dossiê: negras, negro, pretas"
 1983,1980s,Grupo Especial,Estação Primeira de Mangueira,"Verde que te quero rosa, semente viva do samba",5,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,"título: semente, verde"
 1983,1980s,Grupo Especial,Imperatriz Leopoldinense,O rei da Costa do Marfim visita Chica da Silva em Diamantina,4,False,História & Cultura Afro-Brasileira (Laica),Laico (sem eixo religioso),media,título: chica da silva
+1983,1980s,Grupo Especial,Império Serrano,Mãe baiana mãe,3,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),media,título: baiana
 1983,1980s,Grupo Especial,Mocidade Independente de Padre Miguel,Como era verde meu Xingu,6,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),media,título: verde
 1983,1980s,Grupo Especial,Paraíso do Tuiuti,Vamos falar de amor,8,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: amor
 1983,1980s,Grupo Especial,Portela,"A ressurreição das coroas - reisado, reino e reinado",2,False,"Arte, Literatura, Folclore & Carnaval",Cristã / Católica / Bíblica (elemento secundário),baixa,título: reisado
@@ -641,7 +642,6 @@
 1983,1980s,Série Ouro / Acesso,Arranco,Até parece que foi ontem,6,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: cores, flores, ilusao, mar"
 1983,1980s,Série Ouro / Acesso,Em Cima da Hora,Enredo sem enredo,10,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),baixa,"letra: democracia, dia, noite, segredo"
 1983,1980s,Série Ouro / Acesso,Estácio de Sá,Orfeu do Carnaval,1,True,"Arte, Literatura, Folclore & Carnaval",Outras espiritualidades / Mitologias,baixa,título: carnaval
-1983,1980s,Série Ouro / Acesso,Império Serrano,Mãe baiana mãe,3,False,"Regiões, Cidades & Países",Laico (sem eixo religioso),media,título: baiana
 1983,1980s,Série Ouro / Acesso,São Clemente,A criação da noite,2,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: noite
 1983,1980s,Série Ouro / Acesso,Tupy de Brás de Pina,"Mistério das matas com Ossaim, Ossanha e Oxóssi",8,False,Religiosidade de Matriz Africana,Afro-brasileira (central),alta,"título: ossanha, oxossi"
 1983,1980s,Série Ouro / Acesso,Unidos da Ponte,E eles verão a Deus,11,False,"Sociedade, Ciência, Cotidiano & Fantasia",Laico (sem eixo religioso),alta,título: verao

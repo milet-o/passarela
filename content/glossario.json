@@ -20,6 +20,13 @@
     "resumo": "Saudação de consagração espiritual que designa quem é abençoado e revestido pela força vital do axé.",
     "definicao": "Termo composto pela raiz 'axé' usado em contextos afro-brasileiros para consagrar alguém fortalecido e protegido pelas energias sagradas do terreiro, exaltando sua firmeza espiritual e ancestralidade."
   },
+  "abre-alas": {
+    "termo": "Abre-Alas",
+    "origem": "Desfile de Escola de Samba",
+    "categoria": "sinopse",
+    "resumo": "Primeiro carro alegórico do desfile, responsável por apresentar o nome e a tese da escola.",
+    "definicao": "Peça de impacto inaugural logo após a comissão de frente, sintetizando a imagem de abertura e a saudação da agremiação ao público."
+  },
   "acaca": {
     "termo": "Acaçá",
     "origem": "Iorubá (Àkàṣà)",
@@ -76,6 +83,13 @@
     "resumo": "Conjunto de ideogramas tradicionais akan que expressam provérbios, valores éticos e sabedorias ancestrais.",
     "definicao": "Sistema de símbolos gráficos criados pelos povos akan para estampar tecidos funerários, cerâmicas e fachadas. Cada ideograma condensa um aforismo ou conceito filosófico — como o Sankofa, símbolo do aprendizado com o passado."
   },
+  "aescrj": {
+    "termo": "AESCRJ",
+    "origem": "Associação das Escolas de Samba (1952)",
+    "categoria": "historia",
+    "resumo": "Entidade que dirigiu os desfiles principais entre 1952 e 1984 e depois o grupo de acesso.",
+    "definicao": "Consolidou o modelo competitivo de grupos, regulamento e apuração até a criação da LIESA em 1984."
+  },
   "afoxe": {
     "termo": "Afoxé",
     "origem": "Iorubá (Àfọ̀ṣẹ̀) / Tradição Afro-baiana",
@@ -96,6 +110,13 @@
     "categoria": "religiosidade",
     "resumo": "Pedido respeitoso de licença para entrar, passar ou iniciar um rito sagrado.",
     "definicao": "Expressão litúrgica do candomblé e de outras tradições afro-brasileiras que significa 'com licença' ou 'dê passagem'. Pronunciada antes de adentrar um terreiro, saudar os orixás ou tomar a palavra em cerimônias, expressa humildade e respeito à ancestralidade."
+  },
+  "agogo": {
+    "termo": "Agogô",
+    "origem": "Iorubá (Àgógó) / Bateria",
+    "categoria": "glossario",
+    "resumo": "Instrumento de campânulas metálicas com raízes no candomblé e papel melódico na bateria.",
+    "definicao": "Presente nas cerimônias de terreiro e incorporado às escolas de samba, marca a linha rítmica aguda e cria identidade sonora inconfundível."
   },
   "agoye": {
     "termo": "Agoyê",
@@ -187,6 +208,13 @@
     "categoria": "religiosidade",
     "resumo": "Grande pano branco estendido como pálio ritual sobre Oxalá e seus devotos.",
     "definicao": "Tecido branco levado por filhos de santo acima da cabeça de Oxalá ou da comunidade durante celebrações como as Águas de Oxalá, simbolizando pureza, paz e o abrigo da criação."
+  },
+  "ala-das-baianas": {
+    "termo": "Ala das Baianas",
+    "origem": "Desfile de Escola de Samba",
+    "categoria": "escola",
+    "resumo": "Ala obrigatória que homenageia as matriarcas baianas fundadoras do samba carioca.",
+    "definicao": "Com saias rodadas e giros tradicionais, representa a ancestralidade e a reverência à memória de Tia Ciata e das pioneiras da Pequena África."
   },
   "alabe": {
     "termo": "Alabê",
@@ -391,12 +419,33 @@
     "resumo": "Tambor sagrado de percussão manual ou com varetas usado para invocar orixás e guias nos terreiros.",
     "definicao": "Instrumento membranofone cônico de madeira e couro utilizado nos rituais de Candomblé, Umbanda e batuques. No Candomblé de tradição ketu, organiza-se em trio — rum (grave), rumpi (médio) e lê (agudo) —, conduzindo os toques litúrgicos e o transe."
   },
+  "ataulfo-alves": {
+    "termo": "Ataulfo Alves",
+    "origem": "MPB / Samba (1909–1969)",
+    "categoria": "historia",
+    "resumo": "Compositor mineiro radicado no Rio, célebre pelas Pastoras e pela elegância melódica.",
+    "definicao": "Autor de \"Amélia\" e \"Laranja Madura\", deixou marca indelével na era do rádio e nos enredos sobre memória musical brasileira."
+  },
   "aui": {
     "termo": "Auí",
     "origem": "Mitologia Marajoara (Zeneida Lima)",
     "categoria": "religiosidade",
     "resumo": "Ser primordial incumbido pelo Girador de povoar as águas, cuja desobediência originou os caruanas.",
     "definicao": "Segundo a narrativa mítica recolhida por Zeneida Lima em 'O Mundo Místico dos Caruanas da Ilha do Marajó', Auí recebeu autoridade sobre o mundo aquático sob a condição de nunca olhar diretamente para o redemoinho do Girador. Movido pela ambição de igualar seu poder, mergulhou nele: seu corpo gerou os reinos da natureza e seu povo transformou-se nos encantados caruanas."
+  },
+  "avenida-presidente-vargas": {
+    "termo": "Avenida Presidente Vargas",
+    "origem": "Rio de Janeiro (Centro)",
+    "categoria": "historia",
+    "resumo": "Grande avenida inaugurada em 1944 que abrigou os desfiles principais entre as décadas de 1940 e 1970.",
+    "definicao": "Aberta durante o Estado Novo sobre parte da antiga Praça Onze, a Presidente Vargas consolidou a escala monumental das escolas de samba antes da transferência definitiva para a Marquês de Sapucaí."
+  },
+  "avenida-rio-branco": {
+    "termo": "Avenida Rio Branco",
+    "origem": "Rio de Janeiro (Centro)",
+    "categoria": "historia",
+    "resumo": "Principal passarela dos desfiles de elite nas décadas de 1950 e 1960.",
+    "definicao": "Antiga Avenida Central, foi cenário de carnavais históricos e desfiles das grandes sociedades, ranchos e escolas de samba, sendo decisiva na projeção midiática da festa."
   },
   "axe": {
     "termo": "Axé",
@@ -671,6 +720,13 @@
     "resumo": "Tradicional bloco carnavalesco da Zona da Leopoldina cujo quintal sob a tamarineira renovou o samba carioca.",
     "definicao": "Fundado em 20 de janeiro de 1961 por Bira Presidente, Ubirany e Sereno em Ramos/Olaria, tornou-se nos anos 1970 e 1980 o grande celeiro das rodas de quarta-feira que revelaram o Grupo Fundo de Quintal, Arlindo Cruz, Sombrinha, Zeca Pagodinho, Almir Guineto e Jorge Aragão."
   },
+  "caixa-de-guerra": {
+    "termo": "Caixa de Guerra",
+    "origem": "Bateria de Escola de Samba",
+    "categoria": "glossario",
+    "resumo": "Tambor com esteira metálica que cria o tapete contínuo da bateria na Avenida.",
+    "definicao": "Junto com os surdos, define o balanço e a assinatura sonora específica de cada agremiação carioca."
+  },
   "calunga": {
     "termo": "Calunga",
     "origem": "Quimbundo / Quicongo (Kalunga) / Maracatu",
@@ -713,6 +769,13 @@
     "resumo": "Baluarte, compositor e fundador do Grêmio Recreativo de Arte Negra e Escola de Samba Quilombo, símbolo da resistência negra na Portela.",
     "definicao": "Nascido em 1935 e falecido em 1978, Antônio Candeia Filho compôs clássicos portelenses como 'Dia de Graça' e liderou, nos anos 1970, a defesa das raízes afro-brasileiras do samba contra a descaracterização comercial. Seu nome é também sinônimo de luz e chama ancestral."
   },
+  "candelaria": {
+    "termo": "Candelária",
+    "origem": "Rio de Janeiro (Centro Histórico)",
+    "categoria": "historia",
+    "resumo": "Igreja e largo do Centro do Rio associados ao eixo histórico da Avenida Presidente Vargas.",
+    "definicao": "Ponto de referência tradicional da concentração e da dispersão de desfiles carnavalescos ao longo do século XX na região central carioca."
+  },
   "candombe": {
     "termo": "Candombe",
     "origem": "Matriz bantu / Afro-mineira e platina",
@@ -754,6 +817,13 @@
     "categoria": "historia",
     "resumo": "Referência indígena e regional convocada pela Mangueira.",
     "definicao": "Cariri é nome associado a diferentes povos indígenas e a regiões culturais do Nordeste, especialmente no Ceará. O termo não deve ser tomado como identidade única e homogênea; a letra o usa para afirmar presença indígena na história do Brasil."
+  },
+  "carmem-miranda": {
+    "termo": "Carmen Miranda",
+    "origem": "Cultura Brasileira (1909–1955)",
+    "categoria": "historia",
+    "resumo": "A \"Pequena Notável\", ícone do samba na era do rádio e no cinema internacional.",
+    "definicao": "Consagrou a estética estilizada da baiana e projetou ritmos brasileiros no exterior, inspirando desfiles históricos como o do Império Serrano em 1972."
   },
   "carnaval": {
     "termo": "Carnaval, te amo",
@@ -888,6 +958,13 @@
     "resumo": "Enredos negros que marcaram a obra de Arlindo",
     "definicao": "A sinopse cita os desfiles sobre Zumbi dos Palmares e Chica da Silva entre os temas de Arlindo que deram destaque a histórias negras pouco presentes nos livros escolares."
   },
+  "chico-buarque": {
+    "termo": "Chico Buarque",
+    "origem": "MPB / Literatura (1944–)",
+    "categoria": "historia",
+    "resumo": "Compositor, dramaturgo e romancista celebrado pela Mangueira em 1998.",
+    "definicao": "Um dos maiores autores da língua portuguesa no século XX, com obra profundamente entrelaçada ao samba, à crônica urbana e à crítica política."
+  },
   "chimu": {
     "termo": "Chimu",
     "origem": "Civilização pré-colombiana dos Andes",
@@ -901,6 +978,13 @@
     "categoria": "historia",
     "resumo": "Fé popular e Clara Nunes",
     "definicao": "O verso aproxima referências devocionais de Clara Nunes, cantora ligada à valorização de tradições afro-brasileiras. A montagem é poética; as fontes não identificam uma cena única a que a frase se refira."
+  },
+  "clovis-bornay": {
+    "termo": "Clóvis Bornay",
+    "origem": "Carnaval Carioca (1916–2005)",
+    "categoria": "historia",
+    "resumo": "Museólogo e lendário campeão dos concursos de fantasias de luxo.",
+    "definicao": "Imortalizado nos bailes do Theatro Municipal e do Hotel Glória, elevou o luxo e a pesquisa histórica das fantasias individuais de carnaval."
   },
   "clube-da-esquina": {
     "termo": "Clube da Esquina",
@@ -922,6 +1006,13 @@
     "categoria": "glossario",
     "resumo": "Saudação tradicional que afirma a força, firmeza e vitória de um terreiro de Mina.",
     "definicao": "Expressão entoada em cantos e aberturas rituais do Tambor de Mina para proclamar respeito, proteção e potência espiritual da casa de santo diante dos encantados e da assistência."
+  },
+  "comissao-de-frente": {
+    "termo": "Comissão de Frente",
+    "origem": "Desfile de Escola de Samba",
+    "categoria": "sinopse",
+    "resumo": "Primeiro grupo a se apresentar, cumprimentando o público e introduzindo o enredo.",
+    "definicao": "Evoluiu de grupo de baluartes de fraque e cartola nos anos 1930–1980 para números teatrais altamente coreografados na Era Sambódromo."
   },
   "conceicao": {
     "termo": "conceição no altar",
@@ -950,6 +1041,13 @@
     "categoria": "glossario",
     "resumo": "Trançado protetor de palha-da-costa usado nos braços para blindar o corpo contra espíritos desencarnados.",
     "definicao": "Paramento defensivo confeccionado em palha-da-costa — frequentemente adornado com búzios ou contas de orixás — vestido nos braços durante rituais de Candomblé para resguardar iniciados e médiuns contra energias negativas e eguns."
+  },
+  "cordao": {
+    "termo": "Cordão Carnavalesco",
+    "origem": "Carnaval Popular Carioca",
+    "categoria": "historia",
+    "resumo": "Agremiação popular percussiva e mascarada das ruas cariocas entre os séculos XIX e XX.",
+    "definicao": "Precedente direto dos blocos e escolas, os cordões reuniam personagens como o velho, a baiana e diabos sob forte batucada."
   },
   "cordel": {
     "termo": "Literatura de cordel",
@@ -985,6 +1083,13 @@
     "categoria": "historia",
     "resumo": "Antigo cortejo carnavalesco e auto dramático afro-brasileiro do século XIX com rainha, feiticeiro e barbeiros.",
     "definicao": "Manifestação de rua presente sobretudo na Bahia e no Rio de Janeiro durante o período escravista e pós-abolição. Com cortejo real, rotins, xequerês e caxambus, encenava a morte e a ressurreição mágica do filho da rainha por meio do sagrado, celebrando a ancestralidade africana."
+  },
+  "cuica": {
+    "termo": "Cuíca",
+    "origem": "Matriz Banto / Bateria",
+    "categoria": "glossario",
+    "resumo": "Tambor de fricção que produz o lamento e o riso característicos do samba.",
+    "definicao": "Instrumento afro-brasileiro de timbre vocal inconfundível, indispensável na sonoridade tradicional do samba carioca."
   },
   "cunha-poranga": {
     "termo": "Cunhã-poranga",
@@ -1119,6 +1224,13 @@
     "resumo": "Conceito contracultural brasileiro de libertação comportamental, excesso estético e recusa às normas morais.",
     "definicao": "Expressão emblemática da cena artística e comportamental brasileira durante a ditadura militar nos anos 1970, associada a movimentos como os Dzi Croquettes e o Secos & Molhados. Designa a atitude de romper com padrões rígidos de gênero, pudor e militância convencional por meio do corpo, do brilho e da provocação."
   },
+  "desfile-das-campeas": {
+    "termo": "Desfile das Campeãs",
+    "origem": "Carnaval Carioca",
+    "categoria": "historia",
+    "resumo": "Apresentação festiva no sábado pós-carnaval reunindo as seis primeiras colocadas do Especial.",
+    "definicao": "Sem pressão de julgamento, celebra o resultado da apuração na Marquês de Sapucaí e encerra a temporada oficial."
+  },
   "desquite": {
     "termo": "Desquite",
     "origem": "Português jurídico e popular",
@@ -1133,12 +1245,40 @@
     "resumo": "Data da consolidação da Independência da Bahia com a expulsão definitiva das tropas portuguesas de Salvador em 2 de julho de 1823.",
     "definicao": "Após meses de combates terrestres e navais no Recôncavo, em Pirajá e em Itaparica, o Exército Pacificador composto por tropas populares, negros, indígenas, milícias locais e heroínas como Maria Felipa, Maria Quitéria e Joana Angélica entrou triunfante em Salvador em 2 de julho de 1823. A data é celebrada anualmente em cortejo cívico encabeçado pelos carros do Caboclo e da Cabocla."
   },
+  "dominguinhos-do-estacio": {
+    "termo": "Dominguinhos do Estácio",
+    "origem": "Intérprete (1941–2021)",
+    "categoria": "escola",
+    "resumo": "Intérprete marcante de campeãs por Estácio, Imperatriz e Viradouro.",
+    "definicao": "Conhecido pela potência vocal e pelo swing inconfundível, eternizou clássicos como \"Liberdade, Liberdade\" (1989) e \"Paulicéia Desvairada\" (1992)."
+  },
   "dona-herminia": {
     "termo": "Dona Hermínia",
     "origem": "Contexto histórico e cultural do enredo",
     "categoria": "historia",
     "resumo": "A personagem mais conhecida de Paulo Gustavo",
     "definicao": "Dona Hermínia é a protagonista da série “Minha Mãe é uma Peça”, criada e interpretada por Paulo Gustavo. A personagem foi inspirada na mãe do ator, Déa Lúcia, e converte intimidade familiar em humor popular."
+  },
+  "dona-ivone-lara": {
+    "termo": "Dona Ivone Lara",
+    "origem": "Império Serrano (1921–2018)",
+    "categoria": "escola",
+    "resumo": "Primeira mulher a assinar um samba-enredo na história do desfile principal (1965).",
+    "definicao": "Cantora, compositora e enfermeira pioneira, coautora de \"Os Cinco Bailes da História do Rio\" (1965) e referência maior do samba brasileiro."
+  },
+  "donga": {
+    "termo": "Donga",
+    "origem": "História do Samba (1890–1974)",
+    "categoria": "historia",
+    "resumo": "Compositor que registrou \"Pelo Telefone\" (1916/1917), marco inaugural da discografia do samba.",
+    "definicao": "Frequentador da casa de Tia Ciata, Ernesto Joaquim Maria dos Santos teve papel decisivo na consolidação urbana e fonográfica do samba carioca."
+  },
+  "dorival-caymmi": {
+    "termo": "Dorival Caymmi",
+    "origem": "MPB / Bahia (1914–2008)",
+    "categoria": "historia",
+    "resumo": "Cronista maior da Bahia, do mar e das tradições de Itapuã.",
+    "definicao": "Inspiração direta de clássicos do carnaval como \"O Que é Que a Bahia Tem?\", \"Caymmi Mostra ao Mundo\" e \"Peguei um Ita no Norte\"."
   },
   "dragao-do-mar": {
     "termo": "Dragão do Mar",
@@ -1231,6 +1371,13 @@
     "resumo": "A segregação cotidiana dos espaços",
     "definicao": "“Entrada de serviço” nomeia a separação social que, em muitos edifícios brasileiros, reservou acessos distintos a trabalhadores e moradores. A letra usa a imagem para denunciar o lugar subordinado imposto à população negra."
   },
+  "entrudo": {
+    "termo": "Entrudo",
+    "origem": "Tradição Luso-Brasileira",
+    "categoria": "historia",
+    "resumo": "Antiga brincadeira popular pré-quaresma com água, limões-de-cheiro e pó.",
+    "definicao": "Considerado a raiz histórica das folias de rua brasileiras antes da organização moderna dos bailes, ranchos e escolas de samba."
+  },
   "eparrey": {
     "termo": "Eparrey (Epahey)",
     "origem": "Iorubá / Candomblé",
@@ -1252,12 +1399,26 @@
     "resumo": "Bairro e morro cariocas consagrados como berço do samba moderno e das escolas de samba.",
     "definicao": "Nos anos 1920, músicos do Largo do Estácio e do Morro de São Carlos fundaram a Deixa Falar (1928), adotando o leão como símbolo e consolidando a cadência de surdo, cuíca e tamborim adaptada ao cortejo. Dessa linhagem nasceu a Unidos de São Carlos, atual G.R.E.S. Estácio de Sá."
   },
+  "estado-novo": {
+    "termo": "Estado Novo (1937–1945)",
+    "origem": "História do Brasil",
+    "categoria": "historia",
+    "resumo": "Regime de Getúlio Vargas que oficializou e regulamentou os desfiles das escolas de samba.",
+    "definicao": "No período, o poder público passou a subsidiar e fiscalizar os desfiles, estimulando enredos de caráter histórico e patriótico."
+  },
   "estamira": {
     "termo": "Tantas Estamiras desse chão",
     "origem": "Contexto histórico e cultural do enredo",
     "categoria": "historia",
     "resumo": "Estamira como imagem de vozes apagadas",
     "definicao": "A referência pode evocar Estamira Gomes de Sousa, personagem do documentário de Marcos Prado, cuja fala expõe exclusão e desigualdade. No verso pluralizado, seu nome se torna imagem de outras vozes que resistem."
+  },
+  "estandarte-de-ouro": {
+    "termo": "Estandarte de Ouro",
+    "origem": "O Globo (desde 1972)",
+    "categoria": "historia",
+    "resumo": "Mais tradicional prêmio paralelo do carnaval carioca, criado em 1972.",
+    "definicao": "Concedido por um júri de jornalistas e especialistas após o desfile, reconhece os destaques artísticos e populares independentemente das notas oficiais."
   },
   "estrela-guia": {
     "termo": "Estrela-Guia",
@@ -1315,6 +1476,13 @@
     "resumo": "Ato de materializar ideias em obras concretas; termo-chave da práxis de Darcy Ribeiro.",
     "definicao": "Substantivo de sabor popular e literário adotado por Darcy Ribeiro (especialmente em 'Confissões') para nomear suas realizações práticas — como o Museu do Índio, o Parque do Xingu, a UnB e os CIEPs — em recusa à teoria desligada da transformação social."
   },
+  "fbes": {
+    "termo": "FBES",
+    "origem": "Federação Brasileira das Escolas de Samba (1946)",
+    "categoria": "historia",
+    "resumo": "Entidade fundada em 1946 que rivalizou com a UGES e antecedeu a AESCRJ.",
+    "definicao": "Sua criação e posterior fusão com a UGES (1952) marcaram a reorganização institucional do carnaval carioca no pós-guerra."
+  },
   "fernando-pamplona": {
     "termo": "grande professor",
     "origem": "Contexto histórico e cultural do enredo",
@@ -1335,6 +1503,13 @@
     "categoria": "historia",
     "resumo": "Gênero musical e dança carnavalesca acelerada conduzida por orquestras de metais e passistas de sombrinha.",
     "definicao": "Surgido no Recife na passagem do século XIX para o XX a partir de dobrados, maxixes e golpes da capoeira, difundiu-se por todo o Nordeste — embalando também os antigos carnavais de rua de Maceió retratados pela Beija-Flor (2024)."
+  },
+  "frigideira": {
+    "termo": "Frigideira",
+    "origem": "Percussão de Bateria",
+    "categoria": "glossario",
+    "resumo": "Instrumento metálico percutido com baqueta, responsável pelo corte agudo na bateria.",
+    "definicao": "Clássico nas baterias cariocas das décadas de 1930 a 1970, produz timbre seco e brilhante que dialoga diretamente com tamborins e chocalhos."
   },
   "funfun": {
     "termo": "Funfun (Axé Funfun)",
@@ -1454,6 +1629,13 @@
     "categoria": "historia",
     "resumo": "Grande Otelo e Dercy Gonçalves no palco",
     "definicao": "Grande Otelo e Dercy Gonçalves foram artistas centrais do teatro, do cinema e do humor brasileiros. O verso coloca Paulo Gustavo em diálogo com uma tradição de comédia popular e presença cênica."
+  },
+  "grande-sociedade": {
+    "termo": "Grande Sociedade",
+    "origem": "Carnaval do Rio (século XIX)",
+    "categoria": "historia",
+    "resumo": "Clubes carnavalescos de crítica política e carros alegóricos sofisticados.",
+    "definicao": "Agremiações como Tenentes do Diabo, Fenianos e Democráticos ajudaram a estabelecer a tradição de carros alegóricos e sátira política no carnaval carioca."
   },
   "greda": {
     "termo": "Greda",
@@ -1763,6 +1945,13 @@
     "resumo": "Sacerdotisa ou curandeira congolesa associada à mediação entre os princípios masculino e feminino.",
     "definicao": "Na documentação colonial e na leitura histórica do enredo de Xica Manicongo, designa as especialistas rituais do Reino do Congo que vestiam pano atado à cintura com nó frontal e reuniam atributos espirituais associados a ambos os gêneros."
   },
+  "joao-da-baiana": {
+    "termo": "João da Baiana",
+    "origem": "História do Samba (1887–1974)",
+    "categoria": "historia",
+    "resumo": "Introdutor histórico do pandeiro nas rodas de samba cariocas.",
+    "definicao": "Filho de Tia Perciliana de Santo Amaro, levou o pandeiro às gravações e defendeu o samba em uma época de perseguição policial à cultura negra."
+  },
   "joao-de-oba": {
     "termo": "João de Obá",
     "origem": "Santo Amaro da Purificação (século XIX)",
@@ -1973,12 +2162,26 @@
     "resumo": "Versos cantados do marabaixo que narram memórias do cativeiro, crônicas sociais e louvações em forma responsorial.",
     "definicao": "Cantigas tradicionais ou improvisadas em que cada puxador 'rouba' a deixa do verso anterior para relatar acontecimentos locais, lembranças dos porões dos navios negreiros, protestos e homenagens comunitárias ao som das caixas de marabaixo."
   },
+  "lapa": {
+    "termo": "Lapa",
+    "origem": "Rio de Janeiro (Centro Boêmio)",
+    "categoria": "historia",
+    "resumo": "Bairro símbolo da boemia, dos Arcos, da malandragem clássica e do samba carioca.",
+    "definicao": "Território histórico da vida noturna do Rio, frequentado por poetas, compositores, cantores e malandros, recorrente nos enredos sobre o Rio Antigo."
+  },
   "laroye": {
     "termo": "Laroyê",
     "origem": "Iorubá (Lárọ̀yé)",
     "categoria": "religiosidade",
     "resumo": "Saudação sagrada direcionada a Exu e às Pombas-Giras.",
     "definicao": "Invocação ritual de respeito e pedido de licença dirigida a Exu e às entidades femininas de encruzilhada, associada ao sentido de \"salve o mensageiro\" ou \"salve aquele que fala e comunica\"."
+  },
+  "liesa": {
+    "termo": "LIESA",
+    "origem": "Liga Independente das Escolas de Samba (1984)",
+    "categoria": "historia",
+    "resumo": "Liga criada em 1984 para gerir os desfiles e os direitos comerciais do Grupo Especial.",
+    "definicao": "Fundada no mesmo ano de inauguração do Sambódromo, profissionalizou a negociação de TV, mídia e organização das noites principais."
   },
   "loa": {
     "termo": "Loa",
@@ -2049,6 +2252,13 @@
     "categoria": "historia",
     "resumo": "Figura modernista mobilizada pelo samba como imagem de criação cultural.",
     "definicao": "Macunaíma é protagonista do livro de Mário de Andrade, publicado em 1928. A referência aproxima a personagem da ideia de absorver e transformar repertórios culturais."
+  },
+  "madureira": {
+    "termo": "Madureira",
+    "origem": "Rio de Janeiro (Subúrbio da Central)",
+    "categoria": "escola",
+    "resumo": "Bairro suburbano célebre como capital cultural do samba carioca.",
+    "definicao": "Território que abriga tradições da Portela e do Império Serrano, além de rodas de samba, jongo, Mercadão e patrimônio imaterial dos subúrbios da Central."
   },
   "mae-do-ouro": {
     "termo": "Mãe do Ouro",
@@ -2141,6 +2351,13 @@
     "resumo": "Movimento contracultural pernambucano que conectou uma antena parabólica à lama do mangue, fundindo maracatu, rock e hip-hop.",
     "definicao": "Articulado a partir de 1991–1992 por Chico Science & Nação Zumbi e Fred Zero Quatro (Mundo Livre S/A), autor do manifesto 'Caranguejos com Cérebro'. Inspirado na obra de Josué de Castro, ressignificou os manguezais do Recife como símbolo de fertilidade e mistura entre ritmos locais (maracatu, coco, ciranda, embolada) e linguagens globais (rock, rap, música eletrônica)."
   },
+  "mano-decio": {
+    "termo": "Mano Décio da Viola",
+    "origem": "Império Serrano (1909–1984)",
+    "categoria": "escola",
+    "resumo": "Baluarte imperiano e mestre da parceria histórica com Silas de Oliveira.",
+    "definicao": "Compositor fundamental da era de ouro do Império Serrano, autor de sambas célebres que moldaram o repertório clássico do carnaval carioca."
+  },
   "manto-azul": {
     "termo": "Manto Azul e Branco",
     "origem": "Tradição Portelense (Oswaldo Cruz, RJ)",
@@ -2182,6 +2399,13 @@
     "categoria": "historia",
     "resumo": "Cortejo afro-pernambucano de coroação real, batuque e dança, matriz rítmica fundamental do Manguebeat.",
     "definicao": "Expressão cultural secular de Pernambuco ligada às antigas coroações de Reis do Congo e aos terreiros de matriz africana (Maracatu-Nação ou de Baque Virado, com alfaias, gonguês e calungas) e às tradições canavieiras da Zona da Mata (Maracatu Rural ou de Baque Solto, com os caboclos de lança)."
+  },
+  "maria-augusta": {
+    "termo": "Maria Augusta",
+    "origem": "Carnavalesca e Jurada (1942–2025)",
+    "categoria": "escola",
+    "resumo": "Figura histórica da revolução estética do Salgueiro e da União da Ilha.",
+    "definicao": "Discípula de Fernando Pamplona, assinou carnavais leves, criativos e revolucionários nos anos 1970 e tornou-se voz referência nos comentários de desfile."
   },
   "maria-padilha": {
     "termo": "Padilha da saia rodada",
@@ -2252,6 +2476,13 @@
     "categoria": "religiosidade",
     "resumo": "Entidade espiritual ligada às encruzilhadas e à falange feminina de Pambu Njila.",
     "definicao": "Figura reverenciada em terreiros de matriz bantu, umbanda e quimbanda como guardiã dos caminhos e da resistência popular, frequentemente evocada ao lado das pombagiras de rua."
+  },
+  "max-lopes": {
+    "termo": "Max Lopes",
+    "origem": "Carnavalesco (1949–2023)",
+    "categoria": "escola",
+    "resumo": "O \"Mago das Cores\", campeão por Imperatriz (1989) e Mangueira (1984 e 2002).",
+    "definicao": "Mestre do uso de luz, contraste e emoção popular, deixou sua assinatura em alguns dos desfiles mais celebrados da Era Sambódromo."
   },
   "melanina": {
     "termo": "força da melanina",
@@ -2386,12 +2617,26 @@
     "resumo": "Figura nomeada na narrativa de criação e renovação do samba da Portela.",
     "definicao": "A letra associa a ira de Monã à destruição e ao dilúvio, depois descreve a renovação da vida. Como as fontes consultadas não fixam uma tradição única para essa figura, o verbete registra apenas sua função no enredo."
   },
+  "monarco": {
+    "termo": "Monarco",
+    "origem": "Portela (1933–2021)",
+    "categoria": "escola",
+    "resumo": "Baluarte, presidente de honra e líder histórico da Velha Guarda da Portela.",
+    "definicao": "Hildemar Diniz preservou e compôs clássicos fundamentais do samba carioca, ligando gerações da águia altaneira."
+  },
   "moringa": {
     "termo": "moringa",
     "origem": "Linguagem poética do samba-enredo",
     "categoria": "poetica",
     "resumo": "O samba como recipiente de Axé",
     "definicao": "Moringa é um recipiente usado para guardar água. No verso, o samba transforma-se em vaso que contém e oferece a força do baobá e do Axé."
+  },
+  "morro-da-mangueira": {
+    "termo": "Morro da Mangueira",
+    "origem": "Rio de Janeiro (Zona Norte)",
+    "categoria": "escola",
+    "resumo": "Território fundador da Estação Primeira de Mangueira (1928).",
+    "definicao": "Comunidade histórica da Zona Norte carioca onde nasceram sambistas como Cartola, Carlos Cachaça, Nelson Cavaquinho e Jamelão, além do Palácio do Samba."
   },
   "motumba": {
     "termo": "Motumbá",
@@ -2511,6 +2756,20 @@
     "categoria": "historia",
     "resumo": "Figura mítica da tradição popular do Rio Grande do Sul sobre um menino escravizado mártir que ajuda a encontrar objetos perdidos.",
     "definicao": "Imortalizado literariamente por João Simões Lopes Neto (em 'Contos Gauchescos', 1912) e em verso por Jayme Caetano Braun, o conto narra o martírio de um menino negro escravizado açoitado e jogado num formigueiro por um estancieiro cruel, surgindo salvo ao lado de Nossa Senhora montado no cavalo baio. No enredo da Portela (2026), torna-se mensageiro de Bará para resgatar a história negra dos Pampas."
+  },
+  "neguinho-da-beija-flor": {
+    "termo": "Neguinho da Beija-Flor",
+    "origem": "Beija-Flor (1949–)",
+    "categoria": "escola",
+    "resumo": "Voz histórica da Beija-Flor de Nilópolis desde meados dos anos 1970.",
+    "definicao": "Criador do bordão \"Olha a Beija-Flor aí, gente!\", tornou-se símbolo vocal da Era Sambódromo e da trajetória vitoriosa da azul e branca de Nilópolis."
+  },
+  "nelson-cavaquinho": {
+    "termo": "Nelson Cavaquinho",
+    "origem": "Mangueira (1911–1986)",
+    "categoria": "escola",
+    "resumo": "Poeta trágico e visceral da escola da Mangueira.",
+    "definicao": "Conhecido pela batida inconfundível do violão e por versos profundos como \"A Flor e o Espinho\" e \"Folhas Secas\"."
   },
   "nem-melhor-nem-pior": {
     "termo": "Nem melhor, nem pior",
@@ -2764,6 +3023,13 @@
     "resumo": "Divindade da sabedoria, da adivinhação e testemunha da criação do destino humano (Èléri Ípìn).",
     "definicao": "Presente no instante em que Olodumarê soprou a vida nos seres moldados por Obatalá, Orunmilá — conhecido em Cuba sobretudo como Orula — recebeu a missão de ser o porta-voz de Ifá, guiando os humanos pelo bom caminho por meio de seus sacerdotes, os babalaôs."
   },
+  "oswaldo-cruz": {
+    "termo": "Oswaldo Cruz",
+    "origem": "Rio de Janeiro (Subúrbio)",
+    "categoria": "escola",
+    "resumo": "Bairro berço da Portela e do conjunto histórico dos fundadores da Águia.",
+    "definicao": "Ao lado de Madureira e Bento Ribeiro, Oswaldo Cruz reúne a memória da Portelinha, da Velha Guarda da Portela e de mestres como Paulo da Portela e Monarco."
+  },
   "ota": {
     "termo": "Otá",
     "origem": "Iorubá (Ọ̀ta)",
@@ -2897,6 +3163,20 @@
     "resumo": "Chapéu leve de palha clara trançada, ícone de elegância dos sambistas cariocas.",
     "definicao": "Embora batizado pelo porto de trânsito no Panamá, é tecido artesanalmente no Equador com palha de toquilla. No Rio de Janeiro, associado ao terno de linho branco, consolidou-se como marca dos compositores tradicionais e da Velha Guarda."
   },
+  "pandeiro": {
+    "termo": "Pandeiro",
+    "origem": "Música Brasileira / Samba",
+    "categoria": "glossario",
+    "resumo": "Instrumento de pele e platinelas popularizado nas rodas de samba por João da Baiana.",
+    "definicao": "Emblema da malandragem e do partido-alto, funciona como pequena bateria completa na palma da mão."
+  },
+  "paradinha": {
+    "termo": "Paradinha",
+    "origem": "Bateria de Escola de Samba",
+    "categoria": "glossario",
+    "resumo": "Pausa rítmica coordenada da bateria que evidencia o canto da comunidade e da arquibancada.",
+    "definicao": "Popularizada no carnaval carioca a partir de experiências pioneiras de mestres como André (Mocidade), tornou-se momento alto de tensão musical."
+  },
   "parauara": {
     "termo": "Parauara (Parawara)",
     "origem": "Tupi / Regional paraense",
@@ -2931,6 +3211,20 @@
     "categoria": "historia",
     "resumo": "Caminhão adaptado com tábuas na carroceria que transportou milhões de migrantes nordestinos rumo ao Sudeste no século XX.",
     "definicao": "Meio de transporte precário e emblemático das grandes ondas migratórias do Nordeste para São Paulo e Rio de Janeiro entre as décadas de 1940 e 1970. Numa viagem de treze dias e treze noites em um pau de arara, em dezembro de 1952, Dona Lindu levou os oito filhos — entre eles Luiz Inácio — de Pernambuco ao litoral paulista."
+  },
+  "paulinho-da-viola": {
+    "termo": "Paulinho da Viola",
+    "origem": "Portela (1942–)",
+    "categoria": "escola",
+    "resumo": "Embaixador da elegância portelense e guardião da tradição do choro e do samba.",
+    "definicao": "Autor de \"Foi um Rio que Passou em Minha Vida\", sintetiza a sofisticação melódica da escola de Oswaldo Cruz e Madureira."
+  },
+  "paulo-barros": {
+    "termo": "Paulo Barros",
+    "origem": "Carnavalesco",
+    "categoria": "escola",
+    "resumo": "Revolucionário cênico que popularizou alegorias humanas e ilusionismo na Sapucaí.",
+    "definicao": "Multicampeão pela Unidos da Tijuca e Portela, transformou o ritmo dramático das comissões de frente e alegorias a partir dos anos 2000."
   },
   "paulo-da-portela": {
     "termo": "Paulo da Portela",
@@ -3009,6 +3303,13 @@
     "resumo": "Nome tupi atribuído ao território brasileiro, traduzido como 'terra das palmeiras'.",
     "definicao": "Designação em língua tupi utilizada para nomear o território antes da chegada dos colonizadores portugueses, frequentemente associada ao significado de 'região ou terra das palmeiras'. Em sambas e manifestos decoloniais, simboliza a matriz originária e ecológica do Brasil."
   },
+  "pixinguinha": {
+    "termo": "Pixinguinha",
+    "origem": "Música Brasileira (1897–1973)",
+    "categoria": "historia",
+    "resumo": "Gênio do choro e arranjador fundador da música popular brasileira moderna.",
+    "definicao": "Flautista, saxofonista e compositor de \"Carinhoso\", integrou os Oito Batutas e conectou os quintais da Pequena África à indústria do disco e do rádio."
+  },
   "po-de-louro": {
     "termo": "Pó de Louro",
     "origem": "Tradição Mística de Zeneida Lima (Marajó)",
@@ -3036,6 +3337,27 @@
     "categoria": "religiosidade",
     "resumo": "Tradicional ponto cantado dedicado ao Povo Cigano na Umbanda, marcado pelo verso 'O que é meu é da cigana, o que é dela não é meu'.",
     "definicao": "Cântico ritual dos terreiros de Umbanda que celebra a proteção e a partilha com as entidades ciganas ('Ganhei uma barraca velha / Foi a cigana quem me deu'), reafirmando o vínculo de guarda espiritual entre o devoto e sua guia."
+  },
+  "porta-bandeira": {
+    "termo": "Porta-Bandeira",
+    "origem": "Desfile de Escola de Samba",
+    "categoria": "escola",
+    "resumo": "Guardiã do pavilhão oficial da escola, em dança de corte com o mestre-sala.",
+    "definicao": "Herança dos antigos estandartes de ranchos e cordões, é um dos quesitos mais simbólicos e tradicionais do julgamento."
+  },
+  "praca-onze": {
+    "termo": "Praça Onze",
+    "origem": "Rio de Janeiro (Centro / Cidade Nova)",
+    "categoria": "historia",
+    "resumo": "Berço simbólico do samba urbano e palco dos primeiros desfiles oficiais das escolas de samba (1932–1941).",
+    "definicao": "Espaço central da Pequena África carioca onde se reuniam tias baianas, ranchos, cordões e sambistas no início do século XX. Foi demolida em parte para a abertura da Avenida Presidente Vargas nos anos 1940, mas permanece como mito fundador do carnaval."
+  },
+  "praca-tiradentes": {
+    "termo": "Praça Tiradentes",
+    "origem": "Rio de Janeiro (Centro)",
+    "categoria": "historia",
+    "resumo": "Histórico polo teatral e popular do Centro do Rio de Janeiro.",
+    "definicao": "Rodeada por teatros de revista e salas de espetáculo desde o século XIX, a Praça Tiradentes aparece em enredos sobre boemia, cinema, teatro e história carioca."
   },
   "preceito": {
     "termo": "Preceito",
@@ -3079,6 +3401,20 @@
     "resumo": "Peixe-elétrico típico dos rios e igarapés da Amazônia.",
     "definicao": "Espécie amazônica (Electrophorus electricus) capaz de gerar fortes descargas elétricas. No imaginário ribeirinho, simboliza os perigos ocultos sob as águas que exigem respeito e destreza de quem navega."
   },
+  "puxador": {
+    "termo": "Puxador (Intérprete)",
+    "origem": "Desfile de Escola de Samba",
+    "categoria": "escola",
+    "resumo": "Cantor principal que conduz o samba-enredo na Avenida a partir do carro de som.",
+    "definicao": "Responsável por sustentar o tom, o andamento e a emoção coletiva durante toda a travessia do desfile."
+  },
+  "quadra": {
+    "termo": "Quadra",
+    "origem": "Comunidade do Samba",
+    "categoria": "escola",
+    "resumo": "Espaço físico e comunitário de ensaios, disputas de samba e convivência da escola.",
+    "definicao": "Mais do que espaço de festas, a quadra cumpre papel social, cultural e político central na vida de cada bairro carioca."
+  },
   "quarar": {
     "termo": "Quarar",
     "origem": "Vocabulário do trabalho doméstico",
@@ -3113,6 +3449,13 @@
     "categoria": "historia",
     "resumo": "Comunidade autônoma de resistência negra no período escravista e metáfora contemporânea de aquilombamento.",
     "definicao": "Do kimbundu kilombo (acampamento, união guerreira), designava no Brasil colonial e imperial os territórios livres formados por africanos e afrodescendentes fugidos da escravidão, tendo Palmares (liderado por Zumbi) como símbolo máximo. Hoje também nomeia escolas de samba, terreiros e espaços de solidariedade negra."
+  },
+  "quinta-da-boa-vista": {
+    "termo": "Quinta da Boa Vista",
+    "origem": "Rio de Janeiro (São Cristóvão)",
+    "categoria": "historia",
+    "resumo": "Parque imperial que sediou a antiga residência da família real no Rio.",
+    "definicao": "Cenário recorrente de enredos sobre o Brasil Império, D. Pedro I, D. Pedro II e o Museu Nacional."
   },
   "quiromancia": {
     "termo": "Quiromancia",
@@ -3149,12 +3492,26 @@
     "resumo": "Jogo de palavras que aproxima Rambo e compositores para ironizar fórmulas comerciais.",
     "definicao": "A palavra combina “Rambo”, associado a um imaginário de ação comercial, e “compositores”. No contexto, satiriza a produção musical percebida como artificial e dirigida pelo mercado; não é uma categoria profissional."
   },
+  "rancho": {
+    "termo": "Rancho Carnavalesco",
+    "origem": "Carnaval do Rio (século XIX–XX)",
+    "categoria": "historia",
+    "resumo": "Cortejo organizado com enredo, estandarte e alegorias que antecedeu as escolas de samba.",
+    "definicao": "Trazidos da Bahia por figuras como Hilário Jovino Ferreira, os ranchos (como o Ameno Resedá) deram às escolas a ideia de enredo unitário e desfile estruturado."
+  },
   "raoni": {
     "termo": "Raoni",
     "origem": "Raoni Metuktire, liderança indígena Mebêngôkre (Kayapó).",
     "categoria": "historia",
     "resumo": "Liderança conhecida por sua atuação em defesa de povos e territórios indígenas.",
     "definicao": "Raoni Metuktire é liderança do povo Mebêngôkre, também conhecido como Kayapó. A letra o convoca como referência de ensinamento, coragem e defesa do território."
+  },
+  "recuo-da-bateria": {
+    "termo": "Recuo da Bateria",
+    "origem": "Sambódromo (Marquês de Sapucaí)",
+    "categoria": "sinopse",
+    "resumo": "Baia lateral da Sapucaí onde a bateria estaciona para permitir a passagem das alas finais.",
+    "definicao": "Manobra técnica de precisão que define a evolução da escola e garante potência sonora até o fechamento da avenida."
   },
   "rei-do-congo": {
     "termo": "Rei do Congo",
@@ -3176,6 +3533,13 @@
     "categoria": "glossario",
     "resumo": "Poesia cantada de improviso e desafio métrico ao som da viola, marca central da cantoria sertaneja.",
     "definicao": "Modalidade de poesia oral improvisada em estrofes rimadas e metrificadas (como sextilhas, martelos e galopes à beira-mar), executada por duplas de repentistas acompanhados de viola nordestina em pelejas e cantorias de feira."
+  },
+  "repinique": {
+    "termo": "Repinique",
+    "origem": "Bateria de Escola de Samba",
+    "categoria": "glossario",
+    "resumo": "Tambor médio de som agudo usado para puxar chamadas e convenções da bateria.",
+    "definicao": "Ao lado do mestre, o repinique comanda o início, as subidas e as paradinhas de toda a orquestra percussiva."
   },
   "repique": {
     "termo": "Repique (Repinique)",
@@ -3226,6 +3590,13 @@
     "resumo": "Quarto sagrado de clausura, silêncio e recolhimento onde ocorrem as iniciações no terreiro.",
     "definicao": "Espaço restrito e protegido do ilê — também referido como peji ou camarinha em certas casas — em que iniciados e objetos sagrados cumprem dias de resguardo espiritual antes de se apresentarem ao público."
   },
+  "rosa-magalhaes": {
+    "termo": "Rosa Magalhães",
+    "origem": "Carnavalesca (1947–2024)",
+    "categoria": "escola",
+    "resumo": "Maior vencedora da Era Sambódromo, célebre pela erudição visual e rigor plástico.",
+    "definicao": "Professora de Belas Artes e multicampeã especialmente pela Imperatriz Leopoldinense, marcou o carnaval com refinamento barroco e narrativa literária."
+  },
   "rua-do-ouvidor": {
     "termo": "Rua do Ouvidor",
     "origem": "Rio de Janeiro (Centro Histórico)",
@@ -3260,6 +3631,34 @@
     "categoria": "religiosidade",
     "resumo": "A saudação a Nanã",
     "definicao": "Saluba é uma saudação dirigida a Nanã, orixá associada à ancestralidade, à lama primordial e à sabedoria dos mais velhos. “Mamãe” reforça a intimidade devocional do verso."
+  },
+  "samba-chula": {
+    "termo": "Samba Chula",
+    "origem": "Recôncavo Baiano",
+    "categoria": "poetica",
+    "resumo": "Vertente tradicional do samba de roda baiano com versos soltos e viola.",
+    "definicao": "Marcado pela alternância entre canto poético (chula) e sapateado individual no centro da roda, é matriz direta do samba urbano carioca."
+  },
+  "samba-enredo": {
+    "termo": "Samba-Enredo",
+    "origem": "Escolas de Samba do Rio",
+    "categoria": "poetica",
+    "resumo": "Composição feita especificamente para narrar e embalar o enredo de uma escola na Avenida.",
+    "definicao": "Consolidado nos anos 1930–1940 com a proibição de improvisos soltos, tornou-se um dos principais gêneros narrativos e rítmicos da música brasileira."
+  },
+  "samba-exaltacao": {
+    "termo": "Samba-Exaltação",
+    "origem": "Música Brasileira (anos 1930–1940)",
+    "categoria": "poetica",
+    "resumo": "Subgênero de tom épico e ufanista dedicado às paisagens e glórias do Brasil.",
+    "definicao": "Popularizado por \"Aquarela do Brasil\" (Ary Barroso), influenciou diretamente a retórica grandiosa dos sambas-enredo das décadas de 1940 a 1960."
+  },
+  "sambodromo": {
+    "termo": "Sambódromo (Passarela do Samba)",
+    "origem": "Rio de Janeiro (Marquês de Sapucaí, 1984)",
+    "categoria": "historia",
+    "resumo": "Passarela permanente projetada por Oscar Niemeyer e idealizada por Darcy Ribeiro em 1984.",
+    "definicao": "Inaugurado no carnaval de 1984, o Sambódromo da Marquês de Sapucaí transformou a arquitetura e a transmissão televisiva dos desfiles, culminando nos arcos da Praça da Apoteose."
   },
   "sankofa": {
     "termo": "Sankofa",
@@ -3345,12 +3744,26 @@
     "resumo": "Espaço material da escravização e da violência colonial.",
     "definicao": "Senzala era o nome dado a alojamentos destinados a pessoas escravizadas em muitas propriedades coloniais. A referência deve ser lida como memória de violência e resistência, não como imagem romantizada."
   },
+  "serrinha": {
+    "termo": "Morro da Serrinha",
+    "origem": "Rio de Janeiro (Madureira)",
+    "categoria": "escola",
+    "resumo": "Berço do Império Serrano (1947) e da tradição do jongo em Madureira.",
+    "definicao": "Reduto histórico de famílias jongueiras e fundadores do Império Serrano, marcado pela memória da Prazer da Serrinha, de Dona Ivone Lara e de Silas de Oliveira."
+  },
   "sertao": {
     "termo": "Sertão",
     "origem": "Português brasileiro",
     "categoria": "glossario",
     "resumo": "Interior semiárido e espaço simbólico central da cultura, fé e literatura brasileiras.",
     "definicao": "Mais que uma zona climática do interior nordestino, o sertão constitui um território cultural marcado por romarias, literatura de cordel, vaquejadas e utopias messiânicas como a profecia de que \"o sertão vai virar mar\"."
+  },
+  "silas-de-oliveira": {
+    "termo": "Silas de Oliveira",
+    "origem": "Império Serrano (1916–1972)",
+    "categoria": "escola",
+    "resumo": "Considerado um dos maiores compositores de samba-enredo de todos os tempos.",
+    "definicao": "Autor de clássicos como \"Aquarela Brasileira\" (1964) e \"Heróis da Liberdade\" (1969), elevou o samba-enredo a nível de épico literário e melódico."
   },
   "sinho-sinha": {
     "termo": "não tenho mais sinhô",
@@ -3428,6 +3841,13 @@
     "categoria": "religiosidade",
     "resumo": "Religião afro-brasileira formada no Maranhão que cultua voduns, orixás, gentis e caboclos sob o toque dos tambores abatás.",
     "definicao": "Consolidada em São Luís a partir de casas matriarcais como a Casa das Minas (jeje) e a Casa de Nagô no século XIX, articula o culto a entidades africanas e encantados brasileiros em cerimônias de toque e dança ritual."
+  },
+  "tamborim": {
+    "termo": "Tamborim",
+    "origem": "Percussão de Bateria",
+    "categoria": "glossario",
+    "resumo": "Pequeno tambor de mão percutido com vareta, motor dos desenhos rítmicos da bateria.",
+    "definicao": "Na ala dos tamborins, executa o tradicional \"carreteiro\" e convenções sincronizadas que sustentam a dinâmica do desfile."
   },
   "tantan": {
     "termo": "Tantan (Tan-tan)",
@@ -3589,6 +4009,13 @@
     "categoria": "religiosidade",
     "resumo": "Ritual sagrado de agradecimento aos seres invisíveis Karuãnas praticado por povos indígenas do norte do Amapá.",
     "definicao": "Celebrado por etnias da região do Uaçá e Oiapoque — como Palikur, Karipuna, Galibi-Marworno e Galibi-Kali'nã —, o Turé reúne cantos, flautas, buzinas de bambu, bancos xamânicos, cigarros de tawari, caxiri e dança circular em torno de um mastro ornamentado para agradecer curas e colheitas."
+  },
+  "uges": {
+    "termo": "UGES",
+    "origem": "União Geral das Escolas de Samba (1934)",
+    "categoria": "historia",
+    "resumo": "Primeira entidade representativa das escolas de samba do Rio de Janeiro.",
+    "definicao": "Fundada em 1934, organizou os desfiles oficiais da Praça Onze e negociou subvenções com a prefeitura nas décadas de 1930 e 1940."
   },
   "unidos-de-vila-isabel": {
     "termo": "Canta forte, minha Vila",
@@ -3785,6 +4212,13 @@
     "categoria": "religiosidade",
     "resumo": "Deus supremo criador do universo nas cosmologias centro-africanas e na Umbanda.",
     "definicao": "Forma aportuguesada de Nzambi ou Nzambi Mpungu, designação do Criador supremo entre os povos bantos dos reinos do Congo e Angola. Preservado no Candomblé de Angola e consolidado na Umbanda brasileira como a divindade maior acima dos orixás e guias."
+  },
+  "ze-espinguela": {
+    "termo": "Zé Espinguela",
+    "origem": "História do Samba Carioca",
+    "categoria": "historia",
+    "resumo": "Pioneiro que organizou o primeiro concurso de escolas de samba em 1929.",
+    "definicao": "Sambista e pai de santo que promoveu em sua casa, no Engenho de Dentro, a histórica disputa entre Deixa Falar, Estação Primeira e Conjunto Oswaldo Cruz."
   },
   "ze-pelintra": {
     "termo": "Seu Zé Pelintra",
