@@ -1,0 +1,185 @@
+{
+  "id": "botafogo-samba-clube-2025",
+  "status": "anotado",
+  "compositores_full": "Aline Bordalo, Ricardo Goes, Gutemberg Kunta, Julinho Dojuara, Mauricio Almeida, Fernando de Lima, Daniel Bomfim e Serginho Machado",
+  "subtitulo_editorial": "A estrela solitária transforma a história do Botafogo em desfile alvinegro na Sapucaí",
+  "resumo_curto": "Décima primeira colocada na Série Ouro 2025 com 267,0 pontos (11º lugar entre 16 escolas), a Botafogo Samba Clube levou para a avenida a trajetória do Botafogo de Futebol e Regatas.",
+  "narrador": "Um torcedor-folião apaixonado que canta em primeira pessoa sua devoção alvinegra desde as origens históricas do clube até o estádio Nilton Santos.",
+  "tese_ensaio": [
+    "Em sua estreia na Série Ouro em 2025 com \"Uma gloriosa história em Preto e Branco\", a Botafogo Samba Clube celebrou a memória afetiva e esportiva do Botafogo. O enredo costura a origem do bairro — da sesmaria e da enseada tranquila — às glórias do clube que vestiu a seleção brasileira.",
+    "A letra recorre a símbolos imediatamente reconhecíveis pela torcida: a Estrela Solitária, a sede de General Severiano (\"Um salve ao general\"), os mitos e superstições do futebol, o estádio Nilton Santos (\"Niltão\") e a célebre constelação de craques que marcou a história mundial.",
+    "Ao adaptar ecos dos cantos de arquibancada para a métrica do samba-enredo — como \"E ninguém cala esse nosso amor\" —, a escola aposta no diálogo direto entre passarela e estádio."
+  ],
+  "bastidores": "Carnavalesco: Alex de Souza. Compositores: Aline Bordalo, Ricardo Goes, Gutemberg Kunta, Julinho Dojuara, Mauricio Almeida, Fernando de Lima, Daniel Bomfim e Serginho Machado. Intérprete: Emerson Dias. Direção de bateria: Branco Ribeiro. Casal de mestre-sala e porta-bandeira: Beatriz Paula e Diego Moreira. Presidente: Sandro Lima.",
+  "na_avenida": [
+    "A Botafogo Samba Clube terminou a Série Ouro 2025 em 11º lugar entre 16 escolas, com 267,0 pontos.",
+    "Seus melhores quesitos foram Harmonia (9,97), Evolução (9,93) e Bateria (9,93). Registrou ainda 9,85 em Comissão de Frente, Samba-enredo e Fantasias, 9,78 em Enredo e 9,75 em Alegorias e Adereços."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Sangue alvinegro na veia",
+      "resumo": "Abertura em tom de arquibancada convocando o fogo e a paixão preta e branca para incendiar a avenida."
+    },
+    {
+      "numero": 2,
+      "titulo": "A enseada, a sesmaria e a estrela",
+      "resumo": "Resgate das origens geográficas e históricas de Botafogo, unindo mar, praia e a Estrela Solitária."
+    },
+    {
+      "numero": 3,
+      "titulo": "General Severiano, Niltão e craques",
+      "resumo": "Homenagem às sedes, superstições e gerações de atletas que transformaram o time em base da seleção."
+    },
+    {
+      "numero": 4,
+      "titulo": "Ninguém cala esse amor",
+      "resumo": "Fecho que transpõe o famoso canto da torcida botafoguense diretamente para o encerramento do samba."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Construído para empolgar a arquibancada e dialogar com a memória sonora dos estádios, o samba combina refrões de fácil canto com referências precisas à mitologia alvinegra.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Botafogo Samba Clube 2025",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/botafogo-samba-clube/2025/"
+    },
+    {
+      "label": "Sambario — Botafogo Samba Clube 2025",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=botafogo2025"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Série Ouro 2025",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "E bota fogo na avenida, incendeia!",
+        "Sangue alvinegro na veia",
+        "Sangue alvinegro na veia",
+        "Meu sentimento não consigo descrever!",
+        "Sou Botafogo até morrer!"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Partiu o meu Galeão",
+        "Artilheiro, origem da louca paixão",
+        "Teu passado conhecer",
+        "Estrela solitária, ilumina meu ser!",
+        "Tu és a terra conquistada, sesmaria",
+        "Na linda enseada, calmaria",
+        "A luz do firmamento, um vencedor",
+        "Relembro das lutas e nossas vitórias",
+        "A Praia que nos traz tantas memórias",
+        "A fibra que acende essa emoção",
+        "É preta e branca a devoção"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Gloriosa luz",
+        "Coração pulsou",
+        "Tu és a força deste eterno amor!"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Lalá, nosso hino virou poesia!",
+        "E ser escolhido por ti me arrepia",
+        "Um salve ao general",
+        "Às nossas tradições",
+        "Mitos e superstições",
+        "Eu vou pro Niltão com a massa",
+        "Pra levantar mais uma taça",
+        "Atletas que o mundo aplaudiu, que constelação!",
+        "Meu time virou seleção!"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "E ninguém cala esse nosso amor",
+        "É assim que eu canto, é por ti Fogo!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "bt25-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "bota fogo na avenida",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Jogo com o nome do clube",
+      "texto": ["O verso de abertura desdobra o nome \"Botafogo\" em ação de desfile, convocando a escola a incendiar a Sapucaí."]
+    },
+    {
+      "id": "bt25-2",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Galeão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Origem do topônimo Botafogo",
+      "texto": ["Alusão ao galeão São João Batista, cuja artilharia era comandada por João Pereira de Sousa Botafogo, personagem ligado ao nome do bairro."]
+    },
+    {
+      "id": "bt25-3",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Estrela solitária",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A Estrela Solitária",
+      "texto": ["Símbolo máximo do escudo do Botafogo de Futebol e Regatas e marca visual central da escola de samba."]
+    },
+    {
+      "id": "bt25-4",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "sesmaria",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Terras da enseada",
+      "texto": ["Referência ao período colonial, quando as terras da enseada de Botafogo foram concedidas em sesmaria."]
+    },
+    {
+      "id": "bt25-5",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "general",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "General Severiano",
+      "texto": ["Homenagem à histórica sede social do Botafogo no bairro homônimo da Zona Sul carioca."]
+    },
+    {
+      "id": "bt25-6",
+      "secao_idx": 3,
+      "linha_idx": 5,
+      "match": "Niltão",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Estádio Nilton Santos",
+      "texto": ["Apelido carinhoso dado pela torcida ao estádio olímpico que abriga os jogos do Botafogo no Engenho de Dentro."]
+    },
+    {
+      "id": "bt25-7",
+      "secao_idx": 3,
+      "linha_idx": 8,
+      "match": "Meu time virou seleção!",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Base da Seleção Brasileira",
+      "texto": ["Referência à tradição histórica de jogadores do Botafogo que integraram as seleções campeãs do mundo."]
+    }
+  ]
+}

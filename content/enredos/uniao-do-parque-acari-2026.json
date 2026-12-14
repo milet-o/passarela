@@ -1,0 +1,188 @@
+{
+  "id": "uniao-do-parque-acari-2026",
+  "status": "anotado",
+  "compositores_full": "Moacyr Luz, Fred Camacho e Gustavo Clarão",
+  "subtitulo_editorial": "O palco negro da companhia Brasiliana e o Brasil que sobe a ribalta em Acari",
+  "resumo_curto": "Oitava colocada da Série Ouro 2026 com 268,3 pontos (8º de 15 escolas), a União do Parque Acari gabaritou Samba-Enredo ao celebrar a lendária companhia teatral Brasiliana com obra assinada por Moacyr Luz, Fred Camacho e Gustavo Clarão.",
+  "narrador": "Voz coletiva que se confunde com o próprio Brasil negro em cena, anunciando o terceiro sinal e conduzindo a trupe pelo cordão de Acari.",
+  "tese_ensaio": [
+    "Com 'Brasiliana', desenvolvido pelo carnavalesco Guilherme Estevão, a União do Parque Acari resgata a memória da célebre companhia de teatro, dança e música afro-brasileira que levou expressões populares do país aos palcos do mundo a partir dos anos 1950.",
+    "O samba trata o carnaval como extensão natural dessa ribalta: descerrada a cortina e soado o terceiro sinal, desfilam a baiana, o batuque de Aruanda, Joãozinho da Goméia ('Rei Nagô'), o coco, o frevo de sombrinha, a calunga do maracatu e a roda de capoeira. A cultura popular aparece não como curiosidade exótica, mas como alta dramaturgia.",
+    "Ao final, a bênção do Preto-Velho une o legado dos palcos internacionais à força comunitária da escola: 'No cordão de Acari, ela é soberana / O teatro é aqui, viva Brasiliana'."
+  ],
+  "bastidores": "Carnavalesco: Guilherme Estevão. Compositores: Moacyr Luz, Fred Camacho e Gustavo Clarão.",
+  "na_avenida": [
+    "A União do Parque Acari alcançou a 8ª colocação entre as 15 escolas da Série Ouro 2026, somando 268,3 pontos (mesma pontuação de Botafogo Samba Clube e Acadêmicos de Vigário Geral, definida nos critérios de desempate).",
+    "O grande destaque da apuração foi Samba-Enredo, que recebeu nota máxima (10,0). A escola obteve ainda 9,97 em Bateria, 9,95 em Fantasias, Comissão de Frente e Mestre-Sala e Porta-Bandeira, 9,9 em Evolução, 9,88 em Alegorias e Adereços, e 9,85 em Enredo e Harmonia."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Terceiro Sinal e Matriz Africana",
+      "resumo": "Abre a cortina do carnaval como teatro, apresentando o Brasil retinto e a negra bailarina na cena."
+    },
+    {
+      "numero": 2,
+      "titulo": "Aruanda e Joãozinho da Goméia",
+      "resumo": "Evoca o terreiro no palco com o grito 'Ibarabô!' e homenageia Joãozinho da Goméia, Rei Nagô e resistência ritual."
+    },
+    {
+      "numero": 3,
+      "titulo": "Dramaturgia Popular Brasileira",
+      "resumo": "Reúne coco, frevo, calunga, maracatu, caboclos e capoeira em uma grande revista musical de brasilidade."
+    },
+    {
+      "numero": 4,
+      "titulo": "A Ribalta de Acari",
+      "resumo": "Traz a trupe para o cordão de Acari sob a bênção do Preto-Velho, celebrando a Brasiliana viva."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Fruto da parceria refinada de Moacyr Luz, Fred Camacho e Gustavo Clarão — e recompensado com 10,0 no julgamento —, o samba alia melodia elegante a uma construção cênica enxuta. Os versos curtos evocam diretamente a agilidade de um espetáculo de revista, sem excessos explicativos.",
+  "fontes": [
+    {
+      "label": "Sambario — União do Parque Acari 2026 (Letra e ficha)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=acari2026"
+    },
+    {
+      "label": "Sambario — Sambas-Enredo da União do Parque Acari",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=amarelinho#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Sambario — Resultados do Carnaval 2026",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=r2026"
+    }
+  ],
+  "secoes_letra": [
+    { "label": "Estrofe 1", "linhas": ["Sou eu, Brasil"] },
+    { "label": "Estrofe 2", "linhas": ["Da retinta matriz africana"] },
+    { "label": "Estrofe 3", "linhas": ["Ascendente que a arte proclama"] },
+    { "label": "Estrofe 4", "linhas": ["No palco do meu carnaval"] },
+    { "label": "Estrofe 5", "linhas": ["Descerrada a cortina"] },
+    { "label": "Estrofe 6", "linhas": ["A dança ilumina o terceiro sinal"] },
+    { "label": "Estrofe 7", "linhas": ["É o samba de novo, e a força do povo"] },
+    { "label": "Estrofe 8", "linhas": ["A estrela divina, negra bailarina"] },
+    { "label": "Estrofe 9", "linhas": ["Quitutes e cores, Maria baiana"] },
+    { "label": "Estrofe 10", "linhas": ["Acordam tambores! Desperta Aruanda!"] },
+    { "label": "Estrofe 11", "linhas": ["Ibarabô o terreiro ganhou plateia"] },
+    { "label": "Estrofe 12", "linhas": ["Ecoou o batuque dos ancestrais ( bis )"] },
+    { "label": "Estrofe 13", "linhas": ["Quem consagrou foi Joãozinho da Goméia"] },
+    { "label": "Estrofe 14", "linhas": ["Rei Nagô, resistência dos rituais"] },
+    { "label": "Estrofe 15", "linhas": ["É farra do côco, ladainha"] },
+    { "label": "Estrofe 16", "linhas": ["Cenários, ensaios, livraria"] },
+    { "label": "Estrofe 17", "linhas": ["Tem frevo rasgado de sombrinha"] },
+    { "label": "Estrofe 18", "linhas": ["Musical, dramaturgia"] },
+    { "label": "Estrofe 19", "linhas": ["Calunga, Maracatu, louvado seja Exu"] },
+    { "label": "Estrofe 20", "linhas": ["Bahia de felicidade"] },
+    { "label": "Estrofe 21", "linhas": ["Ninguém calou nossa voz, a história fala por nós"] },
+    { "label": "Estrofe 22", "linhas": ["Requintes de Brasilidade"] },
+    { "label": "Estrofe 23", "linhas": ["Lança teus \"Caboclos\""] },
+    { "label": "Estrofe 24", "linhas": ["Que o amor se manifesta"] },
+    { "label": "Estrofe 25", "linhas": ["Desce a ladeira!"] },
+    { "label": "Estrofe 26", "linhas": ["Zum zum zum tem capoeira"] },
+    { "label": "Estrofe 27", "linhas": ["Gira mundo e faz a festa"] },
+    { "label": "Estrofe 28", "linhas": ["A ribalta alumiou"] },
+    { "label": "Estrofe 29", "linhas": ["Nossa trupe vai passar"] },
+    { "label": "Estrofe 30", "linhas": ["Preto velho abençoou o legado popular ( bis )"] },
+    { "label": "Estrofe 31", "linhas": ["No cordão de Acari, ela é soberana"] },
+    { "label": "Estrofe 32", "linhas": ["O teatro é aqui, viva Brasiliana"] }
+  ],
+  "anotacoes": [
+    {
+      "id": "upa26-1",
+      "secao_idx": 5,
+      "linha_idx": 0,
+      "match": "terceiro sinal",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Metáfora teatral",
+      "texto": ["No teatro, o terceiro sinal anuncia o início imediato do espetáculo. O samba usa a imagem para fundir o desfile carnavalesco aos palcos da companhia Brasiliana."]
+    },
+    {
+      "id": "upa26-2",
+      "secao_idx": 9,
+      "linha_idx": 0,
+      "match": "Aruanda",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Aruanda",
+      "texto": ["Território mítico e espiritual ligado à ancestralidade africana, associado na Umbanda ao plano sagrado dos encantados e dos pretos-velhos."],
+      "glossario_id": "aruanda"
+    },
+    {
+      "id": "upa26-3",
+      "secao_idx": 10,
+      "linha_idx": 0,
+      "match": "terreiro",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Terreiro em cena",
+      "texto": ["Ao afirmar que 'o terreiro ganhou plateia', o samba resume o impacto histórico da Brasiliana ao levar estéticas afro-religiosas aos grandes teatros."],
+      "glossario_id": "terreiro"
+    },
+    {
+      "id": "upa26-4",
+      "secao_idx": 12,
+      "linha_idx": 0,
+      "match": "Joãozinho da Goméia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Joãozinho da Goméia",
+      "texto": ["Célebre babalorixá e coreógrafo baiano radicado na Baixada Fluminense, figura central na difusão e valorização das danças e ritos afro-brasileiros no Rio."]
+    },
+    {
+      "id": "upa26-5",
+      "secao_idx": 13,
+      "linha_idx": 0,
+      "match": "Nagô",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Rei Nagô",
+      "texto": ["Designação histórica ligada aos povos de língua iorubá trazidos para o Brasil e às tradições de matriz Ketu/Nagô preservadas nos terreiros."],
+      "glossario_id": "nago"
+    },
+    {
+      "id": "upa26-6",
+      "secao_idx": 16,
+      "linha_idx": 0,
+      "match": "frevo",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Frevo de sombrinha",
+      "texto": ["Gênero musical e dança pernambucana reconhecida pela energia acrobática e pelo uso da sombrinha colorida."],
+      "glossario_id": "frevo"
+    },
+    {
+      "id": "upa26-7",
+      "secao_idx": 18,
+      "linha_idx": 0,
+      "match": "Calunga, Maracatu",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Maracatu e Calunga",
+      "texto": ["Manifestação afro-pernambucana em cortejo real, na qual a boneca sagrada (Calunga) simboliza proteção e vínculo com a ancestralidade."],
+      "glossario_id": "maracatu"
+    },
+    {
+      "id": "upa26-8",
+      "secao_idx": 29,
+      "linha_idx": 0,
+      "match": "Preto velho",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Preto-Velho",
+      "texto": ["Entidade de sabedoria, humildade e resistência espiritual na Umbanda, evocada para abençoar o legado popular celebrado pela escola."],
+      "glossario_id": "preto-velho"
+    },
+    {
+      "id": "upa26-9",
+      "secao_idx": 30,
+      "linha_idx": 0,
+      "match": "Acari",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Acari",
+      "texto": ["Bairro da Zona Norte do Rio de Janeiro que sedia a União do Parque Acari e dá identidade ao desfecho do samba."]
+    }
+  ]
+}

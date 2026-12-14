@@ -1,0 +1,149 @@
+{
+  "id": "arranco-2026",
+  "status": "anotado",
+  "compositores_full": "Gaia da Cuíca, Marcelo Vieira, Ricardo Ferreira, Sampaio Imóveis, Victor Gimenes e Yuri Branco",
+  "subtitulo_editorial": "O picadeiro como altar: Maria, a gargalhada e a arte do circo revolucionário",
+  "resumo_curto": "Na Série Ouro 2026, o Arranco apresentou 'A Gargalhada é o Xamego da Vida', gabaritando Mestre-Sala e Porta-Bandeira (10,0) com um samba que celebra a tradição circense afro-brasileira e a força das Marias do picadeiro.",
+  "narrador": "Artista circense em primeira pessoa ('Sou eu Falcão pairando em trampolim') que saúda o legado do Circo Guarany e a coragem de tantas Marias.",
+  "tese_ensaio": [
+    "Em 'A Gargalhada é o Xamego da Vida', o Arranco converte o picadeiro em território sagrado e espaço de resistência ('Na arte, alforria pra resistir'). A letra evoca o Circo Guarany, a bênção do Rosário e a afirmação direta: 'Ser palhaço é revolucionário'.",
+    "O samba dialoga com grandes referências da palhaçaria ao recusar comparações fáceis — 'Não é Benjamin, Carlitos não é / O nome é Maria' — deslocando o protagonismo do circo para a mulher, que desafia papéis fixos de gênero ('Será que ela é homem / Ou ele é mulher?').",
+    "No encerramento, mesmo quando a camélia seca ou a lona desbota, 'a Estrela não morre, sorri'. A gargalhada vira ato de coragem, fantasia e 'xamego' que o Arranco espalha pela avenida em nome de toda mulher."
+  ],
+  "bastidores": "Compositores: Gaia da Cuíca, Marcelo Vieira, Ricardo Ferreira, Sampaio Imóveis, Victor Gimenes e Yuri Branco.",
+  "na_avenida": [
+    "Na apuração da Série Ouro 2026, o Arranco obteve nota máxima em Mestre-Sala e Porta-Bandeira (10,0). Os demais quesitos registrados foram: Fantasias (9,95), Bateria (9,95), Comissão de Frente (9,92), Harmonia (9,88), Enredo (9,85), Samba-Enredo (9,85), Evolução (9,83) e Alegorias e Adereços (9,83).",
+    "Nota editorial: a colocação final e a pontuação total do Arranco em 2026 não constam no briefing de origem e não foram preenchidas por estimativa."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Falcão, Guarany e Arte-Alforria",
+      "resumo": "Rufa os tambores do circo, exalta o legado do Guarany e proclama que ser palhaço é revolucionário."
+    },
+    {
+      "numero": 2,
+      "titulo": "Xote e Xamego no Picadeiro",
+      "resumo": "Celebra o amor e a graça no xote que transforma o picadeiro em altar da alegria."
+    },
+    {
+      "numero": 3,
+      "titulo": "O Nome é Maria",
+      "resumo": "Questiona normas rígidas de gênero, diferencia a protagonista de Benjamin e Carlitos e pede aplausos de pé para Maria."
+    },
+    {
+      "numero": 4,
+      "titulo": "A Estrela Não Morre, Sorri",
+      "resumo": "Exalta a resistência da artista-mãe mesmo quando a lona desbota e fecha dedicando o xamego a toda mulher."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba equilibra leveza lírica e pulso popular, combinando o colorido do xote ('chamego num xote pra lá de bão') com momentos de afirmação poética forte ('Ser palhaço é revolucionário', 'O nome é Maria'). A repetição de 'sorri' reforça o tom otimista e resiliente do enredo.",
+  "fontes": [
+    {
+      "label": "Sambario — Arranco 2026 (Letra e ficha)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=arranco2026"
+    },
+    {
+      "label": "Sambario — Sambas-Enredo do Arranco",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=arranco#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    { "label": "Estrofe 1", "linhas": ["A alegria tomou conta de mim"] },
+    { "label": "Estrofe 2", "linhas": ["Rufem tambores pra anunciar"] },
+    { "label": "Estrofe 3", "linhas": ["Sou eu Falcão pairando em trampolim"] },
+    { "label": "Estrofe 4", "linhas": ["No circo da ilusão brilhar"] },
+    { "label": "Estrofe 5", "linhas": ["Ó, Guarany!"] },
+    { "label": "Estrofe 6", "linhas": ["Na arte, alforria pra resistir"] },
+    { "label": "Estrofe 7", "linhas": ["A pretitude às bençãos do Rosário"] },
+    { "label": "Estrofe 8", "linhas": ["A trupe em família se consagrou"] },
+    { "label": "Estrofe 9", "linhas": ["Esse é o legado"] },
+    { "label": "Estrofe 10", "linhas": ["Ser palhaço é revolucionário"] },
+    { "label": "Estrofe 11", "linhas": ["Ê, chamego num xote pra lá de bão"] },
+    { "label": "Estrofe 12", "linhas": ["Reina amor no coração"] },
+    { "label": "Estrofe 13", "linhas": ["Vem cheio de graça ( bis )"] },
+    { "label": "Estrofe 14", "linhas": ["Com seu par, chamegando aqui e acolá"] },
+    { "label": "Estrofe 15", "linhas": ["No picadeiro, nosso altar"] },
+    { "label": "Estrofe 16", "linhas": ["Será que ela é homem"] },
+    { "label": "Estrofe 17", "linhas": ["Ou ele é mulher?"] },
+    { "label": "Estrofe 18", "linhas": ["Será que isso importa? Pois é..."] },
+    { "label": "Estrofe 19", "linhas": ["Não é Benjamin, Carlitos não é"] },
+    { "label": "Estrofe 20", "linhas": ["O nome é Maria"] },
+    { "label": "Estrofe 21", "linhas": ["Aplaudam de pé"] },
+    { "label": "Estrofe 22", "linhas": ["E assim, quando a dor torturar"] },
+    { "label": "Estrofe 23", "linhas": ["A camélia secar, sorri"] },
+    { "label": "Estrofe 24", "linhas": ["Ainda que a lona desbote"] },
+    { "label": "Estrofe 25", "linhas": ["A Estrela não morre, sorri"] },
+    { "label": "Estrofe 26", "linhas": ["Artista-mãe que nos inspira"] },
+    { "label": "Estrofe 27", "linhas": ["Não é delírio, é fantasia!"] },
+    { "label": "Estrofe 28", "linhas": ["Nas encruzilhadas da felicidade a sambar"] },
+    { "label": "Estrofe 29", "linhas": ["Não tem corda bamba que faça meu riso tombar"] },
+    { "label": "Estrofe 30", "linhas": ["Dou gargalhada feliz da vida"] },
+    { "label": "Estrofe 31", "linhas": ["O meu Arranco é Xamego na avenida ( bis )"] },
+    { "label": "Estrofe 32", "linhas": ["História de garra, coragem e fé"] },
+    { "label": "Estrofe 33", "linhas": ["De tantas Marias, de toda mulher"] }
+  ],
+  "anotacoes": [
+    {
+      "id": "arr26-1",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "Guarany",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Circo Guarany",
+      "texto": ["Tradicional companhia circense brasileira ligada à memória familiar e artística celebrada no enredo."]
+    },
+    {
+      "id": "arr26-2",
+      "secao_idx": 6,
+      "linha_idx": 0,
+      "match": "Rosário",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Bênçãos do Rosário",
+      "texto": ["Referência à devoção a Nossa Senhora do Rosário, historicamente associada às irmandades negras e às celebrações populares no Brasil."]
+    },
+    {
+      "id": "arr26-3",
+      "secao_idx": 9,
+      "linha_idx": 0,
+      "match": "Ser palhaço é revolucionário",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Riso como subversão",
+      "texto": ["Síntese conceitual do enredo: a palhaçaria como espaço de liberdade, crítica social e alforria simbólica."]
+    },
+    {
+      "id": "arr26-4",
+      "secao_idx": 18,
+      "linha_idx": 0,
+      "match": "Benjamin, Carlitos",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Benjamin de Oliveira e Carlitos",
+      "texto": ["Alusão a Benjamin de Oliveira (primeiro palhaço negro do Brasil) e a Carlitos (personagem de Charlie Chaplin), ícones do circo e do cinema mundial."]
+    },
+    {
+      "id": "arr26-5",
+      "secao_idx": 22,
+      "linha_idx": 0,
+      "match": "camélia",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A camélia",
+      "texto": ["Flor historicamente associada à luta abolicionista no Brasil e, aqui, símbolo poético da delicadeza que resiste à dor."]
+    },
+    {
+      "id": "arr26-6",
+      "secao_idx": 30,
+      "linha_idx": 0,
+      "match": "Arranco",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Arranco do Engenho de Dentro",
+      "texto": ["Escola da Zona Norte do Rio de Janeiro que encerra o samba fundindo seu nome ao mote do 'xamego' na avenida."]
+    }
+  ]
+}

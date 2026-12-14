@@ -1,0 +1,178 @@
+{
+  "id": "imperatriz-leopoldinense-1980",
+  "status": "anotado",
+  "compositores_full": "Darci Nascimento e Dominguinhos do Estácio",
+  "subtitulo_editorial": "O primeiro título da Imperatriz em festa para a magia e os sabores da Bahia",
+  "resumo_curto": "Campeã do Grupo Especial em 1980 com 93,0 pontos (entre 10 escolas) e 2 Estandartes de Ouro, a Imperatriz Leopoldinense celebrou o sagrado e o profano baianos sob o comando de Arlindo Rodrigues.",
+  "narrador": "A própria Imperatriz Leopoldinense, que chega 'reluzente como a luz do dia' para saudar a Bahia, seus orixás, rituais de lavagem e pregões populares.",
+  "tese_ensaio": [
+    "Primeiro campeonato da história da Imperatriz Leopoldinense no Grupo Especial, 'O Que é Que a Bahia Tem' aposta na síntese sensorial de um tema clássico do carnaval carioca. A narrativa une religiosidade de matriz africana, catolicismo barroco e cultura de rua sem separar o sagrado do cotidiano.",
+    "A passagem do candomblé e da saudação a Xangô ('Caô, meu pai Xangô') diretamente para o ritual do lava-pés e a lavagem do átrio das catedrais traduz o sincretismo baiano como movimento contínuo, marcado pelo rodar da saia das baianas.",
+    "O fecho com o pregoeiro de rua vendendo 'fubá de castanha, pé-de-moleque e dendê' devolve a monumentalidade do enredo à doçura, ao cheiro e à voz do mercado popular, criando um final altamente contagiante."
+  ],
+  "bastidores": "Carnavalesco: Arlindo Rodrigues. Compositores: Darci Nascimento e Dominguinhos do Estácio. Intérprete: Domingos da Costa Ferreira (Dominguinhos do Estácio). Direção de bateria: Alberto Guimarães (Beto). Presidente: Luiz Pacheco Drumond.",
+  "na_avenida": [
+    "Em 1980, a Imperatriz Leopoldinense conquistou seu primeiro título no Grupo Especial ao somar 93,0 pontos (em empate no topo entre 10 escolas participantes).",
+    "A escola recebeu ainda 2 Estandartes de Ouro naquela edição, inaugurando a era de ouro de Arlindo Rodrigues em Ramos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A chegada da Imperatriz",
+      "resumo": "Autoapresentação luminosa da escola e saudação inicial ao passado, presente e futuro da Bahia."
+    },
+    {
+      "numero": 2,
+      "titulo": "Magia, candomblé e Xangô",
+      "resumo": "A invocação do candomblé e o bis da saudação 'Caô, meu pai Xangô'."
+    },
+    {
+      "numero": 3,
+      "titulo": "Sincretismo e lavagem",
+      "resumo": "O ritual do lava-pés e a lavagem do átrio das catedrais."
+    },
+    {
+      "numero": 4,
+      "titulo": "O pregão das quituteiras",
+      "resumo": "Fechamento vibrante com o pregão de fubá de castanha, pé-de-moleque e dendê."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Apresentado em estrofe contínua na fonte, o samba tem grande fluidez melódica e alterna versos declamatórios com dois bis extremamente marcantes — o primeiro ritual ('Caô, meu pai Xangô') e o segundo comercial e popular ('Quem vai querer / Fubá de castanha / Pé-de-moleque e dendê'). Essa dupla âncora de coro garante energia até o último compasso.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Imperatriz 1980",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/1980/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1980",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1980/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Imperatriz Leopoldinense",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperatriz#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Reluzente como a luz do dia",
+        "Bela e formosa como as ondas do mar",
+        "Encantadora e feliz",
+        "Chega a Imperatriz",
+        "Fazendo o povo vibrar",
+        "Ê Bahia",
+        "Vou cantá-la nos meus versos",
+        "Teu passado glorioso",
+        "Teu presente já famoso",
+        "E o futuro Deus dirá",
+        "Pega na barra da saia",
+        "vamos rodar",
+        "La laiá la laía lá laiá",
+        "Bahia terra da magia",
+        "Da feitiçaria",
+        "E do candomblé",
+        "Caô, mau pai caô)",
+        "Caô, meu pai Xangô) BIS",
+        "Que coisa linda ver",
+        "O ritual do lava pés",
+        "A lavagem do átrio, as catedrais",
+        "E o pregoeiro a dizer",
+        "Quem vai querer)",
+        "Quem vai querer)",
+        "Fubá de castanha) BIS",
+        "Pé-de-moleque e dendê)"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "il80-1",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Chega a Imperatriz",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Autoapresentação da escola",
+      "texto": [
+        "O samba abre com a escola personificada em figura real e luminosa, anunciando sua passagem e convocando o público."
+      ]
+    },
+    {
+      "id": "il80-2",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "Pega na barra da saia",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Giro das baianas",
+      "texto": [
+        "Comando coreográfico que remete diretamente à dança das baianas na avenida e nas festas de largo de Salvador."
+      ]
+    },
+    {
+      "id": "il80-3",
+      "secao_idx": 0,
+      "linha_idx": 15,
+      "match": "candomblé",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Candomblé",
+      "texto": [
+        "Religião de matriz africana estruturada na Bahia em torno do culto aos orixás, apresentada aqui como força central da identidade baiana."
+      ],
+      "glossario_id": "candomble"
+    },
+    {
+      "id": "il80-4",
+      "secao_idx": 0,
+      "linha_idx": 17,
+      "match": "Xangô",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Xangô e a saudação Caô",
+      "texto": [
+        "Orixá da justiça, do trovão e do fogo, saudado com a expressão tradicional 'Kaô Kabecilê' (aqui cantada como 'Caô, meu pai Xangô')."
+      ],
+      "glossario_id": "xango"
+    },
+    {
+      "id": "il80-5",
+      "secao_idx": 0,
+      "linha_idx": 19,
+      "match": "ritual do lava pés",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Sincretismo religioso",
+      "texto": [
+        "Ao aproximar o candomblé do lava-pés e da lavagem do átrio das catedrais, o samba sublinha a convivência sincrética que marca as festas religiosas da Bahia."
+      ]
+    },
+    {
+      "id": "il80-6",
+      "secao_idx": 0,
+      "linha_idx": 21,
+      "match": "pregoeiro",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Canto de pregão",
+      "texto": [
+        "O verso incorpora o canto de vendedor de rua ('Quem vai querer...'), recurso clássico da música popular brasileira que traz o ritmo do mercado para a avenida."
+      ]
+    },
+    {
+      "id": "il80-7",
+      "secao_idx": 0,
+      "linha_idx": 25,
+      "match": "dendê",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Dendê",
+      "texto": [
+        "Azeite extraído do fruto do dendezeiro, elemento essencial da culinária e das oferendas rituais da Bahia."
+      ],
+      "glossario_id": "dende"
+    }
+  ]
+}

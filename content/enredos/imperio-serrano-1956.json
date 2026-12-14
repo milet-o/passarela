@@ -1,0 +1,137 @@
+{
+  "id": "imperio-serrano-1956",
+  "status": "anotado",
+  "compositores_full": "Silas de Oliveira e Mano Décio da Viola",
+  "subtitulo_editorial": "O sonho bandeirante de Fernão Dias na pena de Silas de Oliveira e Mano Décio",
+  "resumo_curto": "Campeão na elite do Carnaval carioca de 1956 (1º lugar entre 19 escolas, com 102,0 pontos), o Império Serrano celebrou a expedição de Fernão Dias Paes Leme em busca das esmeraldas.",
+  "narrador": "Um cronista épico que narra a saga setecentista dos bandeirantes e transforma a busca frustrada em elogio do sacrifício.",
+  "tese_ensaio": [
+    "No Carnaval de 1956, o Império Serrano conquistou a elite carioca com uma obra enxuta e grandiosa de Silas de Oliveira e Mano Décio da Viola. O enredo revisita a expedição de Fernão Dias Paes Leme, tema clássico do imaginário nacional sobre a interiorização colonial no século XVII.",
+    "Em vez de celebrar apenas o triunfo material, a letra abraça a dimensão trágica da busca: \"Mas os sonhos das ricas esmeraldas não se realizou\". A frustração da expedição — Fernão Dias morreu crendo ter encontrado pedras preciosas que eram turmalinas — é convertida em mito de coragem e desbravamento.",
+    "O fecho condensa a moral cívica da narrativa: mesmo sem as pedras verdes, o \"sertanejo\" teria dado a vida \"ao progresso da nossa nação\". A escrita de Silas e Mano Décio traduz a mitologia bandeirante hegemônica na década de 1950 em poesia direta e emocional."
+  ],
+  "bastidores": "Compositores: Silas de Oliveira e Mano Décio da Viola. Presidente: Hugo Pinto.",
+  "na_avenida": [
+    "O Império Serrano sagrou-se campeão na elite do Carnaval carioca de 1956, alcançando o 1º lugar entre 19 escolas com 102,0 pontos segundo a Galeria do Samba.",
+    "Trata-se de uma conquista na divisão principal da época, consolidando a força da dupla Silas de Oliveira e Mano Décio. O Estandarte de Ouro ainda não existia."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A expedição de Paes Leme",
+      "resumo": "Apresentação do chefe bandeirante e do século XVII como cenário das jornadas."
+    },
+    {
+      "numero": 2,
+      "titulo": "O sonho das esmeraldas",
+      "resumo": "A busca frustrada pelas pedras verdes e pela lendária serra da prata."
+    },
+    {
+      "numero": 3,
+      "titulo": "Glória ao sertanejo",
+      "resumo": "Louvor ao sacrifício na mata do sertão em nome do progresso nacional."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Em dezesseis versos precisos, a dupla Silas/Mano Décio equilibra rimas em \"-or\", \"-ou\" e \"-ão\". O contraste entre o tom heroico do início e a melancolia das \"pedras verdes\" dá densidade rara a um samba-enredo dos anos 1950.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Império Serrano 1956",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperio-serrano/1956/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval de 1956",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1956/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Império Serrano",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperioserrano#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Paes Leme, o desbravador",
+        "Cuja famosa expedição chefiou",
+        "Sua história é página de valor",
+        "Foi o século XVII que nos presenteou",
+        "Nas jornadas fulgurantes dos bandeirantes",
+        "Herói se revelou",
+        "Mas os sonhos das ricas esmeraldas",
+        "Não se realizou",
+        "Não importa que as pedras verdes",
+        "Tivessem sido um sonho em vão",
+        "E a serra da prata",
+        "Sua desejada paixão",
+        "Glória ao sertanejo",
+        "Que em plena mata do bravio sertão",
+        "Deu a própria vida",
+        "Ao progresso da nossa nação"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "is56-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Paes Leme",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Fernão Dias Paes Leme",
+      "texto": [
+        "Bandeirante paulista (1608–1681) que liderou uma longa entrada pelo interior de Minas Gerais entre 1674 e 1681 em busca de esmeraldas, tornando-se figura mítica da literatura e da escola brasileira."
+      ]
+    },
+    {
+      "id": "is56-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "bandeirantes",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O mito bandeirante nos anos 1950",
+      "texto": [
+        "Na metade do século XX, a visão dominante retratava os bandeirantes como desbravadores heroicos; a revisão historiográfica posterior passou a enfatizar também a violência e o apresamento indígena de suas expedições."
+      ]
+    },
+    {
+      "id": "is56-3",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "pedras verdes",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "As falsas esmeraldas",
+      "texto": [
+        "A tradição narra que Fernão Dias acreditava ter descoberto esmeraldas, quando na verdade as pedras verdes recolhidas em sua expedição eram turmalinas."
+      ]
+    },
+    {
+      "id": "is56-4",
+      "secao_idx": 0,
+      "linha_idx": 13,
+      "match": "sertão",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "sertao",
+      "titulo": "Sertão",
+      "texto": [
+        "No léxico do Brasil colonial e do samba-enredo, o sertão designa o interior vasto, pouco povoado e desafiador, longe do litoral urbanizado."
+      ]
+    },
+    {
+      "id": "is56-5",
+      "secao_idx": 0,
+      "linha_idx": 15,
+      "match": "progresso da nossa nação",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Teleologia cívica",
+      "texto": [
+        "O verso final ressignifica a expedição frustrada como sacrifício necessário à formação territorial brasileira, encerrando o samba em chave de exaltação."
+      ]
+    }
+  ]
+}

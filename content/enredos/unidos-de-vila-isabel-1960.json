@@ -1,0 +1,116 @@
+{
+  "id": "unidos-de-vila-isabel-1960",
+  "status": "anotado",
+  "compositores_full": "Geraldo Babão",
+  "subtitulo_editorial": "O tributo de Geraldo Babão e da Vila Isabel a Castro Alves",
+  "resumo_curto": "Primeira colocada entre 17 escolas em 1960, com 78,0 pontos, a Unidos de Vila Isabel cantou a vida e a poesia abolicionista de Castro Alves.",
+  "narrador": "Um narrador coletivo (\"exaltamos\") que celebra a memória abolicionista sob o pendão verde-amarelo.",
+  "tese_ensaio": [
+    "Em 1960, a Unidos de Vila Isabel recorreu a uma figura central da literatura brasileira do século XIX: Castro Alves, o \"poeta dos escravos\". A letra de Geraldo Babão condensa em doze versos diretos o elogio da abolição e da denúncia literária da escravidão.",
+    "Ao abrir o samba com a imagem do \"auriverde pendão\" — expressão consagrada pela própria poesia de Castro Alves —, o compositor dialoga diretamente com a tradição retórica do vate baiano. O verso recorda as \"crueldades\" do cativeiro e as \"barbaridades\" do navio negreiro, evocando o poema que tornou o autor símbolo da causa abolicionista.",
+    "Embora breve, o samba condensa a vocação cívica e cultural do bairro de Vila Isabel, transformando a homenagem literária em canto de orgulho e memória histórica."
+  ],
+  "bastidores": "Carnavalesco: Gabriel do Nascimento. Compositor: Geraldo Babão. Presidente: Servan Heitor de Carvalho.",
+  "na_avenida": [
+    "A Unidos de Vila Isabel conquistou o 1º lugar entre 17 agremiações no resultado de 1960 registrado na Galeria do Samba, somando 78,0 pontos.",
+    "Não há registro de Estandarte de Ouro para este desfile, anterior à criação do prêmio."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O pendão da liberdade",
+      "resumo": "Abertura que saúda o fim da escravidão sob o símbolo verde-amarelo."
+    },
+    {
+      "numero": 2,
+      "titulo": "A denúncia em verso",
+      "resumo": "Homenagem a Castro Alves e à sua poesia contra os horrores do cativeiro e do navio negreiro."
+    },
+    {
+      "numero": 3,
+      "titulo": "Glória imortal",
+      "resumo": "Dístico final que consagra a permanência do nome do poeta na história brasileira."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Formado por uma única estrofe de doze versos, o samba utiliza rimas emparelhadas e alternadas de fácil memorização (pendão/escravidão, cativeiro/negreiro, glória/história). A intertextualidade com o \"auriverde pendão\" ancora a homenagem no próprio vocabulário de Castro Alves.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Unidos de Vila Isabel 1960",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-de-vila-isabel/1960/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval de 1960",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1960/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Neste auriverde pendão",
+        "Não existe mais escravidão",
+        "É com orgulho que exaltamos",
+        "Aquele grande cidadão.",
+        "Castro Alves, poeta da abolição",
+        "Que em sua poesia ele sentia",
+        "As crueldades que existiam",
+        "No tempo do cativeiro",
+        "E as tristes barbaridades",
+        "Dentro de um navio negreiro",
+        "Teve um lindo passado de glória",
+        "Seu nome não sairá da história"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vi60-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "auriverde pendão",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Citação direta a Castro Alves",
+      "texto": [
+        "A expressão retoma o verso célebre de \"O Navio Negreiro\", no qual Castro Alves evoca a bandeira brasileira (\"Auriverde pendão de minha terra\") para denunciar o tráfico de escravizados."
+      ]
+    },
+    {
+      "id": "vi60-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Castro Alves",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O \"Poeta dos Escravos\"",
+      "texto": [
+        "Antônio Frederico de Castro Alves (1847–1871), expoente da terceira geração romântica brasileira, tornou-se símbolo da luta literária contra a escravidão."
+      ]
+    },
+    {
+      "id": "vi60-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "navio negreiro",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Referência a \"O Navio Negreiro\"",
+      "texto": [
+        "O poema \"O Navio Negreiro (Tragédia no Mar)\" é a obra mais famosa de Castro Alves e dá lastro dramático à denúncia da travessia atlântica de pessoas escravizadas."
+      ]
+    },
+    {
+      "id": "vi60-4",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "não sairá da história",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Dístico de consagração",
+      "texto": [
+        "O fecho em rima emparelhada (glória/história) cumpre a função clássica do samba-enredo tradicional: selar a imortalidade do homenageado na memória coletiva."
+      ]
+    }
+  ]
+}

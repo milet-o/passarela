@@ -1,0 +1,158 @@
+{
+  "id": "unidos-de-padre-miguel-2026",
+  "status": "anotado",
+  "compositores_full": "Thiago Vaz, Jefinho Rodrigues, W.Correa, Miguel Dibo, Cabeça do Ajax, Jorginho Via Treze, Richard Valença e Orlando Ambrósio",
+  "subtitulo_editorial": "O Toré da Jurema e a espada indígena de Clara Camarão às margens do Potengi",
+  "resumo_curto": "Terceira colocada na Série Ouro 2026 com 269,0 pontos (3º de 15 escolas), a Unidos de Padre Miguel levou à avenida o enredo de Lucas Milato sobre Clara Camarão, guerreira potiguara, e a espiritualidade da Jurema.",
+  "narrador": "Voz épica que se apresenta em nome da Unidos de Padre Miguel e assume o ponto de vista coletivo dos povos originários e do povo da Vila Vintém.",
+  "tese_ensaio": [
+    "Em 'Kunhã-Eté: O Sopro Sagrado da Jurema', a Unidos de Padre Miguel retoma sua vocação para enredos de matriz espiritual e épica. Conduzido por Lucas Milato, o desfile exalta Clara Camarão — liderança indígena potiguara associada às margens do rio Potengi e às lutas contra as invasões holandesas no Nordeste colonial.",
+    "A letra estrutura-se em torno do ritual do Toré e do universo sagrado da Jurema, onde o maracá, o tambor e a voz do pajé abrem caminho para a manifestação guerreira. A oposição entre invasor e povo originário ganha síntese contundente no verso 'Leão é invasor, Rei é o povo originário' e na afirmação direta: 'Essa terra aqui tem dona!'.",
+    "Na reta final, a narrativa conecta a memória potiguara ao território da própria escola: a força 'clara' da guerreira e da cabocla incorpora-se no povo da Vila Vintém. O Boi Vermelho projeta-se como flecha viva da memória, recusando o esquecimento histórico."
+  ],
+  "bastidores": "Carnavalesco: Lucas Milato. Compositores: Thiago Vaz, Jefinho Rodrigues, W.Correa, Miguel Dibo, Cabeça do Ajax, Jorginho Via Treze, Richard Valença e Orlando Ambrósio.",
+  "na_avenida": [
+    "A Unidos de Padre Miguel alcançou o 3º lugar entre as 15 escolas da Série Ouro 2026, totalizando 269,0 pontos.",
+    "A escola conquistou nota 10,0 em três quesitos — Fantasias, Comissão de Frente e Alegorias e Adereços —, além de 9,95 em Bateria e Mestre-Sala e Porta-Bandeira, 9,92 em Enredo, Samba-Enredo e Harmonia, e 9,9 em Evolução."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Roda do Toré e Chamado do Pajé",
+      "resumo": "Abre a apresentação da escola com a gira do Toré, o som dos maracás e a revelação da missão de Clara Camarão."
+    },
+    {
+      "numero": 2,
+      "titulo": "Sangue Urucum às Margens do Potengi",
+      "resumo": "Situa a liderança de Kunhã-Eté junto ao povo potiguara e anuncia a afirmação territorial de que a terra tem dona."
+    },
+    {
+      "numero": 3,
+      "titulo": "Batalhas e Sopro da Jurema",
+      "resumo": "Contrapõe o invasor ao povo originário e saúda a cabocla guerreira como guardiã das águas e da mata."
+    },
+    {
+      "numero": 4,
+      "titulo": "Boi Vermelho e Vila Vintém",
+      "resumo": "Traz a força ancestral para a comunidade da Vila Vintém, evocando o Boi Vermelho como símbolo de renascimento e memória."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Com andamento marcante e rimas diretas, o samba constrói cadência ritualística nos versos sobre o Toré e explode em grito de guerra no refrão do meio ('Essa terra aqui tem dona!'). O jogo de palavras entre 'Clara' e o adjetivo 'clara' no trecho final dá costura elegante ao encontro entre a personagem histórica e a comunidade.",
+  "fontes": [
+    {
+      "label": "Sambario — Unidos de Padre Miguel 2026 (Letra e ficha)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=miguel2026"
+    },
+    {
+      "label": "Sambario — Resultados do Carnaval 2026",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=r2026"
+    }
+  ],
+  "secoes_letra": [
+    { "label": "Estrofe 1", "linhas": ["Quem vem lá é a Unidos de Padre Miguel"] },
+    { "label": "Estrofe 2", "linhas": ["A chama da ira terrena que evoca o sagrado do céu"] },
+    { "label": "Estrofe 3", "linhas": ["Girando inicia o Toré, herança dos meus ancestrais"] },
+    { "label": "Estrofe 4", "linhas": ["O passo marcado, nas mãos maracás"] },
+    { "label": "Estrofe 5", "linhas": ["Virado no meu Juremá"] },
+    { "label": "Estrofe 6", "linhas": ["Pajé revelou a missão"] },
+    { "label": "Estrofe 7", "linhas": ["A mata é de Clara Camarão"] },
+    { "label": "Estrofe 8", "linhas": ["Kunha Eté, sobrenome resistir"] },
+    { "label": "Estrofe 9", "linhas": ["Sangue urucum às margens do Potengi"] },
+    { "label": "Estrofe 10", "linhas": ["Senhora mãe d’água desperta a fina flor"] },
+    { "label": "Estrofe 11", "linhas": ["Poti, Potiguara em nome do amor"] },
+    { "label": "Estrofe 12", "linhas": ["Quando ecoa o tambor, vibra a alma da floresta"] },
+    { "label": "Estrofe 13", "linhas": ["Nesse solo de guerreiros, o corpo se manifesta"] },
+    { "label": "Estrofe 14", "linhas": ["Firma o pé, empunha a lança, que a justiça vem à tona ( bis )"] },
+    { "label": "Estrofe 15", "linhas": ["A nossa aldeia avisa"] },
+    { "label": "Estrofe 16", "linhas": ["Essa terra aqui tem dona!"] },
+    { "label": "Estrofe 17", "linhas": ["Nativa, lidera mulheres em tantas batalhas"] },
+    { "label": "Estrofe 18", "linhas": ["Muralha invisível que o tempo despiu"] },
+    { "label": "Estrofe 19", "linhas": ["Brasil, na tua Jurema que habita o sacrário"] },
+    { "label": "Estrofe 20", "linhas": ["Leão é invasor, Rei é o povo originário"] },
+    { "label": "Estrofe 21", "linhas": ["Eh cabocla da pele morena ( bis )"] },
+    { "label": "Estrofe 22", "linhas": ["Tem doçura, tem encanto, no entanto não tem pena"] },
+    { "label": "Estrofe 23", "linhas": ["Das águas sagradas aos seres de luz"] },
+    { "label": "Estrofe 24", "linhas": ["Entrego o caminho a quem me conduz"] },
+    { "label": "Estrofe 25", "linhas": ["É “clara” essa força que faz ir além"] },
+    { "label": "Estrofe 26", "linhas": ["Incorporada no povo da Vila Vintém"] },
+    { "label": "Estrofe 27", "linhas": ["Vai meu Boi Vermelho, honre a tua história"] },
+    { "label": "Estrofe 28", "linhas": ["E seja a flecha viva da memória ( bis )"] },
+    { "label": "Estrofe 29", "linhas": ["Quantas vezes for preciso, haverá renascimento"] },
+    { "label": "Estrofe 30", "linhas": ["Pra que a verdade não caia no esquecimento"] }
+  ],
+  "anotacoes": [
+    {
+      "id": "upm26-1",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Toré",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Toré indígena",
+      "texto": ["Ritual coletivo de canto e dança em roda, acompanhado de maracás, fundamental para a espiritualidade e a afirmação política de diversos povos indígenas do Nordeste."]
+    },
+    {
+      "id": "upm26-2",
+      "secao_idx": 6,
+      "linha_idx": 0,
+      "match": "Clara Camarão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Clara Camarão",
+      "texto": ["Guerreira indígena potiguara do século XVII, esposa de Filipe Camarão, lembrada por liderar mulheres em combates durante as invasões holandesas no Nordeste."]
+    },
+    {
+      "id": "upm26-3",
+      "secao_idx": 7,
+      "linha_idx": 0,
+      "match": "Kunha Eté",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Kunhã-Eté",
+      "texto": ["Expressão de origem tupi associada à ideia de 'mulher verdadeira' ou 'mulher admirável', usada no título do enredo para exaltar a coragem feminina indígena."]
+    },
+    {
+      "id": "upm26-4",
+      "secao_idx": 8,
+      "linha_idx": 0,
+      "match": "Potengi",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Rio Potengi",
+      "texto": ["Rio que banha Natal (RN) e marca o território ancestral do povo potiguara, cenário central da narrativa do enredo."]
+    },
+    {
+      "id": "upm26-5",
+      "secao_idx": 18,
+      "linha_idx": 0,
+      "match": "Jurema",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Jurema sagrada",
+      "texto": ["Tradição espiritual afro-indígena do Nordeste centrada no culto à árvore da jurema, aos mestres e aos caboclos encantados."],
+      "glossario_id": "jurema"
+    },
+    {
+      "id": "upm26-6",
+      "secao_idx": 25,
+      "linha_idx": 0,
+      "match": "Vila Vintém",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Vila Vintém",
+      "texto": ["Comunidade da Zona Oeste do Rio de Janeiro que abriga a quadra e a base popular da Unidos de Padre Miguel."],
+      "glossario_id": "vila-vintem"
+    },
+    {
+      "id": "upm26-7",
+      "secao_idx": 26,
+      "linha_idx": 0,
+      "match": "Boi Vermelho",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Boi Vermelho de Padre Miguel",
+      "texto": ["Símbolo afetivo e apelido histórico da Unidos de Padre Miguel, convocado no desfecho para ser 'a flecha viva da memória'."]
+    }
+  ]
+}

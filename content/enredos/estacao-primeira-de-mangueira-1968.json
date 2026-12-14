@@ -1,0 +1,180 @@
+{
+  "id": "estacao-primeira-de-mangueira-1968",
+  "status": "anotado",
+  "compositores_full": "Hélio Turco, Darci, Batista e Dico",
+  "subtitulo_editorial": "O bicampeonato da Mangueira em 1968 com 'Samba, festa de um povo' (e nota sobre a letra-fonte)",
+  "resumo_curto": "Campeã do Grupo Especial em 1968 com 125,0 pontos (1º de 10 escolas), a Mangueira levou à avenida o enredo 'Samba, festa de um povo'. Nota editorial: o texto preservado na base-fonte deste registro reproduz a letra de 1967 ('O mundo encantado de Monteiro Lobato').",
+  "narrador": "Na letra preservada pela fonte, um narrador nostálgico que relembra com encantamento infantil a obra literária de Monteiro Lobato.",
+  "tese_ensaio": [
+    "Em 1968, a Estação Primeira de Mangueira conquistou o campeonato do Grupo Especial somando 125,0 pontos entre 10 escolas, com o enredo \"Samba, festa de um povo\", assinado pelo carnavalesco Júlio Matos e samba creditado a Hélio Turco, Darci, Batista e Dico, interpretado por Jamelão e Darci.",
+    "Há, porém, uma divergência documental importante neste registro: a letra reproduzida na fonte importada corresponde integralmente ao samba-enredo do ano anterior, \"O mundo encantado de Monteiro Lobato\" (1967), preservada aqui sem alteração textual para manter fidelidade rigorosa ao briefing.",
+    "Sobre esses versos efetivamente presentes na base, destaca-se o tom lírico e evocativo da memória afetiva da infância: a homenagem a um escritor genial cuja literatura transformou o imaginário brasileiro em um \"sublime relicário de criança\"."
+  ],
+  "bastidores": "Carnavalesco: Júlio Matos. Compositores: Hélio Turco, Darci, Batista e Dico. Intérprete: Jamelão e Darci. Direção de bateria: Waldomiro. Casal de mestre-sala e porta-bandeira: Neide e Delegado. Presidente: Juvenal Lopes.",
+  "na_avenida": [
+    "A Estação Primeira de Mangueira terminou em 1º lugar entre 10 escolas no Grupo Especial em 1968, com 125,0 pontos na apuração oficial.",
+    "O resultado garantiu o bicampeonato consecutivo da verde e rosa (1967–1968) sob a presidência de Juvenal Lopes e direção de bateria de Waldomiro."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A luz divinal e o mundo encantado",
+      "resumo": "Na letra-fonte registrada, apresenta a imaginação luminosa de um escritor que deslumbrou gerações."
+    },
+    {
+      "numero": 2,
+      "titulo": "Relicário de criança",
+      "resumo": "Terceto curto que transforma a leitura infantil em herança afetiva guardada no coração."
+    },
+    {
+      "numero": 3,
+      "titulo": "Exaltação às obras e personagens",
+      "resumo": "Celebra a riqueza exuberante da literatura infantil e sua contribuição para o cenário cultural do Brasil."
+    },
+    {
+      "numero": 4,
+      "titulo": "Assinatura de Monteiro Lobato",
+      "resumo": "Encerra explicitando o nome do escritor homenageado na letra preservada pela fonte."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Analisando estritamente a letra preservada na fonte (que pertence ao enredo mangueirense de 1967), o samba se constrói com vocabulário elevado e tom sentimental. Palavras como \"divinal\", \"relicário\", \"exuberante\" e \"triunfais\" conferem solenidade poética à celebração da literatura infantil, culminando na revelação nominal do homenageado no último verso.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Mangueira 1968",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/1968/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1968",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1968/resultado/"
+    },
+    {
+      "label": "Sambario — Mangueira",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Quando uma luz divinal",
+        "Iluminava a imaginação",
+        "De um escritor genial",
+        "Tudo era maravilha",
+        "Tudo era sedução",
+        "Quanta alegria",
+        "E fascinação",
+        "Relembro",
+        "Aquele mundo encantado",
+        "Fantasiado de dourado",
+        "Oh doce ilusão"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Sublime relicário de criança",
+        "Que ainda guardo como herança",
+        "No meu coração"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Glórias a este grande sonhador",
+        "Que o mundo inteiro deslumbrou",
+        "Com suas obras imortais",
+        "Vejam quanta riqueza exuberante",
+        "Na escritura emocionante",
+        "Com seus contos triunfais",
+        "Os seus personagens fascinantes",
+        "Nas estórias tão vibrantes",
+        "Da literatura infantil",
+        "Enriquecem o cenário do Brasil"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "E assim...",
+        "Neste cenário de real valor",
+        "Eis o mundo encantado",
+        "Que Monteiro Lobato criou"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "man68-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "luz divinal",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Metáfora da inspiração criadora",
+      "texto": [
+        "Na letra-fonte registrada neste arquivo (correspondente ao samba de 1967), a abertura recorre a uma imagem de iluminação quase sagrada para apresentar a imaginação do escritor."
+      ]
+    },
+    {
+      "id": "man68-2",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "mundo encantado",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Divergência na letra-fonte",
+      "texto": [
+        "A expressão remete ao enredo de 1967 (\"O mundo encantado de Monteiro Lobato\"), indicando que a fonte importada trocou a letra de 1968 (\"Samba, festa de um povo\") pela do ano anterior."
+      ]
+    },
+    {
+      "id": "man68-3",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Sublime relicário de criança",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Memória afetiva da leitura",
+      "texto": [
+        "A metáfora do relicário transforma as histórias infantis em tesouro íntimo preservado na passagem da infância para a vida adulta."
+      ]
+    },
+    {
+      "id": "man68-4",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "grande sonhador",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Louvor ao autor homenageado",
+      "texto": [
+        "O texto exalta o escritor como criador de universos fantásticos capazes de encantar leitores de todas as idades."
+      ]
+    },
+    {
+      "id": "man68-5",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "literatura infantil",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Formação do imaginário nacional",
+      "texto": [
+        "O verso destaca o papel cultural da literatura infantil na construção de referências simbólicas brasileiras."
+      ]
+    },
+    {
+      "id": "man68-6",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Monteiro Lobato",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Nomeação no desfecho",
+      "texto": [
+        "Só no último verso o texto revela nominalmente o autor homenageado na letra preservada pela fonte, fechando o arco poético com efeito de assinatura."
+      ]
+    }
+  ]
+}

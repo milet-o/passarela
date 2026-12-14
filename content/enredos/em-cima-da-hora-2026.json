@@ -1,0 +1,175 @@
+{
+  "id": "em-cima-da-hora-2026",
+  "status": "anotado",
+  "compositores_full": "Caio Ribeiro, Gabrielzinho, Orlando Ambrósio, Marcota de Cavalcante, Serginho Aguiar, Gabriel Simões, Alexandre Reis, Márcio de Deus, Sílvio Romai, Raphael Gravino, Camila Lúcio, Gigi da Estiva, Jorginho da Flor e Mateus Pranto",
+  "subtitulo_editorial": "Gargalhada contra a fogueira: as Pombagiras e a força feminina no congá de Cavalcante",
+  "resumo_curto": "Quinta colocada da Série Ouro 2026 com 268,7 pontos (5º de 15 escolas), a Em Cima da Hora gabaritou Samba-Enredo ao saudar as Pombagiras como símbolos de liberdade feminina e enfrentamento à intolerância.",
+  "narrador": "Devoto e voz coletiva do terreiro que acorda Exu, oferece padê na encruzilhada e convoca as falanges de Pombagiras para descerem no congá de Cavalcante.",
+  "tese_ensaio": [
+    "Em 'Salve Todas as Marias – Laroyê, Pombagiras!', o carnavalesco Rodrigo Almeida conduz a Em Cima da Hora por um terreiro aberto na Sapucaí. Desde o primeiro verso ('Acorda Exu, Laroyê!'), o samba convoca elementos rituais de Umbanda e Quimbanda — pimenta, dendê, figueira, calunga, padê e marafo — para celebrar essas entidades femininas.",
+    "Mais do que um inventário de nomes sagrados, a letra realiza uma leitura histórica e política das mulheres marginalizadas e perseguidas ao longo do tempo. Ao colocar em cena a fogueira da condenação e a gargalhada desafiadora ('Quanto mais o fogo ardia, ela dava gargalhada'), o samba denuncia o julgamento moral que taxa a liberdade feminina de impura.",
+    "No trecho final, uma constelação de Marias — Rosa Caveira, Sete Catacumbas, Quitéria, Colondina, Rosa Negra, Mulambo, Padilha, Menina e Navalha — converge para o território da escola: é o povo de Cavalcante que incorpora essa energia em cada esquina."
+  ],
+  "bastidores": "Carnavalesco: Rodrigo Almeida. Compositores: Caio Ribeiro, Gabrielzinho, Orlando Ambrósio, Marcota de Cavalcante, Serginho Aguiar, Gabriel Simões, Alexandre Reis, Márcio de Deus, Sílvio Romai, Raphael Gravino, Camila Lúcio, Gigi da Estiva, Jorginho da Flor e Mateus Pranto.",
+  "na_avenida": [
+    "A Em Cima da Hora conquistou a 5ª colocação entre as 15 escolas da Série Ouro 2026, somando 268,7 pontos.",
+    "A escola alcançou nota máxima em Samba-Enredo (10,0), seu destaque absoluto na apuração. Obteve ainda 9,97 em Enredo, Comissão de Frente e Bateria, 9,95 em Mestre-Sala e Porta-Bandeira, 9,92 em Fantasias, 9,9 em Alegorias e Adereços e Harmonia, e 9,82 em Evolução."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Saudação a Exu e às Almas",
+      "resumo": "Abre a gira com Laroyê, pimenta, dendê e Mojubá, invocando Rosa Caveira, Pambu Njila e a força da calunga."
+    },
+    {
+      "numero": 2,
+      "titulo": "A Fogueira e a Gargalhada",
+      "resumo": "Denuncia a perseguição às mulheres julgadas como feiticeiras e exalta o renascimento das cinzas."
+    },
+    {
+      "numero": 3,
+      "titulo": "Corte das Marias",
+      "resumo": "Desfila uma galeria de falanges — Quitéria, Colondina, Rosa Negra, Mulambo, Padilha, Menina e Navalha — e apresenta as oferendas na encruzilhada."
+    },
+    {
+      "numero": 4,
+      "titulo": "O Congá de Cavalcante",
+      "resumo": "Firma o ponto no tambor com a escola de Cavalcante, encerrando com o pito e o marafo para a dona da casa."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um dos sambas mais vibrantes da safra — premiado com 10,0 na apuração —, alterna cadência de ponto cantado com explosões dramáticas de enredo. A imagem da fogueira respondida pela gargalhada e a enumeração percussiva das entidades dão enorme força dramática e cênica ao canto da escola.",
+  "fontes": [
+    {
+      "label": "Sambario — Em Cima da Hora 2026 (Letra e ficha)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=emcimadahora2026"
+    },
+    {
+      "label": "Sambario — Sambas-Enredo da Em Cima da Hora",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=emcimadahora#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Sambario — Resultados do Carnaval 2026",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=r2026"
+    }
+  ],
+  "secoes_letra": [
+    { "label": "Estrofe 1", "linhas": ["ACORDA EXU, LAROYÊ!"] },
+    { "label": "Estrofe 2", "linhas": ["TEM PIMENTA E DENDÊ"] },
+    { "label": "Estrofe 3", "linhas": ["POMBOGIRA MOJUBÁ"] },
+    { "label": "Estrofe 4", "linhas": ["FIZ UM PEDIDO AOS PÉS DE UMA FIGUEIRA"] },
+    { "label": "Estrofe 5", "linhas": ["PRA SAUDAR ROSA CAVEIRA"] },
+    { "label": "Estrofe 6", "linhas": ["PAMBU NJILA A GIRAR"] },
+    { "label": "Estrofe 7", "linhas": ["GANGA DILÊ, GANGA DILÊ, O GANGA"] },
+    { "label": "Estrofe 8", "linhas": ["DONA DAS ALMAS VAI QUEBRAR DEMANDA"] },
+    { "label": "Estrofe 9", "linhas": ["FEITICEIRA DOS ENCANTOS"] },
+    { "label": "Estrofe 10", "linhas": ["NUNCA ME DEIXOU SOZINHO"] },
+    { "label": "Estrofe 11", "linhas": ["NO CRUZEIRO OU NA CALUNGA"] },
+    { "label": "Estrofe 12", "linhas": ["MEIA NOITE TOCA O SINO"] },
+    { "label": "Estrofe 13", "linhas": ["É LEI, É LEI… À FOGUEIRA, CONDENADA"] },
+    { "label": "Estrofe 14", "linhas": ["QUANTO MAIS O FOGO ARDIA, ELA DAVA GARGALHADA ( bis )"] },
+    { "label": "Estrofe 15", "linhas": ["Ê, CACURUCAIA… É TATA DE ANGOLA"] },
+    { "label": "Estrofe 16", "linhas": ["DONA SETE CATACUMBAS É DA EM CIMA DA HORA"] },
+    { "label": "Estrofe 17", "linhas": ["ALMA CIGANA, ENTREGUE À LIBERDADE"] },
+    { "label": "Estrofe 18", "linhas": ["TE CHAMAM DE IMPURA, CORPO SEM DIGNIDADE"] },
+    { "label": "Estrofe 19", "linhas": ["DAS CINZAS RENASCIDA, ENFRENTA O JULGAMENTO"] },
+    { "label": "Estrofe 20", "linhas": ["LEVA PRO INFERNO AS MÁS LÍNGUAS DO CONSENSO"] },
+    { "label": "Estrofe 21", "linhas": ["É QUITÉRIA, COLONDINA, ROSA NEGRA E MORTALHA"] },
+    { "label": "Estrofe 22", "linhas": ["É MULAMBO E PADILHA… É MENINA E NAVALHA"] },
+    { "label": "Estrofe 23", "linhas": ["NA ENCRUZILHADA VOU OFERECER"] },
+    { "label": "Estrofe 24", "linhas": ["VELA PRETA E VERMELHA, A CHAMPANHE E O PADÊ"] },
+    { "label": "Estrofe 25", "linhas": ["EM CADA ESQUINA, MEU POVO VAI INCORPORAR!"] },
+    { "label": "Estrofe 26", "linhas": ["E CAVALCANTI VEM BAIXAR NESSE CONGÁ ( bis )"] },
+    { "label": "Estrofe 27", "linhas": ["ABRE A RODA...EM CIMA DA HORA"] },
+    { "label": "Estrofe 28", "linhas": ["FIRMA O PONTO NO TAMBOR ( bis )"] },
+    { "label": "Estrofe 29", "linhas": ["ACENDE UM TOCO, DÁ UM PITO E UM MARAFO"] },
+    { "label": "Estrofe 30", "linhas": ["PORQUE A DONA DA CASA CHEGOU"] }
+  ],
+  "anotacoes": [
+    {
+      "id": "ecdh26-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "LAROYÊ",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Laroyê",
+      "texto": ["Saudação tradicional dirigida a Exu e às Pombagiras, abrindo os caminhos e pedindo licença para iniciar a gira."],
+      "glossario_id": "laroye"
+    },
+    {
+      "id": "ecdh26-2",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "DENDÊ",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Azeite de dendê",
+      "texto": ["Ingrediente sagrado presente em oferendas e rituais de Exu e Pombagira, associado ao calor, ao movimento e à energia vital."],
+      "glossario_id": "dende"
+    },
+    {
+      "id": "ecdh26-3",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "MOJUBÁ",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Mojubá",
+      "texto": ["Expressão de reverência iorubá que significa 'eu te saúdo' ou 'eu me curvo diante de você', usada em louvação às entidades da encruzilhada."],
+      "glossario_id": "mojuba"
+    },
+    {
+      "id": "ecdh26-4",
+      "secao_idx": 10,
+      "linha_idx": 0,
+      "match": "CALUNGA",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Calunga",
+      "texto": ["Na linguagem dos terreiros, calunga pequena designa o cemitério (domínio de entidades como Rosa Caveira e Sete Catacumbas), em contraste com a calunga grande (o mar)."],
+      "glossario_id": "calunga"
+    },
+    {
+      "id": "ecdh26-5",
+      "secao_idx": 13,
+      "linha_idx": 0,
+      "match": "GARGALHADA",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A gargalhada como resistência",
+      "texto": ["Marca sonora das Pombagiras nos terreiros, reinterpretada no samba como resposta altiva e insubmissa à fogueira inquisitorial."]
+    },
+    {
+      "id": "ecdh26-6",
+      "secao_idx": 23,
+      "linha_idx": 0,
+      "match": "PADÊ",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Padê",
+      "texto": ["Oferenda ritual feita geralmente com farinha, dendê e bebidas, entregue a Exu e às Pombagiras para abrir trabalhos e garantir proteção."],
+      "glossario_id": "pade"
+    },
+    {
+      "id": "ecdh26-7",
+      "secao_idx": 25,
+      "linha_idx": 0,
+      "match": "CAVALCANTI",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Cavalcante",
+      "texto": ["Bairro da Zona Norte do Rio de Janeiro, berço e sede comunitária da Em Cima da Hora."]
+    },
+    {
+      "id": "ecdh26-8",
+      "secao_idx": 28,
+      "linha_idx": 0,
+      "match": "MARAFO",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Marafo",
+      "texto": ["Designação ritual da cachaça nos cultos afro-brasileiros, usada junto ao fumo ('toco' e 'pito') nas saudações e trabalhos das Pombagiras."]
+    }
+  ]
+}

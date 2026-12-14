@@ -3,13 +3,13 @@
     "titulo": "Classificação Temática Auditada dos Enredos do Carnaval Carioca (1932–2027)",
     "total_desfiles": 2845,
     "periodo": "1932–2027",
-    "total_dossies_usados": 257,
+    "total_dossies_usados": 350,
     "total_auditados_manual": 120,
     "distribuicao_confianca": {
-      "alta": 1225,
-      "baixa": 1137,
-      "auditado_manual": 120,
-      "media": 363
+      "media": 395,
+      "alta": 1221,
+      "baixa": 1109,
+      "auditado_manual": 120
     },
     "fontes": [
       "data/sambas.json (2.833 desfiles, 1932–2026)",
@@ -34,137 +34,137 @@
       "n": 2845,
       "temas": {
         "Religiosidade de Matriz Africana": {
-          "count": 112,
-          "pct": 3.94
+          "count": 113,
+          "pct": 3.97
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
+          "count": 50,
+          "pct": 1.76
+        },
+        "Outras Mitologias & Espiritualidades": {
           "count": 51,
           "pct": 1.79
         },
-        "Outras Mitologias & Espiritualidades": {
-          "count": 52,
-          "pct": 1.83
-        },
         "História & Cultura Afro-Brasileira (Laica)": {
-          "count": 176,
-          "pct": 6.19
+          "count": 174,
+          "pct": 6.12
         },
         "História do Brasil & Povos Originários": {
-          "count": 136,
-          "pct": 4.78
+          "count": 138,
+          "pct": 4.85
         },
         "Homenagens & Biografias": {
           "count": 198,
           "pct": 6.96
         },
         "Regiões, Cidades & Países": {
-          "count": 345,
-          "pct": 12.13
+          "count": 348,
+          "pct": 12.23
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 421,
-          "pct": 14.8
+          "count": 440,
+          "pct": 15.47
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 1354,
-          "pct": 47.59
+          "count": 1333,
+          "pct": 46.85
         }
       },
       "camadas": {
         "Afro-brasileira (central)": {
-          "count": 112,
-          "pct": 3.94
+          "count": 113,
+          "pct": 3.97
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 156,
-          "pct": 5.48
+          "count": 159,
+          "pct": 5.59
         },
         "Cristã / Católica / Bíblica (central)": {
-          "count": 51,
-          "pct": 1.79
+          "count": 50,
+          "pct": 1.76
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
-          "count": 58,
-          "pct": 2.04
+          "count": 61,
+          "pct": 2.14
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 123,
-          "pct": 4.32
+          "count": 127,
+          "pct": 4.46
         },
         "Laico (sem eixo religioso)": {
-          "count": 2345,
-          "pct": 82.43
+          "count": 2335,
+          "pct": 82.07
         }
       },
       "afro_estrito": {
-        "count": 112,
-        "pct": 3.94
+        "count": 113,
+        "pct": 3.97
       },
       "afro_amplo": {
-        "count": 268,
-        "pct": 9.42
+        "count": 272,
+        "pct": 9.56
       },
       "crista_estrito": {
-        "count": 51,
-        "pct": 1.79
+        "count": 50,
+        "pct": 1.76
       },
       "crista_amplo": {
-        "count": 109,
-        "pct": 3.83
+        "count": 111,
+        "pct": 3.9
       },
       "outras_esp": {
-        "count": 123,
-        "pct": 4.32
+        "count": 127,
+        "pct": 4.46
       },
       "laico": {
-        "count": 2345,
-        "pct": 82.43
+        "count": 2335,
+        "pct": 82.07
       }
     },
     "grupo_especial_1932_2027": {
       "n": 904,
       "temas": {
         "Religiosidade de Matriz Africana": {
-          "count": 31,
-          "pct": 3.43
+          "count": 33,
+          "pct": 3.65
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
           "count": 15,
           "pct": 1.66
         },
         "Outras Mitologias & Espiritualidades": {
-          "count": 22,
-          "pct": 2.43
+          "count": 21,
+          "pct": 2.32
         },
         "História & Cultura Afro-Brasileira (Laica)": {
-          "count": 54,
-          "pct": 5.97
+          "count": 53,
+          "pct": 5.86
         },
         "História do Brasil & Povos Originários": {
-          "count": 44,
-          "pct": 4.87
+          "count": 45,
+          "pct": 4.98
         },
         "Homenagens & Biografias": {
-          "count": 82,
-          "pct": 9.07
+          "count": 83,
+          "pct": 9.18
         },
         "Regiões, Cidades & Países": {
           "count": 111,
           "pct": 12.28
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 142,
-          "pct": 15.71
+          "count": 153,
+          "pct": 16.92
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 403,
-          "pct": 44.58
+          "count": 390,
+          "pct": 43.14
         }
       },
       "camadas": {
         "Afro-brasileira (central)": {
-          "count": 31,
-          "pct": 3.43
+          "count": 33,
+          "pct": 3.65
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
           "count": 53,
@@ -179,21 +179,21 @@
           "pct": 2.21
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 46,
-          "pct": 5.09
+          "count": 47,
+          "pct": 5.2
         },
         "Laico (sem eixo religioso)": {
-          "count": 739,
-          "pct": 81.75
+          "count": 736,
+          "pct": 81.42
         }
       },
       "afro_estrito": {
-        "count": 31,
-        "pct": 3.43
+        "count": 33,
+        "pct": 3.65
       },
       "afro_amplo": {
-        "count": 84,
-        "pct": 9.29
+        "count": 86,
+        "pct": 9.51
       },
       "crista_estrito": {
         "count": 15,
@@ -204,12 +204,12 @@
         "pct": 3.87
       },
       "outras_esp": {
-        "count": 46,
-        "pct": 5.09
+        "count": 47,
+        "pct": 5.2
       },
       "laico": {
-        "count": 739,
-        "pct": 81.75
+        "count": 736,
+        "pct": 81.42
       }
     },
     "grupo_especial_1984_2027": {
@@ -598,24 +598,24 @@
           "pct": 0.0
         },
         "História do Brasil & Povos Originários": {
-          "count": 1,
-          "pct": 6.25
-        },
-        "Homenagens & Biografias": {
           "count": 0,
           "pct": 0.0
+        },
+        "Homenagens & Biografias": {
+          "count": 1,
+          "pct": 6.25
         },
         "Regiões, Cidades & Países": {
           "count": 1,
           "pct": 6.25
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 6,
-          "pct": 37.5
-        },
-        "Sociedade, Ciência, Cotidiano & Fantasia": {
           "count": 8,
           "pct": 50.0
+        },
+        "Sociedade, Ciência, Cotidiano & Fantasia": {
+          "count": 6,
+          "pct": 37.5
         }
       },
       "camadas": {
@@ -701,12 +701,12 @@
           "pct": 22.58
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 4,
-          "pct": 12.9
+          "count": 7,
+          "pct": 22.58
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 9,
-          "pct": 29.03
+          "count": 6,
+          "pct": 19.35
         }
       },
       "camadas": {
@@ -780,24 +780,24 @@
           "pct": 4.82
         },
         "História do Brasil & Povos Originários": {
-          "count": 16,
-          "pct": 19.28
+          "count": 18,
+          "pct": 21.69
         },
         "Homenagens & Biografias": {
-          "count": 19,
-          "pct": 22.89
+          "count": 18,
+          "pct": 21.69
         },
         "Regiões, Cidades & Países": {
-          "count": 6,
-          "pct": 7.23
+          "count": 7,
+          "pct": 8.43
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 10,
-          "pct": 12.05
+          "count": 12,
+          "pct": 14.46
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 27,
-          "pct": 32.53
+          "count": 23,
+          "pct": 27.71
         }
       },
       "camadas": {
@@ -806,8 +806,8 @@
           "pct": 0.0
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 0,
-          "pct": 0.0
+          "count": 1,
+          "pct": 1.2
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 1,
@@ -822,8 +822,8 @@
           "pct": 0.0
         },
         "Laico (sem eixo religioso)": {
-          "count": 81,
-          "pct": 97.59
+          "count": 80,
+          "pct": 96.39
         }
       },
       "afro_estrito": {
@@ -831,8 +831,8 @@
         "pct": 0.0
       },
       "afro_amplo": {
-        "count": 0,
-        "pct": 0.0
+        "count": 1,
+        "pct": 1.2
       },
       "crista_estrito": {
         "count": 1,
@@ -847,8 +847,8 @@
         "pct": 0.0
       },
       "laico": {
-        "count": 81,
-        "pct": 97.59
+        "count": 80,
+        "pct": 96.39
       }
     },
     "1960s": {
@@ -867,28 +867,28 @@
           "pct": 0.0
         },
         "História & Cultura Afro-Brasileira (Laica)": {
-          "count": 9,
-          "pct": 7.56
+          "count": 8,
+          "pct": 6.72
         },
         "História do Brasil & Povos Originários": {
           "count": 20,
           "pct": 16.81
         },
         "Homenagens & Biografias": {
-          "count": 16,
-          "pct": 13.45
+          "count": 17,
+          "pct": 14.29
         },
         "Regiões, Cidades & Países": {
           "count": 27,
           "pct": 22.69
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 19,
-          "pct": 15.97
+          "count": 21,
+          "pct": 17.65
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 27,
-          "pct": 22.69
+          "count": 25,
+          "pct": 21.01
         }
       },
       "camadas": {
@@ -946,16 +946,16 @@
       "n": 272,
       "temas": {
         "Religiosidade de Matriz Africana": {
-          "count": 12,
-          "pct": 4.41
+          "count": 13,
+          "pct": 4.78
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
           "count": 5,
           "pct": 1.84
         },
         "Outras Mitologias & Espiritualidades": {
-          "count": 4,
-          "pct": 1.47
+          "count": 3,
+          "pct": 1.1
         },
         "História & Cultura Afro-Brasileira (Laica)": {
           "count": 15,
@@ -974,18 +974,18 @@
           "pct": 15.81
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 57,
-          "pct": 20.96
+          "count": 58,
+          "pct": 21.32
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 104,
-          "pct": 38.24
+          "count": 103,
+          "pct": 37.87
         }
       },
       "camadas": {
         "Afro-brasileira (central)": {
-          "count": 12,
-          "pct": 4.41
+          "count": 13,
+          "pct": 4.78
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
           "count": 13,
@@ -1004,17 +1004,17 @@
           "pct": 3.31
         },
         "Laico (sem eixo religioso)": {
-          "count": 230,
-          "pct": 84.56
+          "count": 229,
+          "pct": 84.19
         }
       },
       "afro_estrito": {
-        "count": 12,
-        "pct": 4.41
+        "count": 13,
+        "pct": 4.78
       },
       "afro_amplo": {
-        "count": 25,
-        "pct": 9.19
+        "count": 26,
+        "pct": 9.56
       },
       "crista_estrito": {
         "count": 5,
@@ -1029,16 +1029,16 @@
         "pct": 3.31
       },
       "laico": {
-        "count": 230,
-        "pct": 84.56
+        "count": 229,
+        "pct": 84.19
       }
     },
     "1980s": {
       "n": 326,
       "temas": {
         "Religiosidade de Matriz Africana": {
-          "count": 14,
-          "pct": 4.29
+          "count": 15,
+          "pct": 4.6
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
           "count": 6,
@@ -1065,22 +1065,22 @@
           "pct": 7.36
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 38,
-          "pct": 11.66
+          "count": 40,
+          "pct": 12.27
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 193,
-          "pct": 59.2
+          "count": 190,
+          "pct": 58.28
         }
       },
       "camadas": {
         "Afro-brasileira (central)": {
-          "count": 14,
-          "pct": 4.29
-        },
-        "Afro-brasileira (elemento secundário / sincretismo)": {
           "count": 15,
           "pct": 4.6
+        },
+        "Afro-brasileira (elemento secundário / sincretismo)": {
+          "count": 14,
+          "pct": 4.29
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 6,
@@ -1091,17 +1091,17 @@
           "pct": 1.53
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 8,
-          "pct": 2.45
+          "count": 9,
+          "pct": 2.76
         },
         "Laico (sem eixo religioso)": {
-          "count": 278,
-          "pct": 85.28
+          "count": 277,
+          "pct": 84.97
         }
       },
       "afro_estrito": {
-        "count": 14,
-        "pct": 4.29
+        "count": 15,
+        "pct": 4.6
       },
       "afro_amplo": {
         "count": 29,
@@ -1116,12 +1116,12 @@
         "pct": 3.37
       },
       "outras_esp": {
-        "count": 8,
-        "pct": 2.45
+        "count": 9,
+        "pct": 2.76
       },
       "laico": {
-        "count": 278,
-        "pct": 85.28
+        "count": 277,
+        "pct": 84.97
       }
     },
     "1990s": {
@@ -1401,91 +1401,91 @@
       "n": 265,
       "temas": {
         "Religiosidade de Matriz Africana": {
-          "count": 42,
-          "pct": 15.85
+          "count": 41,
+          "pct": 15.47
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
-          "count": 12,
-          "pct": 4.53
+          "count": 11,
+          "pct": 4.15
         },
         "Outras Mitologias & Espiritualidades": {
           "count": 6,
           "pct": 2.26
         },
         "História & Cultura Afro-Brasileira (Laica)": {
-          "count": 21,
-          "pct": 7.92
+          "count": 20,
+          "pct": 7.55
         },
         "História do Brasil & Povos Originários": {
-          "count": 13,
-          "pct": 4.91
+          "count": 14,
+          "pct": 5.28
         },
         "Homenagens & Biografias": {
-          "count": 30,
-          "pct": 11.32
+          "count": 29,
+          "pct": 10.94
         },
         "Regiões, Cidades & Países": {
-          "count": 22,
-          "pct": 8.3
+          "count": 24,
+          "pct": 9.06
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 28,
-          "pct": 10.57
+          "count": 35,
+          "pct": 13.21
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 91,
-          "pct": 34.34
+          "count": 85,
+          "pct": 32.08
         }
       },
       "camadas": {
         "Afro-brasileira (central)": {
-          "count": 42,
-          "pct": 15.85
+          "count": 41,
+          "pct": 15.47
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 34,
-          "pct": 12.83
+          "count": 37,
+          "pct": 13.96
         },
         "Cristã / Católica / Bíblica (central)": {
-          "count": 12,
-          "pct": 4.53
+          "count": 11,
+          "pct": 4.15
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
-          "count": 10,
-          "pct": 3.77
+          "count": 13,
+          "pct": 4.91
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 12,
-          "pct": 4.53
+          "count": 15,
+          "pct": 5.66
         },
         "Laico (sem eixo religioso)": {
-          "count": 155,
-          "pct": 58.49
+          "count": 148,
+          "pct": 55.85
         }
       },
       "afro_estrito": {
-        "count": 42,
-        "pct": 15.85
+        "count": 41,
+        "pct": 15.47
       },
       "afro_amplo": {
-        "count": 76,
-        "pct": 28.68
+        "count": 78,
+        "pct": 29.43
       },
       "crista_estrito": {
-        "count": 12,
-        "pct": 4.53
+        "count": 11,
+        "pct": 4.15
       },
       "crista_amplo": {
-        "count": 22,
-        "pct": 8.3
+        "count": 24,
+        "pct": 9.06
       },
       "outras_esp": {
-        "count": 12,
-        "pct": 4.53
+        "count": 15,
+        "pct": 5.66
       },
       "laico": {
-        "count": 155,
-        "pct": 58.49
+        "count": 148,
+        "pct": 55.85
       }
     }
   },
@@ -1510,24 +1510,24 @@
           "pct": 0.0
         },
         "História do Brasil & Povos Originários": {
-          "count": 1,
-          "pct": 8.33
-        },
-        "Homenagens & Biografias": {
           "count": 0,
           "pct": 0.0
+        },
+        "Homenagens & Biografias": {
+          "count": 1,
+          "pct": 8.33
         },
         "Regiões, Cidades & Países": {
           "count": 0,
           "pct": 0.0
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 4,
-          "pct": 33.33
+          "count": 6,
+          "pct": 50.0
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 7,
-          "pct": 58.33
+          "count": 5,
+          "pct": 41.67
         }
       },
       "camadas": {
@@ -1605,20 +1605,20 @@
           "pct": 12.5
         },
         "Homenagens & Biografias": {
-          "count": 1,
-          "pct": 6.25
+          "count": 2,
+          "pct": 12.5
         },
         "Regiões, Cidades & Países": {
-          "count": 3,
-          "pct": 18.75
+          "count": 2,
+          "pct": 12.5
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 4,
-          "pct": 25.0
+          "count": 7,
+          "pct": 43.75
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 5,
-          "pct": 31.25
+          "count": 2,
+          "pct": 12.5
         }
       },
       "camadas": {
@@ -1692,24 +1692,24 @@
           "pct": 7.89
         },
         "História do Brasil & Povos Originários": {
-          "count": 6,
-          "pct": 15.79
-        },
-        "Homenagens & Biografias": {
-          "count": 4,
-          "pct": 10.53
-        },
-        "Regiões, Cidades & Países": {
-          "count": 1,
-          "pct": 2.63
-        },
-        "Arte, Literatura, Folclore & Carnaval": {
           "count": 8,
           "pct": 21.05
         },
+        "Homenagens & Biografias": {
+          "count": 3,
+          "pct": 7.89
+        },
+        "Regiões, Cidades & Países": {
+          "count": 2,
+          "pct": 5.26
+        },
+        "Arte, Literatura, Folclore & Carnaval": {
+          "count": 9,
+          "pct": 23.68
+        },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 15,
-          "pct": 39.47
+          "count": 12,
+          "pct": 31.58
         }
       },
       "camadas": {
@@ -1718,8 +1718,8 @@
           "pct": 0.0
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 0,
-          "pct": 0.0
+          "count": 1,
+          "pct": 2.63
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 1,
@@ -1734,8 +1734,8 @@
           "pct": 0.0
         },
         "Laico (sem eixo religioso)": {
-          "count": 37,
-          "pct": 97.37
+          "count": 36,
+          "pct": 94.74
         }
       },
       "afro_estrito": {
@@ -1743,8 +1743,8 @@
         "pct": 0.0
       },
       "afro_amplo": {
-        "count": 0,
-        "pct": 0.0
+        "count": 1,
+        "pct": 2.63
       },
       "crista_estrito": {
         "count": 1,
@@ -1759,8 +1759,8 @@
         "pct": 0.0
       },
       "laico": {
-        "count": 37,
-        "pct": 97.37
+        "count": 36,
+        "pct": 94.74
       }
     },
     "1960s": {
@@ -1779,8 +1779,8 @@
           "pct": 0.0
         },
         "História & Cultura Afro-Brasileira (Laica)": {
-          "count": 5,
-          "pct": 9.09
+          "count": 4,
+          "pct": 7.27
         },
         "História do Brasil & Povos Originários": {
           "count": 10,
@@ -1795,12 +1795,12 @@
           "pct": 21.82
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 10,
-          "pct": 18.18
+          "count": 12,
+          "pct": 21.82
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 9,
-          "pct": 16.36
+          "count": 8,
+          "pct": 14.55
         }
       },
       "camadas": {
@@ -1858,16 +1858,16 @@
       "n": 87,
       "temas": {
         "Religiosidade de Matriz Africana": {
-          "count": 4,
-          "pct": 4.6
+          "count": 5,
+          "pct": 5.75
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
           "count": 2,
           "pct": 2.3
         },
         "Outras Mitologias & Espiritualidades": {
-          "count": 4,
-          "pct": 4.6
+          "count": 3,
+          "pct": 3.45
         },
         "História & Cultura Afro-Brasileira (Laica)": {
           "count": 4,
@@ -1886,18 +1886,18 @@
           "pct": 12.64
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 15,
-          "pct": 17.24
+          "count": 16,
+          "pct": 18.39
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 43,
-          "pct": 49.43
+          "count": 42,
+          "pct": 48.28
         }
       },
       "camadas": {
         "Afro-brasileira (central)": {
-          "count": 4,
-          "pct": 4.6
+          "count": 5,
+          "pct": 5.75
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
           "count": 2,
@@ -1916,17 +1916,17 @@
           "pct": 6.9
         },
         "Laico (sem eixo religioso)": {
-          "count": 72,
-          "pct": 82.76
+          "count": 71,
+          "pct": 81.61
         }
       },
       "afro_estrito": {
-        "count": 4,
-        "pct": 4.6
+        "count": 5,
+        "pct": 5.75
       },
       "afro_amplo": {
-        "count": 6,
-        "pct": 6.9
+        "count": 7,
+        "pct": 8.05
       },
       "crista_estrito": {
         "count": 2,
@@ -1941,16 +1941,16 @@
         "pct": 6.9
       },
       "laico": {
-        "count": 72,
-        "pct": 82.76
+        "count": 71,
+        "pct": 81.61
       }
     },
     "1980s": {
       "n": 139,
       "temas": {
         "Religiosidade de Matriz Africana": {
-          "count": 3,
-          "pct": 2.16
+          "count": 4,
+          "pct": 2.88
         },
         "Religiosidade Cristã, Bíblica & Fé Popular": {
           "count": 2,
@@ -1977,22 +1977,22 @@
           "pct": 7.91
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 12,
-          "pct": 8.63
+          "count": 14,
+          "pct": 10.07
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 83,
-          "pct": 59.71
+          "count": 80,
+          "pct": 57.55
         }
       },
       "camadas": {
         "Afro-brasileira (central)": {
-          "count": 3,
-          "pct": 2.16
+          "count": 4,
+          "pct": 2.88
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 5,
-          "pct": 3.6
+          "count": 4,
+          "pct": 2.88
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 2,
@@ -2003,17 +2003,17 @@
           "pct": 2.16
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 4,
-          "pct": 2.88
+          "count": 5,
+          "pct": 3.6
         },
         "Laico (sem eixo religioso)": {
-          "count": 122,
-          "pct": 87.77
+          "count": 121,
+          "pct": 87.05
         }
       },
       "afro_estrito": {
-        "count": 3,
-        "pct": 2.16
+        "count": 4,
+        "pct": 2.88
       },
       "afro_amplo": {
         "count": 8,
@@ -2028,12 +2028,12 @@
         "pct": 3.6
       },
       "outras_esp": {
-        "count": 4,
-        "pct": 2.88
+        "count": 5,
+        "pct": 3.6
       },
       "laico": {
-        "count": 122,
-        "pct": 87.77
+        "count": 121,
+        "pct": 87.05
       }
     },
     "1990s": {
@@ -2571,23 +2571,23 @@
   },
   "cruzamento_geral": {
     "Religiosidade de Matriz Africana": {
-      "Afro-brasileira (central)": 112
+      "Afro-brasileira (central)": 113
     },
     "Religiosidade Cristã, Bíblica & Fé Popular": {
-      "Cristã / Católica / Bíblica (central)": 51
+      "Cristã / Católica / Bíblica (central)": 50
     },
     "Outras Mitologias & Espiritualidades": {
-      "Outras espiritualidades / Mitologias": 52
+      "Outras espiritualidades / Mitologias": 51
     },
     "História & Cultura Afro-Brasileira (Laica)": {
-      "Laico (sem eixo religioso)": 132,
+      "Laico (sem eixo religioso)": 130,
       "Afro-brasileira (elemento secundário / sincretismo)": 40,
       "Outras espiritualidades / Mitologias": 3,
       "Cristã / Católica / Bíblica (elemento secundário)": 1
     },
     "História do Brasil & Povos Originários": {
-      "Laico (sem eixo religioso)": 131,
-      "Outras espiritualidades / Mitologias": 2,
+      "Laico (sem eixo religioso)": 132,
+      "Outras espiritualidades / Mitologias": 3,
       "Afro-brasileira (elemento secundário / sincretismo)": 2,
       "Cristã / Católica / Bíblica (elemento secundário)": 1
     },
@@ -2598,21 +2598,21 @@
       "Outras espiritualidades / Mitologias": 5
     },
     "Regiões, Cidades & Países": {
-      "Laico (sem eixo religioso)": 295,
+      "Laico (sem eixo religioso)": 298,
       "Afro-brasileira (elemento secundário / sincretismo)": 19,
       "Cristã / Católica / Bíblica (elemento secundário)": 16,
       "Outras espiritualidades / Mitologias": 15
     },
     "Arte, Literatura, Folclore & Carnaval": {
-      "Laico (sem eixo religioso)": 376,
-      "Afro-brasileira (elemento secundário / sincretismo)": 15,
-      "Outras espiritualidades / Mitologias": 15,
-      "Cristã / Católica / Bíblica (elemento secundário)": 15
+      "Laico (sem eixo religioso)": 390,
+      "Afro-brasileira (elemento secundário / sincretismo)": 18,
+      "Outras espiritualidades / Mitologias": 16,
+      "Cristã / Católica / Bíblica (elemento secundário)": 16
     },
     "Sociedade, Ciência, Cotidiano & Fantasia": {
-      "Laico (sem eixo religioso)": 1238,
-      "Cristã / Católica / Bíblica (elemento secundário)": 19,
-      "Outras espiritualidades / Mitologias": 31,
+      "Laico (sem eixo religioso)": 1212,
+      "Outras espiritualidades / Mitologias": 34,
+      "Cristã / Católica / Bíblica (elemento secundário)": 21,
       "Afro-brasileira (elemento secundário / sincretismo)": 66
     }
   },
@@ -2671,11 +2671,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: floresta"
+      "confianca": "media",
+      "justificativa": "dossiê: carnaval, desfile, samba"
     },
     {
       "id": "estacao-primeira-de-mangueira-1933",
@@ -2688,11 +2688,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: feira"
+      "confianca": "media",
+      "justificativa": "dossiê: cartola, homenagem, tributo"
     },
     {
       "id": "unidos-da-tijuca-1933",
@@ -2739,11 +2739,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "História do Brasil & Povos Originários",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: republica"
+      "confianca": "media",
+      "justificativa": "dossiê: baile, carnaval, musica"
     },
     {
       "id": "vai-como-pode-1934",
@@ -2790,11 +2790,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: samba"
+      "confianca": "baixa",
+      "justificativa": "título: samba | dossiê: bateria, carnavalesco, desfile"
     },
     {
       "id": "depois-eu-digo-1935",
@@ -2858,11 +2858,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: sonhos"
+      "confianca": "baixa",
+      "justificativa": "título: sonhos | dossiê: sonhos"
     },
     {
       "id": "estacao-primeira-de-mangueira-1938",
@@ -2926,11 +2926,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: samba"
+      "justificativa": "título: samba | dossiê: avenida, carnaval, samba"
     },
     {
       "id": "portela-1941",
@@ -2943,11 +2943,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: felicidade"
+      "justificativa": "dossiê: carnaval, desfile, versos"
     },
     {
       "id": "prazer-da-serrinha-1941",
@@ -2977,11 +2977,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: samba"
+      "confianca": "media",
+      "justificativa": "título: samba | dossiê: carnaval, musical, samba"
     },
     {
       "id": "portela-1943",
@@ -2994,11 +2994,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: carnaval"
+      "justificativa": "título: carnaval | dossiê: carnaval, desfile, samba"
     },
     {
       "id": "unidos-da-tijuca-1943",
@@ -3062,11 +3062,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: luz, natureza"
+      "confianca": "media",
+      "justificativa": "dossiê: avenida, carnaval, samba"
     },
     {
       "id": "estacao-primeira-de-mangueira-1945",
@@ -3096,11 +3096,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: cor, verde"
+      "confianca": "media",
+      "justificativa": "dossiê: carnaval, desfile, samba"
     },
     {
       "id": "portela-1946",
@@ -3113,11 +3113,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: justica, liberdade"
+      "confianca": "media",
+      "justificativa": "dossiê: alegria, escola, esperanca"
     },
     {
       "id": "depois-eu-digo-1946",
@@ -3198,11 +3198,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
+      "has_dossier": true,
+      "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: santos, minas gerais"
+      "justificativa": "dossiê: homenagem, tributo, santos dumont"
     },
     {
       "id": "azul-e-branco-do-salgueiro-1947",
@@ -3368,11 +3368,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: homenagem, castro alves"
+      "justificativa": "título: homenagem, castro alves | dossiê: castro alves"
     },
     {
       "id": "estacao-primeira-de-mangueira-1949",
@@ -3385,11 +3385,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: para, oswaldo cruz"
+      "confianca": "media",
+      "justificativa": "dossiê: mangueira, para, oswaldo cruz"
     },
     {
       "id": "portela-1949",
@@ -3453,11 +3453,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Homenagens & Biografias",
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "título: exaltacao a"
+      "justificativa": "título: tiradentes | dossiê: carioca, tiradentes"
     },
     {
       "id": "estacao-primeira-de-mangueira-1950",
@@ -3470,11 +3470,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: educacao, saude, transporte"
+      "justificativa": "título: educacao, saude, transporte | dossiê: ciencia, educacao, energia"
     },
     {
       "id": "portela-1950",
@@ -3606,11 +3606,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "classificação geral / sem termo dominante"
+      "justificativa": "dossiê: carnaval, samba, versos"
     },
     {
       "id": "imperio-da-tijuca-1950",
@@ -3657,11 +3657,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "História do Brasil & Povos Originários",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: orgulho"
+      "confianca": "media",
+      "justificativa": "dossiê: getulio, republica, getulio vargas"
     },
     {
       "id": "aprendizes-de-lucas-1951",
@@ -3759,11 +3759,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História do Brasil & Povos Originários",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: republica"
+      "confianca": "media",
+      "justificativa": "título: republica | dossiê: republica"
     },
     {
       "id": "estacao-primeira-de-mangueira-1952",
@@ -3861,11 +3861,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História do Brasil & Povos Originários",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: independencia, republica, tiradentes, d pedro"
+      "justificativa": "dossiê: independencia, republica, tiradentes"
     },
     {
       "id": "unidos-da-tijuca-1953",
@@ -3929,11 +3929,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: gato, paz"
+      "justificativa": "dossiê: nilopolis, para, sertao"
     },
     {
       "id": "estacao-primeira-de-mangueira-1954",
@@ -3946,11 +3946,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: tempo"
+      "justificativa": "dossiê: arquitetura, avenida, carnaval"
     },
     {
       "id": "portela-1954",
@@ -4082,11 +4082,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: exaltacao a"
+      "justificativa": "título: exaltacao a | dossiê: biografia, exaltacao a, silas de oliveira"
     },
     {
       "id": "unidos-do-cabucu-1955",
@@ -4235,11 +4235,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: sonho"
+      "justificativa": "título: sonho | dossiê: eram, sonho, sonhos"
     },
     {
       "id": "unidos-do-cabucu-1956",
@@ -4354,11 +4354,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História do Brasil & Povos Originários",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: d joao"
+      "justificativa": "título: d joao | dossiê: d joao, familia real"
     },
     {
       "id": "unidos-da-tijuca-1957",
@@ -4524,11 +4524,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
       "confianca": "alta",
-      "justificativa": "título: apoteose, samba"
+      "justificativa": "título: apoteose, samba | dossiê: apoteose, carnaval, melodia"
     },
     {
       "id": "portela-1958",
@@ -4541,11 +4541,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História do Brasil & Povos Originários",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: inconfidencia, independencia, tiradentes, princesa isabel"
+      "confianca": "media",
+      "justificativa": "dossiê: descobrimento, inconfidencia, independencia"
     },
     {
       "id": "unidos-da-tijuca-1958",
@@ -4728,11 +4728,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Homenagens & Biografias",
+      "has_dossier": true,
+      "tema_principal": "História do Brasil & Povos Originários",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: santos dumont, rui barbosa"
+      "confianca": "media",
+      "justificativa": "dossiê: colonial, feb, segunda guerra"
     },
     {
       "id": "aprendizes-da-boca-do-mato-1959",
@@ -4881,11 +4881,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: palmares, quilombo, quilombo dos palmares"
+      "justificativa": "título: palmares, quilombo, quilombo dos palmares | dossiê: escravidao, negro, negros"
     },
     {
       "id": "estacao-primeira-de-mangueira-1960",
@@ -4898,11 +4898,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: carnaval, samba"
+      "justificativa": "título: carnaval, samba | dossiê: carnaval, carnavalesca, melodia"
     },
     {
       "id": "imperatriz-leopoldinense-1960",
@@ -4932,11 +4932,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "título: samba"
+      "justificativa": "dossiê: brasilia, guanabara, para"
     },
     {
       "id": "unidos-de-vila-isabel-1960",
@@ -4949,11 +4949,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "título: escravos"
+      "confianca": "media",
+      "justificativa": "título: poeta | dossiê: literatura, poema, poesia"
     },
     {
       "id": "unidos-da-capela-1960",
@@ -4983,11 +4983,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "classificação geral / sem termo dominante"
+      "justificativa": "dossiê: silas de oliveira, mano decio"
     },
     {
       "id": "uniao-da-ilha-do-governador-1960",
@@ -5051,11 +5051,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: rio de janeiro, cidade maravilhosa"
+      "confianca": "media",
+      "justificativa": "dossiê: carioca, mangueira"
     },
     {
       "id": "imperatriz-leopoldinense-1961",
@@ -5068,11 +5068,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: acucar, agua, cafe, clima"
+      "justificativa": "dossiê: agua, ouro, petroleo"
     },
     {
       "id": "portela-1961",
@@ -5306,11 +5306,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "has_dossier": true,
+      "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: arte, pintura"
+      "confianca": "media",
+      "justificativa": "dossiê: homenagem, ze keti"
     },
     {
       "id": "imperio-serrano-1962",
@@ -5391,11 +5391,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: chica da silva"
+      "justificativa": "título: chica da silva | dossiê: negra, senzala, chica da silva"
     },
     {
       "id": "beija-flor-de-nilopolis-1963",
@@ -5612,11 +5612,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História do Brasil & Povos Originários",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: d pedro"
+      "justificativa": "título: d pedro | dossiê: d pedro"
     },
     {
       "id": "academicos-do-engenho-de-dentro-1964",
@@ -5748,11 +5748,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "título: carioca"
+      "confianca": "alta",
+      "justificativa": "título: carnaval | dossiê: bailes, blocos, carnaval"
     },
     {
       "id": "estacao-primeira-de-mangueira-1965",
@@ -5969,11 +5969,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, dia, paixao, tempo"
+      "confianca": "media",
+      "justificativa": "dossiê: avenida, romance, samba"
     },
     {
       "id": "unidos-de-vila-isabel-1966",
@@ -6071,11 +6071,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Homenagens & Biografias",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: monteiro lobato"
+      "confianca": "media",
+      "justificativa": "dossiê: avenida, carnavalesco, contos"
     },
     {
       "id": "imperatriz-leopoldinense-1967",
@@ -6275,11 +6275,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: samba"
+      "confianca": "alta",
+      "justificativa": "título: samba | dossiê: avenida, carnavalesco, samba"
     },
     {
       "id": "imperatriz-leopoldinense-1968",
@@ -6547,11 +6547,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: bahia"
+      "confianca": "media",
+      "justificativa": "título: bahia | dossiê: bahia, salgueiro"
     },
     {
       "id": "beija-flor-de-nilopolis-1969",
@@ -6989,11 +6989,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Outras Mitologias & Espiritualidades",
+      "has_dossier": true,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Outras espiritualidades / Mitologias",
-      "confianca": "baixa",
-      "justificativa": "título: misterios"
+      "confianca": "media",
+      "justificativa": "dossiê: amor, escola, espaco"
     },
     {
       "id": "unidos-de-vila-isabel-1970",
@@ -7295,11 +7295,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "título: para"
+      "justificativa": "título: para | dossiê: para, salgueiro"
     },
     {
       "id": "beija-flor-de-nilopolis-1971",
@@ -7992,11 +7992,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: carnaval, pandeiro, samba"
+      "confianca": "media",
+      "justificativa": "dossiê: carnaval, carnavalesca, pandeiro"
     },
     {
       "id": "lins-imperial-1972",
@@ -8281,11 +8281,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: lendas"
+      "justificativa": "título: lendas | dossiê: avenida, carnavalesco, folclorico"
     },
     {
       "id": "imperatriz-leopoldinense-1973",
@@ -8706,11 +8706,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: assombracao"
+      "confianca": "baixa",
+      "justificativa": "título: assombracao | dossiê: assombracao, crianca, ouro"
     },
     {
       "id": "beija-flor-de-nilopolis-1974",
@@ -9165,11 +9165,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
-      "confianca": "media",
-      "justificativa": "título: segredo"
+      "confianca": "alta",
+      "justificativa": "título: segredo | dossiê: fantasia, floresta, ouro"
     },
     {
       "id": "beija-flor-de-nilopolis-1975",
@@ -9675,11 +9675,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: leao, sonhar"
+      "justificativa": "título: leao, sonhar | dossiê: aguas, bichos, borboleta"
     },
     {
       "id": "estacao-primeira-de-mangueira-1976",
@@ -10168,11 +10168,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: alegria, cores, crianca, dia"
+      "confianca": "media",
+      "justificativa": "dossiê: baile, carnavais, carnaval"
     },
     {
       "id": "estacao-primeira-de-mangueira-1977",
@@ -10593,11 +10593,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: alegria, amor, fogo, mar"
+      "has_dossier": true,
+      "tema_principal": "Religiosidade de Matriz Africana",
+      "camada_religiosa": "Afro-brasileira (central)",
+      "confianca": "media",
+      "justificativa": "dossiê: obatala, odudua, olorun"
     },
     {
       "id": "estacao-primeira-de-mangueira-1978",
@@ -11069,11 +11069,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História do Brasil & Povos Originários",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: descobrimento"
+      "justificativa": "título: descobrimento | dossiê: cabral, caravelas, descobrimento"
     },
     {
       "id": "portela-1979",
@@ -11120,11 +11120,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: alegria, amor, cores, eram"
+      "justificativa": "dossiê: brilho, noite, ouro"
     },
     {
       "id": "unidos-do-viradouro-1979",
@@ -11545,11 +11545,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Outras espiritualidades / Mitologias",
       "confianca": "alta",
-      "justificativa": "título: noite, sol, viagem"
+      "justificativa": "título: noite, sol, viagem | dossiê: floresta, noite, ouro"
     },
     {
       "id": "estacao-primeira-de-mangueira-1980",
@@ -11579,11 +11579,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
-      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
-      "confianca": "media",
-      "justificativa": "título: bahia"
+      "has_dossier": true,
+      "tema_principal": "Religiosidade de Matriz Africana",
+      "camada_religiosa": "Afro-brasileira (central)",
+      "confianca": "baixa",
+      "justificativa": "dossiê: candomble, cao, sincretismo"
     },
     {
       "id": "mocidade-independente-de-padre-miguel-1980",
@@ -11613,11 +11613,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: alegria, crianca, doce, escola"
+      "confianca": "media",
+      "justificativa": "dossiê: avenida, circo, desfile"
     },
     {
       "id": "unidos-da-tijuca-1980",
@@ -11630,11 +11630,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, mercado, sonho"
+      "confianca": "media",
+      "justificativa": "dossiê: nordestino, para, recife"
     },
     {
       "id": "unidos-de-vila-isabel-1980",
@@ -12055,11 +12055,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: alegria, amor, dia, escola"
+      "confianca": "media",
+      "justificativa": "dossiê: carnaval, carnavalesca, gibi"
     },
     {
       "id": "mocidade-independente-de-padre-miguel-1981",
@@ -13007,11 +13007,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: apoteose, carnaval, cuica, folia"
+      "confianca": "media",
+      "justificativa": "dossiê: carnaval, cuica, samba"
     },
     {
       "id": "independentes-de-cordovil-1982",
@@ -13347,11 +13347,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
       "camada_religiosa": "Outras espiritualidades / Mitologias",
       "confianca": "media",
-      "justificativa": "título: negras"
+      "justificativa": "título: negras | dossiê: negras, negro, pretas"
     },
     {
       "id": "estacao-primeira-de-mangueira-1983",
@@ -50033,11 +50033,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Religiosidade Cristã, Bíblica & Fé Popular",
-      "camada_religiosa": "Cristã / Católica / Bíblica (central)",
-      "confianca": "baixa",
-      "justificativa": "letra: devocao, santo, sao joao, sao pedro"
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
+      "confianca": "media",
+      "justificativa": "dossiê: danca, fogueira, forro"
     },
     {
       "id": "academicos-de-vigario-geral-2025",
@@ -50050,11 +50050,11 @@
       "posicao": 6,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, cor, lua, perfume"
+      "confianca": "media",
+      "justificativa": "dossiê: cidadania, jogo, luz"
     },
     {
       "id": "arranco-2025",
@@ -50067,11 +50067,11 @@
       "posicao": 7,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, cozinha, luz, mulher"
+      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+      "confianca": "media",
+      "justificativa": "dossiê: cozinha, feminino, mulheres"
     },
     {
       "id": "botafogo-samba-clube-2025",
@@ -50084,11 +50084,11 @@
       "posicao": 11,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, fogo, luz, paixao"
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Outras espiritualidades / Mitologias",
+      "confianca": "media",
+      "justificativa": "dossiê: avenida, costura, desfile"
     },
     {
       "id": "em-cima-da-hora-2025",
@@ -50101,11 +50101,11 @@
       "posicao": 9,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Religiosidade de Matriz Africana",
       "camada_religiosa": "Afro-brasileira (central)",
-      "confianca": "media",
-      "justificativa": "título: terreiros"
+      "confianca": "alta",
+      "justificativa": "título: terreiros | dossiê: atabaques, candomble, exu"
     },
     {
       "id": "estacio-de-sa-2025",
@@ -50118,11 +50118,11 @@
       "posicao": 2,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Outras espiritualidades / Mitologias",
       "confianca": "alta",
-      "justificativa": "título: leao"
+      "justificativa": "título: leao | dossiê: animais, arvores, escola"
     },
     {
       "id": "imperio-serrano-2025",
@@ -50135,11 +50135,11 @@
       "posicao": null,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
       "confianca": "alta",
-      "justificativa": "título: miseria"
+      "justificativa": "título: miseria | dossiê: alegria, critica, espelho"
     },
     {
       "id": "inocentes-de-belford-roxo-2025",
@@ -50152,11 +50152,11 @@
       "posicao": 10,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
       "confianca": "alta",
-      "justificativa": "título: cura, floresta"
+      "justificativa": "título: cura, floresta | dossiê: ciencia, cura, floresta"
     },
     {
       "id": "sao-clemente-2025",
@@ -50169,11 +50169,11 @@
       "posicao": 12,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: alegria, amor, animais, cao"
+      "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
+      "confianca": "media",
+      "justificativa": "dossiê: animais, cao, cidadania"
     },
     {
       "id": "tradicao-2025",
@@ -50186,11 +50186,11 @@
       "posicao": 13,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
       "confianca": "baixa",
-      "justificativa": "letra: brilho, cura, dia, justica"
+      "justificativa": "dossiê: esperanca, justica, mar"
     },
     {
       "id": "unidos-da-ponte-2025",
@@ -50203,11 +50203,11 @@
       "posicao": null,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: esperanca, fogo, futuro, monstro"
+      "confianca": "media",
+      "justificativa": "dossiê: ecologico, escola, natureza"
     },
     {
       "id": "unidos-de-bangu-2025",
@@ -50220,11 +50220,11 @@
       "posicao": null,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: amor, cura, dia, espelho"
+      "justificativa": "dossiê: critica, escola, fogo"
     },
     {
       "id": "unidos-do-porto-da-pedra-2025",
@@ -50237,11 +50237,11 @@
       "posicao": 3,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: tempo"
+      "justificativa": "título: tempo | dossiê: ouro, pedra, tempo"
     },
     {
       "id": "uniao-da-ilha-do-governador-2025",
@@ -50254,11 +50254,11 @@
       "posicao": 4,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: agua, alegria, espelho, liberdade"
+      "confianca": "media",
+      "justificativa": "dossiê: para, pernambuco, veneza"
     },
     {
       "id": "uniao-de-marica-2025",
@@ -50271,11 +50271,11 @@
       "posicao": 5,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
-      "confianca": "media",
-      "justificativa": "título: cavalo"
+      "has_dossier": true,
+      "tema_principal": "Religiosidade de Matriz Africana",
+      "camada_religiosa": "Afro-brasileira (central)",
+      "confianca": "baixa",
+      "justificativa": "dossiê: gira, marabo, terreiro"
     },
     {
       "id": "uniao-do-parque-acari-2025",
@@ -50288,11 +50288,11 @@
       "posicao": 8,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: musical"
+      "justificativa": "título: musical | dossiê: musica, musical, samba"
     },
     {
       "id": "alegria-de-copacabana-2025",
@@ -50543,11 +50543,11 @@
       "posicao": 10,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: imaginacao"
+      "justificativa": "título: imaginacao | dossiê: imaginacao, ouro"
     },
     {
       "id": "arranco-2026",
@@ -50560,11 +50560,11 @@
       "posicao": null,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: alegria, amor, delirio, fantasia"
+      "confianca": "media",
+      "justificativa": "dossiê: arte, circo, palhaco"
     },
     {
       "id": "botafogo-samba-clube-2026",
@@ -50577,11 +50577,11 @@
       "posicao": 9,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: arte"
+      "confianca": "media",
+      "justificativa": "título: arte | dossiê: aquarela, arte, pintura"
     },
     {
       "id": "em-cima-da-hora-2026",
@@ -50594,11 +50594,11 @@
       "posicao": 5,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Religiosidade de Matriz Africana",
       "camada_religiosa": "Afro-brasileira (central)",
-      "confianca": "baixa",
-      "justificativa": "título: laroye"
+      "confianca": "alta",
+      "justificativa": "título: laroye | dossiê: calunga, exu, laroye"
     },
     {
       "id": "estacio-de-sa-2026",
@@ -50611,11 +50611,11 @@
       "posicao": 6,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Religiosidade de Matriz Africana",
       "camada_religiosa": "Afro-brasileira (central)",
-      "confianca": "media",
-      "justificativa": "título: terreiro"
+      "confianca": "alta",
+      "justificativa": "título: terreiro | dossiê: macumba, sarava, terreiro"
     },
     {
       "id": "imperio-serrano-2026",
@@ -50628,11 +50628,11 @@
       "posicao": 2,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: kizomba, negro, pretas, preta velha"
+      "justificativa": "dossiê: congada, folia, literatura"
     },
     {
       "id": "inocentes-de-belford-roxo-2026",
@@ -50645,11 +50645,11 @@
       "posicao": 14,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "media",
-      "justificativa": "título: pernambuco"
+      "justificativa": "dossiê: carnaval, carnavalesca, fabula"
     },
     {
       "id": "unidos-da-ponte-2026",
@@ -50662,11 +50662,11 @@
       "posicao": 11,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: baile"
+      "justificativa": "título: baile | dossiê: baile, bailes, danca"
     },
     {
       "id": "unidos-de-bangu-2026",
@@ -50679,11 +50679,11 @@
       "posicao": 12,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Religiosidade de Matriz Africana",
-      "camada_religiosa": "Afro-brasileira (central)",
-      "confianca": "baixa",
-      "justificativa": "letra: atabaques, eparrei, exu, ogum"
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+      "confianca": "media",
+      "justificativa": "dossiê: arte, bateria, chorinho"
     },
     {
       "id": "unidos-de-padre-miguel-2026",
@@ -50696,11 +50696,11 @@
       "posicao": 3,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: agua, aguas, amor, floresta"
+      "has_dossier": true,
+      "tema_principal": "História do Brasil & Povos Originários",
+      "camada_religiosa": "Outras espiritualidades / Mitologias",
+      "confianca": "media",
+      "justificativa": "dossiê: colonial, indigena, potiguara"
     },
     {
       "id": "unidos-do-jacarezinho-2026",
@@ -50713,11 +50713,11 @@
       "posicao": 15,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, cor, fogo, orgulho"
+      "confianca": "media",
+      "justificativa": "dossiê: escola, ouro"
     },
     {
       "id": "unidos-do-porto-da-pedra-2026",
@@ -50730,11 +50730,11 @@
       "posicao": 7,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: doce, noite"
+      "justificativa": "título: doce, noite | dossiê: doce, escola, noite"
     },
     {
       "id": "uniao-da-ilha-do-governador-2026",
@@ -50747,11 +50747,11 @@
       "posicao": 4,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Homenagens & Biografias",
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "media",
-      "justificativa": "classificação geral / sem termo dominante"
+      "justificativa": "dossiê: carioca, rio de janeiro, ilha do governador"
     },
     {
       "id": "uniao-de-marica-2026",
@@ -50764,11 +50764,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
+      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
       "confianca": "baixa",
-      "justificativa": "letra: espelho, esperanca, fogo, liberdade"
+      "justificativa": "dossiê: baiana, marica, para"
     },
     {
       "id": "uniao-do-parque-acari-2026",
@@ -50781,11 +50781,11 @@
       "posicao": 8,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Religiosidade de Matriz Africana",
-      "camada_religiosa": "Afro-brasileira (central)",
-      "confianca": "baixa",
-      "justificativa": "letra: batuque, calunga, exu, gira"
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+      "confianca": "media",
+      "justificativa": "dossiê: carnaval, carnavalesco, danca"
     },
     {
       "id": "boi-da-ilha-do-governador-2026",

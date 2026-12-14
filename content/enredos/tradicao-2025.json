@@ -1,0 +1,172 @@
+{
+  "id": "tradicao-2025",
+  "status": "anotado",
+  "compositores_full": "Fred Camacho, Pretinho da Serrinha e Diego Nicolau",
+  "subtitulo_editorial": "Um cortejo ecumênico contra a intolerância marca o retorno da Tradição à Sapucaí",
+  "resumo_curto": "Décima terceira colocada na Série Ouro 2025 com 265,4 pontos (13º lugar entre 16 escolas), a Tradição celebrou a fé plural e gabaritou o quesito Samba-enredo (10,0) em seu retorno à avenida.",
+  "narrador": "Um fiel em procissão que reúne diferentes tradições espirituais numa mesma prece pela paz, pela justiça e pelo fim da intolerância.",
+  "tese_ensaio": [
+    "Com \"Reza\", a Tradição retornou à Marquês de Sapucaí em 2025 propondo um enredo de conciliação e respeito religioso. Em vez de privilegiar uma única confissão, o samba articula um cortejo ecumênico que abraça Iemanjá, Exu, Jesus Cristo, Deus Tupã e Xangô sob a mesma ideia de proteção e esperança.",
+    "A letra estrutura-se em torno de uma declaração direta: \"Intolerância não cabe no coração\". Ao costurar o \"Odoyá\" do mar, o \"Laroyê\" de Exu, o \"amém ajoelhado\" cristão, a gratidão indígena à natureza e a justiça de Xangô, o enredo transforma a reza em linguagem universal de humanidade.",
+    "No encerramento, a imagem do Condor azul e branco levando o pavilhão ao altar consagra o simbolismo da retomada: \"E a Tradição voltou...\"."
+  ],
+  "bastidores": "Carnavalesco: Leandro Valente. Compositores: Fred Camacho, Pretinho da Serrinha e Diego Nicolau. Direção de bateria: Beto Peçanha. Casal de mestre-sala e porta-bandeira: Verônica Lima e Jorge Vinícius. Presidente: Raphaela Nascimento.",
+  "na_avenida": [
+    "A Tradição terminou a Série Ouro 2025 em 13º lugar entre 16 escolas, com 265,4 pontos.",
+    "O ponto alto da avaliação foi a nota máxima (10,0) em Samba-enredo. Nos demais quesitos, obteve 9,9 em Comissão de Frente, 9,88 em Evolução, 9,85 em Harmonia, 9,8 em Alegorias e Adereços e Bateria, 9,72 em Enredo e 9,6 em Fantasias."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Saudação ao mar e ao mensageiro",
+      "resumo": "Abertura com preces a Iemanjá (Odoyá), Exu (Laroyê) e Jesus Cristo como caminhos de fé."
+    },
+    {
+      "numero": 2,
+      "titulo": "Procissão contra a intolerância",
+      "resumo": "Vocalização coletiva que recusa a intolerância e agradece a Tupã pela cura vinda da natureza."
+    },
+    {
+      "numero": 3,
+      "titulo": "Justiça de Xangô e fé inabalável",
+      "resumo": "Ecoando que a fé não falha, o cortejo clama pela justiça de Xangô ao som de Kaô Kabecilê."
+    },
+    {
+      "numero": 4,
+      "titulo": "O retorno do Condor",
+      "resumo": "Consagração final do pavilhão azul e branco celebrando a volta da Tradição."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinado por Fred Camacho, Pretinho da Serrinha e Diego Nicolau, o samba é construído como uma grande ladainha popular de forte apelo emotivo. O gabarito 10,0 no quesito recompensa a fluência melódica e a delicadeza do diálogo entre múltiplas matrizes de fé.",
+  "fontes": [
+    {
+      "label": "Sambario — Tradição 2025",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=tradicao2025"
+    },
+    {
+      "label": "Sambario — Acervo Tradição",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=tradicao#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Série Ouro 2025",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {"label": "Estrofe 1", "linhas": ["Reza pra dona do brilho da noite"]},
+    {"label": "Estrofe 2", "linhas": ["Reza até o dia clarear"]},
+    {"label": "Estrofe 3", "linhas": ["Odoyá ó mãe, odoyá!"]},
+    {"label": "Estrofe 4", "linhas": ["Mal querência e maldade"]},
+    {"label": "Estrofe 5", "linhas": ["Leva nas ondas do mar"]},
+    {"label": "Estrofe 6", "linhas": ["Odoyá ó mãe, odoyá!"]},
+    {"label": "Estrofe 7", "linhas": ["Essa força que nos guia"]},
+    {"label": "Estrofe 8", "linhas": ["Tem magia de orixá"]},
+    {"label": "Estrofe 9", "linhas": ["Quem mantém o meu corpo fechado"]},
+    {"label": "Estrofe 10", "linhas": ["Laroyê Exu!"]},
+    {"label": "Estrofe 11", "linhas": ["Caminha ao meu lado"]},
+    {"label": "Estrofe 12", "linhas": ["Seja onde for"]},
+    {"label": "Estrofe 13", "linhas": ["E pra quem diz amém ajoelhado"]},
+    {"label": "Estrofe 14", "linhas": ["Tem no sagrado Jesus Cristo Salvador"]},
+    {"label": "Estrofe 15", "linhas": ["“E o canto ecoou”"]},
+    {"label": "Estrofe 16", "linhas": ["Oooooo ooooo ooooo"]},
+    {"label": "Estrofe 17", "linhas": ["Oooooo ooooo ooooo"]},
+    {"label": "Estrofe 18", "linhas": ["Oooooo ooooo ooooo ( bis )"]},
+    {"label": "Estrofe 19", "linhas": ["Nesse cortejo em procissão"]},
+    {"label": "Estrofe 20", "linhas": ["Intolerância não cabe no coração"]},
+    {"label": "Estrofe 21", "linhas": ["Ô Deus Tupã"]},
+    {"label": "Estrofe 22", "linhas": ["Agradecemos tanta beleza"]},
+    {"label": "Estrofe 23", "linhas": ["A cura da alma"]},
+    {"label": "Estrofe 24", "linhas": ["Originária da natureza"]},
+    {"label": "Estrofe 25", "linhas": ["Senhor"]},
+    {"label": "Estrofe 26", "linhas": ["Que está no coração de cada homem"]},
+    {"label": "Estrofe 27", "linhas": ["Que honra e professa o seu nome"]},
+    {"label": "Estrofe 28", "linhas": ["Pro mundo melhorar"]},
+    {"label": "Estrofe 29", "linhas": ["Reza"]},
+    {"label": "Estrofe 30", "linhas": ["Que a fé não costuma faiá"]},
+    {"label": "Estrofe 31", "linhas": ["Reza"]},
+    {"label": "Estrofe 32", "linhas": ["Que seja feita a justiça de Xangô"]},
+    {"label": "Estrofe 33", "linhas": ["Kaô Kabecilê kaô"]},
+    {"label": "Estrofe 34", "linhas": ["Voa meu Condor"]},
+    {"label": "Estrofe 35", "linhas": ["Vai buscar o infinito"]},
+    {"label": "Estrofe 36", "linhas": ["É tão bonito no altar o pavilhão ( bis )"]},
+    {"label": "Estrofe 37", "linhas": ["O azul e branco do meu samba abençoou"]},
+    {"label": "Estrofe 38", "linhas": ["E a Tradição voltou..."]}
+  ],
+  "anotacoes": [
+    {
+      "id": "tr25-1",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Odoyá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "odoya",
+      "titulo": "Odoyá",
+      "texto": ["Saudação tradicional a Iemanjá, orixá das águas salgadas, invocada para levar a maldade nas ondas do mar."]
+    },
+    {
+      "id": "tr25-2",
+      "secao_idx": 9,
+      "linha_idx": 0,
+      "match": "Laroyê",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "laroye",
+      "titulo": "Laroyê",
+      "texto": ["Saudação dedicada a Exu, mensageiro dos orixás e guardião dos caminhos, apresentado no verso como protetor constante."]
+    },
+    {
+      "id": "tr25-3",
+      "secao_idx": 13,
+      "linha_idx": 0,
+      "match": "Jesus Cristo Salvador",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Abraço ao cristianismo",
+      "texto": ["A inclusão explícita da prece cristã reforça o caráter ecumênico e pacifista proposto pela escola."]
+    },
+    {
+      "id": "tr25-4",
+      "secao_idx": 19,
+      "linha_idx": 0,
+      "match": "Intolerância não cabe no coração",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Mensagem central do enredo",
+      "texto": ["Verso-síntese do desfile, defendendo o respeito entre todas as religiões e expressões de fé."]
+    },
+    {
+      "id": "tr25-5",
+      "secao_idx": 20,
+      "linha_idx": 0,
+      "match": "Deus Tupã",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Espiritualidade indígena",
+      "texto": ["A invocação a Tupã completa o arco plural do samba ao incorporar a reverência indígena à natureza."]
+    },
+    {
+      "id": "tr25-6",
+      "secao_idx": 31,
+      "linha_idx": 0,
+      "match": "Xangô",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "xango",
+      "titulo": "Justiça de Xangô",
+      "texto": ["Orixá da justiça, dos raios e dos trovões, evocado como garantia moral para um mundo mais equilibrado."]
+    },
+    {
+      "id": "tr25-7",
+      "secao_idx": 32,
+      "linha_idx": 0,
+      "match": "Kabecilê",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "kabecile",
+      "titulo": "Kaô Kabecilê",
+      "texto": ["Saudação tradicional a Xangô que acompanha a aclamação de sua realeza e de seu poder de justiça."]
+    }
+  ]
+}

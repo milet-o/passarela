@@ -1,0 +1,185 @@
+{
+  "id": "estacio-de-sa-2025",
+  "status": "anotado",
+  "compositores_full": "Julio Alves, Cláudio Russo, Magrão do Estácio, Thiago Daniel, Filipe Medrado, HB, Serginho Do Porto, Diego Nicolau, Tinga, Adolfo Konder, Dilson Marimba e Marquinhos Beija-Flor",
+  "subtitulo_editorial": "O Leão do São Carlos mergulha na encantaria amazônica e conquista o vice-campeonato",
+  "resumo_curto": "Vice-campeã da Série Ouro 2025 com 269,3 pontos (2º lugar entre 16 escolas), a Estácio de Sá imaginou seu Leão atravessando mitos, fauna e lutas ambientais da Amazônia.",
+  "narrador": "O próprio espírito da Estácio de Sá, o Leão que desce o morro de São Carlos e se encanta pelas matas, águas e saberes da Amazônia.",
+  "tese_ensaio": [
+    "Em \"O Leão se engerou em Encantado Amazônico\", a Estácio de Sá propôs uma fusão entre sua própria mitologia vermelha e branca e o universo das encantarias da Amazônia. O termo \"engerou\", típico do imaginário amazônico, sugere metamorfose e encantamento: o símbolo da escola do São Carlos adentra a floresta para encontrar animais, árvores e entidades ancestrais.",
+    "Ao longo do samba, a celebração da biodiversidade e da mitologia tupi (Jaci, Tupã, Yara, Coaraci, boiuna, sumaúma) se articula com uma pauta explícita de resistência ambiental. Versos como \"Enquanto houver bambu, tem flecha!\" e \"Verde pra viver, ver de ser humano\" deslocam o olhar do cartão-postal exótico para o compromisso com a preservação da floresta e dos povos originários.",
+    "Na reta final, a escola conecta a batucada do Estácio ao ritmo da marujada e dos bois de Parintins (\"Garantir e caprichar\"), reafirmando sua identidade de berço do samba que busca retornar ao Grupo Especial."
+  ],
+  "bastidores": "Carnavalesco: Marcus Paulo de Oliveira. Compositores: Julio Alves, Cláudio Russo, Magrão do Estácio, Thiago Daniel, Filipe Medrado, HB, Serginho Do Porto, Diego Nicolau, Tinga, Adolfo Konder, Dilson Marimba e Marquinhos Beija-Flor. Intérpretes: Alessandro Tiganá e Serginho do Porto. Direção de bateria: Chuvisco. Casal de mestre-sala e porta-bandeira: Raphaela Caboclo e Feliciano Júnior. Presidente: Edson Marinho.",
+  "na_avenida": [
+    "A Estácio de Sá alcançou o 2º lugar da Série Ouro 2025, somando 269,3 pontos — apenas 0,2 ponto atrás da campeã Acadêmicos de Niterói.",
+    "A agremiação gabaritou Comissão de Frente, Enredo, Samba-enredo e Bateria (todos 10,0). As pequenas perdas ocorreram em Harmonia (9,97), Evolução (9,93), Alegorias e Adereços (9,9) e Fantasias (9,9)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A travessia do Leão na floresta",
+      "resumo": "Sob o olhar de Jaci, o Leão encontra suçuarana, imburana, tracajás, o igapó e os encantados ancestrais."
+    },
+    {
+      "numero": 2,
+      "titulo": "Defesa da mata e encantaria",
+      "resumo": "Invocação de Tupã e Yara em defesa da floresta contra a destruição, sintetizada na imagem da flecha de bambu."
+    },
+    {
+      "numero": 3,
+      "titulo": "O dom de resistir do Estácio",
+      "resumo": "A sumaúma dança como porta-bandeira e o samba conecta a luta ambiental à identidade estaciana."
+    },
+    {
+      "numero": 4,
+      "titulo": "Batucada, marujada e São Carlos",
+      "resumo": "Encontro entre os bois amazônicos e a descida do morro de São Carlos em busca do retorno ao lugar de origem."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Com melodia vibrante e versos cheios de assonâncias e imagens sensoriais, o samba equilibra densidade vocabular amazônica (igapó, tucumã, boiuna, sumaúma) com refrões de forte impacto popular. A nota máxima (10,0) no quesito confirma o êxito da parceria na construção do canto.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Estácio de Sá 2025",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacio-de-sa/2025/"
+    },
+    {
+      "label": "Sambario — Estácio de Sá 2025",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=estacio2025"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Série Ouro 2025",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Jaci",
+        "Já faz tempo é testemunha ocular",
+        "Eu bem-te-vi na história que vou contar",
+        "Vai, Leão! Vai encontrar Suçuarana",
+        "À sombra de uma imburana",
+        "Ao lado de mil tracajás",
+        "Num ritual, arara pula no cipó",
+        "Lá na beira do igapó, encantados ancestrais",
+        "Por seu legado, mãe da mata de Tupi",
+        "Neste solo sagrado, ao pajé foi levado",
+        "É o rei Guarini"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Pelo amor de Deus Tupã",
+        "E o canto da Yara",
+        "Pela flor do tucumã",
+        "Essa luta é tão cara",
+        "Sucuri, sucuriju e a conta que não fecha",
+        "Enquanto houver bambu, tem flecha!"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Rastro de boiuna, tronco de Jequitibá",
+        "Sumaúma é porta-bandeira a bailar",
+        "Coaraci vem clarear",
+        "Sete encantos no olhar",
+        "Eu sou o dom de resistir, eu sou Estácio",
+        "Eu sou o dom!",
+        "Essa batalha não é fácil",
+        "Verde pra viver, ver de ser humano",
+        "Neste coração Estaciano"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Eu vou! Eu vou!",
+        "Lá vou eu na batucada",
+        "No calor da marujada",
+        "Garantir e caprichar",
+        "Ê, ê, meu boi",
+        "O Leão foi engerado",
+        "Desce o morro de São Carlos",
+        "Pra voltar ao seu lugar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "es25-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Jaci",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Jaci, a Lua",
+      "texto": ["Na mitologia tupi-guarani, Jaci é a divindade lunar, evocada aqui como testemunha antiga das transformações da floresta."]
+    },
+    {
+      "id": "es25-2",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Suçuarana",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Encontro de felinos simbólicos",
+      "texto": ["O verso aproxima o Leão — símbolo da Estácio de Sá — da suçuarana (onça-parda), felino nativo das florestas brasileiras."]
+    },
+    {
+      "id": "es25-3",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Tupã",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Tupã",
+      "texto": ["Figura sagrada da cosmologia tupi, invocada em apelo pela proteção da floresta e dos encantados."]
+    },
+    {
+      "id": "es25-4",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "Enquanto houver bambu, tem flecha!",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Ditado de resistência",
+      "texto": ["O ditado popular é ressignificado no contexto da defesa ambiental e indígena, afirmando persistência na luta."]
+    },
+    {
+      "id": "es25-5",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Estácio",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "estacio",
+      "titulo": "Estácio, berço do samba",
+      "texto": ["Referência à história fundacional do bairro do Estácio e da própria escola na consolidação do samba carioca."]
+    },
+    {
+      "id": "es25-6",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Garantir e caprichar",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Alusão aos bois de Parintins",
+      "texto": ["O verso faz referência direta aos bois-bumbás Garantido e Caprichoso, ícones do Festival Folclórico de Parintins, no Amazonas."]
+    },
+    {
+      "id": "es25-7",
+      "secao_idx": 3,
+      "linha_idx": 6,
+      "match": "morro de São Carlos",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Morro de São Carlos",
+      "texto": ["Comunidade do Rio de Janeiro que acolhe as raízes e a trajetória histórica da Estácio de Sá."]
+    }
+  ]
+}

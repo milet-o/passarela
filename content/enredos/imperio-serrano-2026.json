@@ -1,0 +1,194 @@
+{
+  "id": "imperio-serrano-2026",
+  "status": "anotado",
+  "compositores_full": "Hamilton Fofão, Dudu Senna, Leandro Maninho, Cláudio Russo, Lico Monteiro, Jorginho da Flor, Silvio Romai, Marco Aurélio, Victor Mendes, Mateus Pranto e Gabriel",
+  "subtitulo_editorial": "A escrevivência de Conceição Evaristo e Ponciá florescendo na Academia da Serrinha",
+  "resumo_curto": "Vice-campeão da Série Ouro 2026 com 269,1 pontos (2º de 15 escolas), o Império Serrano homenageou a literatura de Conceição Evaristo através da personagem Ponciá Vicêncio e da força poética do conceito de escrevivência.",
+  "narrador": "Primeira pessoa assumida por Ponciá ('Sou eu, a Flor do Mulungu'), que costura suas memórias de família, as vozes do porão e o encontro com as matriarcas da Serrinha.",
+  "tese_ensaio": [
+    "No enredo 'Ponciá Evaristo, Flor do Mulungu', assinado por Luiz Di Paulanis, o Império Serrano entrelaça a trajetória biográfica de Conceição Evaristo e o universo ficcional de seus livros, sobretudo 'Ponciá Vicêncio', 'Olhos d'Água', 'Becos da Memória' e a célebre sentença 'a gente combinamos de não morrer'.",
+    "O samba traduz com delicadeza e firmeza o conceito de escrevivência — a escrita que nasce da experiência vivida de mulheres negras —, fazendo com que 'o barro de artesão' e 'a caneta que silencia o fuzil' ocupem o mesmo espaço simbólico. Entre Folia de Reis, congada, Angorô e o encontro com Sabela e Negro-Estrela, a letra recorre à memória coletiva para enfrentar a violência cotidiana.",
+    "Ao final, a narrativa literária ancora-se na própria identidade imperiana: Maria preta velha jongueira, Vovó Joana de Madureira e Dona Ivone Lara são convocadas para abençoar a 'Kizomba de preta literatura'. A Serrinha reafirma-se como 'Academia', consagrando Ponciá e Conceição como Yalodês da palavra."
+  ],
+  "bastidores": "Carnavalesco: Luiz Di Paulanis. Compositores: Hamilton Fofão, Dudu Senna, Leandro Maninho, Cláudio Russo, Lico Monteiro, Jorginho da Flor, Silvio Romai, Marco Aurélio, Victor Mendes, Mateus Pranto e Gabriel.",
+  "na_avenida": [
+    "O Império Serrano terminou a Série Ouro 2026 na 2ª colocação entre 15 escolas, somando 269,1 pontos — apenas três décimos atrás da campeã União de Maricá.",
+    "A escola da Serrinha obteve nota máxima em quatro quesitos: Enredo (10,0), Samba-Enredo (10,0), Bateria (10,0) e Harmonia (10,0). Registrou também 9,97 em Fantasias e Comissão de Frente, 9,92 em Mestre-Sala e Porta-Bandeira, 9,9 em Alegorias e Adereços e 9,85 em Evolução."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Flor do Mulungu e Vozes do Porão",
+      "resumo": "Apresenta Ponciá sob a bênção de Oxum e opõe a dor histórica das 'vozes do porão' à potência da escrita negra."
+    },
+    {
+      "numero": 2,
+      "titulo": "Folia de Reis, Barro e Memória",
+      "resumo": "Evoca a infância, o artesanato em barro, a Folia de Reis, o batuque da congada e os versos inspirados em Angorô."
+    },
+    {
+      "numero": 3,
+      "titulo": "Escrevivência e Imortalidade",
+      "resumo": "Confronta o fuzil com a caneta, reivindica o reconhecimento de Negro-Estrela e entoa o lema 'Combinamos de não morrer'."
+    },
+    {
+      "numero": 4,
+      "titulo": "Matriarcas da Serrinha e Academia",
+      "resumo": "Invoca Maria jongueira, Vovó Joana e Dona Ivone Lara para celebrar a literatura negra como festa e Academia na Serrinha."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A construção poética é fortemente intertextual, costurando títulos, personagens e citações literárias de Conceição Evaristo sem perder o pulso melódico característico do Império Serrano. A repetição enfática de 'Combinamos de não morrer!' cria um ponto de ebulição emocional antes do fecho dedicado às matriarcas da Serrinha.",
+  "fontes": [
+    {
+      "label": "Sambario — Império Serrano 2026 (Letra e ficha)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperio2026"
+    },
+    {
+      "label": "Sambario — Sambas-Enredo do Império Serrano",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperioserrano#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Sambario — Resultados do Carnaval 2026",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=r2026"
+    }
+  ],
+  "secoes_letra": [
+    { "label": "Estrofe 1", "linhas": ["Simões"] },
+    { "label": "Estrofe 2", "linhas": ["Sou eu, a Flor do Mulungu"] },
+    { "label": "Estrofe 3", "linhas": ["Brilham os olhos d’Água!"] },
+    { "label": "Estrofe 4", "linhas": ["Orayeyê! É de Mamãe Oxum!"] },
+    { "label": "Estrofe 5", "linhas": ["Sou Ponciá Consagrada"] },
+    { "label": "Estrofe 6", "linhas": ["Entregue às palavras"] },
+    { "label": "Estrofe 7", "linhas": ["E ao axé das ancestrais"] },
+    { "label": "Estrofe 8", "linhas": ["Se tempos atrás"] },
+    { "label": "Estrofe 9", "linhas": ["Ecoavam vozes do porão"] },
+    { "label": "Estrofe 10", "linhas": ["Hoje reescrevo a história"] },
+    { "label": "Estrofe 11", "linhas": ["Poesia a despertar nas pretas mãos"] },
+    { "label": "Estrofe 12", "linhas": ["Nos becos da minha memória"] },
+    { "label": "Estrofe 13", "linhas": ["Meu verbo é ouro de aluvião"] },
+    { "label": "Estrofe 14", "linhas": ["Meu verso é barro de artesão"] },
+    { "label": "Estrofe 15", "linhas": ["Pra Folia de Reis, chamo vô e chamo tio"] },
+    { "label": "Estrofe 16", "linhas": ["Na Folia de Reis, vou vivendo por um “fio”"] },
+    { "label": "Estrofe 17", "linhas": ["Ô lê lê, lá vem batuque, pra congada começar"] },
+    { "label": "Estrofe 18", "linhas": ["Angorô, vira menino! Angorô, não vou virar!"] },
+    { "label": "Estrofe 19", "linhas": ["Não é fácil emergir nesse contraste"] },
+    { "label": "Estrofe 20", "linhas": ["Benevuto, a maldade, não quer me ver sorrir"] },
+    { "label": "Estrofe 21", "linhas": ["No refúgio desses becos e vielas"] },
+    { "label": "Estrofe 22", "linhas": ["De mãos dadas com Sabela"] },
+    { "label": "Estrofe 23", "linhas": ["Eu só quero ser feliz"] },
+    { "label": "Estrofe 24", "linhas": ["O Rio que me acolheu me ensinou também a florir"] },
+    { "label": "Estrofe 25", "linhas": ["Vi muita gente de lá no rosto negro do povo daqui"] },
+    { "label": "Estrofe 26", "linhas": ["Sou eu quem dá voz à caneta que silencia o fuzil"] },
+    { "label": "Estrofe 27", "linhas": ["Me torno imortal no Livro Brasil"] },
+    { "label": "Estrofe 28", "linhas": ["Malungo! Que Negro-Estrela possa ser reconhecido"] },
+    { "label": "Estrofe 29", "linhas": ["Sem o choro de um futuro interrompido"] },
+    { "label": "Estrofe 30", "linhas": ["Por todo preto, escreviver!"] },
+    { "label": "Estrofe 31", "linhas": ["\"A gente combinamos de não morrer!\""] },
+    { "label": "Estrofe 32", "linhas": ["Combinamos de não morrer!"] },
+    { "label": "Estrofe 33", "linhas": ["Chamei Maria, preta velha jongueira…"] },
+    { "label": "Estrofe 34", "linhas": ["Vovó Joana, pra benzer Madureira"] },
+    { "label": "Estrofe 35", "linhas": ["Busquei Ivone pra matar essa saudade"] },
+    { "label": "Estrofe 36", "linhas": ["O negro é raiz da liberdade!"] },
+    { "label": "Estrofe 37", "linhas": ["É Kizomba de preta literatura!"] },
+    { "label": "Estrofe 38", "linhas": ["É escrita sem censura no Império a florescer! ( bis )"] },
+    { "label": "Estrofe 39", "linhas": ["Casa de Preto também é Academia"] },
+    { "label": "Estrofe 40", "linhas": ["Serrinha… Ponciá Yalodê!"] }
+  ],
+  "anotacoes": [
+    {
+      "id": "imp26-1",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Flor do Mulungu",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Mulungu e ancestralidade",
+      "texto": ["Árvore de floração intensa e simbologia marcante nas tradições afro-brasileiras, usada no título do enredo como metáfora da força literária de Conceição Evaristo."],
+      "glossario_id": "mulungu"
+    },
+    {
+      "id": "imp26-2",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Mamãe Oxum",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Oxum e as águas doces",
+      "texto": ["Saudada com o grito 'Orayeyê!', Oxum é a orixá das águas doces, da fertilidade e da sabedoria sensível, em diálogo direto com a imagem dos 'Olhos d'Água'."],
+      "glossario_id": "oxum"
+    },
+    {
+      "id": "imp26-3",
+      "secao_idx": 11,
+      "linha_idx": 0,
+      "match": "becos da minha memória",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Becos da Memória",
+      "texto": ["Alusão ao romance 'Becos da Memória' (2006), de Conceição Evaristo, que retrata o cotidiano, os afetos e a resistência dos moradores de uma favela prestes a ser removida."]
+    },
+    {
+      "id": "imp26-4",
+      "secao_idx": 17,
+      "linha_idx": 0,
+      "match": "Angorô",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Angorô no universo infantil",
+      "texto": ["Nkisi associado ao arco-íris na tradição banto, evocado no romance 'Ponciá Vicêncio' na brincadeira e no mito popular sobre passar por baixo do arco-íris e mudar de gênero."]
+    },
+    {
+      "id": "imp26-5",
+      "secao_idx": 29,
+      "linha_idx": 0,
+      "match": "escreviver",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Escrevivência",
+      "texto": ["Conceito central criado por Conceição Evaristo para definir uma escrita enraizada na vivência, na memória e na resistência coletiva das mulheres negras."]
+    },
+    {
+      "id": "imp26-6",
+      "secao_idx": 30,
+      "linha_idx": 0,
+      "match": "A gente combinamos de não morrer!",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Pacto de sobrevivência",
+      "texto": ["Citação literal do conto 'A gente combinamos de não morrer', do livro 'Olhos d'Água', que se tornou um dos lemas políticos e poéticos mais fortes da autora."]
+    },
+    {
+      "id": "imp26-7",
+      "secao_idx": 34,
+      "linha_idx": 0,
+      "match": "Ivone",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Dona Ivone Lara",
+      "texto": ["Referência afetiva à grande matriarca e compositora do Império Serrano, aproximada aqui das mulheres ancestrais que sustentam a memória da Serrinha."]
+    },
+    {
+      "id": "imp26-8",
+      "secao_idx": 38,
+      "linha_idx": 0,
+      "match": "Academia",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Casa de Preto também é Academia",
+      "texto": ["Resposta poética aos debates sobre o reconhecimento de intelectuais negros nas academias literárias, aproximando o título da escola de samba da legitimidade do saber popular."],
+      "glossario_id": "academia-do-samba"
+    },
+    {
+      "id": "imp26-9",
+      "secao_idx": 39,
+      "linha_idx": 0,
+      "match": "Yalodê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Yalodê",
+      "texto": ["Título honorífico iorubá atribuído a mulheres de grande liderança, prestígio político e força espiritual na comunidade."],
+      "glossario_id": "yalode"
+    }
+  ]
+}

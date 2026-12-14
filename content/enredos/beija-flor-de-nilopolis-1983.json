@@ -1,0 +1,209 @@
+{
+  "id": "beija-flor-de-nilopolis-1983",
+  "status": "anotado",
+  "compositores_full": "Neguinho da Beija-Flor e Nêgo",
+  "subtitulo_editorial": "O panteão negro do Brasil na avenida de Joãosinho Trinta",
+  "resumo_curto": "Campeã do Grupo Especial em 1983 com 204,0 pontos (entre 12 escolas) e 3 Estandartes de Ouro, a Beija-Flor celebrou personalidades negras históricas e contemporâneas sob assinatura de Joãosinho Trinta.",
+  "narrador": "Um coro devocional e celebratório que evoca as pretas velhas Yaôs para louvar a constelação de estrelas negras da cultura, da resistência e do esporte brasileiros.",
+  "tese_ensaio": [
+    "Em 1983, a Beija-Flor de Nilópolis transformou o desfile em galeria de honra afro-brasileira. Ao lado de referências ancestrais e de resistência — como as pretas velhas Yaôs e Ganga-Zumba —, o samba alinha ícones do canto, da dança, da dramaturgia e do futebol: Clementina de Jesus, Pinah, Grande Otelo e Pelé.",
+    "A opção de Joãosinho Trinta por uma iconografia monumental dialoga com a estrutura concisa do samba de Neguinho da Beija-Flor e Nêgo. Em poucas estrofes diretas, o texto constrói um arco que une sacralidade, memória quilombola, aristocracia imaginada e cultura de massa.",
+    "A inclusão de figuras vivas e estreitamente ligadas à própria escola, como Pinah — a chamada 'Cinderela negra' do carnaval nilopolitano —, aproxima a mitologia do enredo da experiência imediata da passarela, fazendo do próprio desfile parte da constelação celebrada."
+  ],
+  "bastidores": "Carnavalesco: Joãosinho Trinta. Compositores: Neguinho da Beija-Flor e Nêgo. Intérprete: Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor). Direção de bateria: Milton Rodrigues (Pelé). Casal de mestre-sala e porta-bandeira: Juju Maravilha e Élcio PV. Presidente: Nelson Abrahão David.",
+  "na_avenida": [
+    "A Beija-Flor de Nilópolis sagrou-se campeã do Grupo Especial de 1983, superando outras 11 agremiações com 204,0 pontos. A escola conquistou também 3 Estandartes de Ouro na edição.",
+    "A ficha de resultado consolidada registra o título da azul e branca de Nilópolis como um dos marcos da era Joãosinho Trinta na agremiação, reafirmando sua força competitiva nos anos 1980."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Invocação das Yaôs",
+      "resumo": "Abertura reverente às pretas velhas Yaôs, que cantam em louvor ao panteão negro."
+    },
+    {
+      "numero": 2,
+      "titulo": "Raízes, canto e resistência",
+      "resumo": "A constelação se revela com Clementina de Jesus, Ganga-Zumba e a promessa do trono de França à baiana Luana."
+    },
+    {
+      "numero": 3,
+      "titulo": "Estrelas da avenida e da arte",
+      "resumo": "Homenagem a Pinah, a Cinderela negra, e ao talento múltiplo de Grande Otelo."
+    },
+    {
+      "numero": 4,
+      "titulo": "O gol do Rei e o fecho ritual",
+      "resumo": "Apoteose popular com Pelé e retorno breve ao chamado das Yaôs."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba aposta em concisão melódica e versos de alta memorabilidade, alternando interjeições rituais ('Ôôô Yaôs', 'Ô Yaôs') com flashes biográficos diretos. A métrica ágil favorece a resposta imediata da arquibancada, especialmente no clímax dedicado a Pelé ('E o mundo inteiro gritou gol! (é gol)'), que funciona como gancho rítmico e teatral.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Beija-Flor 1983",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/beija-flor-de-nilopolis/1983/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1983",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1983/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Beija-Flor",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=beijaflor#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Ôôô Yaôs quanto amor",
+        "Quanto amor",
+        "As pretas velhas Yaôs",
+        "Vêm cantando em seu louvor"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "A constelação",
+        "De estrelas negras que reluz",
+        "Clementina de Jesus",
+        "Eleva o seu cantar feliz",
+        "A Ganga-Zumba",
+        "Que lutou e foi raiz",
+        "Do negro que é arte, é cultura",
+        "É desenvoltura deste meu país",
+        "Êh! Luana",
+        "O trono de França será seu baiana"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Pinah êêê Pinah",
+        "A Cinderela negra",
+        "Que ao príncipe encantou",
+        "No carnaval com o seu esplendor"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Grande Otelo homem show",
+        "Em talento dá olé"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "E o mundo inteiro gritou gol! (é gol)",
+        "Gol do grande Rei Pelé"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Ô Yaôs"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "bf83-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "pretas velhas Yaôs",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Pretas velhas Yaôs",
+      "texto": [
+        "O samba abre com uma referência ritual às Yaôs, termo associado às iniciadas no candomblé, aqui aproximadas da figura acolhedora das pretas velhas que abrem a louvação."
+      ]
+    },
+    {
+      "id": "bf83-2",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Clementina de Jesus",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Clementina de Jesus",
+      "texto": [
+        "Cantora fundamental da música afro-brasileira, Clementina de Jesus é evocada logo no início da constelação como símbolo da voz ancestral do samba e dos cantos de trabalho e de terreiro."
+      ]
+    },
+    {
+      "id": "bf83-3",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "Ganga-Zumba",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ganga-Zumba",
+      "texto": [
+        "Primeiro grande líder do Quilombo dos Palmares, Ganga-Zumba representa no enredo a raiz histórica da resistência negra no Brasil."
+      ]
+    },
+    {
+      "id": "bf83-4",
+      "secao_idx": 1,
+      "linha_idx": 9,
+      "match": "O trono de França será seu baiana",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O trono de França",
+      "texto": [
+        "A imagem do 'trono de França' coroa simbolicamente a baiana Luana, conferindo realeza europeia ao protagonismo negro na avenida."
+      ]
+    },
+    {
+      "id": "bf83-5",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Pinah",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Pinah na Beija-Flor",
+      "texto": [
+        "Destaque histórica da Beija-Flor de Nilópolis, Pinah ganhou fama como a 'Cinderela negra' após dançar com o príncipe Charles em visita ao Brasil no fim dos anos 1970, tornando-se ícone da própria agremiação."
+      ]
+    },
+    {
+      "id": "bf83-6",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Grande Otelo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Grande Otelo",
+      "texto": [
+        "Ator, comediante e cantor marcante do cinema e do teatro de revista brasileiros, celebrado no verso como 'homem show'."
+      ]
+    },
+    {
+      "id": "bf83-7",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "Rei Pelé",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Rei Pelé",
+      "texto": [
+        "O enredo fecha a galeria com o maior ícone do futebol mundial, transformando o grito de gol em refrão popular na passarela."
+      ]
+    },
+    {
+      "id": "bf83-8",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "(é gol)",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Interjeição de estádio",
+      "texto": [
+        "O eco '(é gol)' simula a resposta de arquibancada de futebol dentro da própria cadência do samba-enredo, ampliando o efeito dramático e coletivo do verso."
+      ]
+    }
+  ]
+}

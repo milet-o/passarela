@@ -1,0 +1,156 @@
+{
+  "id": "estacao-primeira-de-mangueira-1954",
+  "status": "anotado",
+  "compositores_full": "Cícero dos Santos e Pelado da Mangueira",
+  "subtitulo_editorial": "Da fundação por Estácio de Sá à remodelação urbana de Pereira Passos e Pedro Ernesto",
+  "resumo_curto": "Campeã do Carnaval de 1954 com 180 pontos entre 27 escolas, a Mangueira exaltou a trajetória histórica e arquitetônica do Rio de Janeiro, da corte imperial ao século XX.",
+  "narrador": "Um cronista lírico da escola que saúda o Rio de Janeiro em tom encomiástico, alternando o retrato do passado colonial e imperial com a celebração da cidade moderna.",
+  "tese_ensaio": [
+    "No Carnaval de 1954, a Estação Primeira de Mangueira levou para a avenida um tema típico da estética cívico-histórica dos anos 1950: a glorificação da própria cidade-sede do desfile. Em vez de isolar um único episódio, o samba de Cícero dos Santos e Pelado da Mangueira traça um arco cronológico que parte das origens da urbe e desemboca em sua face republicana.",
+    "A letra constrói um contraste claro entre duas temporalidades. Na abertura, o Rio antigo surge povoado por sinhás-moças, mucamas, nobres damas e pela Corte Imperial; na metade seguinte, a 'nova era' é marcada por progresso, arquitetura e pela ação de administradores públicos. A passagem entre os dois tempos sugere continuidade, como se a vocação de 'cidade modelo' já estivesse inscrita desde o berço.",
+    "Essa visão laudatória reflete tanto o padrão exigido pelas regras oficiais dos desfiles do período — que estimulavam enredos de caráter histórico e patriótico — quanto o orgulho carioca de uma capital federal em franca transformação urbana."
+  ],
+  "bastidores": "Compositores: Cícero dos Santos e Pelado da Mangueira. Intérprete: José Bispo Clementino dos Santos (Jamelão). Direção de bateria: Waldomiro. Casal de mestre-sala e porta-bandeira: Nininha e Delegado. Presidente: Marcelino José Claudino.",
+  "na_avenida": [
+    "A Estação Primeira de Mangueira conquistou o título do Grupo Especial em 1954 com 180 pontos, superando outras 26 agremiações na classificação registrada pela Galeria do Samba.",
+    "O samba compacto e direto, com voz de Jamelão, conduziu a homenagem verde e rosa à história urbana do Rio de Janeiro em um momento de afirmação da escola como uma das grandes potências do carnaval carioca."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O Rio tradicional e imperial",
+      "resumo": "Abertura dedicada ao passado da cidade, evocando sinhás-moças, mucamas, damas da nobreza e a Corte Imperial."
+    },
+    {
+      "numero": 2,
+      "titulo": "A cidade modelo e a nova era",
+      "resumo": "Transição para o Rio contemporâneo, exaltado por sua paisagem, desenvoltura, progresso e arquitetura."
+    },
+    {
+      "numero": 3,
+      "titulo": "Fundador e remodeladores",
+      "resumo": "Galeria nominal que reúne Estácio de Sá, Pereira Passos, Paulo de Frontin e Pedro Ernesto como construtores da evolução carioca."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Estruturado em uma única estrofe longa de 24 versos curtos, o samba segue o formato narrativo linear comum à década de 1950. Os adjetivos elevados ('suntuoso', 'primoroso', 'sublime', 'vibrátil', 'soberbo') reforçam o tom solene de exaltação, enquanto a enumeração final de figuras históricas organiza a memória da cidade como uma sucessão de grandes administradores.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Estação Primeira de Mangueira 1954",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/1954/"
+    },
+    {
+      "label": "SAMBARIO — Estação Primeira de Mangueira",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1954",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1954/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Rio de Janeiro",
+        "Cidade tradicional",
+        "Do tempo das sinhás-moças",
+        "Mucamas e nobres damas",
+        "E da Corte Imperial",
+        "Seu panorama suntuoso",
+        "Primoroso, sublime e vibrátil",
+        "És a cidade modelo",
+        "O coração do Brasil",
+        "O Rio da nova era",
+        "Prima por sua desenvoltura",
+        "É tão soberbo o seu progresso",
+        "É um primor a sua arquitetura",
+        "Apologia à Estácio de Sá",
+        "Que da cidade foi o fundador",
+        "Prefeito Pereira Passos",
+        "Pioneiro remodelador",
+        "Paulo de Frontin",
+        "Hábil engenheiro",
+        "Símbolo da abnegação",
+        "Pedro Ernesto",
+        "E outros governantes",
+        "Deram ao Rio",
+        "Soberba evolução"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "mg54-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "sinhás-moças",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Cotidiano do Rio antigo",
+      "texto": [
+        "Ao citar 'sinhás-moças' e, no verso seguinte, 'mucamas e nobres damas', o samba condensa a sociedade oitocentista carioca em figuras emblemáticas do período escravocrata e imperial, suavizadas pelo tom nostálgico da exaltação."
+      ]
+    },
+    {
+      "id": "mg54-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Corte Imperial",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Capital do Império",
+      "texto": [
+        "Referência ao período em que o Rio de Janeiro sediou a monarquia brasileira (1822–1889), consolidando-se como centro político, cultural e simbólico do país."
+      ]
+    },
+    {
+      "id": "mg54-3",
+      "secao_idx": 0,
+      "linha_idx": 13,
+      "match": "Estácio de Sá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Fundador da cidade",
+      "texto": [
+        "Militar português que fundou a cidade de São Sebastião do Rio de Janeiro em 1º de março de 1565, na região entre o Morro Cara de Cão e o Pão de Açúcar. Aqui não se refere ao bairro homônimo ligado à história do samba."
+      ]
+    },
+    {
+      "id": "mg54-4",
+      "secao_idx": 0,
+      "linha_idx": 15,
+      "match": "Pereira Passos",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A reforma urbana do início do século XX",
+      "texto": [
+        "Francisco Pereira Passos, prefeito do então Distrito Federal entre 1902 e 1906, comandou a grande reforma urbana inspirada no modelo parisiense, abrindo avenidas e remodelando o centro do Rio."
+      ]
+    },
+    {
+      "id": "mg54-5",
+      "secao_idx": 0,
+      "linha_idx": 17,
+      "match": "Paulo de Frontin",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Engenheiro e administrador público",
+      "texto": [
+        "André Gustavo Paulo de Frontin destacou-se em obras de infraestrutura, saneamento e abertura viária no Rio de Janeiro, além de ter sido prefeito da capital em 1919."
+      ]
+    },
+    {
+      "id": "mg54-6",
+      "secao_idx": 0,
+      "linha_idx": 20,
+      "match": "Pedro Ernesto",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Um prefeito ligado ao carnaval",
+      "texto": [
+        "Pedro Ernesto Baptista governou o Distrito Federal na década de 1930 e teve papel importante na oficialização e subvenção dos desfiles das escolas de samba, o que explica sua lembrança afetuosa na avenida."
+      ]
+    }
+  ]
+}

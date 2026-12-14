@@ -1,0 +1,154 @@
+{
+  "id": "inocentes-de-belford-roxo-2026",
+  "status": "anotado",
+  "compositores_full": "Rafael Gigante, Vinicius Ferreira, Lucas Machado, Charles, Cabeça do Ajax, Alessandro Crespo e Bira",
+  "subtitulo_editorial": "Balalaica e sanfona no Recife: o pagode russo imaginado em ritmo de frevo",
+  "resumo_curto": "Décima quarta colocada da Série Ouro 2026 com 267,0 pontos (14º de 15 escolas), a Inocentes de Belford Roxo gabaritou Comissão de Frente com o enredo 'O sonho de um tal pagode russo nos frevos do meu Pernambuco'.",
+  "narrador": "Eu lírico bem-humorado e apaixonado que narra o encontro fantasioso entre uma quadrilha russa e as festas populares do Recife.",
+  "tese_ensaio": [
+    "Desenvolvido por Edson Pereira, 'O sonho de um tal pagode russo nos frevos do meu Pernambuco' parte da célebre canção de Luiz Gonzaga e João Silva ('Pagode Russo') para construir uma fábula carnavalesca bem-humorada: o que aconteceria se a Rússia desembarcasse em pleno cais do Recife?",
+    "O samba aposta na mistura lúdica de imaginários e timbres: a 'quadrilha do Czar' encontra o 'bole bole', a polca mistura-se ao coco, a balalaica chora enquanto o triângulo sorri e a valsa embolada ganha som de sanfona sob o luar. Todo o exagero fabular vira festa de São João e carnaval.",
+    "Ao final, a revelação poética desfaz o sonho mantendo o encanto: 'Que Rússia nada, isso é Recife meu Brasil'. A Caçulinha da Baixada conclui apostando nessa virada alegre no fervo do frevo."
+  ],
+  "bastidores": "Carnavalesco: Edson Pereira. Compositores: Rafael Gigante, Vinicius Ferreira, Lucas Machado, Charles, Cabeça do Ajax, Alessandro Crespo e Bira.",
+  "na_avenida": [
+    "A Inocentes de Belford Roxo terminou a Série Ouro 2026 na 14ª colocação entre as 15 escolas, com 267,0 pontos.",
+    "A escola alcançou nota máxima em Comissão de Frente (10,0). Obteve ainda 9,92 em Bateria e Mestre-Sala e Porta-Bandeira, 9,88 em Enredo, 9,85 em Fantasias e Samba-Enredo, e 9,83 em Evolução, Alegorias e Adereços e Harmonia."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Remelexo no Arrecife",
+      "resumo": "Abre com o fole e o frevo anunciando a fofoca da chegada da quadrilha do Czar ao Recife."
+    },
+    {
+      "numero": 2,
+      "titulo": "Polca, Coco e Balalaica",
+      "resumo": "Funde danças e instrumentos russos e nordestinos — polca, coco, balalaica, triângulo e sanfona."
+    },
+    {
+      "numero": 3,
+      "titulo": "São João e o Amor no Baú",
+      "resumo": "Evoca a festa na praça, a promessa no baú e a despedida do barco rumo ao Sul."
+    },
+    {
+      "numero": 4,
+      "titulo": "Isso é Recife, Meu Brasil",
+      "resumo": "Desfaz o sonho russo em favor da alegria recifense e convida Belford Roxo a sambar no frevo."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um samba leve, dançante e cheio de ritmo interno ('remelexo', 'bole bole', 'disse me disse', 'fervo do frevo'). A alternância simétrica entre 'Era gente dançando daqui / E o russo cantando de lá' reforça o clima de quadrilha e brincadeira popular.",
+  "fontes": [
+    {
+      "label": "Sambario — Inocentes de Belford Roxo 2026 (Letra e ficha)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=inocentes2026"
+    },
+    {
+      "label": "Sambario — Sambas-Enredo da Inocentes de Belford Roxo",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=inocentes#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Sambario — Resultados do Carnaval 2026",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=r2026"
+    }
+  ],
+  "secoes_letra": [
+    { "label": "Estrofe 1", "linhas": ["Num remelexo que é de cair o queixo"] },
+    { "label": "Estrofe 2", "linhas": ["Solta o fole, abre o fecho"] },
+    { "label": "Estrofe 3", "linhas": ["Que o frevo vai começar"] },
+    { "label": "Estrofe 4", "linhas": ["No bole bole tem que ter a cara dura"] },
+    { "label": "Estrofe 5", "linhas": ["Quando a mão vai na cintura"] },
+    { "label": "Estrofe 6", "linhas": ["O corpo chega a arrepiar"] },
+    { "label": "Estrofe 7", "linhas": ["Virou fofoca, tremendo disse me disse"] },
+    { "label": "Estrofe 8", "linhas": ["Cá nas bandas do Arrecife"] },
+    { "label": "Estrofe 9", "linhas": ["A quadrilha do Czar"] },
+    { "label": "Estrofe 10", "linhas": ["Uma indecência... despertando uma querência"] },
+    { "label": "Estrofe 11", "linhas": ["Eu na minha inocência resolvi experimentar"] },
+    { "label": "Estrofe 12", "linhas": ["Era gente dançando daqui"] },
+    { "label": "Estrofe 13", "linhas": ["E o russo cantando de lá"] },
+    { "label": "Estrofe 14", "linhas": ["Misturou polca com côco"] },
+    { "label": "Estrofe 15", "linhas": ["Quero ver não se entregar ( bis )"] },
+    { "label": "Estrofe 16", "linhas": ["Era o russo cantando de lá"] },
+    { "label": "Estrofe 17", "linhas": ["E a gente dançando daqui"] },
+    { "label": "Estrofe 18", "linhas": ["Balalaica vai chorando"] },
+    { "label": "Estrofe 19", "linhas": ["E o triângulo a sorrir"] },
+    { "label": "Estrofe 20", "linhas": ["O cais tremeu com a zoada arretada"] },
+    { "label": "Estrofe 21", "linhas": ["Virou valsa embolada, a sanfona ao luar"] },
+    { "label": "Estrofe 22", "linhas": ["Na praça, virou festa e cantoria"] },
+    { "label": "Estrofe 23", "linhas": ["Feito chuva em São João"] },
+    { "label": "Estrofe 24", "linhas": ["Foi-se o povo na folia"] },
+    { "label": "Estrofe 25", "linhas": ["Tinha retrato e promessa no baú"] },
+    { "label": "Estrofe 26", "linhas": ["Beijo danado que veio do Sul"] },
+    { "label": "Estrofe 27", "linhas": ["Mas o cabra se avexou, pôs-se o barco e partiu"] },
+    { "label": "Estrofe 28", "linhas": ["Tão Inocente, Belford Roxo descobriu"] },
+    { "label": "Estrofe 29", "linhas": ["Que Rússia nada, isso é Recife meu Brasil"] },
+    { "label": "Estrofe 30", "linhas": ["Samba meu povo, que a emoção não tem fim"] },
+    { "label": "Estrofe 31", "linhas": ["No fervo do frevo, o destino sorri pra mim ( bis )"] },
+    { "label": "Estrofe 32", "linhas": ["Chegou a hora de apostar nessa virada"] },
+    { "label": "Estrofe 33", "linhas": ["Canta Caçulinha da Baixada"] }
+  ],
+  "anotacoes": [
+    {
+      "id": "ino26-1",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "frevo",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Frevo",
+      "texto": ["Gênero musical e dança símbolo do Carnaval pernambucano, eixo rítmico e visual do sonho carnavalesco proposto pela Inocentes."],
+      "glossario_id": "frevo"
+    },
+    {
+      "id": "ino26-2",
+      "secao_idx": 7,
+      "linha_idx": 0,
+      "match": "Arrecife",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Arrecife",
+      "texto": ["Grafia arcaica e popular de Recife, que reforça a cor regionalista e bem-humorada da narrativa."]
+    },
+    {
+      "id": "ino26-3",
+      "secao_idx": 8,
+      "linha_idx": 0,
+      "match": "quadrilha do Czar",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Quadrilha do Czar",
+      "texto": ["Brinca com a sonoridade de 'Pagode Russo', clássico de Luiz Gonzaga e João Silva, imaginando a nobreza russa numa quadrilha nordestina."]
+    },
+    {
+      "id": "ino26-4",
+      "secao_idx": 13,
+      "linha_idx": 0,
+      "match": "polca com côco",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Polca e coco",
+      "texto": ["Fusão bem-humorada entre uma dança europeia de salão (polca) e o coco, expressão rítmica e vocal tradicional do Nordeste brasileiro."]
+    },
+    {
+      "id": "ino26-5",
+      "secao_idx": 17,
+      "linha_idx": 0,
+      "match": "Balalaica",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Balalaica e triângulo",
+      "texto": ["Encontro simbólico de timbres: o tradicional instrumento de cordas triangular da Rússia dialogando com o triângulo metálico do forró."]
+    },
+    {
+      "id": "ino26-6",
+      "secao_idx": 32,
+      "linha_idx": 0,
+      "match": "Caçulinha da Baixada",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Caçulinha da Baixada",
+      "texto": ["Apelido afetivo da Inocentes de Belford Roxo, escola da Baixada Fluminense."]
+    }
+  ]
+}

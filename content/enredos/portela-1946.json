@@ -1,0 +1,109 @@
+{
+  "id": "portela-1946",
+  "status": "anotado",
+  "compositores_full": "Ventura",
+  "subtitulo_editorial": "O 'carnaval da vitória' celebrando a paz após o fim da Segunda Guerra Mundial",
+  "resumo_curto": "Campeã do Grupo Especial em 1946 com 80,6 pontos entre 19 escolas, a Portela cantou a 'Alvorada do novo mundo', marcando o primeiro carnaval após o término da Segunda Guerra Mundial.",
+  "narrador": "Um voz jubilosa que fala em nome da própria Portela para celebrar o fim do conflito mundial e o renascimento da festa popular.",
+  "tese_ensaio": [
+    "O Carnaval de 1946 teve sabor histórico inédito: foi o primeiro realizado após o encerramento da Segunda Guerra Mundial, em 1945. A Portela captou o espírito do momento com o enredo 'Alvorada do novo mundo', traduzindo na avenida o alívio coletivo da paz e a esperança de um tempo de 'liberdade, progresso, justiça'.",
+    "O samba composto por Ventura é um documento precioso dessa atmosfera do pós-guerra. Ele entrelaça o plano internacional ('essa data sagrada que o mundo inteiro sempre lembrará') com a identidade da própria escola ('é o que a Portela revela') e a alegria tipicamente carioca do 'lá, lá, lá, lá, lá...'.",
+    "Ao celebrar o 'povo herói', a letra também ecoa o reconhecimento aos combatentes brasileiros da Força Expedicionária Brasileira (FEB) e à participação do Brasil no esforço de guerra aliado."
+  ],
+  "bastidores": "Carnavalesco: Lino Manuel dos Reis. Compositores: Ventura. Direção de bateria: Adalberto Ferreira (Betinho). Casal de mestre-sala e porta-bandeira: Dodô e Manoel Bam-Bam-Bam. Presidente: Benício Alberto dos Santos.",
+  "na_avenida": [
+    "A Portela conquistou o título do Grupo Especial em 1946 com 80,6 pontos em disputa com 19 escolas, segundo os registros da Galeria do Samba, somando seu sexto campeonato consecutivo.",
+    "O 'carnaval da vitória' reforçou a ligação estreita da azul e branco de Madureira com os grandes acontecimentos nacionais e internacionais de seu tempo."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O carnaval da vitória",
+      "resumo": "Abertura celebrando a liberdade, o progresso, a justiça e o heroísmo popular revelados pela Portela."
+    },
+    {
+      "numero": 2,
+      "titulo": "A data sagrada e a festa",
+      "resumo": "Transição da memória mundial da paz para o júbilo carnavalesco encerrado no canto coletivo."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Em dez versos de grande espontaneidade, Ventura alterna expressões solenes ('liberdade, progresso, justiça', 'data sagrada') com a leveza popular do vocalize 'Lá, lá, lá, lá, lá...'. Essa mistura sela o encontro entre a celebração cívica e a descontração do carnaval recuperado.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1946",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1946/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1946",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1946/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "O carnaval da vitória",
+        "É o que a Portela revela",
+        "Liberdade, progresso, justiça",
+        "Que realiza o valor de um povo herói",
+        "Jamais poderei esquecer",
+        "Essa data sagrada",
+        "Que o mundo inteiro sempre lembrará",
+        "Esse carnaval, cheio de encantos mil",
+        "Lá, lá, lá, lá, lá...",
+        "Canta, canta meu Brasil"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt46-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "carnaval da vitória",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Pós-Segunda Guerra Mundial",
+      "texto": [
+        "Expressão usada para marcar o Carnaval de 1946, primeiro festejo popular realizado após a rendição das potências do Eixo em 1945 e o fim do conflito mundial."
+      ]
+    },
+    {
+      "id": "pt46-2",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Portela",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Autoafirmação na avenida",
+      "texto": [
+        "A menção explícita à própria escola reforça o papel da Portela como intérprete dos grandes momentos do país durante sua sequência hegemônica dos anos 1940."
+      ]
+    },
+    {
+      "id": "pt46-3",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "povo herói",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ecos da FEB",
+      "texto": [
+        "O elogio ao 'povo herói' reverbera a mobilização brasileira na guerra e o retorno dos pracinhas da Força Expedicionária Brasileira ao país em 1945."
+      ]
+    },
+    {
+      "id": "pt46-4",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Lá, lá, lá, lá, lá...",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Vocalize festivo",
+      "texto": [
+        "O trecho sem palavras traduz a explosão de alegria do primeiro carnaval em paz, preparando o chamamento final 'Canta, canta meu Brasil'."
+      ]
+    }
+  ]
+}

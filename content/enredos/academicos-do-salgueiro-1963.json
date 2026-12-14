@@ -1,0 +1,193 @@
+{
+  "id": "academicos-do-salgueiro-1963",
+  "status": "anotado",
+  "compositores_full": "Noel Rosa de Oliveira e Anescarzinho",
+  "subtitulo_editorial": "Do Arraial do Tijuco à fidalguia do salão: o mito de Chica da Silva no título do Salgueiro em 1963",
+  "resumo_curto": "Campeão do Grupo Especial em 1963 com 93,0 pontos (1º de 10 escolas), o Salgueiro consagrou a revolução temática de Arlindo Rodrigues contando a história de Chica da Silva.",
+  "narrador": "Um cronista fascinado pela ascensão extraordinária de Chica da Silva, narrando em tom admirativo sua passagem do cativeiro à realeza local.",
+  "tese_ensaio": [
+    "Em 1963, o Acadêmicos do Salgueiro conquistou o Grupo Especial com 93,0 pontos entre 10 escolas, apresentando \"Chica da Silva\", concebido por Arlindo Rodrigues. O enredo se tornou um marco histórico por colocar uma mulher negra ex-escravizada no centro de um desfile de grande pompa barroca.",
+    "A letra de Noel Rosa de Oliveira e Anescarzinho acompanha a transformação social da protagonista: da senzala à \"fidalguia do salão\", unida ao contratador de diamantes João Fernandes de Oliveira no antigo Arraial do Tijuco, atual Diamantina.",
+    "As imagens finais — o lago artificial com sua galera e a liteira luxuosa que a conduzia à missa — traduzem o esplendor visual do desfile e explicam por que \"Chica que manda\" se tornou símbolo duradouro da audácia artística salgueirense."
+  ],
+  "bastidores": "Carnavalesco: Arlindo Rodrigues. Compositores: Noel Rosa de Oliveira e Anescarzinho. Intérprete: Noel Rosa de Oliviera. Direção de bateria: Bira. Casal de mestre-sala e porta-bandeira: Iolanda e Mário. Presidente: Osmar Valença.",
+  "na_avenida": [
+    "O Acadêmicos do Salgueiro venceu o Grupo Especial em 1963 em 1º lugar entre 10 escolas, alcançando 93,0 pontos.",
+    "O desfile liderado por Arlindo Rodrigues afirmou a identidade inovadora do Salgueiro no carnaval carioca da década de 1960."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A ascensão de Chica da Silva",
+      "resumo": "Apresenta o encontro de Chica com o contratador João Fernandes de Oliveira e sua entrada na alta sociedade."
+    },
+    {
+      "numero": 2,
+      "titulo": "Da senzala ao salão",
+      "resumo": "Contrasta o cativeiro anterior com o poder e o prestígio conquistados, sintetizados no verso sobre superar a barreira da cor."
+    },
+    {
+      "numero": 3,
+      "titulo": "O Arraial do Tijuco",
+      "resumo": "Situa a história em Minas Gerais, na atual Diamantina, onde reinava a figura majestosa de 'Chica que manda'."
+    },
+    {
+      "numero": 4,
+      "titulo": "O lago, a galera e a liteira",
+      "resumo": "Descreve as excentricidades luxuosas construídas para agradar Chica da Silva em sua vida cotidiana."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba destaca-se pela construção dramática do contraste social: \"gemido da senzala\" opõe-se a \"fidalguia do salão\", e o cativeiro dá lugar ao domínio simbólico de uma mulher \"majestosa e invejada\". O interlúdio vocal \"Ôôô, ôô, ôô\" divide a narrativa entre a transformação pessoal e a geografia lendária do Tijuco.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Salgueiro 1963",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-salgueiro/1963/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1963",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1963/resultado/"
+    },
+    {
+      "label": "Sambario — Salgueiro",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=salgueiro#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Apesar",
+        "De não possuir grande beleza",
+        "Chica da Silva",
+        "Surgiu no seio",
+        "Da mais alta nobreza.",
+        "O contratador",
+        "João Fernandes de Oliveira",
+        "A comprou",
+        "Para ser a sua companheira."
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "E a mulata que era escrava",
+        "Sentiu forte transformação,",
+        "Trocando o gemido da senzala",
+        "Pela fidalguia do salão.",
+        "Com a influência e o poder do seu amor,",
+        "Que superou",
+        "A barreira da cor,",
+        "Francisca da Silva",
+        "Do cativeiro zombou ôôôôô"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Ôôô, ôô, ôô."
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "No Arraial do Tijuco,",
+        "Lá no Estado de Minas,",
+        "Hoje lendária cidade,",
+        "Seu lindo nome é Diamantina,",
+        "Onde nasceu a Chica que manda,",
+        "Deslumbrando a sociedade,",
+        "Com o orgulho e o capricho da mulata,",
+        "Importante, majestosa e invejada."
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Para que a vida lhe tornasse mais bela,",
+        "João Fernandes de Oliveira",
+        "Mandou construir",
+        "Um vasto lago e uma belíssima galera",
+        "E uma riquíssima liteira",
+        "Para conduzi-la",
+        "Quando ela ia assistir",
+        "À missa na capela."
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sal63-1",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "João Fernandes de Oliveira",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O contratador de diamantes",
+      "texto": [
+        "Representante da Coroa na exploração de diamantes em Minas Gerais, João Fernandes de Oliveira alforriou e viveu com Chica da Silva no século XVIII."
+      ]
+    },
+    {
+      "id": "sal63-2",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "senzala",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "senzala",
+      "titulo": "Senzala",
+      "texto": [
+        "Alojamento coletivo imposto à população escravizada no Brasil colonial, aqui contraposto poeticamente à fidalguia dos salões."
+      ]
+    },
+    {
+      "id": "sal63-3",
+      "secao_idx": 1,
+      "linha_idx": 6,
+      "match": "barreira da cor",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Tensão racial no século XVIII",
+      "texto": [
+        "O verso sintetiza a excepcionalidade histórica de Chica da Silva ao desafiar as rígidas hierarquias raciais e sociais do período colonial."
+      ]
+    },
+    {
+      "id": "sal63-4",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Arraial do Tijuco",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Antiga Diamantina",
+      "texto": [
+        "Centro minerador de diamantes no norte de Minas Gerais, o Arraial do Tijuco é hoje a cidade histórica de Diamantina."
+      ]
+    },
+    {
+      "id": "sal63-5",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "Chica que manda",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Alcunha de poder",
+      "texto": [
+        "A expressão popular consagrada para designar Chica da Silva sublinha a autoridade e a influência que ela exerceu na sociedade local."
+      ]
+    },
+    {
+      "id": "sal63-6",
+      "secao_idx": 4,
+      "linha_idx": 3,
+      "match": "vasto lago e uma belíssima galera",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O mito do lago artificial",
+      "texto": [
+        "Segundo a tradição popular associada à personagem, o contratador mandou erguer um lago com uma embarcação para que Chica conhecesse o mar sem sair de Minas."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "portela-1960",
+  "status": "anotado",
+  "compositores_full": "Walter Rosa",
+  "subtitulo_editorial": "O Rio de Janeiro celebrado na transição para o novo Estado da Guanabara",
+  "resumo_curto": "Campeã do Grupo Especial de 1960 (1º lugar entre 12 escolas, com 100,0 pontos), a Portela exaltou a história e a paisagem do Rio no momento em que a cidade se tornava Guanabara.",
+  "narrador": "Um cronista carioca que fala em nome dos sambistas ao saudar a cidade de São Sebastião do Rio de Janeiro.",
+  "tese_ensaio": [
+    "Em 1960, às vésperas da transferência da capital federal para Brasília, a Portela dedicou seu enredo ao próprio Rio de Janeiro. Assinado por Walter Rosa, o samba transforma a perda do estatuto político em reafirmação afetiva: mesmo deixando de ser capital do país, o Rio permanece \"capital eterna do samba\" e \"orgulho do meu Brasil\".",
+    "A letra conjuga dois tempos: a fundação histórica, lembrada pelo padroeiro São Sebastião e pelo fundador Estácio de Sá, e a paisagem atemporal da cidade, saudada como \"dádiva da natureza\" e \"aquarela universal\".",
+    "O verso sobre \"A nova Guanabara\" registra com precisão o instante político de 1960, quando o antigo Distrito Federal passaria a constituir o Estado da Guanabara. O samba funciona, assim, como rito de passagem e declaração de permanência carioca."
+  ],
+  "bastidores": "Carnavalesco: Djalma Wogel. Compositor: Walter Rosa. Direção de bateria: Adalberto Ferreira (Betinho). Casal de mestre-sala e porta-bandeira: Vilma e Benício. Presidente: Joãozinho Calça Curta.",
+  "na_avenida": [
+    "A Portela alcançou 100,0 pontos e conquistou o 1º lugar entre 12 escolas no Grupo Especial de 1960, integrando o grupo de agremiações vencedoras do apurado na Galeria do Samba.",
+    "Não havia Estandarte de Ouro naquele ano; o desfile ficou marcado pela defesa de Vilma e Benício e pela cadência comandada por mestre Betinho."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Saudação ao Rio de São Sebastião",
+      "resumo": "Abertura dedicada ao nome padroeiro da cidade e à sua beleza natural."
+    },
+    {
+      "numero": 2,
+      "titulo": "Origens históricas",
+      "resumo": "A evocação do passado e do sonho do fundador Estácio de Sá."
+    },
+    {
+      "numero": 3,
+      "titulo": "Apologia dos vultos",
+      "resumo": "Reconhecimento dos ideais realizados e das figuras imortais ligadas à cidade."
+    },
+    {
+      "numero": 4,
+      "titulo": "A nova Guanabara",
+      "resumo": "Celebração da paisagem carioca e da transição histórica do Rio para Estado da Guanabara."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Conciso e luminoso, o samba de Walter Rosa trabalha com vocativos e imagens de cartão-postal elevado ao lirismo (\"Rainha das paisagens\", \"Aquarela universal\"). A transição final para \"Lá lá lá...\" entrega à escola um desfecho fácil de sustentar em canto coletivo.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1960",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1960/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval de 1960",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1960/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Cidade de São Sebastião do Rio de Janeiro",
+        "Rainha das paisagens",
+        "Maravilha do mundo inteiro"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "O teu cenário histórico",
+        "O passado a ilustrar",
+        "O sonho de teu fundador Estácio de Sá",
+        "Simbolizando em cânticos alegres",
+        "Aqui viemos exaltar"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Estão consumados",
+        "Cidade, teus ideais",
+        "Apologia a teus vultos imortais"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Rio, dádiva da natureza",
+        "Aquarela universal",
+        "Os sambistas elegeram ao som da música",
+        "A nova Guanabara",
+        "Esta é a capital de encantos mil"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Lá lá lá...",
+        "Orgulho do meu Brasil"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt60-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "São Sebastião",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "sao-sebastiao",
+      "titulo": "São Sebastião",
+      "texto": [
+        "Padroeiro da cidade do Rio de Janeiro, cujo nome integra o título oficial dado por Estácio de Sá na fundação em 1565."
+      ]
+    },
+    {
+      "id": "pt60-2",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Estácio",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "estacio",
+      "titulo": "Estácio de Sá (referência ao fundador)",
+      "texto": [
+        "No samba, a menção refere-se diretamente ao fundador militar da cidade, Estácio de Sá (1565), que dá nome também ao tradicional bairro ligado à história do samba carioca."
+      ]
+    },
+    {
+      "id": "pt60-3",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "vultos imortais",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Panteão carioca",
+      "texto": [
+        "Expressão recorrente nos sambas-enredo das décadas de 1950 e 1960 para homenagear personalidades históricas sem precisar enumerá-las uma a uma."
+      ]
+    },
+    {
+      "id": "pt60-4",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "Aquarela universal",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Eco de \"Aquarela do Brasil\"",
+      "texto": [
+        "A imagem remete à tradição lírica da música popular brasileira que pinta a paisagem nacional em cores vibrantes."
+      ]
+    },
+    {
+      "id": "pt60-5",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "nova Guanabara",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Criação do Estado da Guanabara",
+      "texto": [
+        "Em 1960, com a inauguração de Brasília e a mudança da capital federal, o antigo Distrito Federal transformou-se no Estado da Guanabara, existente até a fusão com o Estado do Rio de Janeiro em 1975."
+      ]
+    }
+  ]
+}

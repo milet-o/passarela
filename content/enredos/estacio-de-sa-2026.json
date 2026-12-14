@@ -1,0 +1,184 @@
+{
+  "id": "estacio-de-sa-2026",
+  "status": "anotado",
+  "compositores_full": "Luiz Antônio Simas, Júlio Alves, Thiago Daniel, Magrão do Estácio, Tinga, Marquinhos BF, Diego Nicolau, Adolfo Konder, Totonho, Dilson Marimba, HB, Juninho do Estácio e Cláudio",
+  "subtitulo_editorial": "O Papa Negro do Omolokô e a macumba carioca no terreiro do São Carlos",
+  "resumo_curto": "Sexta colocada da Série Ouro 2026 com 268,6 pontos (6º de 15 escolas), a Estácio de Sá gabaritou Bateria ao homenagear Tancredo da Silva Pinto, o Tata Tancredo, líder da Umbanda Omolokô e figura histórica da boemia do Estácio.",
+  "narrador": "Voz do terreiro e da malandragem do São Carlos que reverencia Tata Tancredo, firma ponto no gongá e convoca o povo de santo a vestir branco.",
+  "tese_ensaio": [
+    "Em 'Tata Tancredo - O Papa Negro no Terreiro do Estácio', o carnavalesco Marcus Paulo aproxima duas matrizes fundamentais da cultura carioca: o samba urbano forjado no Morro de São Carlos e a espiritualidade afro-brasileira liderada por Tancredo da Silva Pinto, o Tata Tancredo da nação Omolokô.",
+    "O samba assume abertamente o vocabulário das encruzilhadas e das macumbas urbanas do Rio — canjerê, mojubá, gongá, kolofé, saravá, curimba, mumunha, pemba e batuquejé — sem eufemismos. Ao lembrar a 'lata de banha' usada como instrumento diante do 'meganha', a letra entrelaça repressão policial, invenção musical e resistência religiosa.",
+    "Na passagem de 'General da Banda' às ondas do mar de Yemanjá, a narrativa sintetiza o papel de Tancredo como ponte entre o terreiro, a festa de rua e a afirmação pública das religiões de matriz africana. No encerramento, 'pemba de riscar' e 'banho de folha' reforçam a macumba como espaço de cura e acolhimento."
+  ],
+  "bastidores": "Carnavalesco: Marcus Paulo. Compositores: Luiz Antônio Simas, Júlio Alves, Thiago Daniel, Magrão do Estácio, Tinga, Marquinhos BF, Diego Nicolau, Adolfo Konder, Totonho, Dilson Marimba, HB, Juninho do Estácio e Cláudio.",
+  "na_avenida": [
+    "A Estácio de Sá terminou a Série Ouro 2026 na 6ª colocação entre as 15 escolas, com 268,6 pontos.",
+    "A escola alcançou nota máxima em Bateria (10,0), e manteve regularidade acima de 9,9 em todos os demais quesitos: 9,95 em Samba-Enredo, Comissão de Frente e Harmonia; 9,92 em Fantasias, Enredo, Mestre-Sala e Porta-Bandeira e Alegorias e Adereços; e 9,9 em Evolução."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Macumba, Omolokô e a Saudação a Tata",
+      "resumo": "Abre como ponto cantado reverenciando a macumba, o gongá, o Omolokô e a bandeira de Oxalá no terreiro de Tancredo."
+    },
+    {
+      "numero": 2,
+      "titulo": "Malandro, Lata de Banha e São Carlos",
+      "resumo": "Evoca o cotidiano do Estácio entre malandros, repressão policial, lata de banha e o ensinamento dos fundadores da curimba."
+    },
+    {
+      "numero": 3,
+      "titulo": "General da Banda e Águas de Yemanjá",
+      "resumo": "Celebra o famoso samba 'General da Banda' e a tradição dos presentes de fé levados a Yemanjá nas ondas do mar."
+    },
+    {
+      "numero": 4,
+      "titulo": "Cura, Folha e Pemba no Terreiro",
+      "resumo": "Convoca o povo de santo vestido de branco e encerra exaltando a pemba e o banho de folha como cura espiritual."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinado por uma parceria numerosa que inclui Luiz Antônio Simas, o samba tem dicção inconfundível de terreiro e de rua. A abertura repetitiva 'Macumba é macumba' funciona como afirmação política e cadência percussiva, conduzindo a uma melodia firme que culmina no mantra curativo de 'pemba de riscar' e 'banho de folha'.",
+  "fontes": [
+    {
+      "label": "Sambario — Estácio de Sá 2026 (Letra e ficha)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=estacio2026"
+    },
+    {
+      "label": "Sambario — Resultados do Carnaval 2026",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=r2026"
+    }
+  ],
+  "secoes_letra": [
+    { "label": "Estrofe 1", "linhas": ["Russo"] },
+    { "label": "Estrofe 2", "linhas": ["Macumba é macumba, canjerê, mojubá"] },
+    { "label": "Estrofe 3", "linhas": ["Macumba é macumba, firma ponto no gongá ( bis )"] },
+    { "label": "Estrofe 4", "linhas": ["Kolofé, saravá Omolokô"] },
+    { "label": "Estrofe 5", "linhas": ["No terreiro de Tancredo a Estácio incorporou"] },
+    { "label": "Estrofe 6", "linhas": ["Óh, Tata!"] },
+    { "label": "Estrofe 7", "linhas": ["Traz a guia de miçanga"] },
+    { "label": "Estrofe 8", "linhas": ["Pra quem é da nossa banda a demanda enfrentar"] },
+    { "label": "Estrofe 9", "linhas": ["Óh, Tata!"] },
+    { "label": "Estrofe 10", "linhas": ["Salve a linha de umbanda e a bandeira de Oxalá"] },
+    { "label": "Estrofe 11", "linhas": ["Naquele tempo de malandro e meganha"] },
+    { "label": "Estrofe 12", "linhas": ["Eu usei lata de banha pra fazer o instrumento"] },
+    { "label": "Estrofe 13", "linhas": ["Ensinamento pro São Carlos que subia"] },
+    { "label": "Estrofe 14", "linhas": ["A ladeira todo dia encarando o regimento"] },
+    { "label": "Estrofe 15", "linhas": ["Tancredo o bastião e testemunha ( bis )"] },
+    { "label": "Estrofe 16", "linhas": ["O primeiro fundamento da curimba e da mumunha"] },
+    { "label": "Estrofe 17", "linhas": ["Atabaques no terreiro, na porteira o guardião"] },
+    { "label": "Estrofe 18", "linhas": ["Uma vela no cruzeiro, duas velas pro leão ( bis )"] },
+    { "label": "Estrofe 19", "linhas": ["Chegou \"General da Banda\", azeitado no dendê"] },
+    { "label": "Estrofe 20", "linhas": ["Na canjira galo canta, Cantagalo eu quero ver"] },
+    { "label": "Estrofe 21", "linhas": ["Vai, nas ondas do mar"] },
+    { "label": "Estrofe 22", "linhas": ["Yemanjá ganhar presentes de fé"] },
+    { "label": "Estrofe 23", "linhas": ["Todo povo da cidade num só canto"] },
+    { "label": "Estrofe 24", "linhas": ["Contra o quebranto firma no batuquejé"] },
+    { "label": "Estrofe 25", "linhas": ["Ao Papa Negro, mandingueiro, de arerê"] },
+    { "label": "Estrofe 26", "linhas": ["Quem é de santo, veste branco e vai dizer"] },
+    { "label": "Estrofe 27", "linhas": ["Coisa de acender, pemba de riscar"] },
+    { "label": "Estrofe 28", "linhas": ["Folha e feitiço pra cura"] },
+    { "label": "Estrofe 29", "linhas": ["Coisa de acender, pemba de riscar"] },
+    { "label": "Estrofe 30", "linhas": ["Banho de folha e feitiço pra curar"] }
+  ],
+  "anotacoes": [
+    {
+      "id": "est26-1",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Macumba",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Macumba",
+      "texto": ["Termo historicamente estigmatizado que a letra reivindica em sentido positivo como síntese das práticas religiosas, musicais e comunitárias afro-cariocas."],
+      "glossario_id": "macumba"
+    },
+    {
+      "id": "est26-2",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "gongá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Gongá",
+      "texto": ["Altar sagrado dos terreiros de Umbanda e Omolokô onde ficam dispostas imagens, velas, guias e elementos rituais."],
+      "glossario_id": "gonga"
+    },
+    {
+      "id": "est26-3",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Kolofé, saravá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Kolofé e saravá",
+      "texto": ["Saudações tradicionais que pedem bênção e proteção. Omolokô é a vertente religiosa afro-brasileira liderada por Tata Tancredo."],
+      "glossario_id": "kolofe"
+    },
+    {
+      "id": "est26-4",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "Estácio",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Estácio, berço do samba",
+      "texto": ["Bairro histórico do Rio de Janeiro onde nasceu a Deixa Falar e se consolidou a matriz do samba moderno carioca."],
+      "glossario_id": "estacio"
+    },
+    {
+      "id": "est26-5",
+      "secao_idx": 9,
+      "linha_idx": 0,
+      "match": "Oxalá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Oxalá",
+      "texto": ["Orixá associado à criação, à paz e ao branco ritual, evocado na expressão 'bandeira de Oxalá'."],
+      "glossario_id": "oxala"
+    },
+    {
+      "id": "est26-6",
+      "secao_idx": 15,
+      "linha_idx": 0,
+      "match": "curimba",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Curimba",
+      "texto": ["Conjunto de atabaques, ogãs e cantos que conduzem o ritmo e a sustentação espiritual dos trabalhos no terreiro."],
+      "glossario_id": "curimba"
+    },
+    {
+      "id": "est26-7",
+      "secao_idx": 18,
+      "linha_idx": 0,
+      "match": "General da Banda",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "General da Banda",
+      "texto": ["Famoso samba composto por Tancredo Silva e Sátiro de Melo, consagrado no Carnaval carioca de 1950 e associado ao universo boêmio e de terreiro de Tancredo."]
+    },
+    {
+      "id": "est26-8",
+      "secao_idx": 23,
+      "linha_idx": 0,
+      "match": "batuquejé",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Batuquejê",
+      "texto": ["Toque e celebração percussiva de terreiro, acionado no verso como força de proteção contra o quebranto."],
+      "glossario_id": "batuqueje"
+    },
+    {
+      "id": "est26-9",
+      "secao_idx": 26,
+      "linha_idx": 0,
+      "match": "pemba",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Pemba",
+      "texto": ["Espécie de giz ritual usado para traçar pontos riscados que identificam entidades e abrem proteção espiritual nos terreiros."],
+      "glossario_id": "pemba"
+    }
+  ]
+}

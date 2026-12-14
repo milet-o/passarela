@@ -1,0 +1,156 @@
+{
+  "id": "portela-1957",
+  "status": "anotado",
+  "compositores_full": "Candeia, Waldir 59 e Picolino",
+  "subtitulo_editorial": "Da abertura dos portos às Belas-Artes: o legado joanino na pena de Candeia",
+  "resumo_curto": "Campeã do Grupo Especial de 1957 (1º lugar entre 18 escolas, com 103,0 pontos), a Portela celebrou as realizações institucionais e culturais de D. João VI no Brasil.",
+  "narrador": "Um narrador histórico que acompanha a viagem da corte portuguesa e enumera os atos de governo de D. João VI no Brasil.",
+  "tese_ensaio": [
+    "Em 1957, a Portela dedicou seu enredo ao período joanino, tema de forte apelo visual e documental. A parceria de Candeia, Waldir 59 e Picolino condensa a chegada da família real em 1808 e as principais reformas que transformaram o Rio de Janeiro em sede da monarquia portuguesa.",
+    "A narrativa acompanha o trajeto marítimo: a passagem pela Bahia com a Abertura dos Portos às Nações Amigas, o desembarque do \"incomensurável séquito\" no Rio e, em seguida, uma série de realizações administrativas e culturais — da invasão da Guiana Francesa à criação da Academia da Marinha, do Selo Nacional, da Escola de Belas-Artes e do primeiro jornal.",
+    "No encerramento, o samba consagra o príncipe regente como figura aclamada pelo povo e \"regente do destino do Brasil\", traduzindo em linguagem festiva o papel modernizador atribuído a D. João VI pela historiografia tradicional."
+  ],
+  "bastidores": "Carnavalescos: Djalma Vogue, Candeia e Joacir. Compositores: Candeia, Waldir 59 e Picolino. Direção de bateria: Adalberto Ferreira (Betinho). Casal de mestre-sala e porta-bandeira: Vilma e Benício. Presidente: Armando Santos.",
+  "na_avenida": [
+    "A Portela conquistou o 1º lugar entre 18 escolas no Grupo Especial de 1957, somando 103,0 pontos segundo a Galeria do Samba.",
+    "O samba marcou a parceria de Candeia com Waldir 59 e Picolino em um dos títulos portelenses da década de 1950. O Estandarte de Ouro ainda não havia sido criado."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Bahia e abertura dos portos",
+      "resumo": "A chegada do navio real à Bahia e a abertura dos portos ao comércio internacional."
+    },
+    {
+      "numero": 2,
+      "titulo": "Desembarque no Rio",
+      "resumo": "A instalação da família real e de seu cortejo na cidade do Rio de Janeiro."
+    },
+    {
+      "numero": 3,
+      "titulo": "Obras e instituições joaninas",
+      "resumo": "A invasão da Guiana Francesa e a fundação de instituições militares, culturais e de imprensa."
+    },
+    {
+      "numero": 4,
+      "titulo": "Aclamação do monarca",
+      "resumo": "Fecho popular em louvor a D. João VI como regente do destino do país."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba apresenta versos amplos e vocabulário erudito (\"incomensurável séquito\", \"vulto de notável mérito\"), traço característico da escrita de sambas-enredo históricos dos anos 1950. As rimas internas e finais (séquito/mérito, Nacional/jornal, mil/Brasil) garantem fluência à narrativa extensa.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1957",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1957/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval de 1957",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1957/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Quando veio para a nação que mais tarde o consagraria",
+        "D. João VI no navio majestoso ao passar pela Bahia",
+        "Instituiu novos textos abrindo os portos do Brasil",
+        "Para o mercado universal",
+        "Logo após seguiu o seu roteiro",
+        "Com destino ao Rio de Janeiro",
+        "Quando aqui chegou",
+        "Desembarcou com toda a família real",
+        "Incomensurável séquito",
+        "Vulto de notável mérito",
+        "O eminente príncipe regente",
+        "Um ano depois sua alteza ordenou",
+        "A invasão da Guiana Francesa e depois criou com sabedoria",
+        "A Academia da Marinha, o Selo Nacional",
+        "Escola de Belas-Artes, também o primeiro jornal",
+        "Mais tarde o povo aclamou esta figura, de grande marca",
+        "Unida em cores mil",
+        "Viva o grande monarca regente do destino do Brasil"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt57-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "abrindo os portos do Brasil",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Abertura dos Portos (1808)",
+      "texto": [
+        "Decreto assinado por D. João em 28 de janeiro de 1808, em Salvador, extinguindo o monopólio comercial português e permitindo o comércio com as chamadas nações amigas."
+      ]
+    },
+    {
+      "id": "pt57-2",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Incomensurável séquito",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Léxico erudito no samba-enredo",
+      "texto": [
+        "Expressão típica da linguagem solene dos sambas-enredo dos anos 1950, aqui rimando com \"mérito\" para descrever a enorme comitiva que acompanhou a corte portuguesa."
+      ]
+    },
+    {
+      "id": "pt57-3",
+      "secao_idx": 0,
+      "linha_idx": 12,
+      "match": "invasão da Guiana Francesa",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Retaliação a Napoleão (1809)",
+      "texto": [
+        "Em resposta à ocupação francesa de Portugal pelas tropas de Napoleão, D. João ordenou a tomada de Caiena e da Guiana Francesa em 1809, devolvida à França após o Congresso de Viena."
+      ]
+    },
+    {
+      "id": "pt57-4",
+      "secao_idx": 0,
+      "linha_idx": 13,
+      "match": "Academia",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "academia-do-samba",
+      "titulo": "Academia da Marinha",
+      "texto": [
+        "No contexto da letra, \"Academia\" designa a Real Academia dos Guardas-Marinhas, transferida e instalada no Rio de Janeiro em 1808 para formação naval — um dos marcos institucionais do período joanino."
+      ]
+    },
+    {
+      "id": "pt57-5",
+      "secao_idx": 0,
+      "linha_idx": 14,
+      "match": "Escola de Belas-Artes",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Missão Artística Francesa",
+      "texto": [
+        "A criação da Escola Real de Ciências, Artes e Ofícios (1816), precursora da Academia Imperial de Belas Artes, introduziu o ensino acadêmico neoclássico no Brasil."
+      ]
+    },
+    {
+      "id": "pt57-6",
+      "secao_idx": 0,
+      "linha_idx": 14,
+      "match": "primeiro jornal",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A Gazeta do Rio de Janeiro",
+      "texto": [
+        "Com a Impressão Régia em 1808, passou a circular a Gazeta do Rio de Janeiro, primeiro periódico impresso regularmente em território brasileiro."
+      ]
+    }
+  ]
+}

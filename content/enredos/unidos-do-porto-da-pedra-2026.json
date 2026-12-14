@@ -1,0 +1,148 @@
+{
+  "id": "unidos-do-porto-da-pedra-2026",
+  "status": "anotado",
+  "compositores_full": "Bira, Rafael Raçudo, Oscar Bessa, Márcio Rangel, Eric Costa, Fernando Macaco, Miguelzinho, Jarrão, Rafael Gigante, Vinicius Ferreira e Pierre Porto",
+  "subtitulo_editorial": "Corpo, memória e autonomia: as trabalhadoras da noite no olhar de Mauro Quintaes",
+  "resumo_curto": "Sétima colocada da Série Ouro 2026 com 268,5 pontos (7º de 15 escolas), a Unidos do Porto da Pedra levou à avenida 'Das Mais Antigas da Vida, o Doce e Amargo Beijo da Noite', gabaritando Bateria.",
+  "narrador": "Primeira pessoa assumida por uma trabalhadora sexual ('Dama do luar e cabaré', 'Sou Geni que se libertou'), que reivindica dignidade, autonomia e humanidade.",
+  "tese_ensaio": [
+    "No enredo 'Das Mais Antigas da Vida, o Doce e Amargo Beijo da Noite', assinado por Mauro Quintaes, a Unidos do Porto da Pedra enfrenta um tema historicamente cercado de tabus e hipocrisia social: a história e a realidade das trabalhadoras sexuais.",
+    "O samba alterna ironia, erotismo e denúncia social ao mostrar as múltiplas camadas dessa personagem — 'preferida da realeza e do cais', 'musa do escritor', mas também 'moça de família, mãe e filha'. A referência a Geni, de Chico Buarque, é invertida num trocadilho direto com o nome da escola: 'Fiz um Porto da Pedra que você jogou'.",
+    "Sem recorrer ao moralismo ou à vitimização passiva, a letra encerra em tom altivo e combativo: 'O preço da vida quem sabe sou eu', reafirmando o direito ao próprio corpo e sintetizando a garra feminina na imagem final da 'tigresa que mata um leão por dia'."
+  ],
+  "bastidores": "Carnavalesco: Mauro Quintaes. Compositores: Bira, Rafael Raçudo, Oscar Bessa, Márcio Rangel, Eric Costa, Fernando Macaco, Miguelzinho, Jarrão, Rafael Gigante, Vinicius Ferreira e Pierre Porto.",
+  "na_avenida": [
+    "A Unidos do Porto da Pedra finalizou a Série Ouro 2026 na 7ª colocação entre as 15 escolas, com 268,5 pontos.",
+    "A bateria gabaritou o quesito (10,0). Os demais resultados foram: 9,95 em Evolução e Mestre-Sala e Porta-Bandeira, 9,93 em Harmonia, 9,92 em Fantasias, Samba-Enredo e Alegorias e Adereços, e 9,9 em Enredo e Comissão de Frente."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Encruzilhada de Mistérios e Feitiço",
+      "resumo": "Apresenta a dama da noite como figura liminar entre céu e cemitério, unindo sedução, língua afiada e liberdade."
+    },
+    {
+      "numero": 2,
+      "titulo": "Geni e o Porto da Pedra",
+      "resumo": "Ressignifica a personagem Geni diante da hipocrisia social, transformando as pedras atiradas em porto de resistência."
+    },
+    {
+      "numero": 3,
+      "titulo": "Realeza, Cais e Família",
+      "resumo": "Percorre os múltiplos espaços ocupados por essas mulheres — do palácio ao cais, da literatura ao lar cotidiano."
+    },
+    {
+      "numero": 4,
+      "titulo": "Dona de Si e Tigresa",
+      "resumo": "Reivindica autonomia sobre o corpo e fecha com a afirmação da sobrevivência cotidiana: 'tigresa que mata um leão por dia'."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba destaca-se pela franqueza dramática e pela habilidade de construir trocadilhos de impacto ('Fiz um Porto da Pedra que você jogou'). A passagem de uma dicção poética e quase mística no início para o linguajar direto e desassombrado no trecho central ('uma puta mulher') dá autenticidade à voz narrativa.",
+  "fontes": [
+    {
+      "label": "Sambario — Unidos do Porto da Pedra 2026 (Letra e ficha)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=porto2026"
+    },
+    {
+      "label": "Sambario — Sambas-Enredo do Porto da Pedra",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portodapedra#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Sambario — Resultados do Carnaval 2026",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=r2026"
+    }
+  ],
+  "secoes_letra": [
+    { "label": "Estrofe 1", "linhas": ["DAMA DO LUAR E CABARÉ"] },
+    { "label": "Estrofe 2", "linhas": ["QUEM OUSA ENFRENTAR A FORÇA DA MULHER?"] },
+    { "label": "Estrofe 3", "linhas": ["MEU CORPO, ENCRUZILHADA DE MISTÉRIOS"] },
+    { "label": "Estrofe 4", "linhas": ["NA BOCA, MINHA LÍNGUA, UMA NAVALHA"] },
+    { "label": "Estrofe 5", "linhas": ["CAMINHO PARA O CÉU E O CEMITÉRIO"] },
+    { "label": "Estrofe 6", "linhas": ["NA ESQUINA, O FEITIÇO QUE GARGALHA"] },
+    { "label": "Estrofe 7", "linhas": ["A NINFA DIVINDADE DO ERUDITO"] },
+    { "label": "Estrofe 8", "linhas": ["LIBIDO QUE TE LEVA AO INFINITO"] },
+    { "label": "Estrofe 9", "linhas": ["SOU GENI QUE SE LIBERTOU"] },
+    { "label": "Estrofe 10", "linhas": ["FIZ UM PORTO DA PEDRA QUE VOCÊ JOGOU"] },
+    { "label": "Estrofe 11", "linhas": ["EU VIM DE LONGE PARA LHE SATISFAZER"] },
+    { "label": "Estrofe 12", "linhas": ["MEU OFÍCIO VEM DO VÍCIO QUE ALIMENTA SEU PRAZER ( bis )"] },
+    { "label": "Estrofe 13", "linhas": ["A PREFERIDA DA REALEZA E DO CAIS"] },
+    { "label": "Estrofe 14", "linhas": ["CONHEÇO O CHÃO DAS PROMESSAS QUE O HOMEM FAZ"] },
+    { "label": "Estrofe 15", "linhas": ["PARCEIRA NO AMOR, TRANSVESTE SEDUÇÃO"] },
+    { "label": "Estrofe 16", "linhas": ["MUSA DO ESCRITOR, VENENO E SALVAÇÃO"] },
+    { "label": "Estrofe 17", "linhas": ["TAMBÉM SOU MOÇA DE FAMÍLIA"] },
+    { "label": "Estrofe 18", "linhas": ["MÃE E FILHA, MEU SUSTENTO VEM DA LUTA"] },
+    { "label": "Estrofe 19", "linhas": ["UMA PUTA MULHER, QUE SABE O QUE QUER"] },
+    { "label": "Estrofe 20", "linhas": ["EM CASA, NA CAMA, NA RUA"] },
+    { "label": "Estrofe 21", "linhas": ["DONA DE MIM, VESTIDA OU NUA"] },
+    { "label": "Estrofe 22", "linhas": ["O PREÇO DA VIDA QUEM SABE SOU EU"] },
+    { "label": "Estrofe 23", "linhas": ["PRESERVE SEU CORPO, MEU BEM, AO ENCONTRO DO MEU"] },
+    { "label": "Estrofe 24", "linhas": ["SOU DA CHAMA A CENTELHA NA VERMELHA LUZ"] },
+    { "label": "Estrofe 25", "linhas": ["MINHA SINA SE ASSEMELHA A DOR DA VERA CRUZ"] },
+    { "label": "Estrofe 26", "linhas": ["TENHO A GARRA E A CERTEZA ( bis )"] },
+    { "label": "Estrofe 27", "linhas": ["SOU O QUE EU QUERIA"] },
+    { "label": "Estrofe 28", "linhas": ["TIGRESA QUE MATA UM LEÃO POR DIA!"] }
+  ],
+  "anotacoes": [
+    {
+      "id": "upp26-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "CABARÉ",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Cenários da noite",
+      "texto": ["Evoca a boemia e os espaços noturnos historicamente frequentados por artistas, trabalhadores e trabalhadoras do sexo."]
+    },
+    {
+      "id": "upp26-2",
+      "secao_idx": 5,
+      "linha_idx": 0,
+      "match": "FEITIÇO QUE GARGALHA",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Eco das Pombagiras",
+      "texto": ["A imagem da esquina e da gargalhada dialoga diretamente com a simbologia das Pombagiras, entidades femininas associadas à noite e às mulheres marginalizadas."]
+    },
+    {
+      "id": "upp26-3",
+      "secao_idx": 8,
+      "linha_idx": 0,
+      "match": "GENI",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Geni ressignificada",
+      "texto": ["Alusão à célebre personagem de 'Geni e o Zepelim', de Chico Buarque (Ópera do Malandro). Aqui, Geni não aceita o apedrejamento e proclama sua libertação."]
+    },
+    {
+      "id": "upp26-4",
+      "secao_idx": 9,
+      "linha_idx": 0,
+      "match": "PORTO DA PEDRA",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Trocadilho com o nome da escola",
+      "texto": ["Recurso poético que transforma a pedra atirada contra Geni no próprio nome da agremiação de São Gonçalo, o Porto da Pedra."]
+    },
+    {
+      "id": "upp26-5",
+      "secao_idx": 18,
+      "linha_idx": 0,
+      "match": "PUTA MULHER",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Inversão semântica",
+      "texto": ["O samba brinca com o duplo sentido da expressão, recuperando a força afirmativa de 'uma mulher extraordinária' ao mesmo tempo em que recusa o estigma da palavra."]
+    },
+    {
+      "id": "upp26-6",
+      "secao_idx": 27,
+      "linha_idx": 0,
+      "match": "TIGRESA",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A Tigresa de São Gonçalo",
+      "texto": ["Dialoga com o tigre, símbolo oficial da Unidos do Porto da Pedra, feminilizando o emblema da escola em referência à força das mulheres retratadas."]
+    }
+  ]
+}

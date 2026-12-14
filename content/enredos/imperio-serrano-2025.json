@@ -1,0 +1,162 @@
+{
+  "id": "imperio-serrano-2025",
+  "status": "anotado",
+  "compositores_full": "Xande de Pilares, Aluísio Machado, Henrique Hoffmann, Carlos Senna, Jefferson Oliveira, Leandro Maninho, Rafael Gigante, Ronaldo Nunes, Vinicius Ferreira, Richard Valença e Andinho Samara",
+  "subtitulo_editorial": "Beto Sem Braço, o partido-alto suburbano e a festa como resposta à miséria",
+  "resumo_curto": "Na Série Ouro 2025, o Império Serrano celebrou Beto Sem Braço (Laudeni) com o enredo \"O que Espanta Miséria é Festa\", gabaritando o quesito Mestre-Sala e Porta-Bandeira (10,0).",
+  "narrador": "Um partideiro suburbano que dialoga com a memória de Beto Sem Braço, transitando entre a crítica social cotidiana e a afirmação altiva do Império Serrano.",
+  "tese_ensaio": [
+    "\"O que Espanta Miséria é Festa\" prestou homenagem a Laudeni de Oliveira, o inesquecível Beto Sem Braço — compositor fundamental do samba carioca e do partido-alto suburbano. O Império Serrano transformou sua obra em espelho da vida trabalhadora, da fé e da boemia dos subúrbios do Rio.",
+    "A letra costura alusões diretas ao universo do compositor: o bom juiz, a xepa, a alvorada de quem enfrenta a rotina, a devoção a Santo Antônio de Categeró, a travessia pela Rua Uranos, pela Tamarineira e pela Edgard Romero rumo a Madureira. A crítica política e social caminha lado a lado com a alegria comunitária.",
+    "No encerramento, o samba assume o tom clássico de afirmação imperiana — \"Pra pisar no Império Serrano / tem que ser malandro / e saber respeitar!\" —, reafirmando a realeza da escola da Serrinha."
+  ],
+  "bastidores": "Carnavalesco: Alex de Souza. Compositores: Xande de Pilares, Aluísio Machado, Henrique Hoffmann, Carlos Senna, Jefferson Oliveira, Leandro Maninho, Rafael Gigante, Ronaldo Nunes, Vinicius Ferreira, Richard Valença e Andinho Samara. Direção de bateria: Vitinho. Casal de mestre-sala e porta-bandeira: Anderson Abreu e Eliza Xavier. Presidente: Flávio França.",
+  "na_avenida": [
+    "O Império Serrano desfilou na Série Ouro 2025 apresentando o enredo \"O que Espanta Miséria é Festa\".",
+    "Segundo as notas registradas no briefing, a escola gabaritou Mestre-Sala e Porta-Bandeira (10,0). Registrou ainda 9,9 em Alegorias e Adereços e Bateria, 9,85 em Samba-enredo, Comissão de Frente, Evolução e Harmonia, 9,8 em Fantasias e 9,6 em Enredo."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A lua no terreiro e o paticumbum",
+      "resumo": "Saudação ao partideiro e à força da festa popular para espantar a miséria cotidiana."
+    },
+    {
+      "numero": 2,
+      "titulo": "Crônica social e fé em Categeró",
+      "resumo": "Contraste entre promessas políticas vazias e a resistência diária sob a proteção de Santo Antônio de Categeró."
+    },
+    {
+      "numero": 3,
+      "titulo": "Geografia afetiva suburbana",
+      "resumo": "Da Rua Uranos e da Tamarineira à Edgard Romero e Madureira, seguindo os passos de Beto Sem Braço."
+    },
+    {
+      "numero": 4,
+      "titulo": "Patente imperiana",
+      "resumo": "Afirmação final da tradição verde e branca da Serrinha e do respeito devido ao pavilhão."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinado por uma parceria de peso que inclui Aluísio Machado e Xande de Pilares, o samba bebe diretamente na cadência do partido-alto e na oralidade malandra do subúrbio carioca, com referências certeiras ao cancioneiro de Beto Sem Braço.",
+  "fontes": [
+    {
+      "label": "Sambario — Império Serrano 2025",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperio2025"
+    }
+  ],
+  "secoes_letra": [
+    {"label": "Estrofe 1", "linhas": ["IAIÁ… PINTOU UMA LUA LÁ NO TERREIRO"]},
+    {"label": "Estrofe 2", "linhas": ["PARA O VELHO PARTIDEIRO VERSAR"]},
+    {"label": "Estrofe 3", "linhas": ["UM PAPO QUE CABE NA ESCALA DE FÁ"]},
+    {"label": "Estrofe 4", "linhas": ["AI AIAIAI AUÊ AI AIAIAI AUÊ"]},
+    {"label": "Estrofe 5", "linhas": ["QUEM FAZ A XEPA, NÃO DISPENSA O QUE COMER"]},
+    {"label": "Estrofe 6", "linhas": ["AI AIAIAI AUÊ AI AIAIAI AUÊ"]},
+    {"label": "Estrofe 7", "linhas": ["PATICUMBUM BOTA MISÉRIA PRA CORRER"]},
+    {"label": "Estrofe 8", "linhas": ["AH! MEU BOM JUIZ…"]},
+    {"label": "Estrofe 9", "linhas": ["QUEM ME DERA SE HOUVESSE UM DECRETO"]},
+    {"label": "Estrofe 10", "linhas": ["PRA LEVAR EM CANA O INFELIZ"]},
+    {"label": "Estrofe 11", "linhas": ["QUE PROMETE E NÃO TRAZ, ÁGUA, LUZ E CONCRETO"]},
+    {"label": "Estrofe 12", "linhas": ["CONHECE MAS DESCONHECE O DIA A DIA"]},
+    {"label": "Estrofe 13", "linhas": ["DE QUEM ROMPE A ALVORADA, PRA ATURAR A BURGUESIA"]},
+    {"label": "Estrofe 14", "linhas": ["CONHECE MAS DESCONHECE O DIA A DIA"]},
+    {"label": "Estrofe 15", "linhas": ["DE QUEM ROMPE A MADRUGADA"]},
+    {"label": "Estrofe 16", "linhas": ["NO AFÃ DA BOEMIA"]},
+    {"label": "Estrofe 17", "linhas": ["QUEM ME GUIA É SANTO ANTÔNIO DE CATEGERÓ"]},
+    {"label": "Estrofe 18", "linhas": ["QUEM ME GUIA É SANTO ANTÔNIO DE CATEGERÓ"]},
+    {"label": "Estrofe 19", "linhas": ["VEM MÃE BAIANA BENZER, PRA DESATAR TODO NÓ"]},
+    {"label": "Estrofe 20", "linhas": ["VER TEU FILHO VENCER COM UM BRAÇO SÓ"]},
+    {"label": "Estrofe 21", "linhas": ["NUM MUNDO MUSICAL E SUBURBANO"]},
+    {"label": "Estrofe 22", "linhas": ["PASSEI PELA RUA URANOS, VERSEI NA TAMARINEIRA"]},
+    {"label": "Estrofe 23", "linhas": ["FOI QUANDO UM SENTIMENTO MAIS SINCERO"]},
+    {"label": "Estrofe 24", "linhas": ["VINDO DA EDGARD ROMERO"]},
+    {"label": "Estrofe 25", "linhas": ["ME LEVOU PRA MADUREIRA"]},
+    {"label": "Estrofe 26", "linhas": ["AQUELE SORRISO MEU, UM ABRAÇO TEU"]},
+    {"label": "Estrofe 27", "linhas": ["O VERDE E BRANCO AFETO."]},
+    {"label": "Estrofe 28", "linhas": ["PRAZER, POESIA MORA AQUI!"]},
+    {"label": "Estrofe 29", "linhas": ["BATIZADA LAUDENI, COGNOME BETO"]},
+    {"label": "Estrofe 30", "linhas": ["AVANTE IMPERIANO!"]},
+    {"label": "Estrofe 31", "linhas": ["MOSTRANDO A PATENTE DO TEU PAVILHÃO"]},
+    {"label": "Estrofe 32", "linhas": ["DO SAMBA SOU EXPOENTE"]},
+    {"label": "Estrofe 33", "linhas": ["POUCA COISA NÃO VAI ME JOGAR NO CHÃO"]},
+    {"label": "Estrofe 34", "linhas": ["ÊÊÊ DIZ AÊ! ÊÊÁ"]},
+    {"label": "Estrofe 35", "linhas": ["PRA PISAR NO IMPÉRIO SERRANO"]},
+    {"label": "Estrofe 36", "linhas": ["TEM QUE SER MALANDRO"]},
+    {"label": "Estrofe 37", "linhas": ["E SABER RESPEITAR!"]}
+  ],
+  "anotacoes": [
+    {
+      "id": "is25-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "TERREIRO",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "terreiro",
+      "titulo": "Terreiro",
+      "texto": ["Espaço simbólico das rodas de samba e de partido-alto, onde o improviso poético e o encontro comunitário ganham vida."]
+    },
+    {
+      "id": "is25-2",
+      "secao_idx": 6,
+      "linha_idx": 0,
+      "match": "PATICUMBUM",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Paticumbum",
+      "texto": ["Onomatopeia célebre da história do Império Serrano, remetendo à batida do samba e ao histórico enredo \"Bumbum Paticumbum Prugurundum\"."]
+    },
+    {
+      "id": "is25-3",
+      "secao_idx": 12,
+      "linha_idx": 0,
+      "match": "ALVORADA",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "alvorada",
+      "titulo": "Romper a alvorada",
+      "texto": ["O amanhecer marca o cotidiano do trabalhador suburbano que enfrenta cedo a rotina urbana."]
+    },
+    {
+      "id": "is25-4",
+      "secao_idx": 16,
+      "linha_idx": 0,
+      "match": "SANTO ANTÔNIO",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "santo-antonio",
+      "titulo": "Santo Antônio de Categeró",
+      "texto": ["Invocação ao santo negro muito cultuado no Brasil popular, associado à proteção espiritual e ao acolhimento nas dificuldades."]
+    },
+    {
+      "id": "is25-5",
+      "secao_idx": 19,
+      "linha_idx": 0,
+      "match": "UM BRAÇO SÓ",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A força de Beto Sem Braço",
+      "texto": ["Referência biográfica a Laudeni de Oliveira, que superou a amputação de um braço para se tornar um dos grandes compositores do samba carioca."]
+    },
+    {
+      "id": "is25-6",
+      "secao_idx": 21,
+      "linha_idx": 0,
+      "match": "RUA URANOS",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Rua Uranos e subúrbio",
+      "texto": ["Via tradicional da Leopoldina, ligada à memória afetiva e musical do Cacique de Ramos e da Zona Norte."]
+    },
+    {
+      "id": "is25-7",
+      "secao_idx": 28,
+      "linha_idx": 0,
+      "match": "LAUDENI, COGNOME BETO",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Nome do homenageado",
+      "texto": ["Revelação direta do nome de batismo de Beto Sem Braço, coroado como morada da poesia suburbana."]
+    }
+  ]
+}

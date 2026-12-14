@@ -1,0 +1,132 @@
+{
+  "id": "portela-1951",
+  "status": "anotado",
+  "compositores_full": "Josias e Chatim",
+  "subtitulo_editorial": "O retorno de Getúlio Vargas ao Catete celebrado na passarela portelense",
+  "resumo_curto": "Campeã do Grupo Especial em 1951 entre 23 escolas, a Portela dedicou seu enredo ao retorno de Getúlio Vargas à presidência da República, evocando leis trabalhistas, Volta Redonda e a FAB.",
+  "narrador": "Um voz popular que saúda a volta de Getúlio Vargas como o regresso bíblico do 'bom filho à casa', relembrando feitos do primeiro governo varguista.",
+  "tese_ensaio": [
+    "No Carnaval de 1951, realizado logo após a posse de Getúlio Vargas eleito pelo voto direto em outubro de 1950, a Portela levou à avenida um dos exemplos mais explícitos de encontro entre política contemporânea e samba-enredo. O próprio título, 'A volta do filho pródigo', recorre à parábola bíblica para enquadrar o retorno do ex-presidente ao Palácio do Catete.",
+    "A letra de Josias e Chatim seleciona pontos de forte apelo junto aos trabalhadores urbanos: o bordão radiofônico 'Trabalhadores do Brasil', a legislação trabalhista, a Revolução de 1930, a implantação de Volta Redonda e a criação da Força Aérea Brasileira.",
+    "Lido em contexto histórico, o samba documenta a enorme popularidade de Vargas entre setores populares cariocas no início dos anos 1950, período em que o vínculo entre o Estado e os desfiles das escolas de samba já estava consolidado."
+  ],
+  "bastidores": "Carnavalesco: Lino Manuel dos Reis. Compositores: Josias e Chatim. Direção de bateria: Adalberto Ferreira (Betinho). Casal de mestre-sala e porta-bandeira: Dodô e Manoel Bam-Bam-Bam. Presidente: Lino Manuel dos Reis.",
+  "na_avenida": [
+    "A Portela conquistou o título do Grupo Especial de 1951, superando 22 concorrentes na disputa que reuniu 23 escolas segundo a Galeria do Samba.",
+    "A escola apresentou um samba curto, direto e fortemente cadenciado, alinhado à euforia política que marcou o retorno de Vargas ao poder."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A memória de 1930 e das leis trabalhistas",
+      "resumo": "Abertura com a saudação clássica de Vargas e a lembrança da legislação trabalhista e da Revolução de 1930."
+    },
+    {
+      "numero": 2,
+      "titulo": "O retorno ao Catete",
+      "resumo": "Identificação direta de Getúlio Dornelles Vargas como o 'bom filho' que volta ao palácio presidencial."
+    },
+    {
+      "numero": 3,
+      "titulo": "Obras de soberania nacional",
+      "resumo": "Fecho exaltando a siderúrgica de Volta Redonda e a Força Aérea Brasileira como símbolos de orgulho pátrio."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Em 16 versos concisos, o samba apoia-se em rimas fáceis e sonoras em '-ou' ('falou / deixou / triunfou / voltou / deixou') e '-il' ('Brasil / anil / Brasil'). A repetição rítmica facilita o canto imediato do público e reforça a atmosfera de comício festivo em forma de samba.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1951",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1951/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1951",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1951/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Trabalhadores do Brasil",
+        "Ele falou",
+        "A lei trabalhista ele deixou",
+        "Aquele que em 30 triunfou",
+        "E se fez credor",
+        "Desse povo justiceiro",
+        "Foi Getúlio Dornelles Vargas",
+        "Esse grande brasileiro",
+        "O bom filho à casa torna",
+        "Ao Catete ele voltou",
+        "Relembrando os seus feitos",
+        "Volta Redonda deixou",
+        "Força Aérea Brasileira",
+        "Que corta esse céu de anil",
+        "Para orgulho e glória",
+        "Desse adorável Brasil"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt51-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Trabalhadores do Brasil",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Saudação emblemática",
+      "texto": [
+        "Fórmula célebre com que Getúlio Vargas abria muitos de seus discursos públicos, sobretudo nas comemorações do 1º de Maio, reforçando sua ligação simbólica com o operariado urbano."
+      ]
+    },
+    {
+      "id": "pt51-2",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "em 30 triunfou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Revolução de 1930",
+      "texto": [
+        "Referência ao movimento político-militar que encerrou a Primeira República e levou Getúlio Vargas à chefia do Governo Provisório em novembro de 1930."
+      ]
+    },
+    {
+      "id": "pt51-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Catete",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Sede da Presidência",
+      "texto": [
+        "O Palácio do Catete, no Rio de Janeiro, foi a sede do Poder Executivo federal até a inauguração de Brasília, em 1960. Em janeiro de 1951, Vargas ali tomou posse para seu novo mandato."
+      ]
+    },
+    {
+      "id": "pt51-4",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "Volta Redonda",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Siderurgia nacional",
+      "texto": [
+        "Alusão à Companhia Siderúrgica Nacional (CSN), instalada em Volta Redonda (RJ) durante o Estado Novo, marco da industrialização de base brasileira."
+      ]
+    },
+    {
+      "id": "pt51-5",
+      "secao_idx": 0,
+      "linha_idx": 12,
+      "match": "Força Aérea Brasileira",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Criação da FAB",
+      "texto": [
+        "Criada em 1941, no governo Vargas, com a unificação das aviações do Exército e da Marinha sob o Ministério da Aeronáutica."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "mocidade-independente-de-padre-miguel-1979",
+  "status": "anotado",
+  "compositores_full": "Toco e Djalma Crill",
+  "subtitulo_editorial": "O primeiro título da Mocidade em clave épica e ufanista",
+  "resumo_curto": "Campeã do Grupo Especial em 1979 com 163,0 pontos (entre 8 escolas) e 1 Estandarte de Ouro, a Mocidade Independente levou à avenida uma narrativa clássica e mítica do descobrimento do Brasil assinada por Arlindo Rodrigues.",
+  "narrador": "O poeta-sambista que convoca o povo a entoar um 'poema de amor' ao Brasil e narra a viagem de Pedro Álvares Cabral com toque mitológico.",
+  "tese_ensaio": [
+    "Em 1979, a Mocidade Independente de Padre Miguel conquistou seu primeiro campeonato do Grupo Especial com um tema clássico da tradição cívica dos desfiles: 'O descobrimento do Brasil'. A letra abre com vocabulário literário ('A musa do poeta e a lira do compositor') e assume abertamente um tom de exaltação patriótica.",
+    "A narrativa histórica das caravelas portuguesas em busca das especiarias das Índias ganha verniz fantástico quando o deus Netuno emerge na calmaria para dar 'aquele toque de magia' e conduzir Cabral à nova terra.",
+    "Na época, o desfile coroou a parceria vitoriosa entre o carnavalesco Arlindo Rodrigues e a comunidade da Zona Oeste, colocando a estrela de Padre Miguel no topo da elite do carnaval carioca."
+  ],
+  "bastidores": "Carnavalesco: Arlindo Rodrigues. Compositores: Toco e Djalma Crill. Intérprete: José da Rocha Vianna (Ney Vianna). Direção de bateria: André. Casal de mestre-sala e porta-bandeira: Soninha e Roxinho. Presidente: Osman Pereira Leite.",
+  "na_avenida": [
+    "A Mocidade Independente de Padre Miguel sagrou-se campeã do Grupo Especial de 1979 com 163,0 pontos, em disputa com outras 7 agremiações.",
+    "O desfile rendeu 1 Estandarte de Ouro à escola de Padre Miguel e entrou para a história como o primeiro título da Mocidade na elite do samba carioca."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Invocação do poeta e do Brasil",
+      "resumo": "A musa e a lira convocam o povo para participar do festival carnavalesco da Mocidade."
+    },
+    {
+      "numero": 2,
+      "titulo": "Refrão de orgulho nacional",
+      "resumo": "Declaração direta e ufanista: 'Eu me orgulho de ser brasileiro!'."
+    },
+    {
+      "numero": 3,
+      "titulo": "A viagem de Cabral e Netuno",
+      "resumo": "Partida de Portugal rumo às Índias, calmaria no mar e intervenção mágica do deus Netuno."
+    },
+    {
+      "numero": 4,
+      "titulo": "De Vera Cruz a Brasil",
+      "resumo": "Encerramento celebrando a transformação dos primeiros nomes coloniais no gigante chamado Brasil."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba apresenta dicção grandiloquente e direta, típica dos enredos cívico-históricos da década de 1970. O refrão central funciona como grito de afirmação coletiva, enquanto a terceira estrofe combina dados escolares da navegação portuguesa com o imaginário mitológico de Netuno.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Mocidade 1979",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/mocidade-independente-de-padre-miguel/1979/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1979",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1979/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Mocidade Independente",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mocidade#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "A musa do poeta e a lira do compositor",
+        "Estão aqui de novo convocando o povo",
+        "Para entoar um poema de amor",
+        "Brasil, Brasil, avante meu Brasil",
+        "Vem participar do festival...",
+        "Que a Mocidade Independente",
+        "Apresenta nesse carnaval..."
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "De peito aberto",
+        "É que eu falo ao mundo inteiro",
+        "Eu me orgulho de ser brasileiro!"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Saiu de Portugal com destino as Índias",
+        "Cabral, comandando as caravelas,",
+        "Ia fazer a transação...",
+        "Com o cravo e a canela...",
+        "E de repente o mar transformou-se em calmaria",
+        "Mas deus Netuno apareceu,",
+        "Dando aquele toque de magia,",
+        "E uma nova terra Cabral descobria,"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Vera Cruz, Santa Cruz",
+        "Aquele navegante descobriu",
+        "E depois se transformou",
+        "Nesse gigante que hoje se chama Brasil"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "mi79-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "musa do poeta",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Tom clássico de invocação",
+      "texto": [
+        "Abertura em estilo elevado que remete à tradição épica e poética, convocando o público para o desfile."
+      ]
+    },
+    {
+      "id": "mi79-2",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Mocidade Independente",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Autoapresentação da Mocidade",
+      "texto": [
+        "A escola assume a condução do 'festival' carnavalesco em um ano histórico que lhe rendeu seu primeiro título na elite."
+      ]
+    },
+    {
+      "id": "mi79-3",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Eu me orgulho de ser brasileiro!",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Clima ufanista",
+      "texto": [
+        "Verso direto de exaltação nacional, refletindo o espírito cívico frequente em enredos históricos da década de 1970."
+      ]
+    },
+    {
+      "id": "mi79-4",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "cravo e a canela",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Comércio de especiarias",
+      "texto": [
+        "Alusão ao objetivo mercantil das expedições marítimas portuguesas rumo às Índias no final do século XV e início do XVI."
+      ]
+    },
+    {
+      "id": "mi79-5",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "repente",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Repente",
+      "texto": [
+        "Na letra, a palavra aparece na locução adverbial 'de repente' marcando a mudança súbita do mar para a calmaria; o termo integra também o glossário de tradições poéticas brasileiras."
+      ],
+      "glossario_id": "repente"
+    },
+    {
+      "id": "mi79-6",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "deus Netuno",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Intervenção mitológica",
+      "texto": [
+        "A presença de Netuno, deus romano dos mares, introduz uma leitura fabular e alegórica da navegação de Cabral."
+      ]
+    },
+    {
+      "id": "mi79-7",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Vera Cruz, Santa Cruz",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Primeiros nomes coloniais",
+      "texto": [
+        "Referência às designações iniciais dadas pelos portugueses às terras recém-alcançadas antes da consolidação do nome Brasil."
+      ]
+    }
+  ]
+}

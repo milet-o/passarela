@@ -1,0 +1,165 @@
+{
+  "id": "academicos-de-niteroi-2025",
+  "status": "anotado",
+  "compositores_full": "Totonho, Julio Pagé, Osmar Fernandes, Gabriel Machado, Mano Gaspar, Marcelinho Santos, Romeu d'Malandro, Edu Casa Leme, Soares do Cavaco e Flavinho Avellar",
+  "subtitulo_editorial": "O forró, as quadrilhas e a fé junina que deram o título da Série Ouro à Acadêmicos de Niterói",
+  "resumo_curto": "Campeã da Série Ouro 2025 com 269,5 pontos (1º lugar entre 16 escolas), a Acadêmicos de Niterói celebrou as raízes populares, musicais e religiosas das festas juninas no Brasil.",
+  "narrador": "Um quadrilheiro e devoto junino que saúda a lua, a fogueira e os santos de junho enquanto conduz a festa nordestina pela avenida.",
+  "tese_ensaio": [
+    "Com o enredo \"Vixe Maria\", a Acadêmicos de Niterói apostou numa das manifestações culturais mais capilarizadas do país: o ciclo junino. Em vez de limitar o tema a um recorte geográfico único, a escola costurou as origens europeias da tradição, o encontro com o imaginário popular brasileiro e a consolidação do São João como celebração de identidade, dança e religiosidade.",
+    "A letra acompanha essa travessia com fluidez narrativa. Parte da imagem da lua e da fogueira, evoca os acordes populares da sanfona e chega ao cotidiano das festas de rua, com xadrez, palha, arrasta-pé e quadrilhas. Ao nomear Santo Antônio, São Pedro, São José e \"Padim ciço\", o samba ancora a festa no campo da fé cotidiana, onde o pedido amoroso e a proteção do sertão convivem com a alegria coletiva.",
+    "Na condição de escola campeã da Série Ouro em 2025, a Niterói transformou um tema solar e afetivo em espetáculo competitivo. O título com 269,5 pontos consolidou o encontro entre comunicação direta com o público e rigor plástico na Marquês de Sapucaí."
+  ],
+  "bastidores": "Carnavalesco: Tiago Martins. Compositores: Totonho, Julio Pagé, Osmar Fernandes, Gabriel Machado, Mano Gaspar, Marcelinho Santos, Romeu d'Malandro, Edu Casa Leme, Soares do Cavaco e Flavinho Avellar. Direção de bateria: Demétrius Luiz. Casal de mestre-sala e porta-bandeira: João Oliveira e Duda Martins. Presidente: Hugo Júnior.",
+  "na_avenida": [
+    "A Acadêmicos de Niterói sagrou-se campeã da Série Ouro 2025, terminando em 1º lugar entre 16 agremiações com 269,5 pontos.",
+    "A escola gabaritou seis dos oito quesitos registrados no briefing: Alegorias e Adereços, Comissão de Frente, Enredo, Samba-enredo, Fantasias e Bateria (todos com 10,0). As únicas perdas registradas foram em Harmonia (9,95) e Evolução (9,9)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A lua, a fogueira e a boa nova",
+      "resumo": "Abertura cósmica e religiosa que evoca a lua branqueada, o herdeiro de Isabel e a chegada da tradição ao Brasil."
+    },
+    {
+      "numero": 2,
+      "titulo": "Sanfona, xadrez e arrasta-pé",
+      "resumo": "Celebração dos elementos musicais, visuais e coreográficos que dão forma ao São João brasileiro."
+    },
+    {
+      "numero": 3,
+      "titulo": "Os santos e a fé junina",
+      "resumo": "Invocação de Santo Antônio, \"Padim ciço\", São Pedro e São José como pilares devocionais do ciclo de junho."
+    },
+    {
+      "numero": 4,
+      "titulo": "Vixe Maria na avenida",
+      "resumo": "Refrão e encerramento que fundem Niterói, forró, cultura nordestina e a dança da quadrilha."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba privilegia a leveza rítmica e a imediata identificação popular. Versos curtos, léxico junino direto (sanfona, fogueira, xadrez, palha, arrasta-pé, quadrilha) e a exclamação \"Vixe Maria\" constroem um canto de fácil assimilação na avenida, reforçado pelo gabarito 10,0 no quesito Samba-enredo.",
+  "fontes": [
+    {
+      "label": "Sambario — Acadêmicos de Niterói 2025",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=niteroi2025"
+    },
+    {
+      "label": "Sambario — Acervo Acadêmicos de Niterói",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=acadniteroi#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Série Ouro 2025",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {"label": "Estrofe 1", "linhas": ["A lua branqueada alumia"]},
+    {"label": "Estrofe 2", "linhas": ["Sob a luz traz a magia"]},
+    {"label": "Estrofe 3", "linhas": ["Pra enfeitar um lindo céu"]},
+    {"label": "Estrofe 4", "linhas": ["Teria a Europa como lar"]},
+    {"label": "Estrofe 5", "linhas": ["Ou viera revelar"]},
+    {"label": "Estrofe 6", "linhas": ["O herdeiro de Isabel"]},
+    {"label": "Estrofe 7", "linhas": ["Balancê de fogo"]},
+    {"label": "Estrofe 8", "linhas": ["É fogueira de festeiro"]},
+    {"label": "Estrofe 9", "linhas": ["Dá a vida por luzeiro"]},
+    {"label": "Estrofe 10", "linhas": ["Anuncia a voz divina"]},
+    {"label": "Estrofe 11", "linhas": ["Do velho mundo a boa nova introduziu"]},
+    {"label": "Estrofe 12", "linhas": ["Os acordes populares que incendeiam o Brasil"]},
+    {"label": "Estrofe 13", "linhas": ["Toca a sanfona, sou raiz caipira"]},
+    {"label": "Estrofe 14", "linhas": ["A cultura que inspira o maior São João"]},
+    {"label": "Estrofe 15", "linhas": ["Xadrez e palha que veste homem, mulher"]},
+    {"label": "Estrofe 16", "linhas": ["Vai passar na avenida"]},
+    {"label": "Estrofe 17", "linhas": ["A festa do arrasta-pé"]},
+    {"label": "Estrofe 18", "linhas": ["Explodem cores e sabores dessa terra"]},
+    {"label": "Estrofe 19", "linhas": ["Alimentam de folclore e percorrem o país"]},
+    {"label": "Estrofe 20", "linhas": ["São tradições que vestem nobres brasileiros"]},
+    {"label": "Estrofe 21", "linhas": ["Somos todos quadrilheiros a honrar nossa matriz"]},
+    {"label": "Estrofe 22", "linhas": ["Santo Antônio dê meu par"]},
+    {"label": "Estrofe 23", "linhas": ["\"Padim ciço\", estou de pé"]},
+    {"label": "Estrofe 24", "linhas": ["É São Pedro o pai do tempo"]},
+    {"label": "Estrofe 25", "linhas": ["Guia o povo São José"]},
+    {"label": "Estrofe 26", "linhas": ["Eis o que vem de berço"]},
+    {"label": "Estrofe 27", "linhas": ["Devoção à fé junina"]},
+    {"label": "Estrofe 28", "linhas": ["Visto amor e saio à rua"]},
+    {"label": "Estrofe 29", "linhas": ["Pra viver a minha sina"]},
+    {"label": "Estrofe 30", "linhas": ["Vixe Maria é chegada nossa hora"]},
+    {"label": "Estrofe 31", "linhas": ["Em Niterói é forró corpo de mola"]},
+    {"label": "Estrofe 32", "linhas": ["Céu de estrelas, chão de gente nordestina"]},
+    {"label": "Estrofe 33", "linhas": ["Dança quadrilha, segura a saia menina"]}
+  ],
+  "anotacoes": [
+    {
+      "id": "an25-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "lua branqueada",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Abertura noturna do São João",
+      "texto": ["A imagem da lua clareando a noite abre o samba em registro lírico, remetendo às festas ao ar livre iluminadas pelo céu e pelas fogueiras de junho."]
+    },
+    {
+      "id": "an25-2",
+      "secao_idx": 5,
+      "linha_idx": 0,
+      "match": "O herdeiro de Isabel",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "São João Batista na tradição cristã",
+      "texto": ["Referência a João Batista, filho de Isabel e Zacarias, figura bíblica associada à origem religiosa das festas de São João celebradas em junho."]
+    },
+    {
+      "id": "an25-3",
+      "secao_idx": 12,
+      "linha_idx": 0,
+      "match": "Toca a sanfona",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O som da sanfona",
+      "texto": ["A sanfona funciona como emblema sonoro do forró e da cultura popular junina, articulando a ponte entre a raiz caipira e a festa nordestina."]
+    },
+    {
+      "id": "an25-4",
+      "secao_idx": 13,
+      "linha_idx": 0,
+      "match": "o maior São João",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Grandeza das festas juninas",
+      "texto": ["O verso evoca a dimensão monumental que o São João assumiu no Brasil, especialmente no Nordeste, combinando arraiais comunitários, música e turismo cultural."]
+    },
+    {
+      "id": "an25-5",
+      "secao_idx": 21,
+      "linha_idx": 0,
+      "match": "Santo Antônio",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "santo-antonio",
+      "titulo": "Santo Antônio",
+      "texto": ["Conhecido popularmente como o santo casamenteiro, Santo Antônio abre o ciclo junino em 13 de junho e é invocado no verso como quem dá o par na dança e na vida."]
+    },
+    {
+      "id": "an25-6",
+      "secao_idx": 22,
+      "linha_idx": 0,
+      "match": "Padim ciço",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "padim-cico",
+      "titulo": "Padim Ciço",
+      "texto": ["Referência devocional ao Padre Cícero Romão Batista, figura central da religiosidade popular nordestina e de romarias no sertão."]
+    },
+    {
+      "id": "an25-7",
+      "secao_idx": 29,
+      "linha_idx": 0,
+      "match": "Vixe Maria",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Expressão-título do enredo",
+      "texto": ["A interjeição nordestina que batiza o enredo sintetiza espanto, emoção e fervor popular, abrindo o trecho final dedicado ao forró e à quadrilha em Niterói."]
+    }
+  ]
+}

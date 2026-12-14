@@ -1,0 +1,182 @@
+{
+  "id": "estacao-primeira-de-mangueira-1960",
+  "status": "anotado",
+  "compositores_full": "Hélio Turco, Pelado e Cícero",
+  "subtitulo_editorial": "Da Praça Onze ao Municipal: a consagração do samba segundo a Mangueira",
+  "resumo_curto": "Campeã do Grupo Especial de 1960 (1º lugar entre 12 escolas, com 98,0 pontos), a Mangueira celebrou a trajetória histórica e a projeção internacional do próprio samba.",
+  "narrador": "Um devoto do samba que se dirige diretamente ao gênero personificado, celebrando sua origem popular e sua conquista de prestígio.",
+  "tese_ensaio": [
+    "No célebre Carnaval de 1960, a Estação Primeira de Mangueira optou pela metalinguagem: em vez de contar um capítulo da história oficial, cantou a glória do próprio samba. A letra de Hélio Turco, Pelado e Cícero apresenta o gênero como \"melodia divina\" que desce da colina e se impõe como patrimônio cultural do Brasil.",
+    "O percurso traçado pela escola evoca marcos afetivos e urbanos da memória carnavalesca carioca: a Praça Onze de outrora, o colorido das fantasias, as batucadas antigas e o nome de Sinhô, figura emblemática do primeiro samba carioca. Em seguida, o enredo destaca a ascensão social do ritmo ao cruzar a fronteira simbólica do Theatro Municipal.",
+    "O desfecho projeta o samba para além das fronteiras nacionais, celebrando sua recepção em \"platéias estrangeiras\". Assim, a Mangueira reafirma o papel das escolas de samba não apenas como entretenimento de rua, mas como vetores de arte brasileira reconhecida no mundo."
+  ],
+  "bastidores": "Compositores: Hélio Turco, Pelado e Cícero. Intérprete: José Bispo Clementino dos Santos (Jamelão). Direção de bateria: Waldomiro. Casal de mestre-sala e porta-bandeira: Neide e Delegado. Presidente: Roberto Paulino.",
+  "na_avenida": [
+    "A Mangueira conquistou o 1º lugar entre 12 agremiações no Grupo Especial de 1960, somando 98,0 pontos segundo a Galeria do Samba, num ano marcado pelo resultado histórico na elite carioca.",
+    "Na voz de Jamelão e com Neide e Delegado defendendo o pavilhão, a escola fez do próprio samba o grande enredo campeão. O Estandarte de Ouro ainda não existia em 1960."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O samba da colina",
+      "resumo": "Abertura em louvor ao samba como expressão divina e autêntica nascida no morro."
+    },
+    {
+      "numero": 2,
+      "titulo": "Memória da Praça Onze",
+      "resumo": "Evocação das antigas batucadas, das fantasias e da figura de Sinhô."
+    },
+    {
+      "numero": 3,
+      "titulo": "O reinado da folia",
+      "resumo": "Pequeno intermezzo que celebra a soberania do samba sobre a alegria carnavalesca."
+    },
+    {
+      "numero": 4,
+      "titulo": "Do Municipal ao mundo",
+      "resumo": "Rei Momo, as escolas de samba, a entrada no Theatro Municipal e a conquista de plateias estrangeiras."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba tem construção lírica enxuta e musicalidade fluente, tratando o samba como interlocutor íntimo (\"Tu és mais empolgante\"). A progressão espacial — colina, Praça Onze, Municipal, terras distantes — dá clareza cinematográfica ao enredo.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Estação Primeira de Mangueira 1960",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/1960/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval de 1960",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1960/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Estação Primeira de Mangueira",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Samba, melodia divina",
+        "Tu és mais empolgante",
+        "Quando vens da colina",
+        "Samba original, és verdadeiro",
+        "Orgulho do folclore brasileiro"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "O teu limiar de vitórias",
+        "Foi na Praça Onze de outrora",
+        "Das lindas fantasias",
+        "Que cenário multicor",
+        "Das velhas batucadas",
+        "E do saudoso Sinhô"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Oh! que reinado do orgia",
+        "Onde o samba imperava",
+        "Matizando alegrias"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Rei Momo e as escolas de samba",
+        "Deram mais esplendor",
+        "Ao nosso carnaval",
+        "E o samba fascinante",
+        "Ingressava no Municipal",
+        "Sua epopéia triunfante",
+        "Atingiu terras bem distantes"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Não encontrando fronteiras",
+        "O samba conquistou",
+        "Platéias estrangeiras"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "mg60-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "colina",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Samba nascido no morro",
+      "texto": [
+        "\"Colina\" evoca o Morro de Mangueira e os demais morros cariocas, consagrando a origem popular e comunitária do samba cantado pela Estação Primeira."
+      ]
+    },
+    {
+      "id": "mg60-2",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Praça Onze",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Palco fundador das escolas",
+      "texto": [
+        "Antes da reforma urbana dos anos 1940 que abriu a Avenida Presidente Vargas, a Praça Onze foi o coração dos desfiles e das batucadas que deram origem às escolas de samba."
+      ]
+    },
+    {
+      "id": "mg60-3",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "Sinhô",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "José Barbosa da Silva, o Sinhô",
+      "texto": [
+        "Conhecido como o \"Rei do Samba\" nos anos 1920, Sinhô (1888–1930) foi um dos principais compositores a consolidar o samba urbano no Rio de Janeiro."
+      ]
+    },
+    {
+      "id": "mg60-4",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Rei Momo",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "rei-momo",
+      "titulo": "Rei Momo",
+      "texto": [
+        "Monarca simbólico do Carnaval carioca, que recebe a chave da cidade para abrir oficialmente os festejos. Na letra, divide com as escolas o papel de engrandecer a folia."
+      ]
+    },
+    {
+      "id": "mg60-5",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "Municipal",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A entrada no Theatro Municipal",
+      "texto": [
+        "A menção ao Theatro Municipal simboliza a legitimação do samba nos espaços da elite cultural carioca, saindo dos salões populares para o palco mais nobre da cidade."
+      ]
+    },
+    {
+      "id": "mg60-6",
+      "secao_idx": 4,
+      "linha_idx": 2,
+      "match": "Platéias estrangeiras",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Projeção internacional",
+      "texto": [
+        "O fecho aponta para a circulação da música popular brasileira no exterior, reafirmando o samba como expressão artística capaz de romper fronteiras geográficas."
+      ]
+    }
+  ]
+}

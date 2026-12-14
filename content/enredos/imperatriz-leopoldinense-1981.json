@@ -1,0 +1,189 @@
+{
+  "id": "imperatriz-leopoldinense-1981",
+  "status": "anotado",
+  "compositores_full": "Gibi, Serjão e Zé Catimba",
+  "subtitulo_editorial": "O bicampeonato da Imperatriz em louvor a Lamartine Babo",
+  "resumo_curto": "Campeã do Grupo Especial em 1981 com 167,0 pontos (entre 10 escolas) e 1 Estandarte de Ouro, a Imperatriz Leopoldinense celebrou o repertório imortal de Lamartine Babo sob direção de Arlindo Rodrigues.",
+  "narrador": "Um folião apaixonado que assume a voz coletiva do 'povão' e percorre as marchinhas clássicas de Lamartine Babo num carnaval que não deveria ter fim.",
+  "tese_ensaio": [
+    "No ano seguinte ao seu primeiro título, a Imperatriz Leopoldinense apostou na força da canção popular brasileira para homenagear Lamartine Babo — o 'Lalá'. Em vez de uma biografia cronológica, o samba de Gibi, Serjão e Zé Catimba constrói um mosaico afetivo tecido a partir dos próprios versos e imagens das marchinhas do compositor.",
+    "A homenagem funciona como metalinguagem carnavalesca: ao citar 'O teu cabelo não nega', 'Linda morena' e o universo das serpentinas, dominós e colombinas, a escola devolve ao povo da rua o repertório que já moldava a memória do carnaval carioca.",
+    "A direção de Arlindo Rodrigues somada ao canto potente de Dominguinhos do Estácio reforçou a veia comunicativa do enredo, garantindo à agremiação de Ramos seu segundo campeonato consecutivo no Grupo Especial."
+  ],
+  "bastidores": "Carnavalesco: Arlindo Rodrigues. Compositores: Gibi, Serjão e Zé Catimba. Intérprete: Domingos da Costa Ferreira (Dominguinhos do Estácio). Direção de bateria: Alberto Guimarães (Beto). Presidente: Luiz Pacheco Drumond.",
+  "na_avenida": [
+    "A Imperatriz Leopoldinense conquistou o título do Grupo Especial de 1981 com 167,0 pontos, à frente de outras 9 escolas participantes.",
+    "O desfile rendeu ainda 1 Estandarte de Ouro à agremiação, consolidando o bicampeonato consecutivo (1980–1981) sob o comando carnavalesco de Arlindo Rodrigues."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Palco iluminado para Lalá",
+      "resumo": "Abertura celebrando a imortalidade de Lamartine Babo e o protagonismo do povão na avenida."
+    },
+    {
+      "numero": 2,
+      "titulo": "Eco de 'O teu cabelo não nega'",
+      "resumo": "Refrão direto que evoca o nome de Lamartine e a marchinha-título do enredo."
+    },
+    {
+      "numero": 3,
+      "titulo": "O trem da alegria",
+      "resumo": "Passagem breve e eufórica afirmando o desejo de felicidade contínua."
+    },
+    {
+      "numero": 4,
+      "titulo": "Linda morena e o sonho sem fim",
+      "resumo": "Encerramento lírico povoado por serpentinas, dominós e colombinas."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Curto, ligeiro e extremamente cantável, o samba parece herdar a leveza das próprias marchinhas que homenageia. As repetições 'Só da Lalá' e 'Lá, lá, lá lá, Lamartine' criam um efeito imediato de refrão de salão, enquanto a enumeração final ('Sonhar, sorrir / Cantar, sambar / E nunca mais ter fim') entrega um desfecho em crescendo.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Imperatriz 1981",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/1981/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1981",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1981/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Imperatriz Leopoldinense",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperatriz#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Neste palco iluminado",
+        "Só da Lalá",
+        "És presente, imortal",
+        "Só da Lalá",
+        "Nossa escola se encanta",
+        "O povão se agiganta",
+        "É dono do carnaval"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Lá, lá, lá lá, Lamartine",
+        "Lá, lá, lá,lá, Lamartine",
+        "Em teu cabelo não nega",
+        "Um grande amor se apega",
+        "Musa divinal"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Eu vou embora",
+        "Vou no trem da alegria",
+        "Ser feliz um dia",
+        "Todo dia é dia"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Linda morena",
+        "Com serpentinas enrolando foliões",
+        "Dominós e colombinas",
+        "Envolvendo corações",
+        "Quem dera",
+        "Que a vida fosse assim",
+        "Sonhar, sorrir",
+        "Cantar, sambar",
+        "E nunca mais ter fim"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "il81-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Lalá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Lalá (Lamartine Babo)",
+      "texto": [
+        "Apelido carinhoso de Lamartine Babo, um dos maiores autores de marchinhas carnavalescas do Brasil e homenageado central do enredo da Imperatriz."
+      ]
+    },
+    {
+      "id": "il81-2",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "O povão se agiganta",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Protagonismo popular",
+      "texto": [
+        "O verso desloca a celebração do palco para a multidão, afirmando o povo como verdadeiro dono do carnaval."
+      ]
+    },
+    {
+      "id": "il81-3",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Lá, lá, lá lá, Lamartine",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Aliteração musical",
+      "texto": [
+        "A repetição silábica 'lá, lá, lá' brinca com o apelido 'Lalá' e reforça o caráter leve e cantável de marchinha."
+      ]
+    },
+    {
+      "id": "il81-4",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "teu cabelo não nega",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Marchinha-título",
+      "texto": [
+        "Citação direta à célebre marchinha associada ao repertório de Lamartine Babo e que batiza o enredo campeão de 1981."
+      ]
+    },
+    {
+      "id": "il81-5",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "trem da alegria",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O trem da alegria",
+      "texto": [
+        "Metáfora clássica da euforia carnavalesca que embarca o folião na promessa de felicidade sem interrupções."
+      ]
+    },
+    {
+      "id": "il81-6",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Linda morena",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Linda morena",
+      "texto": [
+        "Referência à famosa marchinha de Lamartine Babo, reincorporada aqui como abertura do quadro final de nostalgia carnavalesca."
+      ]
+    },
+    {
+      "id": "il81-7",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Dominós e colombinas",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Dominós e colombinas",
+      "texto": [
+        "Fantasias tradicionais dos antigos bailes e carnavais de rua do Rio, evocadas para compor o imaginário romântico da festa."
+      ]
+    }
+  ]
+}

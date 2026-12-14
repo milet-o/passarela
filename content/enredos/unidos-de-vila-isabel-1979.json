@@ -1,0 +1,166 @@
+{
+  "id": "unidos-de-vila-isabel-1979",
+  "status": "anotado",
+  "compositores_full": "Rodolfo de Souza, Tião Grande, Luiz Carlos da Vila e Jonas Rodrigues",
+  "subtitulo_editorial": "O glamour da noite carioca e dos shows de Carlos Machado na Vila",
+  "resumo_curto": "Campeã em 1979 com 163,0 pontos (entre 8 escolas, sem Estandartes de Ouro), a Unidos de Vila Isabel celebrou a boemia elegante e os espetáculos de Carlos Machado com um clássico samba assinado por Luiz Carlos da Vila e parceiros.",
+  "narrador": "O próprio mestre de cerimônias e rei da noite — Carlos Machado — que relembra palcos, cassinos, cabarés e parceiros ilustres sob o 'feitiço da Vila'.",
+  "tese_ensaio": [
+    "Homenagear Carlos Machado, o 'Rei da Noite' carioca, permitiu à Unidos de Vila Isabel reunir duas tradições caras à sua identidade: a elegância boêmia dos salões e a malícia criativa da canção popular. O samba percorre os 'dourados anos' dos cassinos, cafés e cabarés com brilho e leveza.",
+    "Um dos trunfos do texto é a evocação afetiva dos grandes nomes da música brasileira — Noel Rosa, Chico e Lamartine Babo ('Lalá') —, inserindo o espetáculo de revista numa linhagem histórica do samba do Rio.",
+    "A menção às 'Graças do Bonfim' e às baianas de sandálias prateadas e turbantes de cetim traz um acento estilizado e teatral à cultura baiana, culminando na imagem solar do amanhecer carioca embalado por clarins em fá."
+  ],
+  "bastidores": "Carnavalescos: Fernando Costa e Sílvio Cunha. Compositores: Rodolfo de Souza, Tião Grande, Luiz Carlos da Vila e Jonas Rodrigues. Intérprete: Marcos Moran. Presidente: Paulo Brasão.",
+  "na_avenida": [
+    "A Unidos de Vila Isabel conquistou o 1º lugar na sua disputa de 1979 com 163,0 pontos entre 8 escolas participantes.",
+    "Mesmo sem levar Estandartes de Ouro na edição, o samba 'Os Dourados Anos de Carlos Machado' permanece como um dos mais elegantes e relembrados da agremiação azul e branca."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Bela época e glamour",
+      "resumo": "Evocação do luxo, da malícia e dos shows luxuosos que marcaram a era de ouro."
+    },
+    {
+      "numero": 2,
+      "titulo": "Oba oba e boemia",
+      "resumo": "Chegada do rei da noite em meio a cassinos, cafés, cabarés e lembrança de Noel, Chico e Lalá."
+    },
+    {
+      "numero": 3,
+      "titulo": "As Graças do Bonfim",
+      "resumo": "Releitura estilizada e teatral da Bahia com baianas de turbantes de cetim."
+    },
+    {
+      "numero": 4,
+      "titulo": "O Rio amanheceu cantando",
+      "resumo": "Desfecho eufórico em bis saudando a alvorada carioca ao som de clarins em fá."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinado por um time que inclui Luiz Carlos da Vila, o samba brilha pela melodia sofisticada e pelas rimas musicais e esfuziantes. O refrão 'Oba oba' entrega alegria imediata de teatro de revista, enquanto o bis final ('O Rio amanheceu cantando / Clarins em fá') encerra a narrativa com sensação de apoteose luminosa.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Vila Isabel 1979",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-de-vila-isabel/1979/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1979",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1979/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Vila Isabel",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=vilaisabel#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Bela época",
+        "Com o luxo e a arte a sorrir",
+        "A malícia retratada",
+        "Na elegância do vestir",
+        "Eram festas",
+        "Cada show um obra de amor",
+        "Era um festival de cores",
+        "E poesia, que esplendor",
+        "Oba oba, com o feitiço da Vila eu cheguei",
+        "Oba oba chegou o rei",
+        "Vim mostrar a alegria",
+        "Da boemia, cassinos e cafés",
+        "A mulata que fascina",
+        "Carnavais e cabarés",
+        "Lembro Noel, Chico e Lalá)",
+        "Pierrots e colombinas) BIS",
+        "E a platéia a delirar)",
+        "Fiz da noite o meu reinado",
+        "O meu mundo encantado",
+        "Iluminei",
+        "Palcos e lugares que passei",
+        "E a Bahia decantei",
+        "Nas \"Graças do Bonfim\"",
+        "Baianas enfeitadas",
+        "De sandálias prateadas",
+        "E turbantes de cetim",
+        "O Rio amanheceu cantando lá lá lá)",
+        "O Rio amanheceu cantando) BIS",
+        "Clarins em fá)"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vi79-1",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "feitiço da Vila",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Feitiço da Vila",
+      "texto": [
+        "Alusão direta ao célebre samba de Noel Rosa e Vadico e ao próprio bairro de Vila Isabel, selando a identidade da agremiação."
+      ]
+    },
+    {
+      "id": "vi79-2",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "chegou o rei",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O Rei da Noite",
+      "texto": [
+        "Referência a Carlos Machado, grande produtor de shows musicais e teatro de revista no Rio de Janeiro, conhecido como o 'Rei da Noite'."
+      ]
+    },
+    {
+      "id": "vi79-3",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "cassinos e cafés",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A noite carioca dos anos dourados",
+      "texto": [
+        "Os cassinos, cafés e cabarés compõem o cenário boêmio onde floresceram os grandes espetáculos musicais produzidos por Carlos Machado."
+      ]
+    },
+    {
+      "id": "vi79-4",
+      "secao_idx": 0,
+      "linha_idx": 14,
+      "match": "Noel, Chico e Lalá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Mestres da música popular",
+      "texto": [
+        "Tributo a Noel Rosa, Chico (referência a nomes ligados à canção carioca da época) e Lamartine Babo ('Lalá'), pilares da trilha sonora homenageada."
+      ]
+    },
+    {
+      "id": "vi79-5",
+      "secao_idx": 0,
+      "linha_idx": 22,
+      "match": "Graças do Bonfim",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Graças do Bonfim",
+      "texto": [
+        "Citação ao universo simbólico do Senhor do Bonfim na Bahia, reinterpretado sob a estética glamourosa dos palcos de revista."
+      ]
+    },
+    {
+      "id": "vi79-6",
+      "secao_idx": 0,
+      "linha_idx": 28,
+      "match": "Clarins em fá",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Clarins em fá",
+      "texto": [
+        "Imagem sonora de encerramento que evoca fanfarra e alvorada festiva, coroando o clima teatral do samba."
+      ]
+    }
+  ]
+}

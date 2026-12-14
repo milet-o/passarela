@@ -1,0 +1,185 @@
+{
+  "id": "imperio-serrano-1960",
+  "status": "anotado",
+  "compositores_full": "Silas de Oliveira e Mano Décio",
+  "subtitulo_editorial": "O desfile épico da história militar do Império na dupla Silas e Mano Décio",
+  "resumo_curto": "Campeão na elite do Carnaval carioca de 1960 (1º lugar entre 12 escolas, com 78,0 pontos), o Império Serrano consagrou \"Medalhas e brasões\" sob a assinatura de Silas de Oliveira e Mano Décio.",
+  "narrador": "Um cronista cívico que conduz a escola como um desfile solene de episódios e heróis militares do Império brasileiro.",
+  "tese_ensaio": [
+    "Em 1960, Silas de Oliveira e Mano Décio da Viola reafirmaram a vocação grandiosa e historiográfica do Império Serrano ao transformar a história militar do Brasil em um cortejo de \"medalhas e brasões\". O samba se insere na linhagem dos grandes épicos patrióticos da escola de Madureira, unindo solene respeito cívico e fôlego melódico.",
+    "A narrativa articula Exército e Marinha em uma galeria precisa de nomes e batalhas: Caxias, Marcílio Dias, Barroso e Tamandaré dividem a cena com as campanhas de Curuzu, Riachuelo e Paissandu, episódios centrais da Guerra do Paraguai na memória oficial oitocentista.",
+    "No encerramento, a figura de \"Sua majestade, nosso querido Imperador\" sela o enredo com a condecoração dos heróis, devolvendo ao título \"Medalhas e brasões\" seu sentido concreto e cerimonial."
+  ],
+  "bastidores": "Compositores: Silas de Oliveira e Mano Décio. Direção de bateria: José dos Pratos. Presidente: Eloi Antero Dias.",
+  "na_avenida": [
+    "No Carnaval de 1960, o Império Serrano conquistou o 1º lugar entre 12 escolas na elite do Carnaval carioca, somando 78,0 pontos segundo a apuração registrada na Galeria do Samba.",
+    "Embora alguns bancos cataloguem o registro fora do rótulo atual, trata-se de um título conquistado na divisão principal da folia carioca, anterior à criação do Estandarte de Ouro."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Cenário de medalhas e brasões",
+      "resumo": "Abertura panorâmica que apresenta a história militar como vitrine de glórias nacionais."
+    },
+    {
+      "numero": 2,
+      "titulo": "Heróis do Exército e da Marinha",
+      "resumo": "Evocação de Caxias, Marcílio Dias, Barroso e Tamandaré."
+    },
+    {
+      "numero": 3,
+      "titulo": "Batalhas e condecoração imperial",
+      "resumo": "Menção a Curuzu, Riachuelo e Paissandu, encerrada pela entrega de condecorações pelo Imperador."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinada por Silas de Oliveira e Mano Décio, a letra combina dicção solene e cadência marcante, encadeando rimas em \"-ões\", \"-ou\" e \"-órias\" para dar sensação de marcha festiva até a vocalização final (\"Lá... Lá... Lá... Lá...\").",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Império Serrano 1960",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperio-serrano/1960/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval de 1960",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1960/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Império Serrano",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperioserrano#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Esta brilhante página",
+        "Da nossa história militar",
+        "É um lindo cenário",
+        "De ilustrações",
+        "Que glorificaram",
+        "Os nossos rincões",
+        "Onde desfilaram",
+        "Medalhas e Brasões",
+        "Que glorificaram",
+        "Seus filhos varonis",
+        "São fatos da nossa história",
+        "Que deram glórias ao nosso país"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "A coragem de Caxias",
+        "O exército glorificou",
+        "A bravura de Marcílio Dias",
+        "A marinha consagrou",
+        "Num predomínio de fé",
+        "Exaltamos Barroso",
+        "E o bravo Tamandaré"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Ao finalizar essa história",
+        "Narramos as batalhas meritórias",
+        "Curuzu, Riachuelo e Paissandu",
+        "Tiveram muita expressividade",
+        "Em suas vitórias",
+        "Sua majestade",
+        "Nosso querido Imperador",
+        "Orgulhosamente",
+        "Nossos heróis",
+        "Condecorou",
+        "Lá... Lá... Lá... Lá...",
+        "Brasil, oh meu querido Brasil"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "is60-1",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Medalhas e Brasões",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Emblemas da heráldica militar",
+      "texto": [
+        "A imagem central do enredo sintetiza a estética imperial das condecorações e insígnias, que também forneciam forte apelo visual para alegorias e fantasias."
+      ]
+    },
+    {
+      "id": "is60-2",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Caxias",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Duque de Caxias",
+      "texto": [
+        "Luís Alves de Lima e Silva (1803–1880), patrono do Exército brasileiro e figura recorrente no repertório histórico do Império Serrano."
+      ]
+    },
+    {
+      "id": "is60-3",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Marcílio Dias",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O marinheiro Marcílio Dias",
+      "texto": [
+        "Imperial-marinheiro negro que se tornou herói da Marinha brasileira na Batalha Naval do Riachuelo (1865), durante a Guerra do Paraguai."
+      ]
+    },
+    {
+      "id": "is60-4",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "Barroso",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Almirante Barroso",
+      "texto": [
+        "Francisco Manoel Barroso da Silva, comandante da esquadra brasileira na Batalha do Riachuelo, agraciado com o título de Barão do Amazonas."
+      ]
+    },
+    {
+      "id": "is60-5",
+      "secao_idx": 1,
+      "linha_idx": 6,
+      "match": "Tamandaré",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Marquês de Tamandaré",
+      "texto": [
+        "Joaquim Marques Lisboa (1807–1897), patrono da Marinha do Brasil, celebrado por sua atuação naval no século XIX."
+      ]
+    },
+    {
+      "id": "is60-6",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Curuzu, Riachuelo e Paissandu",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Batalhas da Guerra do Paraguai e do Uruguai",
+      "texto": [
+        "O verso reúne três episódios militares marcantes da década de 1860: o cerco de Paissandu (1864–1865), a Batalha Naval do Riachuelo (1865) e o combate de Curuzu (1866)."
+      ]
+    },
+    {
+      "id": "is60-7",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "Nosso querido Imperador",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "D. Pedro II",
+      "texto": [
+        "A referência fecha o enredo na corte de D. Pedro II, responsável por conceder títulos e condecorações militares aos comandantes da campanha."
+      ]
+    }
+  ]
+}

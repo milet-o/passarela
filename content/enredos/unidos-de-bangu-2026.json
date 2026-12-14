@@ -1,0 +1,171 @@
+{
+  "id": "unidos-de-bangu-2026",
+  "status": "anotado",
+  "compositores_full": "Dudu Nobre, Junior Fionda, Grupo Vou pro Sereno, Marcelinho Santos, Binho Teixeira, Laura Roméro, Júnior Falcão, André Baiacu, Geraldo M. Felicio, Valtinho Botafogo, Gilsinho da Vila, Fábio Bueno, JV Albuquerque, Jonas Marques e Juca",
+  "subtitulo_editorial": "De Madureira à Mangueira: o legado musical, político e afetivo de Leci Brandão",
+  "resumo_curto": "Décima segunda colocada da Série Ouro 2026 com 268,1 pontos (12º de 15 escolas), a Unidos de Bangu gabaritou Bateria ao homenagear Leci Brandão com o enredo 'As coisas que mamãe me ensinou'.",
+  "narrador": "Voz devota e celebratória que percorre os territórios afetivos e políticos de Leci Brandão, saudando sua mãe, suas escolas e seus orixás.",
+  "tese_ensaio": [
+    "Em 'As coisas que mamãe me ensinou', dos carnavalescos Lino Salles, Alexandre Costa e Marcus do Val, a Unidos de Bangu homenageia Leci Brandão — cantora, compositora, matriarca do samba e parlamentar cuja trajetória entrelaça arte e militância.",
+    "O samba mapeia os lugares sagrados dessa história: Madureira, Vila Isabel, o Morro do Pau da Bandeira e o 'palácio verde e rosa' da Estação Primeira de Mangueira. Do chorinho ao bandolim, dos atabaques à poesia militante, a letra mostra como o aprendizado materno se tornou 'escola' de liderança e voto transformado em levante.",
+    "Ao aproximar Leci de Tia Ciata e Dandara e encerrar com as saudações a Ogum e Oyá ('Ogunhê, meu pai Ogum / Eparrei, Oyá'), o samba consagra a homenageada como rainha preta que une ancestralidade, política e samba até de manhã."
+  ],
+  "bastidores": "Carnavalescos: Lino Salles, Alexandre Costa e Marcus do Val. Compositores: Dudu Nobre, Junior Fionda, Grupo Vou pro Sereno, Marcelinho Santos, Binho Teixeira, Laura Roméro, Júnior Falcão, André Baiacu, Geraldo M. Felicio, Valtinho Botafogo, Gilsinho da Vila, Fábio Bueno, JV Albuquerque, Jonas Marques e Juca.",
+  "na_avenida": [
+    "A Unidos de Bangu finalizou a Série Ouro 2026 na 12ª colocação entre as 15 escolas, com 268,1 pontos (mesma pontuação da Unidos da Ponte, definida nos critérios de desempate).",
+    "A escola gabaritou Bateria (10,0) e conquistou notas altas em Fantasias (9,97) e Samba-Enredo (9,97). Completam o quadro: Mestre-Sala e Porta-Bandeira (9,93), Comissão de Frente (9,92), Harmonia (9,9), Enredo (9,88), Evolução (9,85) e Alegorias e Adereços (9,8)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Madureira, Vila Isabel e os Primeiros Acordes",
+      "resumo": "Evoca as origens familiares e musicais de Leci Brandão entre Madureira, Vila Isabel, chorinho e bandolim."
+    },
+    {
+      "numero": 2,
+      "titulo": "As Coisas que Mamãe Ensinou",
+      "resumo": "Transforma a educação materna em liderança, poesia militante e atuação política."
+    },
+    {
+      "numero": 3,
+      "titulo": "Mangueira, Ciata e Dandara",
+      "resumo": "Celebra a consagração verde e rosa e inscreve Leci na linhagem de resistência de Tia Ciata e Dandara."
+    },
+    {
+      "numero": 4,
+      "titulo": "Ogum, Oyá e Axé Leci Brandão",
+      "resumo": "Convoca o Morro do Pau da Bandeira, saúda Ogum e Iansã e encerra em louvação à homenageada e a Bangu."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinado por nomes de peso do samba como Dudu Nobre e o Grupo Vou pro Sereno, o samba aposta numa melodia acolhedora e cadenciada de partido-alto e samba de raiz, recebendo 9,97 dos jurados. O verso final 'Axé Bangu / Axé Leci Brandão' fecha com simplicidade e emoção.",
+  "fontes": [
+    {
+      "label": "Sambario — Unidos de Bangu 2026 (Letra e ficha)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=bangu2026"
+    },
+    {
+      "label": "Sambario — Sambas-Enredo da Unidos de Bangu",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=bangu#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Sambario — Resultados do Carnaval 2026",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=r2026"
+    }
+  ],
+  "secoes_letra": [
+    { "label": "Estrofe 1", "linhas": ["Porteira aberta ao chão de Madureira"] },
+    { "label": "Estrofe 2", "linhas": ["A bênção que nos deu Papai do Céu"] },
+    { "label": "Estrofe 3", "linhas": ["Acordes da menina pioneira"] },
+    { "label": "Estrofe 4", "linhas": ["Caminho de Exu, Vila Isabel"] },
+    { "label": "Estrofe 5", "linhas": ["Retinta poesia em humildade"] },
+    { "label": "Estrofe 6", "linhas": ["Necessidade de aprender e conquistar"] },
+    { "label": "Estrofe 7", "linhas": ["Ainda mais nesse Brasil que se segrega"] },
+    { "label": "Estrofe 8", "linhas": ["Eis que ela congrega o preto em seu lugar"] },
+    { "label": "Estrofe 9", "linhas": ["Nem todo choro é pranto"] },
+    { "label": "Estrofe 10", "linhas": ["Nem todo não é o fim"] },
+    { "label": "Estrofe 11", "linhas": ["Um encanto na vitrola"] },
+    { "label": "Estrofe 12", "linhas": ["Do chorinho ao bandolim ( bis )"] },
+    { "label": "Estrofe 13", "linhas": ["Liderança foi escola"] },
+    { "label": "Estrofe 14", "linhas": ["Um alerta de amor"] },
+    { "label": "Estrofe 15", "linhas": ["São coisas que mamãe te ensinou"] },
+    { "label": "Estrofe 16", "linhas": ["Dos atabaques, percussão foi a magia"] },
+    { "label": "Estrofe 17", "linhas": ["Se nos chamam minoria"] },
+    { "label": "Estrofe 18", "linhas": ["Poesia militante"] },
+    { "label": "Estrofe 19", "linhas": ["É nesse instante que a mulher assume a rédea"] },
+    { "label": "Estrofe 20", "linhas": ["Faz da história enciclopédia"] },
+    { "label": "Estrofe 21", "linhas": ["Faz do voto seu levante"] },
+    { "label": "Estrofe 22", "linhas": ["Vi a paixão regar a árvore frondosa"] },
+    { "label": "Estrofe 23", "linhas": ["Num palácio verde e rosa"] },
+    { "label": "Estrofe 24", "linhas": ["Florescer e inspirar"] },
+    { "label": "Estrofe 25", "linhas": ["Pra resistir feito Ciata e Dandara"] },
+    { "label": "Estrofe 26", "linhas": ["Nossa gente odara vem te saravá"] },
+    { "label": "Estrofe 27", "linhas": ["Chama o Morro do Pau da Bandeira"] },
+    { "label": "Estrofe 28", "linhas": ["Traz cavaco, pandeiro e tantan"] },
+    { "label": "Estrofe 29", "linhas": ["Se a preta é rainha, é lá de Mangueira"] },
+    { "label": "Estrofe 30", "linhas": ["Tem samba até de manhã"] },
+    { "label": "Estrofe 31", "linhas": ["Ogunhê, meu pai Ogum"] },
+    { "label": "Estrofe 32", "linhas": ["Eparrei, Oyá"] },
+    { "label": "Estrofe 33", "linhas": ["Bato cabeça pra saudar teus Orixás"] },
+    { "label": "Estrofe 34", "linhas": ["Por um mundo mais igual ( bis )"] },
+    { "label": "Estrofe 35", "linhas": ["Firma na palma da mão"] },
+    { "label": "Estrofe 36", "linhas": ["Axé Bangu"] },
+    { "label": "Estrofe 37", "linhas": ["Axé Leci Brandão"] }
+  ],
+  "anotacoes": [
+    {
+      "id": "ban26-1",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Vila Isabel",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Vila Isabel",
+      "texto": ["Bairro carioca onde Leci Brandão cresceu e viveu sua juventude, marcado pelo encontro entre o choro, o samba e a vida comunitária."]
+    },
+    {
+      "id": "ban26-2",
+      "secao_idx": 14,
+      "linha_idx": 0,
+      "match": "coisas que mamãe te ensinou",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "As coisas que mamãe me ensinou",
+      "texto": ["Homenagem à matriarca Dona Lecy, mãe de Leci Brandão e inspiração direta para o título do enredo e para a formação ética e política da artista."]
+    },
+    {
+      "id": "ban26-3",
+      "secao_idx": 22,
+      "linha_idx": 0,
+      "match": "palácio verde e rosa",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Estação Primeira de Mangueira",
+      "texto": ["Alusão à Mangueira, escola do coração de Leci Brandão, onde se destacou como uma das primeiras mulheres a integrar a ala de compositores."]
+    },
+    {
+      "id": "ban26-4",
+      "secao_idx": 24,
+      "linha_idx": 0,
+      "match": "Dandara",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Tia Ciata e Dandara",
+      "texto": ["Duas matrizes históricas da resistência negra feminina: Tia Ciata no samba carioca e Dandara na luta do Quilombo dos Palmares."],
+      "glossario_id": "dandara"
+    },
+    {
+      "id": "ban26-5",
+      "secao_idx": 25,
+      "linha_idx": 0,
+      "match": "odara",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Odara e saravá",
+      "texto": ["Termo iorubá associado à beleza, harmonia e prosperidade, unido à saudação 'saravá' dirigida à homenageada."],
+      "glossario_id": "odara"
+    },
+    {
+      "id": "ban26-6",
+      "secao_idx": 27,
+      "linha_idx": 0,
+      "match": "tantan",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Tantan",
+      "texto": ["Instrumento de percussão consagrado nas rodas de pagode dos anos 1980, parte do universo musical de Leci Brandão."],
+      "glossario_id": "tantan"
+    },
+    {
+      "id": "ban26-7",
+      "secao_idx": 30,
+      "linha_idx": 0,
+      "match": "Ogum",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Ogum e Oyá",
+      "texto": ["Saudado com 'Ogunhê!', Ogum é evocado junto a Iansã (Oyá, 'Eparrei!') como guias espirituais de proteção e coragem."],
+      "glossario_id": "ogum"
+    }
+  ]
+}

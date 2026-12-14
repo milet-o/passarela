@@ -1,0 +1,199 @@
+{
+  "id": "portela-1966",
+  "status": "anotado",
+  "compositores_full": "Paulinho da Viola",
+  "subtitulo_editorial": "O romance carioca de Manuel Antônio de Almeida na pena elegante de Paulinho da Viola",
+  "resumo_curto": "Campeã do Grupo Especial em 1966 com 130,0 pontos (1º de 10 escolas), a Portela venceu com o célebre samba de Paulinho da Viola sobre 'Memórias de um sargento de milícias'.",
+  "narrador": "Um cronista-portelense que percorre os episódios e tipos populares do Rio joanino como quem folheia um romance clássico.",
+  "tese_ensaio": [
+    "Em 1966, a Portela conquistou o título do Grupo Especial com 130,0 pontos entre 10 escolas, apresentando \"Memórias de um sargento de milícias\", enredo concebido por Nelson de Andrade. O samba, assinado por Paulinho da Viola, tornou-se um dos mais admirados exemplos de adaptação literária para a avenida.",
+    "Fiel à galeria de personagens do romance de Manuel Antônio de Almeida, a letra narra com fluidez e elegância a trajetória de Leonardo — do casamento dos pais Leonardo e Maria Hortaliça ao amparo do padrinho e da comadre parteira, passando por Chico Juca, o reverendo, o major Vidigal, Luizinha e a mulata Vidinha.",
+    "O grande achado poético está no desfecho: a própria narrativa se abre para a modinha cantada com viola (\"Se os meus suspiros pudessem / Aos seu ouvidos chegar / Verias que uma paixão / Tem poder de assassinar\"), integrando a música de salão popular ao samba-enredo."
+  ],
+  "bastidores": "Carnavalesco: Nelson de Andrade. Compositores: Paulinho da Viola. Intérprete: Catoni, Tia Surica e Mazinho. Direção de bateria: Oscar Pereira de Sousa. Casal de mestre-sala e porta-bandeira: Vilma e Benício. Presidente: Nelson de Andrade.",
+  "na_avenida": [
+    "A Portela venceu o Grupo Especial em 1966 em 1º lugar entre 10 escolas, somando 130,0 pontos na apuração oficial.",
+    "O samba de Paulinho da Viola marcou época pela sofisticação melódica e pela fidelidade narrativa ao clássico da literatura brasileira."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "No tempo do rei: a origem de Leonardo",
+      "resumo": "Apresenta o Rio joanino, a união de Leonardo e Maria Hortaliça e o nascimento do protagonista."
+    },
+    {
+      "numero": 2,
+      "titulo": "Separação, padrinho e comadre",
+      "resumo": "A desilusão familiar leva o menino aos cuidados do padrinho e da comadre parteira popular."
+    },
+    {
+      "numero": 3,
+      "titulo": "Tipos populares e o rigor de Vidigal",
+      "resumo": "Desfila figuras marcantes como Chico Juca, o reverendo amante da cigana e os granadeiros de Vidigal."
+    },
+    {
+      "numero": 4,
+      "titulo": "Amores de Leonardo e a modinha de Vidinha",
+      "resumo": "Recorda Luizinha e encerra com a paixão por Vidinha e os versos de uma singela modinha."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A composição de Paulinho da Viola é uma obra-prima de concisão narrativa. Mesmo percorrendo dezenas de acontecimentos do romance em uma longa estrofe contínua, a letra jamais perde graça, clareza sintática ou fluidez musical, culminando no efeito metalinguístico da modinha final.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1966",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1966/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1966",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1966/resultado/"
+    },
+    {
+      "label": "Sambario — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Era no tempo do rei",
+        "Quando aqui chegou",
+        "Um modesto casal",
+        "Feliz pelo recente amor",
+        "Leonardo, tornando-se meirinho",
+        "Deu a Maria Hortaliça um novo lar",
+        "Um pouco de conforto e de carinho",
+        "Dessa união nasceu um lindo varão",
+        "Que recebeu o mesmo nome de seu pai",
+        "Personagem central da história",
+        "Que contamos neste carnaval",
+        "Mas um dia Maria",
+        "Fez a Leonardo uma ingratidão",
+        "Mostrando que não era uma boa companheira",
+        "Provocou a separação",
+        "Foi assim que o padrinho passou",
+        "A ser do menino tutor",
+        "A quem deu imensa dedicação",
+        "Sofrendo uma grande desilusão",
+        "Outra figura importante de sua vida",
+        "Foi a comadre parteira popular",
+        "Diziam que benzia de quebranto",
+        "A beata mais famosa do lugar",
+        "Havia nesse tempo aqui no Rio",
+        "Tipos que devemos mencionar",
+        "Chico Juca era mestre em valentia",
+        "E por todos se fazia respeitar",
+        "O reverendo, amante da cigana",
+        "Preso pelo Vidigal, o justiceiro",
+        "Homem de grande autoridade",
+        "Que à frente dos seus granadeiros",
+        "Era temido pelo povo da cidade",
+        "Luizinha, primeiro amor",
+        "Que Leonardo conheceu",
+        "E que dona Maria",
+        "A outro como esposa concedeu",
+        "Somente foi feliz",
+        "Quando José Manuel morreu",
+        "Nosso herói outra vez se apaixonou",
+        "Quando sua viola a mulata Vidinha",
+        "Esta singela modinha contou:",
+        "Se os meus suspiros pudessem",
+        "Aos seu ouvidos chegar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Verias que uma paixão",
+        "Tem poder de assassinar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "por66-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "tempo do rei",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Período joanino no Rio",
+      "texto": [
+        "A abertura retoma exatamente a famosa frase inicial do romance de Manuel Antônio de Almeida, situando a trama na época de D. João VI no Rio de Janeiro."
+      ]
+    },
+    {
+      "id": "por66-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "meirinho",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Oficial de justiça do período colonial",
+      "texto": [
+        "O meirinho era o funcionário encarregado de diligências judiciais e execuções legais no Rio antigo, profissão exercida por Leonardo-Pataca."
+      ]
+    },
+    {
+      "id": "por66-3",
+      "secao_idx": 0,
+      "linha_idx": 20,
+      "match": "comadre parteira popular",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Figura central da proteção popular",
+      "texto": [
+        "No romance, a Comadre representa a sabedoria prática, a solidariedade vicinal e as crenças populares da cidade."
+      ]
+    },
+    {
+      "id": "por66-4",
+      "secao_idx": 0,
+      "linha_idx": 21,
+      "match": "quebranto",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Crenças e benzimentos",
+      "texto": [
+        "Quebranto designa o mau-olhado na tradição popular brasileira, combatido com rezas e ervas pelas benzedeiras."
+      ]
+    },
+    {
+      "id": "por66-5",
+      "secao_idx": 0,
+      "linha_idx": 25,
+      "match": "Chico Juca",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Valentão lendário da trama",
+      "texto": [
+        "Personagem que simboliza o universo dos valentões e arruaceiros de rua no Rio de Janeiro do início do século XIX."
+      ]
+    },
+    {
+      "id": "por66-6",
+      "secao_idx": 0,
+      "linha_idx": 28,
+      "match": "Vidigal",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Major Vidigal",
+      "texto": [
+        "Baseado em uma figura histórica real, o temido major comandava os granadeiros da Guarda Real e simbolizava a repressão policial da época."
+      ]
+    },
+    {
+      "id": "por66-7",
+      "secao_idx": 0,
+      "linha_idx": 40,
+      "match": "modinha",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Música dentro da música",
+      "texto": [
+        "A citação da modinha de viola introduz um gênero lírico-amoroso histórico dentro do samba-enredo, criando um desfecho delicado e surpreendente."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "academicos-do-salgueiro-1960",
+  "status": "anotado",
+  "compositores_full": "Noel Rosa de Oliveira, Anescar e Walter Moreira",
+  "subtitulo_editorial": "O épico negro de Palmares que inaugurou o ciclo revolucionário de Pamplona",
+  "resumo_curto": "Campeão do Grupo Especial de 1960 (1º lugar entre 12 escolas, com 95,0 pontos), o Salgueiro apresentou um dos marcos fundadores do enredo afro-brasileiro no Carnaval carioca.",
+  "narrador": "Um cronista épico que recua ao Brasil colonial pernambucano para narrar a resistência e a queda de Palmares.",
+  "tese_ensaio": [
+    "Em 1960, o Acadêmicos do Salgueiro subverteu o repertório predominante de vultos oficiais do Império e da República ao levar à avenida a epopeia do Quilombo dos Palmares. Sob a direção artística de Fernando Pamplona, Arlindo Rodrigues e Newton de Sá, a escola abriu caminho para uma nova estética e para o protagonismo de heróis negros na história contada pelo samba.",
+    "A narrativa de Noel Rosa de Oliveira, Anescar e Walter Moreira situa o surgimento do quilombo no contexto das invasões holandesas em Pernambuco, ressaltando a fuga da escravidão e da opressão portuguesa. Zumbi aparece retratado como figura majestosa e trágica — \"o divino imperador\" que defende sua \"tróia\" negra por décadas até o desfecho dramático no alto da serra.",
+    "Na conclusão, a letra liga a memória pernambucana de Palmares ao maracatu da \"coroa imperial\" e da \"casa real\". Essa costura final ancora o drama histórico em uma manifestação viva da cultura afro-brasileira, reforçando a dignidade simbólica do cortejo levado à avenida."
+  ],
+  "bastidores": "Carnavalescos: Fernando Pamplona, Arlindo Rodrigues e Newton de Sá. Compositores: Noel Rosa de Oliveira, Anescar e Walter Moreira. Intérprete: Noel Rosa de Oliveira. Direção de bateria: Tião da Alda. Casal de mestre-sala e porta-bandeira: Eni e Ananias. Presidente: Manoel Carpinteiro.",
+  "na_avenida": [
+    "O Salgueiro sagrou-se campeão do Grupo Especial de 1960 (1º lugar entre 12 escolas), com 95,0 pontos na apuração registrada na Galeria do Samba — resultado que dividiu a primeira colocação do ano histórico.",
+    "O desfile consolidou o projeto estético da dupla Pamplona/Arlindo Rodrigues no Salgueiro e tornou-se referência obrigatória para a história do samba-enredo afro-brasileiro. Não havia ainda o prêmio Estandarte de Ouro."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Fuga e formação de Palmares",
+      "resumo": "O Brasil colonial pernambucano, as invasões holandesas e a busca pela liberdade nos arraiais dos Palmares."
+    },
+    {
+      "numero": 2,
+      "titulo": "Ponte vocal",
+      "resumo": "Vocalização de transição que prepara a entrada dramática de Zumbi na narrativa."
+    },
+    {
+      "numero": 3,
+      "titulo": "Zumbi e a resistência",
+      "resumo": "A liderança guerreira de Zumbi, a comparação com Troia e a queda final no alto da Serra do Gigante."
+    },
+    {
+      "numero": 4,
+      "titulo": "Realeza do maracatu",
+      "resumo": "Encerramento que vincula Pernambuco e a memória imperial negra à tradição do maracatu."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A construção alterna narrativa histórica longa e pausas de grande força sonora. As rimas internas e finais sustentam o andamento épico, enquanto a metáfora clássica da \"tróia\" eleva Palmares ao estatuto das grandes gestas da antiguidade antes do fecho conciso sobre o maracatu.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Acadêmicos do Salgueiro 1960",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-salgueiro/1960/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval de 1960",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1960/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Acadêmicos do Salgueiro",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=salgueiro#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "No tempo em que o Brasil ainda era",
+        "Um simples país colonial,",
+        "Pernambuco foi palco da história",
+        "Que apresentamos neste carnaval",
+        "Com a invasão dos holandeses",
+        "Os escravos fugiram da opressão",
+        "E do julgo dos portugueses.",
+        "Esses revoltosos",
+        "Ansiosos pela liberdade",
+        "Nos arraiais dos Palmares",
+        "Buscavam a tranqüilidade."
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Ô-ô-ô-ô-ô-ô",
+        "Ô-ô, ô-ô, ô-ô."
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Surgiu nessa história um protetor.",
+        "Zumbi, o divino imperador,",
+        "Resistiu com seus guerreiros em sua tróia,",
+        "Muitos anos, ao furor dos opressores,",
+        "Ao qual os negros refugiados",
+        "Rendiam respeito e louvor.",
+        "Quarenta e oito anos depois",
+        "De luta e glória,",
+        "Terminou o conflito dos Palmares,",
+        "E lá no alto da serra,",
+        "Contemplando a sua terra,",
+        "Viu em chamas a sua troia",
+        "E num lance impressionante",
+        "Zumbi no seu orgulho se precipitou",
+        "Lá do alto da Serra do Gigante"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Meu maracatu",
+        "É da coroa imperial",
+        "É de Pernambuco,",
+        "Ele é da casa real"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sg60-1",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "invasão dos holandeses",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Contexto da expansão quilombola",
+      "texto": [
+        "A desorganização provocada pelas guerras holandesas em Pernambuco no século XVII facilitou fugas em massa dos engenhos e fortaleceu a formação dos mocambos de Palmares."
+      ]
+    },
+    {
+      "id": "sg60-2",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "arraiais dos Palmares",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Rede de mocambos",
+      "texto": [
+        "Palmares não era um único povoado, mas um conjunto articulado de aldeias (mocambos) na Serra da Barriga, que abrigou milhares de pessoas em busca de liberdade."
+      ]
+    },
+    {
+      "id": "sg60-3",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Ô-ô-ô-ô-ô-ô",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Pausa dramática e canto coletivo",
+      "texto": [
+        "A vocalização sem palavras cria um respiro melódico entre a apresentação histórica da fuga e a entrada solene de Zumbi."
+      ]
+    },
+    {
+      "id": "sg60-4",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Zumbi, o divino imperador",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Heroísmo negro em chave majestosa",
+      "texto": [
+        "O samba investe Zumbi da dignidade de um soberano, subvertendo a lógica de enredos que até então reservavam títulos nobiliárquicos quase exclusivamente a monarcas europeus."
+      ]
+    },
+    {
+      "id": "sg60-5",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "em sua tróia",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A \"Troia Negra\"",
+      "texto": [
+        "O epíteto retoma a tradição literária que compara Palmares à lendária cidade cercada de Troia, elevando a resistência quilombola ao plano da epopeia clássica."
+      ]
+    },
+    {
+      "id": "sg60-6",
+      "secao_idx": 2,
+      "linha_idx": 13,
+      "match": "se precipitou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Versão mítica da morte de Zumbi",
+      "texto": [
+        "O samba reproduz a versão lendária segundo a qual Zumbi teria se lançado do alto da serra para não ser capturado — narrativa muito difundida no século XX antes da revisão historiográfica sobre sua morte em emboscada."
+      ]
+    },
+    {
+      "id": "sg60-7",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "maracatu",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "maracatu",
+      "titulo": "Maracatu",
+      "texto": [
+        "Manifestação afro-brasileira de Pernambuco ligada às antigas coroações de reis negros. Ao encerrar o samba com o maracatu da \"coroa imperial\", o Salgueiro une a memória de Palmares à cultura popular pernambucana."
+      ]
+    }
+  ]
+}

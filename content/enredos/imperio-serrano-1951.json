@@ -1,0 +1,172 @@
+{
+  "id": "imperio-serrano-1951",
+  "status": "anotado",
+  "compositores_full": "Silas de Oliveira",
+  "subtitulo_editorial": "Silas de Oliveira revisita os presidentes republicanos até a eleição de Vargas em 1950",
+  "resumo_curto": "Campeão da elite do carnaval carioca em 1951 com 311 pontos entre 42 escolas, o Império Serrano completou o tetracampeonato da agremiação com uma crônica política de Silas de Oliveira.",
+  "narrador": "Um narrador-historiador que convida o público a percorrer, 'se não me falha a memória', os 61 anos da República brasileira até o pleito de outubro de 1950.",
+  "tese_ensaio": [
+    "Em 1951, disputando a elite do carnaval carioca no período de divisão entre entidades organizadoras — ainda que alguns bancos de dados históricos o classifiquem em outra chave —, o Império Serrano alcançou seu quarto título consecutivo. O enredo 'Sessenta e um anos de república' traçou um panorama cronológico iniciado em 1889.",
+    "A assinatura de Silas de Oliveira já revela o domínio do samba-enredo histórico que se tornaria marca registrada da escola de Madureira. Sem abrir mão do tom respeitoso e cívico, o compositor introduz uma cadência conversada ('se não me falha a memória', 'apesar de existente e forte zum-zum-zum') que aproxima o ouvinte da narrativa oficial.",
+    "Assim como a Portela no mesmo ano, o Império Serrano culmina a revisão histórica na vitória eleitoral de Getúlio Vargas em 3 de outubro de 1950, saudada como a abertura de 'um capítulo novo' na vida republicana do país."
+  ],
+  "bastidores": "Compositores: Silas de Oliveira. Casal de mestre-sala e porta-bandeira: Jacira e Everaldo.",
+  "na_avenida": [
+    "O Império Serrano sagrou-se campeão em 1951 com 311 pontos entre 42 agremiações registradas no resultado listado pela Galeria do Samba, consolidando sua sequência vitoriosa na elite do carnaval carioca iniciada em 1948.",
+    "O samba longo e bem articulado de Silas de Oliveira demonstrou a capacidade da jovem escola de Madureira de equilibrar conteúdo histórico extenso e melodia cantável."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura e Constituição de 1891",
+      "resumo": "Apresentação dos 61 anos de República e referência à primeira carta constitucional promulgada em 1891."
+    },
+    {
+      "numero": 2,
+      "titulo": "Os primeiros presidentes",
+      "resumo": "Sucessão de Deodoro da Fonseca, Floriano Peixoto e Prudente de Morais, com menção ao fim da Guerra de Canudos."
+    },
+    {
+      "numero": 3,
+      "titulo": "República Velha",
+      "resumo": "Desfile nominal por Campos Sales, Rodrigues Alves, Afonso Pena, Nilo Peçanha e Hermes da Fonseca."
+    },
+    {
+      "numero": 4,
+      "titulo": "O pleito de 1950",
+      "resumo": "Exaltação da vitória eleitoral de Getúlio Vargas em 3 de outubro de 1950 como promessa de renovação."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Com 35 versos reunidos em uma única estrofe, a obra exibe a habilidade característica de Silas de Oliveira para encadear nomes próprios e datas dentro da métrica do samba. Rimas internas e assonâncias suavizam a aridez da lista presidencial, culminando em um final solene e otimista.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Império Serrano 1951",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperio-serrano/1951/"
+    },
+    {
+      "label": "SAMBARIO — Império Serrano",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperioserrano#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1951",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1951/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Apresentamos",
+        "A parte mais importante",
+        "Da nossa história",
+        "Se não me falha a memória",
+        "Foi onde seus vultos notáveis",
+        "Deixaram suas rubricas",
+        "Através de 61 anos de República",
+        "Depois das suas histórias proclamadas",
+        "Constituídas e votadas",
+        "Foi a mesma a promulgar",
+        "Apesar de existente e forte zum-zum-zum",
+        "Em 1891, sem causa perca",
+        "Era eleito Deodoro da Fonseca",
+        "Cujo governo foi bem audaz",
+        "Entregou a Floriano Peixoto",
+        "E este a Prudente de Morais",
+        "Que apesar de tudo",
+        "Terminou com a Guerra de Canudos",
+        "Estabelecendo enfim a paz",
+        "Terminando enfim todos os males",
+        "Em seguida veio Campos Sales",
+        "Rodrigues Alves, Afonso Pena, Nilo Peçanha",
+        "Hermes da Fonseca e outros mais",
+        "Hoje a justiça",
+        "Numa glória opulenta",
+        "A 3 de Outubro de 1950",
+        "Nos trouxe aquele",
+        "Que sempre socorreu a pátria",
+        "Em horas amargas",
+        "O eminente estadista",
+        "Getúlio Vargas",
+        "Eleito pela soberania do povo",
+        "Sua vitória imponente e altaneira",
+        "Marcará por certo um capítulo novo",
+        "Na história da República Brasileira"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "is51-1",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "61 anos de República",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Recorte cronológico",
+      "texto": [
+        "Contagem exata entre a Proclamação da República, em 15 de novembro de 1889, e o ano eleitoral de 1950, encerrando o arco no Carnaval de 1951."
+      ]
+    },
+    {
+      "id": "is51-2",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "Em 1891",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Primeira Constituição republicana",
+      "texto": [
+        "Promulgada em 24 de fevereiro de 1891, a Constituição instituiu o presidencialismo e o federalismo no Brasil, sendo seguida pela eleição indireta de Deodoro da Fonseca."
+      ]
+    },
+    {
+      "id": "is51-3",
+      "secao_idx": 0,
+      "linha_idx": 17,
+      "match": "Guerra de Canudos",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Conflito no sertão baiano",
+      "texto": [
+        "Entre 1896 e 1897, durante o governo de Prudente de Morais, o Exército destruiu o arraial de Canudos, liderado por Antônio Conselheiro. Na ótica oficial da época, o samba celebra o desfecho como pacificação."
+      ]
+    },
+    {
+      "id": "is51-4",
+      "secao_idx": 0,
+      "linha_idx": 21,
+      "match": "Rodrigues Alves, Afonso Pena, Nilo Peçanha",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Galeria da Primeira República",
+      "texto": [
+        "Enumeração dos presidentes que governaram o Brasil entre 1902 e 1910, após o mandato de Campos Sales, refletindo o estilo enciclopédico dos sambas-enredo do período."
+      ]
+    },
+    {
+      "id": "is51-5",
+      "secao_idx": 0,
+      "linha_idx": 25,
+      "match": "3 de Outubro de 1950",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Vitória eleitoral de Vargas",
+      "texto": [
+        "Data da eleição presidencial em que Getúlio Vargas venceu pelo PTB e retornou ao poder pelo voto popular, fato celebrado tanto pelo Império Serrano quanto pela Portela no Carnaval de 1951."
+      ]
+    },
+    {
+      "id": "is51-6",
+      "secao_idx": 0,
+      "linha_idx": 30,
+      "match": "Getúlio Vargas",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Clímax da narrativa republicana",
+      "texto": [
+        "Silas de Oliveira conduz toda a sequência histórica desde 1889 até culminar no nome de Vargas, apresentando-o como síntese de uma nova etapa para a República brasileira."
+      ]
+    }
+  ]
+}

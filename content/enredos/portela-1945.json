@@ -1,0 +1,132 @@
+{
+  "id": "portela-1945",
+  "status": "anotado",
+  "compositores_full": "Zé Barriga Dura e Nilton Batatinha",
+  "subtitulo_editorial": "O chamamento patriótico na despedida da Segunda Guerra",
+  "resumo_curto": "Campeã do Grupo Especial de 1945 (1º lugar entre 2 escolas), a Portela apresentou \"Motivos patrióticos\", samba de exaltação cívica em tempos de guerra assinado por Zé Barriga Dura e Nilton Batatinha sob orientação da Liga de Defesa Nacional.",
+  "narrador": "O cidadão-soldado que fala em nome de todos os brasileiros ao responder ao toque de reunir.",
+  "tese_ensaio": [
+    "Em 1945, o carnaval carioca ainda vivia sob o impacto direto da Segunda Guerra Mundial e do Estado Novo. O desfile da Portela, que conquistou o 1º lugar entre 2 escolas registradas no Grupo Especial, não escapou à pauta cívica imposta pelo momento histórico: a escola trouxe \"Motivos patrióticos\", concebido com a participação da Liga de Defesa Nacional.",
+    "A letra de Zé Barriga Dura e Nilton Batatinha organiza-se como uma cena de despedida e alistamento. O eu lírico fala inicialmente em primeira pessoa do plural (\"Somos todos brasileiros\"), reforçando o senso de comunidade nacional, para depois individualizar a emoção no verso de adeus à mulher amada antes de seguir para a fronteira.",
+    "Embora breve e direta, a composição cumpre com precisão a função de um hino popular de época. As cores da bandeira, o toque do clarim e a imagem do \"torrão abençoado\" constroem um vocabulário simples, mas eficiente, capaz de ser entoado em uníssono na avenida e de articular a identidade portelense — marcada pelo azul e branco — ao verde e amarelo nacional."
+  ],
+  "bastidores": "Carnavalesco (orientação): Liga de Defesa Nacional. Compositores: Zé Barriga Dura e Nilton Batatinha. Direção de bateria: Adalberto Ferreira (Betinho). Casal de mestre-sala e porta-bandeira: Dodô e Manoel Bam-Bam-Bam. Presidente: Benício Alberto dos Santos.",
+  "na_avenida": [
+    "A Portela venceu o Grupo Especial de 1945, ficando em 1º lugar entre apenas 2 escolas registradas na apuração consultada. Não há registro de pontuação detalhada, quesitos individuais ou Estandarte de Ouro para este ano na base utilizada."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O toque de reunir",
+      "resumo": "A convocação coletiva dos brasileiros pelo clarim e o pedido de serviço em defesa do país."
+    },
+    {
+      "numero": 2,
+      "titulo": "A despedida e as cores",
+      "resumo": "O adeus íntimo à companheira e a evocação simbólica das quatro cores nacionais."
+    },
+    {
+      "numero": 3,
+      "titulo": "Juramento à bandeira",
+      "resumo": "Na segunda estrofe, a marcha rumo à fronteira e a promessa de defender a bandeira pela vida inteira."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba estrutura-se em duas estrofes curtas com métrica próxima da marcha cívica e do samba-enredo embrionário dos anos 1940. O recurso às rimas internas e ao encadeamento sonoro em \"azul / anil / Brasil\" cria um fecho de fácil memorização na primeira estrofe, enquanto a repetição do sufixo \"-eira\" (fronteira / inteira / bandeira) sustenta a cadência marcial da segunda parte.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1945",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1945/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1945",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1945/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Somos todos brasileiros",
+        "E por ti queremos servir",
+        "O clarím já tocou: reunir!",
+        "Adeus minha querida que já vou partir",
+        "Em defesa do nosso país",
+        "Verde, amarelo, branco e azul",
+        "Cor de anil é o meu Brasil"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Ó meu torrão abençoado",
+        "Os teus filhos adorados",
+        "Seguiremos para fronteira",
+        "Para defender a vida inteira",
+        "Nossa querida bandeira"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt45-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "O clarím já tocou: reunir!",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Mobilização de guerra",
+      "texto": [
+        "O verso alude diretamente à mobilização militar brasileira durante a Segunda Guerra Mundial. Em 1945, a Força Expedicionária Brasileira (FEB) ainda combatia na Itália, e o rádio e o carnaval difundiam apelos de união nacional."
+      ]
+    },
+    {
+      "id": "pt45-2",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Adeus minha querida",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O drama pessoal no hino cívico",
+      "texto": [
+        "A inserção da despedida amorosa humaniza o discurso patriótico, aproximando a retórica oficial da Liga de Defesa Nacional do lirismo típico do samba urbano carioca."
+      ]
+    },
+    {
+      "id": "pt45-3",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Verde, amarelo, branco e azul",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Cores nacionais e portelenses",
+      "texto": [
+        "A enumeração das cores da bandeira brasileira termina justamente em branco e azul, as cores fundadoras da Portela, criando uma sutil identificação simbólica entre a escola e a pátria."
+      ]
+    },
+    {
+      "id": "pt45-4",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "torrão abençoado",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Retórica de exaltação nacional",
+      "texto": [
+        "Expressão frequente na poesia cívica e nas marchas patrióticas do Estado Novo, 'torrão' reforça o vínculo afetivo com a terra natal."
+      ]
+    },
+    {
+      "id": "pt45-5",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "Nossa querida bandeira",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Orientação da Liga de Defesa Nacional",
+      "texto": [
+        "O fecho sintetiza o espírito de 'Motivos patrióticos'. Assim como em 1943 e 1944, a ficha técnica do desfile atribui o papel de carnavalesco à Liga de Defesa Nacional, entidade cívica que patrocinava temas nacionalistas nos desfiles do período."
+      ]
+    }
+  ]
+}

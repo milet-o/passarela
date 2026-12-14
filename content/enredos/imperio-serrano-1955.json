@@ -1,0 +1,139 @@
+{
+  "id": "imperio-serrano-1955",
+  "status": "anotado",
+  "compositores_full": "Silas de Oliveira, Mano Décio da Viola e João Fabrício",
+  "subtitulo_editorial": "O elogio cívico de Duque de Caxias pelo trio fundador da poesia imperiana",
+  "resumo_curto": "Campeão na elite do Carnaval carioca de 1955 (1º lugar entre 20 escolas, com 174,0 pontos), o Império Serrano consagrou \"Exaltação a Caxias\" com Silas, Mano Décio e João Fabrício.",
+  "narrador": "Um cronista solene e patriótico que fala em nome da escola (\"sentimo-nos orgulhosos\") ao celebrar a trajetória de Duque de Caxias.",
+  "tese_ensaio": [
+    "Em 1955, o Império Serrano conquistou o título da elite carioca com um retrato laudatório de Luís Alves de Lima e Silva, o Duque de Caxias. A parceria de Silas de Oliveira, Mano Décio da Viola e João Fabrício articula biografia militar e vocabulário cívico em uma estrutura enxuta e majestosa.",
+    "A letra abre com a data exata de nascimento — 25 de agosto de 1803, hoje celebrada como Dia do Soldado — e destaca o papel de Caxias como \"patrono do exército brasileiro\". O foco recai menos em batalhas específicas e mais em sua imagem de estadista pacificador, que teria apaziguado \"de norte a sul os revolucionistas\".",
+    "O encerramento sintetiza o ideal republicano e militar dos anos 1950: Caxias encarna \"na paz ou na guerra o ideal do Brasil militar\". Trata-se de um documento exemplar da estética historiográfica que caracterizou o primeiro grande ciclo vitorioso do Império Serrano."
+  ],
+  "bastidores": "Compositores: Silas de Oliveira, Mano Décio da Viola e João Fabrício. Presidente: Hugo Pinto.",
+  "na_avenida": [
+    "O Império Serrano conquistou o 1º lugar entre 20 escolas na elite do Carnaval carioca de 1955, somando 174,0 pontos segundo o resultado registrado na Galeria do Samba.",
+    "A vitória na divisão principal antecedeu a criação do Estandarte de Ouro e abriu o bicampeonato imperiano de 1955–1956."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Nascimento e patronato",
+      "resumo": "A data de 25 de agosto de 1803 e o título de patrono do Exército brasileiro."
+    },
+    {
+      "numero": 2,
+      "titulo": "O pacificador do Império",
+      "resumo": "A atuação de Caxias como estadista que pacificou rebeliões internas de norte a sul."
+    },
+    {
+      "numero": 3,
+      "titulo": "Ideal de civismo",
+      "resumo": "Síntese final da figura de Caxias na paz e na guerra como modelo de patriotismo."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A letra combina precisão biográfica na abertura com abstrações morais de tom elevado (\"opulenta galhardia\", \"civismo\", \"patriotismo\", \"casta primazia\"). A tríade final (\"encerra / guerra / militar\") fecha o samba com firmeza rítmica.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Império Serrano 1955",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperio-serrano/1955/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval de 1955",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1955/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Império Serrano",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperioserrano#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "A 25 de Agosto de 1803",
+        "Data em que nasceu Caxias",
+        "Soldado de opulenta galhardia",
+        "Este bravo guerreiro",
+        "Hoje patrono do exército brasileiro",
+        "Com elevado espírito de estadista",
+        "Pacificou de norte a sul",
+        "Os revolucionistas",
+        "Seu gesto nobre de civismo",
+        "É um modelo magnífico",
+        "De patriotismo",
+        "A sua casta primazia",
+        "Está na maneira",
+        "Pelo qual se conduzia",
+        "Honrosamente sentimo-nos orgulhosos",
+        "Em acrescentar",
+        "Que este vulto encerra",
+        "Na paz ou na guerra",
+        "O ideal do Brasil militar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "is55-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "25 de Agosto de 1803",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Dia do Soldado",
+      "texto": [
+        "A data de nascimento de Luís Alves de Lima e Silva (1803–1880), em Porto da Estrela (atual Duque de Caxias, RJ), é celebrada oficialmente no Brasil como o Dia do Soldado."
+      ]
+    },
+    {
+      "id": "is55-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "patrono do exército brasileiro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Título oficial de Caxias",
+      "texto": [
+        "Duque de Caxias foi consagrado oficialmente como patrono do Exército brasileiro, tornando-se ícone frequente nos desfiles patrióticos de meados do século XX."
+      ]
+    },
+    {
+      "id": "is55-3",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "Pacificou de norte a sul",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O \"Pacificador\" do Império",
+      "texto": [
+        "O verso alude ao papel de Caxias na contenção de revoltas regenciais e do Segundo Reinado, como a Balaiada (Maranhão), a Revolução Liberal (São Paulo e Minas) e a Guerra dos Farrapos (Rio Grande do Sul)."
+      ]
+    },
+    {
+      "id": "is55-4",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "casta primazia",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Estilo solene imperiano",
+      "texto": [
+        "Expressão erudita característica dos sambas de Silas de Oliveira e Mano Décio, que elevavam o registro vocabular para conferir dignidade épica ao enredo."
+      ]
+    },
+    {
+      "id": "is55-5",
+      "secao_idx": 0,
+      "linha_idx": 17,
+      "match": "Na paz ou na guerra",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Síntese biográfica",
+      "texto": [
+        "A antítese resume a dupla face de Caxias exaltada pelo samba: o comandante militar nos campos de batalha e o estadista político nos momentos de pacificação."
+      ]
+    }
+  ]
+}

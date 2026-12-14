@@ -1,0 +1,190 @@
+{
+  "id": "imperatriz-leopoldinense-1961",
+  "status": "anotado",
+  "compositores_full": "Não especificado na fonte (campo repetido como o título do enredo)",
+  "subtitulo_editorial": "Inventário ufanista de recursos naturais e monumentos na estreia vitoriosa de Ramos",
+  "resumo_curto": "Primeiro lugar entre 21 agremiações no Carnaval de 1961, com 103,5 pontos, em uma exaltação direta às riquezas agrícolas, minerais, naturais e arquitetônicas do Brasil.",
+  "narrador": "Um cantor cívico em segunda pessoa que interpela o próprio Brasil em tom de louvor e admiração.",
+  "tese_ensaio": [
+    "Em 1961, a Imperatriz Leopoldinense levou à avenida um enredo típico do repertório patriótico do início da década de 1960: a catalogação entusiasmada dos bens do país. Em vez de recortar uma biografia ou um episódio histórico, a letra percorre um inventário que vai da lavoura ao subsolo, das quedas-d'água à arquitetura contemporânea.",
+    "O samba reflete o imaginário desenvolvimentista da virada dos anos 1950 para os 1960, quando petróleo, minérios e obras monumentais simbolizavam a promessa de grandeza nacional. A referência ao ouro, ao manganês, ao carvão e ao petróleo que \"jorra por todos os recantos\" traduz a crença de que o progresso econômico brotava diretamente da natureza brasileira.",
+    "Estruturalmente enxuta, a letra se apoia em enumerações claras e imagens de impacto imediato, culminando na saudação repetida ao \"Gigante Brasil\". A simplicidade discursiva servia bem à leitura na avenida, permitindo que o enredo comunicasse sua mensagem sem exigir longas digressões narrativas."
+  ],
+  "bastidores": "Carnavalesco e presidente: Amaury Jório. Casal de mestre-sala e porta-bandeira listado na fonte: Augustinho. No campo de compositores da Galeria do Samba, consta o próprio título do enredo (\"Riquezas e maravilhas do Brasil\"), sem nomes individuais creditados.",
+  "na_avenida": [
+    "A Imperatriz Leopoldinense conquistou o 1º lugar entre 21 escolas no Carnaval de 1961, somando 103,5 pontos segundo a apuração registrada na Galeria do Samba.",
+    "Não há registro de Estandarte de Ouro para este desfile, uma vez que a premiação só passaria a existir na década seguinte."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Agricultura e subsolo",
+      "resumo": "Abertura dedicada ao clima, às grandes lavouras e às reservas minerais do território brasileiro."
+    },
+    {
+      "numero": 2,
+      "titulo": "A força do petróleo",
+      "resumo": "Passagem breve que transforma o petróleo em metáfora de energia vital para o país."
+    },
+    {
+      "numero": 3,
+      "titulo": "Natureza, garimpo e arquitetura",
+      "resumo": "Do verde das florestas e da Vitória-Régia às pedras preciosas dos rios e à arquitetura admirada no exterior."
+    },
+    {
+      "numero": 4,
+      "titulo": "Saudação ao gigante",
+      "resumo": "Coda vocal repetida que celebra a dimensão grandiosa do Brasil."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba adota dicção declaratória e direta, apoiada em enumerações rápidas (\"Borracha, cacau, café, cana de açúcar e algodão\"; \"manganês e carvão\"). A ausência de um refrão longo e narrativo é compensada pelo fecho exclamativo e repetitivo (\"Gigante Brasil\"), próprio do canto coletivo de rua.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Imperatriz Leopoldinense 1961",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/1961/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval de 1961",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1961/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Imperatriz Leopoldinense",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperatriz#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Brasil...",
+        "É impossível calcular as tuas riquezas",
+        "Teu clima é sem igual",
+        "A tua agricultura a todos causam espanto e exaltação",
+        "Borracha, cacau, café, cana de açúcar e algodão",
+        "Em teu subsolo preciosos metais",
+        "Tens em grande quantidades",
+        "Ouro em abundância, manganês e carvão"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Petróleo que jorra por todos os recantos",
+        "Vitalizando o teu coração"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Tens imensas reservas florestais",
+        "As tuas quedas de água",
+        "São mesmo colossais",
+        "É tua a maior flor do universo",
+        "A linda Vitória-Régia",
+        "Que é um grande sucesso",
+        "E os heróicos garimpeiros",
+        "Que retiraram do fundo dos rios",
+        "As preciosidades",
+        "E a tua imponente arquitetura",
+        "Que hoje o mundo inteiro",
+        "Rende grandes homenagens"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Gigante Brasil",
+        "Gigante Brasil",
+        "Laiá La, La, Laiá...",
+        "Oh! meu Brasil"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "il61-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Brasil...",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Apóstrofe de abertura",
+      "texto": [
+        "A invocação direta ao país com reticências estabelece o tom solene e ufanista que conduz todo o samba, típico dos enredos de exaltação do início da década de 1960."
+      ]
+    },
+    {
+      "id": "il61-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Borracha, cacau, café, cana de açúcar e algodão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ciclos econômicos em um verso",
+      "texto": [
+        "O verso condensa produtos que marcaram diferentes ciclos da economia brasileira, do açúcar colonial e do café oitocentista ao ciclo da borracha e à produção algodoeira e cacaueira."
+      ]
+    },
+    {
+      "id": "il61-3",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "manganês e carvão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Minérios estratégicos",
+      "texto": [
+        "Ao lado do ouro tradicional, a menção ao manganês e ao carvão reflete a pauta industrial e energética brasileira do pós-guerra."
+      ]
+    },
+    {
+      "id": "il61-4",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Petróleo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O símbolo da soberania energética",
+      "texto": [
+        "No começo dos anos 1960, o petróleo era um dos maiores emblemas do desenvolvimentismo nacional, associado à promessa de autonomia industrial."
+      ]
+    },
+    {
+      "id": "il61-5",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Vitória-Régia",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Ícone da flora amazônica",
+      "texto": [
+        "Planta aquática típica da região amazônica, celebrada no samba como emblema visual da exuberância natural do país."
+      ]
+    },
+    {
+      "id": "il61-6",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "imponente arquitetura",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Modernismo em projeção internacional",
+      "texto": [
+        "No início da década de 1960, a arquitetura moderna brasileira — recém-projetada internacionalmente por Brasília, inaugurada em 1960 — era motivo recorrente de orgulho nacional."
+      ]
+    },
+    {
+      "id": "il61-7",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Gigante Brasil",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Coda exclamativa",
+      "texto": [
+        "A repetição final sintetiza o enredo em imagem grandiosa e prepara a passagem para o canto vocalizado (\"Laiá La, La, Laiá...\") que facilita a sustentação coletiva no desfile."
+      ]
+    }
+  ]
+}

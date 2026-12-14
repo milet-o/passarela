@@ -1,0 +1,119 @@
+{
+  "id": "imperio-serrano-1949",
+  "status": "anotado",
+  "compositores_full": "Penteado, Mano Décio e Estanilau Silva",
+  "subtitulo_editorial": "O bicampeonato do Império Serrano em louvor ao mártir da Inconfidência Mineira",
+  "resumo_curto": "Campeão da elite do carnaval carioca em 1949 com 150 pontos entre 38 escolas, o Império Serrano conquistou o bicampeonato cantando o sacrifício e a lealdade de Tiradentes.",
+  "narrador": "Um cronista direto e solene que reafirma o nome completo, a data da morte e o papel simbólico de Tiradentes na luta pela liberdade.",
+  "tese_ensaio": [
+    "No seu segundo carnaval oficial, em 1949, o Império Serrano venceu novamente na elite do carnaval carioca — mesmo em um período de cisão institucional que levou parte da historiografia a listar os campeões por federações distintas. O tema recaiu sobre uma das figuras mais consagradas da mitologia cívica brasileira: Tiradentes.",
+    "A letra assinada por Penteado, Mano Décio da Viola e Estanilau Silva é exemplar pela economia poética. Em duas estrofes breves, o samba martela o nome civil do herói — Joaquim José da Silva Xavier — como forma de resgatar a pessoa por trás da alcunha.",
+    "Ao ressaltar que ele 'foi traído e não traiu jamais', o samba condensa a trama da Inconfidência Mineira em um dilema moral simples e imediato, fácil de emocionar tanto o júri quanto o público popular."
+  ],
+  "bastidores": "Compositores: Penteado, Mano Décio (Mano Décio da Viola) e Estanilau Silva.",
+  "na_avenida": [
+    "O Império Serrano venceu em 1949 com 150 pontos em disputa registrada com 38 escolas na Galeria do Samba, conquistando seu bicampeonato na elite do carnaval carioca.",
+    "O enredo confirmou a vocação precoce da escola de Madureira para temas históricos e heróis da liberdade nacional."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Martírio e lealdade",
+      "resumo": "A primeira estrofe evoca a morte de Tiradentes em 21 de abril e sua fidelidade à Inconfidência Mineira."
+    },
+    {
+      "numero": 2,
+      "titulo": "Memória eterna",
+      "resumo": "A segunda estrofe retoma o nome civil do herói e consagra seu sacrifício pela liberdade."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Construído sobre a anáfora 'Joaquim José da Silva Xavier' abrindo ambas as estrofes, o samba tem impacto imediato e clareza silábica. As rimas finais simples ('Abril / Brasil', 'jamais / Gerais', 'Tiradentes', 'liberdade / lembrado') privilegiam a força coral do refrão histórico.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Império Serrano 1949",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperio-serrano/1949/"
+    },
+    {
+      "label": "SAMBARIO — Império Serrano",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperioserrano#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1949",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1949/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Joaquim José da Silva Xavier",
+        "Morreu a 21 de Abril",
+        "Pela Independência do Brasil",
+        "Foi traído e não traiu jamais",
+        "A Inconfidência de Minas Gerais"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Joaquim José da Silva Xavier",
+        "Era o nome de Tiradentes",
+        "Foi sacrificado",
+        "Pela nossa liberdade",
+        "Este grande herói",
+        "Para sempre há de ser lembrado"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "is49-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Joaquim José da Silva Xavier",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Nome civil como refrão épico",
+      "texto": [
+        "Abrir as duas estrofes com o nome completo de Tiradentes dá solenidade e cadência rítmica ao samba, transformando o dado biográfico em verso memorável."
+      ]
+    },
+    {
+      "id": "is49-2",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "21 de Abril",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Data da execução",
+      "texto": [
+        "Em 21 de abril de 1792, Tiradentes foi enforcado e esquartejado no Rio de Janeiro, data posteriormente instituída como feriado nacional no período republicano."
+      ]
+    },
+    {
+      "id": "is49-3",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Foi traído e não traiu jamais",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A delação de 1789",
+      "texto": [
+        "Alusão à denúncia de Joaquim Silvério dos Reis, que levou à prisão dos conjurados, em contraste com a postura de Tiradentes de assumir a responsabilidade pelo movimento."
+      ]
+    },
+    {
+      "id": "is49-4",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Inconfidência de Minas Gerais",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Conjuração Mineira",
+      "texto": [
+        "Movimento separatista articulado em Vila Rica (atual Ouro Preto) em 1789 contra a dominação fiscal portuguesa, reprimido antes mesmo de deflagrar a revolta."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "portela-1939",
+  "status": "anotado",
+  "compositores_full": "Paulo da Portela",
+  "subtitulo_editorial": "O professor Paulo da Portela e a aula magna do samba",
+  "resumo_curto": "Campeã do Grupo Especial de 1939 (1º lugar entre 30 escolas), a Portela fez história com \"Teste ao samba\", concebido e composto por Paulo da Portela.",
+  "narrador": "O mestre-professor que submete os sambistas a uma prova de saber diante da comissão julgadora.",
+  "tese_ensaio": [
+    "No carnaval de 1939, diante de nada menos que 30 escolas no Grupo Especial, a Portela alcançou uma das vitórias mais celebradas de sua história inicial com \"Teste ao samba\". Enredo e composição saíram da genialidade de Paulo Benjamin de Oliveira, o Paulo da Portela, figura central na afirmação social e estética da escola de Oswaldo Cruz.",
+    "A letra transforma a própria avenida em sala de aula. Com humor fino e ironia bem-humorada, o narrador assume o papel do professor que examina os alunos \"perante a comissão\", misturando contas de aritmética (\"Quatorze com dois, doze\", \"Cem divididos por mil\") ao universo rítmico da bateria. O recado é claro: não vale \"pedir cola\" à caixa surda nem à cuíca.",
+    "Na última estrofe, o tom brincalhão cede lugar a uma declaração de princípios pedagógica e afetiva. No morro, vive-se de amor e estuda-se \"com carinho / O que nos passa o professor\". Assim, \"Teste ao samba\" consagra o sambista como detentor de disciplina, método e inteligência — uma resposta elegante aos preconceitos que ainda cercavam as escolas de samba."
+  ],
+  "bastidores": "Carnavalesco: Paulo Benjamin de Oliveira (Paulo da Portela). Compositores: Paulo da Portela. Direção de bateria: Adalberto Ferreira (Betinho). Casal de mestre-sala e porta-bandeira: Dodô e Manoel Bam-Bam-Bam. Presidente: Alberto Machado.",
+  "na_avenida": [
+    "A Portela conquistou o 1º lugar no Grupo Especial de 1939, superando um recorde de 30 escolas na disputa. A base consultada não apresenta pontuação detalhada nem notas individuais por quesito."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A abertura da aula",
+      "resumo": "O professor inicia o exame diante da comissão e brinca com as contas e a avaliação final."
+    },
+    {
+      "numero": 2,
+      "titulo": "A prova sem cola",
+      "resumo": "O desafio matemático continua com a advertência bem-humorada para não pedir ajuda à bateria."
+    },
+    {
+      "numero": 3,
+      "titulo": "A escola do morro",
+      "resumo": "O encerramento lírico exalta o aprendizado afetivo e comunitário sob a orientação do mestre."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um dos maiores exemplos de humor e unidade narrativa do samba-enredo primitivo. As três estrofes formam um pequeno auto teatral em que a voz do professor e a voz do coro de alunos se respondem naturalmente. A rima de \"cuíca\" com \"fica\" e o uso coloquial de \"fessor\" conferem leveza e oralidade, sem perder o rigor da ideia central.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1939",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1939/"
+    },
+    {
+      "label": "Sambario — Portela (Sambas-enredo)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1939",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1939/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Vou começar a aula",
+        "Perante a comissão",
+        "Muita atenção, eu quero ver",
+        "Se diplomá-los posso",
+        "Salve o fessor",
+        "Dá nota a ele senhor",
+        "Quatorze com dois, doze",
+        "Noves fora tudo é nosso"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Cem divididos por mil",
+        "Cada um com quanto fica?",
+        "Não pergunte à caixa surda",
+        "Não peça cola à cuíca"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Lá no morro",
+        "Vamos vivendo de amor",
+        "Estudando com carinho",
+        "O que nos passa o professor"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt39-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Perante a comissão",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Metalinguagem na avenida",
+      "texto": [
+        "Paulo da Portela cria um jogo brilhante entre a banca examinadora da sala de aula e a comissão julgadora do desfile, transformando a própria avaliação carnavalesca em parte do enredo."
+      ]
+    },
+    {
+      "id": "pt39-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Salve o fessor",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O apelido consagrado",
+      "texto": [
+        "Paulo da Portela foi um dos grandes líderes culturais do samba carioca. A forma carinhosa 'fessor' traduz a autoridade moral e educativa que exercia na comunidade."
+      ]
+    },
+    {
+      "id": "pt39-3",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Noves fora tudo é nosso",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Brincadeira com a prova dos nove",
+      "texto": [
+        "O erro proposital da conta anterior ('Quatorze com dois, doze') seguido pela expressão escolar 'noves fora' reforça o humor irreverente e a confiança da escola na vitória."
+      ]
+    },
+    {
+      "id": "pt39-4",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "caixa surda",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Personificação da bateria",
+      "texto": [
+        "A caixa surda e a cuíca deixam de ser simples instrumentos de acompanhamento para virar colegas de classe dispostos a passar 'cola' durante o teste."
+      ]
+    },
+    {
+      "id": "pt39-5",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Lá no morro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O morro como escola de cultura",
+      "texto": [
+        "Num tempo em que as escolas de samba ainda lutavam por plena aceitação institucional, o verso reivindica o morro como lugar de estudo, afeto e civilidade."
+      ]
+    }
+  ]
+}

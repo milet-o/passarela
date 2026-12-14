@@ -1,0 +1,192 @@
+{
+  "id": "academicos-do-salgueiro-1971",
+  "status": "anotado",
+  "compositores_full": "Zuzuca",
+  "subtitulo_editorial": "O 'Pega no ganzê, pega no ganzá' e a virada rítmica da revolução salgueirense em 1971",
+  "resumo_curto": "Campeão do Grupo Especial em 1971 com 128,0 pontos (1º de 10 escolas), o Salgueiro apresentou um dos sambas mais populares da história do carnaval com a assinatura de Zuzuca.",
+  "narrador": "Um mestre de festa coletivo que convida a aldeia, as famílias e o público a celebrar a visita de um rei negro do tempo colonial.",
+  "tese_ensaio": [
+    "\"Festa para um rei negro\" deu ao Acadêmicos do Salgueiro o título do Grupo Especial em 1971, com 128,0 pontos. Assinado por Fernando Pamplona, Arlindo Rodrigues, Maria Augusta e Joãsinho Trinta, o desfile consolidou a estética inovadora que o Salgueiro vinha desenvolvendo desde o fim dos anos 1950.",
+    "O samba composto por Zuzuca entrou para o imaginário popular como um marco de transformação na forma do samba-enredo. Em vez de um relato linear e extenso, a composição alterna três estrofes curtas com um refrão de enorme força comunicativa: \"O-lê-lê, ô-lá-lá / Pega no ganzê / pega no ganzá!\".",
+    "Na estrutura do texto, passado colonial, folguedo popular (reisado, fogueira) e religiosidade afro-brasileira (a referência ao gongá) convivem em clima de celebração aberta. A ordem \"Esta noite ninguém chora\" transforma a avenida em espaço de afirmação comunitária e alegria coletiva."
+  ],
+  "bastidores": "Carnavalesco: Fernando Pamplona, Arlindo Rodrigues, Maria Augusta e Joãsinho Trinta. Compositores: Zuzuca. Intérprete: Noel Rosa de Oliveira e Zuzuca. Direção de bateria: Ubirajara Nascimento. Casal de mestre-sala e porta-bandeira: Marina e Bira. Presidente: Osmar Valença.",
+  "na_avenida": [
+    "O Acadêmicos do Salgueiro conquistou o 1º lugar entre 10 escolas no Grupo Especial em 1971, alcançando 128,0 pontos na apuração oficial.",
+    "O samba de Zuzuca extrapolou o desfile e tornou-se um dos maiores clássicos de comunicação imediata da história do carnaval carioca."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A memória da nobreza colonial",
+      "resumo": "Convoca o público a recordar personagens e glórias negras do passado brasileiro."
+    },
+    {
+      "numero": 2,
+      "titulo": "Festa na aldeia e visita ao gongá",
+      "resumo": "Evoca o reisado, a fogueira e a chegada do rei em clima de celebração espiritual."
+    },
+    {
+      "numero": 3,
+      "titulo": "O convite familiar e o interdito da tristeza",
+      "resumo": "Chama a comunidade a cantar com os filhos e decreta uma noite dedicada exclusivamente à alegria."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A genialidade do samba está no equilíbrio entre simplicidade estrutural e pulso percussivo. O refrão intercalado três vezes ancora toda a composição, funcionando como chamada direta à dança e ao canto coletivo, enquanto as estrofes mantêm rimas abertas e andamento alegre.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Salgueiro 1971",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-salgueiro/1971/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1971",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1971/resultado/"
+    },
+    {
+      "label": "Sambario — Salgueiro",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=salgueiro#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Nos anais da nossa história,",
+        "Vamos relembrar",
+        "Personagens de outrora",
+        "Que iremos recordar.",
+        "Sua vida, sua glória,",
+        "Seu passado imortal,",
+        "Que beleza",
+        "A nobreza do tempo colonial"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "O-lê-lê, ô-lá-lá,",
+        "Pega no ganzê",
+        "pega no ganzá!"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Hoje tem festa na aldeia,",
+        "Quem quiser pode chegar,",
+        "Tem reisado a noite inteira",
+        "E fogueira pra queimar.",
+        "Nosso rei veio de longe",
+        "Pra poder nos visitar,",
+        "Que beleza",
+        "A nobreza que visita o gongá."
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "O-lê-lê, ô-lá-lá,",
+        "Pega no ganzê",
+        "Pega no ganzá"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Senhora dona de casa,",
+        "Traz seu filho pra cantar",
+        "Para o rei que vem de longe,",
+        "Pra poder nos visitar.",
+        "Esta noite ninguém chora,",
+        "E ninguém pode chorar,",
+        "Que beleza",
+        "A nobreza que visita o gongá."
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "O-lê-lê, ô-lá-lá",
+        "Pega no ganzê",
+        "Pega no ganzá"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sal71-1",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "nobreza do tempo colonial",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Realeza afro-brasileira",
+      "texto": [
+        "O verso valoriza a memória da nobreza negra no período colonial, ecoando tradições de coroação e festejo preservadas em irmandades e folguedos populares."
+      ]
+    },
+    {
+      "id": "sal71-2",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "ganzá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "ganza",
+      "titulo": "Ganzá",
+      "texto": [
+        "Instrumento de percussão do tipo chocalho cilíndrico, muito presente em manifestações populares brasileiras e no ritmo do samba."
+      ]
+    },
+    {
+      "id": "sal71-3",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "reisado",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Folguedo popular",
+      "texto": [
+        "O reisado é uma manifestação tradicional brasileira marcada por cantos, danças e cortejo celebratório, aqui incorporada ao ambiente da festa."
+      ]
+    },
+    {
+      "id": "sal71-4",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "gongá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "gonga",
+      "titulo": "Gongá (Congá)",
+      "texto": [
+        "Altar sagrado presente em religiões de matriz africana como a Umbanda, simbolizando o ponto de devoção e respeito espiritual dentro da festa."
+      ]
+    },
+    {
+      "id": "sal71-5",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "Senhora dona de casa,",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Vocativo de acolhimento",
+      "texto": [
+        "A interpelação direta às famílias reforça o caráter comunitário e inclusivo do cortejo, típico da poética festiva de Zuzuca."
+      ]
+    },
+    {
+      "id": "sal71-6",
+      "secao_idx": 4,
+      "linha_idx": 4,
+      "match": "Esta noite ninguém chora,",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Afirmação de alegria",
+      "texto": [
+        "O verso condensa o pacto carnavalesco da festa: suspender a dor cotidiana para afirmar o júbilo coletivo diante da realeza celebrada."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "em-cima-da-hora-2025",
+  "status": "anotado",
+  "compositores_full": "Richard Valença, Serginho Roxxo, Orlando Ambrosio, Marquinhos Beija-Flor, Márcio de Deus, Guilherme Karraz, Caxias Gilmar e Guinho Dito, Jacopetti, Viny Machado Marcelinho Santos, Guto Melcher, Luiz, Lucas Pizzinatto, Pedro Poeta e Bruno Dallari",
+  "subtitulo_editorial": "O tambor como ópera ritual e matriz da alma brasileira em Cavalcanti",
+  "resumo_curto": "Nona colocada na Série Ouro 2025 com 267,2 pontos (9º lugar entre 16 escolas), a Em Cima da Hora celebrou a musicalidade sagrada dos terreiros e a força do Candomblé na formação do Brasil.",
+  "narrador": "Um iniciado e sambista que escuta o chamado do tambor e do alabê para celebrar o \"Ilê Brasil\" na avenida.",
+  "tese_ensaio": [
+    "Em \"Ópera dos terreiros – O canto de encanto a alma brasileira\", a Em Cima da Hora elevou o som dos atabaques e cânticos rituais ao estatuto de grande ópera popular. A proposta aproxima o erudito e o ancestral — \"O afro erudito em bantu e nagô\" — para mostrar que os terreiros são centros de arte, filosofia e resistência.",
+    "A letra acompanha a travessia atlântica da fé africana desde a Bahia de Exu e das alforrias até o chão do terreiro onde o som do rum, das palmas e do couro desenha a identidade brasileira. O conceito de \"Ilê Brasil\" sintetiza essa visão de um país assentado sobre os orixás e o axé.",
+    "No fecho, a ópera deságua na rua como Carnaval: o chamado do alabê se funde à magia da Em Cima da Hora, transformando o desfile em cangerê de romper aurora."
+  ],
+  "bastidores": "Carnavalescos: Rodrigo Almeida e Ricardo Hessez. Compositores: Richard Valença, Serginho Roxxo, Orlando Ambrosio, Marquinhos Beija-Flor, Márcio de Deus, Guilherme Karraz, Caxias Gilmar e Guinho Dito, Jacopetti, Viny Machado Marcelinho Santos, Guto Melcher, Luiz, Lucas Pizzinatto, Pedro Poeta e Bruno Dallari. Direção de bateria: Capoeira. Casal de mestre-sala e porta-bandeira: Diego Falcão e Winnie Lopes. Presidente: Deodônio Neto.",
+  "na_avenida": [
+    "A Em Cima da Hora terminou a Série Ouro 2025 em 9º lugar entre 16 escolas, com 267,2 pontos.",
+    "A agremiação teve seus maiores destaques em Bateria (9,97), Harmonia (9,95) e Samba-enredo (9,95), registrando ainda 9,85 em Evolução e Comissão de Frente, 9,83 em Fantasias e 9,8 em Alegorias e Adereços e Enredo."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A voz do tambor e a travessia",
+      "resumo": "O toque do tambor evoca Exu na Bahia e a luta por alforrias na construção do candomblé."
+    },
+    {
+      "numero": 2,
+      "titulo": "Entre Ayê e Orum",
+      "resumo": "A maré une planos espirituais ao som do rum, das palmas e das matrizes bantu e nagô."
+    },
+    {
+      "numero": 3,
+      "titulo": "Ilê Brasil",
+      "resumo": "O Brasil é nomeado como casa de paz assentada sob a regência dos orixás e da fé africana."
+    },
+    {
+      "numero": 4,
+      "titulo": "Ópera-ritual na avenida",
+      "resumo": "A rua vira Carnaval e o chamado do alabê conduz a Em Cima da Hora até o romper da aurora."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um samba cadenciado e envolvente, de vocabulário litúrgico preciso (ilá, rum, cangerê, alabê, ayê, orum) e refrões expansivos. As notas 9,95 em Samba-enredo e 9,97 em Bateria evidenciam o casamento entre percussão e melodia.",
+  "fontes": [
+    {
+      "label": "Sambario — Em Cima da Hora 2025",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=emcimadahora2025"
+    },
+    {
+      "label": "Sambario — Acervo Em Cima da Hora",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=emcimadahora#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Série Ouro 2025",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {"label": "Estrofe 1", "linhas": ["TAMBOR QUANDO TOCA E VOZ DE ORIXÁ"]},
+    {"label": "Estrofe 2", "linhas": ["É FEITIÇO DE ILÁ ÔÔ"]},
+    {"label": "Estrofe 3", "linhas": ["TAMBOR QUANDO TOCA E VOZ DE ORIXÁ"]},
+    {"label": "Estrofe 4", "linhas": ["QUANDO A PELE ARREPIAR, INCORPOROU"]},
+    {"label": "Estrofe 5", "linhas": ["A MENSAGEM DE EXU NA BAHIA (Ê BAHIA)"]},
+    {"label": "Estrofe 6", "linhas": ["NA TRAVESSIA DO BRADO DE NOSSO AXÉ"]},
+    {"label": "Estrofe 7", "linhas": ["ENCRUZA DAS ONDAS E ALFORRIAS"]},
+    {"label": "Estrofe 8", "linhas": ["ERGUEU A LUTA DO MEU CANDOMBLÉ"]},
+    {"label": "Estrofe 9", "linhas": ["MARÉ QUE ME LEVA, ENCONTRO DAS ALMAS"]},
+    {"label": "Estrofe 10", "linhas": ["A DOR QUE SE ACALMA, O GRITO AFLITO"]},
+    {"label": "Estrofe 11", "linhas": ["É VERSO ESCRITO ENTRE AYÊ E ORUM"]},
+    {"label": "Estrofe 12", "linhas": ["É CHORO INCONTIDO AO TOQUE DO RUM"]},
+    {"label": "Estrofe 13", "linhas": ["MARÉ QUE ME LEVA, ENCONTRO DAS ALMAS"]},
+    {"label": "Estrofe 14", "linhas": ["NO COURO, NAS PALMAS, NO CHÃO DO TERREIRO"]},
+    {"label": "Estrofe 15", "linhas": ["O SOM BRASILEIRO NA PELE E NA COR"]},
+    {"label": "Estrofe 16", "linhas": ["O AFRO ERUDITO EM BANTU E NAGÔ"]},
+    {"label": "Estrofe 17", "linhas": ["SOU EU A MISTURA DA FÉ AFRICANA"]},
+    {"label": "Estrofe 18", "linhas": ["A PAIXÃO QUE VENCEU A DEMANDA"]},
+    {"label": "Estrofe 19", "linhas": ["ONDE O POVO RETINTO UNIU"]},
+    {"label": "Estrofe 20", "linhas": ["EIS O MEU NOME ASSENTADO EM TERRAS DE PAZ"]},
+    {"label": "Estrofe 21", "linhas": ["ONDE REINAM OS MEUS ORIXAS"]},
+    {"label": "Estrofe 22", "linhas": ["EU ME CHAMO ILÊ BRASIL (SAI DO CHÃO)"]},
+    {"label": "Estrofe 23", "linhas": ["QUANDO RONCA SOM DO COURO"]},
+    {"label": "Estrofe 24", "linhas": ["A MANDINGA DO CHÃO DE CRIOULO"]},
+    {"label": "Estrofe 25", "linhas": ["SE FAZ CANTORIA DE AXÉ"]},
+    {"label": "Estrofe 26", "linhas": ["E A RUA SE TORNA UM SÓ CARNAVAL"]},
+    {"label": "Estrofe 27", "linhas": ["NOSSA ÓPERA É RITUAL PRA LOUVAR O SEU CANDOMBLÉ"]},
+    {"label": "Estrofe 28", "linhas": ["ALABÊ CHAMOU, EU VOU... E NÃO VOU ME EMBORA"]},
+    {"label": "Estrofe 29", "linhas": ["A MAGIA DO PRETO... EM CIMA DA HORA"]},
+    {"label": "Estrofe 30", "linhas": ["SEGURA O CORPO QUE EU QUERO VER"]},
+    {"label": "Estrofe 31", "linhas": ["QUANDO A FORÇA DO MEU CANGERÊ"]},
+    {"label": "Estrofe 32", "linhas": ["FOR TAMBOR DE ROMPER AURORA"]}
+  ],
+  "anotacoes": [
+    {
+      "id": "ech25-1",
+      "secao_idx": 6,
+      "linha_idx": 0,
+      "match": "ENCRUZA",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "encruza",
+      "titulo": "Encruza",
+      "texto": ["Metáfora da encruzilhada aplicada ao mar atlântico: ponto de dor, travessia e luta pela alforria."]
+    },
+    {
+      "id": "ech25-2",
+      "secao_idx": 7,
+      "linha_idx": 0,
+      "match": "CANDOMBLÉ",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "candomble",
+      "titulo": "Candomblé",
+      "texto": ["Religião afro-brasileira que preserva cosmovisões, línguas, ritmos e saberes comunitários exaltados pela ópera da escola."]
+    },
+    {
+      "id": "ech25-3",
+      "secao_idx": 10,
+      "linha_idx": 0,
+      "match": "AYÊ E ORUM",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "aye-orun",
+      "titulo": "Ayê e Orum",
+      "texto": ["Na cosmologia iorubá, Ayê é o mundo material e Orum é o plano espiritual onde habitam os orixás e ancestrais."]
+    },
+    {
+      "id": "ech25-4",
+      "secao_idx": 13,
+      "linha_idx": 0,
+      "match": "TERREIRO",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "terreiro",
+      "titulo": "Terreiro",
+      "texto": ["Espaço sagrado e comunitário onde o couro dos atabaques e as palmas dão forma à música brasileira de raiz."]
+    },
+    {
+      "id": "ech25-5",
+      "secao_idx": 15,
+      "linha_idx": 0,
+      "match": "NAGÔ",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "nago",
+      "titulo": "Nagô",
+      "texto": ["Matriz cultural e linguística ligada aos povos iorubás, destacada ao lado da herança bantu como alicerce do \"afro erudito\"."]
+    },
+    {
+      "id": "ech25-6",
+      "secao_idx": 23,
+      "linha_idx": 0,
+      "match": "MANDINGA",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "mandinga",
+      "titulo": "Mandinga",
+      "texto": ["Força espiritual, proteção e saber ancestral que transforma o chão do terreiro em cantoria de axé e Carnaval."]
+    },
+    {
+      "id": "ech25-7",
+      "secao_idx": 27,
+      "linha_idx": 0,
+      "match": "ALABÊ",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "alabe",
+      "titulo": "Alabê",
+      "texto": ["Músico ritual responsável pelos atabaques sagrados no candomblé, cuja convocação conduz o encerramento da apresentação."]
+    }
+  ]
+}

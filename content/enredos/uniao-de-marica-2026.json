@@ -1,0 +1,174 @@
+{
+  "id": "uniao-de-marica-2026",
+  "status": "anotado",
+  "compositores_full": "Babby do Cavaco, Rafael Gigante, Marcelo Adnet, Hélio Porto, Jefferson Oliveira e André do Posto 7",
+  "subtitulo_editorial": "Ouro de memória e rebeldia: as joias de crioula e a força feminina baiana no título da Série Ouro",
+  "resumo_curto": "Campeã da Série Ouro 2026 com 269,4 pontos (1º de 15 escolas), a União de Maricá conquistou o acesso sob assinatura de Leandro Vieira celebrando os berenguendéns e balangandãs como símbolos de resistência e identidade negra.",
+  "narrador": "Voz coletiva que saúda a mulher negra da Ladeira do Pelô e assume, no refrão e nos versos centrais, o orgulho ancestral e a força do empoderamento feminino.",
+  "tese_ensaio": [
+    "O enredo 'Berenguendéns & Balangandãs', desenvolvido por Leandro Vieira para a União de Maricá em 2026, transforma os tradicionais adornos metálicos usados na cintura pelas baianas — frequentemente reduzidos a meros penduricalhos folclóricos — em documentos vivos de resistência, economia solidária e memória religiosa afro-brasileira.",
+    "Ao longo do samba, a narrativa costura territórios e linhagens históricas de Salvador: a Ladeira do Pelô, o tabuleiro das ganhadeiras, a referência à rainha Nzinga de Matamba, a herança dos Malês na forja do metal e a devoção a Ogum e aos orixás. Cada objeto pendurado na penca de balangandãs deixa de ser enfeite e passa a ser arquivo de fé, liberdade e pertencimento.",
+    "No desfecho, a letra projeta essa herança para o presente em tom afirmativo e contemporâneo, ecoando 'o que a baiana tem' e encerrando com a declaração direta de orgulho negro: 'Claro, tinha que ser preto!'. O samba sustenta a virada estética proposta pelo carnavalesco com fluência melódica e versos de forte adesão popular."
+  ],
+  "bastidores": "Carnavalesco: Leandro Vieira. Compositores: Babby do Cavaco, Rafael Gigante, Marcelo Adnet, Hélio Porto, Jefferson Oliveira e André do Posto 7.",
+  "na_avenida": [
+    "A União de Maricá sagrou-se campeã da Série Ouro 2026 com 269,4 pontos, ficando em 1º lugar entre as 15 escolas participantes e garantindo o inédito acesso ao Grupo Especial.",
+    "A escola gabaritou sete dos nove quesitos em disputa — Fantasias (10,0), Enredo (10,0), Samba-Enredo (10,0), Comissão de Frente (10,0), Bateria (10,0), Mestre-Sala e Porta-Bandeira (10,0) e Harmonia (10,0) — cedendo pequenas frações apenas em Evolução (9,93) e Alegorias e Adereços (9,9). Não constam prêmios do Estandarte de Ouro no briefing para esta escola."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Ladeira do Pelô e o Sonho das Irmãs",
+      "resumo": "Apresenta a baiana na Ladeira do Pelô, sua arte no cinzel e o tabuleiro como espaço de busca pela liberdade."
+    },
+    {
+      "numero": 2,
+      "titulo": "Realeza Ancestral e Forja dos Malês",
+      "resumo": "Evoca Nzinga de Matamba, Ogum, o toque do adarrum, o ilê e a metalurgia herdada dos Malês."
+    },
+    {
+      "numero": 3,
+      "titulo": "Amuleto de Fé e Rebeldia",
+      "resumo": "Reinterpreta os penduricalhos e joias como símbolos de proteção espiritual, empoderamento e esperança."
+    },
+    {
+      "numero": 4,
+      "titulo": "Canto de Maricá e Orgulho Preto",
+      "resumo": "Celebra a mulherada preta consagrada, retoma o mote dos balangandãs e fecha reafirmando o pertencimento negro."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba equilibra erudição vocabular (cinzel, fulgura, adarrrum, ilê) com expressões de rua e resposta imediata da arquibancada ('Vá dormir com esse barulho!', 'Claro, tinha que ser preto!'). A progressão das estrofes curtas prepara o terreno para os versos longos do refrão do meio e culmina num encerramento assertivo que dialoga com a tradição baiana do carnaval carioca.",
+  "fontes": [
+    {
+      "label": "Sambario — União de Maricá 2026 (Letra e ficha)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=marica2026"
+    },
+    {
+      "label": "Sambario — Sambas-Enredo da União de Maricá",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=marica#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Sambario — Resultados do Carnaval 2026",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=r2026"
+    }
+  ],
+  "secoes_letra": [
+    { "label": "Estrofe 1", "linhas": ["Nêga da Ladeira do Pelô"] },
+    { "label": "Estrofe 2", "linhas": ["Tens o som de Salvador"] },
+    { "label": "Estrofe 3", "linhas": ["E a magia que fulgura"] },
+    { "label": "Estrofe 4", "linhas": ["Revolucionar é seu papel"] },
+    { "label": "Estrofe 5", "linhas": ["E a arte do cinzel"] },
+    { "label": "Estrofe 6", "linhas": ["Tu carregas na cintura"] },
+    { "label": "Estrofe 7", "linhas": ["Junto ao tabuleiro nas manhãs"] },
+    { "label": "Estrofe 8", "linhas": ["Há o sonho das irmãs"] },
+    { "label": "Estrofe 9", "linhas": ["Que anseiam liberdade"] },
+    { "label": "Estrofe 10", "linhas": ["Ecoa toda Nzinga de Matamba"] },
+    { "label": "Estrofe 11", "linhas": ["A mandinga e a demanda"] },
+    { "label": "Estrofe 12", "linhas": ["Realeza, identidade"] },
+    { "label": "Estrofe 13", "linhas": ["Balanço que lembra meu adarrrum"] },
+    { "label": "Estrofe 14", "linhas": ["Na armadura de Ogum, memória ancestral ( bis )"] },
+    { "label": "Estrofe 15", "linhas": ["Adorno que guardo no meu ilê"] },
+    { "label": "Estrofe 16", "linhas": ["Herança dos Malês... é forja do metal!"] },
+    { "label": "Estrofe 17", "linhas": ["Santa luz da rebeldia que moldou o Livramento"] },
+    { "label": "Estrofe 18", "linhas": ["Somos joias da princesa, filhas do empoderamento"] },
+    { "label": "Estrofe 19", "linhas": ["Penduricalho que te entrego de lembrança"] },
+    { "label": "Estrofe 20", "linhas": ["Guarda a fé, o fogo e o talho... resplandece a esperança"] },
+    { "label": "Estrofe 21", "linhas": ["Eu peço aos meus orixás"] },
+    { "label": "Estrofe 22", "linhas": ["Entrego todo axé ( bis )"] },
+    { "label": "Estrofe 23", "linhas": ["A nêga pode e vai ter o que quiser"] },
+    { "label": "Estrofe 24", "linhas": ["Tantas pretas consagradas"] },
+    { "label": "Estrofe 25", "linhas": ["Meu espelho com orgulho"] },
+    { "label": "Estrofe 26", "linhas": ["A quem renega a mulherada:"] },
+    { "label": "Estrofe 27", "linhas": ["Vá dormir com esse barulho!"] },
+    { "label": "Estrofe 28", "linhas": ["Balangandãs, berenguendéns"] },
+    { "label": "Estrofe 29", "linhas": ["Canta Maricá o que a baiana tem ( bis )"] },
+    { "label": "Estrofe 30", "linhas": ["Pertencimento que reluz no amuleto"] },
+    { "label": "Estrofe 31", "linhas": ["Claro, tinha que ser preto!"] }
+  ],
+  "anotacoes": [
+    {
+      "id": "mar26-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Ladeira do Pelô",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ladeira do Pelourinho",
+      "texto": ["Referência direta ao Pelourinho, centro histórico de Salvador e espaço emblemático da memória afro-brasileira, das irmandades negras e das tradições das baianas."]
+    },
+    {
+      "id": "mar26-2",
+      "secao_idx": 6,
+      "linha_idx": 0,
+      "match": "tabuleiro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Tabuleiro e alforria",
+      "texto": ["Os tabuleiros de quitutes das baianas eram historicamente instrumentos de autonomia econômica para mulheres negras escravizadas e libertas, que muitas vezes compravam a própria alforria com os ganhos da venda nas ruas."]
+    },
+    {
+      "id": "mar26-3",
+      "secao_idx": 9,
+      "linha_idx": 0,
+      "match": "Nzinga de Matamba",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Rainha Nzinga",
+      "texto": ["Monarca dos reinos do Ndongo e de Matamba (atual Angola) no século XVII, célebre por liderar a resistência militar e diplomática contra a colonização portuguesa."]
+    },
+    {
+      "id": "mar26-4",
+      "secao_idx": 10,
+      "linha_idx": 0,
+      "match": "mandinga",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Mandinga",
+      "texto": ["No contexto do samba, a mandinga expressa feitiço protetor, astúcia e força espiritual ligada à resistência negra."],
+      "glossario_id": "mandinga"
+    },
+    {
+      "id": "mar26-5",
+      "secao_idx": 13,
+      "linha_idx": 0,
+      "match": "Ogum",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Ogum e o ferro",
+      "texto": ["Orixá guerreiro ligado à forja, aos metais e aos caminhos abertos. Sua presença dialoga diretamente com a metalurgia artística dos balangandãs."],
+      "glossario_id": "ogum"
+    },
+    {
+      "id": "mar26-6",
+      "secao_idx": 15,
+      "linha_idx": 0,
+      "match": "Malês",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Herança dos Malês",
+      "texto": ["Africanos muçulmanos que protagonizaram a Revolta dos Malês em Salvador (1835). A letra associa essa linhagem de resistência e letramento ao ofício da forja e dos amuletos de metal."],
+      "glossario_id": "males"
+    },
+    {
+      "id": "mar26-7",
+      "secao_idx": 27,
+      "linha_idx": 0,
+      "match": "Balangandãs, berenguendéns",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Balangandãs e berenguendéns",
+      "texto": ["Conjunto de pencas de amuletos em prata, ouro ou outros metais usadas na cintura por mulheres negras na Bahia. O enredo ressignifica o termo, devolvendo-lhe sua dimensão de memória, fé e prestígio."]
+    },
+    {
+      "id": "mar26-8",
+      "secao_idx": 28,
+      "linha_idx": 0,
+      "match": "o que a baiana tem",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Diálogo com Dorival Caymmi",
+      "texto": ["Alusão explícita ao clássico 'O Que É Que a Baiana Tem?', de Dorival Caymmi, atualizando o repertório simbólico da baiana para o grito de afirmação de Maricá na Sapucaí."]
+    }
+  ]
+}

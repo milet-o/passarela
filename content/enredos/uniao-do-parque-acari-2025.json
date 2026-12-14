@@ -1,0 +1,159 @@
+{
+  "id": "uniao-do-parque-acari-2025",
+  "status": "anotado",
+  "compositores_full": "Moacyr Luz e Fred Camacho",
+  "subtitulo_editorial": "O violão como cronista e companheiro da música brasileira no Parque Acari",
+  "resumo_curto": "Oitava colocada na Série Ouro 2025 com 267,5 pontos (8º lugar entre 16 escolas), a União do Parque Acari deu voz ao violão para contar sua trajetória na cultura popular brasileira.",
+  "narrador": "O próprio violão em primeira pessoa, nascido das madeiras do jacarandá e do pinho para atravessar salões, terreiros, serestas e rodas de samba.",
+  "tese_ensaio": [
+    "Em \"Cordas de Prata, o Retrato Musical do Povo\", a União do Parque Acari escolheu um narrador elegante e imediato: o violão. Assinada pela dupla Moacyr Luz e Fred Camacho, a letra transforma o instrumento em testemunha e personagem da formação musical do Brasil.",
+    "Do gesto quase sagrado do luthier — \"Será que o Criador vestido de artesão\" — até o encontro com ciganos, jesuítas, trovadores e repentistas do sertão, o samba percorre os múltiplos ambientes onde as cordas ganharam vida: salas, salões, terreiros e noites de seresta.",
+    "Ao citar versos clássicos da canção brasileira (\"Se alguém perguntar, diz que fui por aí\"), o violão assume sua faceta boêmia antes de declarar pertencimento ao presente da escola: \"Hoje sou o samba do Parque Acari!\"."
+  ],
+  "bastidores": "Carnavalesco: André Trabuquine. Compositores: Moacyr Luz e Fred Camacho.",
+  "na_avenida": [
+    "A União do Parque Acari finalizou a Série Ouro 2025 em 8º lugar entre 16 escolas, com 267,5 pontos.",
+    "A escola gabaritou Alegorias e Adereços e Bateria (ambos 10,0). Registrou ainda 9,95 em Samba-enredo e Fantasias, 9,88 em Harmonia, 9,83 em Comissão de Frente e 9,8 em Evolução e Enredo."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A feitura do violão",
+      "resumo": "Madeiras nobres, cordas de prata e bordão de aço dão origem ao baluarte da canção brasileira."
+    },
+    {
+      "numero": 2,
+      "titulo": "Rotas e encontros culturais",
+      "resumo": "A chegada e difusão do instrumento entre ciganos, jesuítas, trovadores e o sertão dos cordéis."
+    },
+    {
+      "numero": 3,
+      "titulo": "Boemia, seresta e choro",
+      "resumo": "O violão assume o papel de parceiro da boemia urbana e evoca a memória do samba carioca."
+    },
+    {
+      "numero": 4,
+      "titulo": "O violão do Parque Acari",
+      "resumo": "Identificação final do instrumento com a comunidade e os versos de amor da escola."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A escrita de Moacyr Luz e Fred Camacho privilegia lirismo contido, musicalidade fluente e economia vocabular. Sem excessos, o samba constrói uma autobiografia poética do violão que conversa diretamente com a tradição do samba de raiz.",
+  "fontes": [
+    {
+      "label": "Sambario — União do Parque Acari 2025",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=acari2025"
+    },
+    {
+      "label": "Sambario — Acervo União do Parque Acari",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=amarelinho#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Série Ouro 2025",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {"label": "Estrofe 1", "linhas": ["Aconteceu"]},
+    {"label": "Estrofe 2", "linhas": ["Jacarandás e pinhos ressoaram"]},
+    {"label": "Estrofe 3", "linhas": ["Será que o Criador vestido de artesão"]},
+    {"label": "Estrofe 4", "linhas": ["Me fez o baluarte da canção"]},
+    {"label": "Estrofe 5", "linhas": ["O céu"]},
+    {"label": "Estrofe 6", "linhas": ["Iluminado pelo amanhecer"]},
+    {"label": "Estrofe 7", "linhas": ["Antes da lua se esconder"]},
+    {"label": "Estrofe 8", "linhas": ["Cravou um raio no meu coração"]},
+    {"label": "Estrofe 9", "linhas": ["Lâmina de prata, um bordão de aço"]},
+    {"label": "Estrofe 10", "linhas": ["Vida encordoada, marcando o compasso ( bis )"]},
+    {"label": "Estrofe 11", "linhas": ["Foi Deus quem dedilhou esse momento"]},
+    {"label": "Estrofe 12", "linhas": ["E várias rotas em “movimentos”"]},
+    {"label": "Estrofe 13", "linhas": ["Vieram"]},
+    {"label": "Estrofe 14", "linhas": ["Ciganos, Jesuítas, trovadores"]},
+    {"label": "Estrofe 15", "linhas": ["Partiu de mim o tom de mil cantores,"]},
+    {"label": "Estrofe 16", "linhas": ["Ponteios e cordéis lá do Sertão"]},
+    {"label": "Estrofe 17", "linhas": ["Nas salas, nos salões e terreiros"]},
+    {"label": "Estrofe 18", "linhas": ["Fiz a fama de artista,"]},
+    {"label": "Estrofe 19", "linhas": ["E renasci brasileiro"]},
+    {"label": "Estrofe 20", "linhas": ["Parceiro eterno do compositor!"]},
+    {"label": "Estrofe 21", "linhas": ["Já fui vadio, boêmio das festas,"]},
+    {"label": "Estrofe 22", "linhas": ["“Chorando” serestas, um som popular"]},
+    {"label": "Estrofe 23", "linhas": ["“Se alguém perguntar, diz que fui por aí”"]},
+    {"label": "Estrofe 24", "linhas": ["Hoje sou o samba do Parque Acari!"]},
+    {"label": "Estrofe 25", "linhas": ["Meu nome é violão, o mestre da canção"]},
+    {"label": "Estrofe 26", "linhas": ["No teu abraço me desfaço da desilusão ( bis )"]},
+    {"label": "Estrofe 27", "linhas": ["Eu sou a União nas mãos de um sonhador"]},
+    {"label": "Estrofe 28", "linhas": ["A inspiração dos versos de amor"]}
+  ],
+  "anotacoes": [
+    {
+      "id": "ua25-1",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Jacarandás e pinhos",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Madeiras de luthieria",
+      "texto": ["Jacarandá e pinho são madeiras tradicionalmente associadas à construção do corpo e do tampo do violão artesanal."]
+    },
+    {
+      "id": "ua25-2",
+      "secao_idx": 8,
+      "linha_idx": 0,
+      "match": "bordão de aço",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "As cordas graves",
+      "texto": ["Os bordões são as cordas mais graves do violão, fundamentais para conduzir a harmonia e o balanço característico do samba."]
+    },
+    {
+      "id": "ua25-3",
+      "secao_idx": 13,
+      "linha_idx": 0,
+      "match": "Ciganos, Jesuítas, trovadores",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Rotas históricas das cordas",
+      "texto": ["O verso sintetiza diferentes tradições que contribuíram para difundir instrumentos de cordas dedilhadas pelo território brasileiro."]
+    },
+    {
+      "id": "ua25-4",
+      "secao_idx": 15,
+      "linha_idx": 0,
+      "match": "Sertão",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "sertao",
+      "titulo": "Sertão",
+      "texto": ["Território cultural que abriga a viola, os ponteios e a literatura de cordel, ampliando o mapa sonoro percorrido pelo enredo."]
+    },
+    {
+      "id": "ua25-5",
+      "secao_idx": 22,
+      "linha_idx": 0,
+      "match": "Se alguém perguntar, diz que fui por aí",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Citação de clássico do samba",
+      "texto": ["Referência direta ao verso de \"Diz Que Fui Por Aí\", clássico do samba de Zé Keti e Hortêncio Rocha, reafirmando a linhagem boêmia do violão."]
+    },
+    {
+      "id": "ua25-6",
+      "secao_idx": 23,
+      "linha_idx": 0,
+      "match": "Parque Acari",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O violão na comunidade",
+      "texto": ["O verso ancora a grande narrativa da música popular brasileira diretamente no chão da União do Parque Acari."]
+    },
+    {
+      "id": "ua25-7",
+      "secao_idx": 24,
+      "linha_idx": 0,
+      "match": "violão",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Revelação do narrador",
+      "texto": ["Depois de sugerir sua identidade em imagens ao longo de toda a letra, o narrador finalmente se nomeia no refrão principal."]
+    }
+  ]
+}

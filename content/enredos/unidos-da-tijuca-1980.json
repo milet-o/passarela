@@ -1,0 +1,177 @@
+{
+  "id": "unidos-da-tijuca-1980",
+  "status": "anotado",
+  "compositores_full": "Adauto Magalha, Adriano, Clomar e Ronaldo",
+  "subtitulo_editorial": "O sonho industrial e sertanejo de Delmiro Gouveia",
+  "resumo_curto": "Campeã em 1980 com 95,0 pontos (entre 12 escolas, sem Estandartes de Ouro), a Unidos da Tijuca levou à avenida a biografia pioneira do empreendedor nordestino Delmiro Gouveia, com carnaval de Renato Lage.",
+  "narrador": "Um cronista que celebra em tom épico e direto a trajetória de superação, audácia e pioneirismo de Delmiro Gouveia.",
+  "tese_ensaio": [
+    "Em 1980, a Unidos da Tijuca escolheu uma biografia pouco usual no imaginário carnavalesco: Delmiro Gouveia, o empreendedor que saiu de origem modesta para transformar a economia do sertão nordestino. O samba segue uma narrativa linear, quase didática, que acompanha ascensão, perseguição e recomeço.",
+    "Os marcos históricos da letra são precisos: o mercado inaugurado em Recife, a fuga para o sertão e o projeto audacioso de aproveitar a cachoeira de Paulo Afonso para gerar energia e mover indústrias.",
+    "O refrão final — 'Olha a máquina girando / Como ronca o motor' — celebra o progresso técnico com linguagem popular e sonora, aproximando o universo fabril do ritmo pulsante da bateria."
+  ],
+  "bastidores": "Carnavalesco: Renato Lage. Compositores: Adauto Magalha, Adriano, Clomar e Ronaldo. Intérprete: Neguinho. Direção de bateria: Daniel. Presidente: Gustavo da Costa Diamante (Quiro).",
+  "na_avenida": [
+    "A Unidos da Tijuca conquistou o 1º lugar na sua disputa de 1980 com 95,0 pontos, superando outras 11 escolas participantes.",
+    "Embora não tenha conquistado Estandartes de Ouro na edição, o enredo marcou um passo importante na trajetória do carnavalesco Renato Lage na escola do Borel."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Apresentação do vulto imortal",
+      "resumo": "Abertura reverente que anuncia a memória viva de Delmiro Gouveia."
+    },
+    {
+      "numero": 2,
+      "titulo": "Infância, Recife e perseguição",
+      "resumo": "Trajetória do filho de boiadeiro que inaugura um mercado em Recife, sofre destruição e foge com seu amor."
+    },
+    {
+      "numero": 3,
+      "titulo": "Paulo Afonso e a indústria no sertão",
+      "resumo": "O recomeço no sertão com a usina da cachoeira de Paulo Afonso e a fundação de indústrias."
+    },
+    {
+      "numero": 4,
+      "titulo": "A máquina girando",
+      "resumo": "Refrão vibrante que exalta o ronco dos motores e o pioneirismo exportador."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Direto e objetivo, o samba organiza a biografia em frases claras que facilitam o entendimento imediato do enredo na avenida. O contraste entre a narração extensa da terceira estrofe e o refrão curto e percussivo ('Olha a máquina girando / Como ronca o motor') cria ótima dinâmica de canto.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Unidos da Tijuca 1980",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-da-tijuca/1980/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1980",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1980/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Unidos da Tijuca",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=unidostijuca#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Venho falar em forma de canção",
+        "Da história de um vulto imortal"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Delmiro Gouveia",
+        "Sua alma ainda vive",
+        "Em todo aquele que hoje lembra de você"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Menino pobre",
+        "Filho de pai boiadeiro",
+        "Seguiu em frente",
+        "E na vida prosperou",
+        "Soube respeitar a cada cidadão",
+        "Lá em Recife",
+        "Um mercado inaugurou",
+        "Teve sua obra destruída",
+        "Foi perseguido e fugiu com seu amor",
+        "Lá no sertão recomeçou sua ideia audaciosa",
+        "Transformar a cachoeira Paulo Afonso",
+        "Numa usina grandiosa",
+        "Realizou o seu sonho aventureiro",
+        "Criando indústrias",
+        "Morrendo pelo povo brasileiro"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Olha a máquina girando",
+        "Como ronca o motor",
+        "Viva o grande brasileiro",
+        "Pioneiro exportador"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "ut80-1",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Delmiro Gouveia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Delmiro Gouveia",
+      "texto": [
+        "Industrial e comerciante nordestino do início do século XX, celebrado como pioneiro da industrialização e da geração de energia elétrica no sertão."
+      ]
+    },
+    {
+      "id": "ut80-2",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "mercado inaugurou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O mercado em Recife",
+      "texto": [
+        "Referência à modernização comercial promovida por Delmiro Gouveia no Recife antes dos conflitos políticos que levaram ao seu afastamento."
+      ]
+    },
+    {
+      "id": "ut80-3",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "sertão",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Sertão",
+      "texto": [
+        "Região semiárida do Nordeste brasileiro onde Delmiro Gouveia reconstruiu sua trajetória econômica e industrial."
+      ],
+      "glossario_id": "sertao"
+    },
+    {
+      "id": "ut80-4",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "cachoeira Paulo Afonso",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Usina de Paulo Afonso",
+      "texto": [
+        "Marco de engenharia idealizado por Delmiro Gouveia no Rio São Francisco para abastecer de energia sua vila operária e sua fábrica de linhas."
+      ]
+    },
+    {
+      "id": "ut80-5",
+      "secao_idx": 2,
+      "linha_idx": 14,
+      "match": "Morrendo pelo povo brasileiro",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Tom heroico e trágico",
+      "texto": [
+        "O verso alude à morte violenta do empresário, elevando-o no enredo à condição de mártir do desenvolvimento nacional."
+      ]
+    },
+    {
+      "id": "ut80-6",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "Como ronca o motor",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Sonoridade industrial",
+      "texto": [
+        "A imagem do motor roncando aproxima a energia mecânica da indústria da própria cadência forte da bateria na avenida."
+      ]
+    }
+  ]
+}

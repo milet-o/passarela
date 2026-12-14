@@ -1,0 +1,157 @@
+{
+  "id": "academicos-de-vigario-geral-2025",
+  "status": "anotado",
+  "compositores_full": "Marcelinho Santos, Tem-Tem Jr, João Vidal, Romeu d'Malandro, Julio Cesar, Telmo Augusto, Mauricio Amorim, Marcos Barbeiro, Edu Casa Leme, Ricardo Simpatia e Totonho",
+  "subtitulo_editorial": "O legado de Francisco Guimarães, o Vagalume, pioneiro do jornalismo negro e cronista do samba",
+  "resumo_curto": "Sexta colocada na Série Ouro 2025 com 268,6 pontos (6º lugar entre 16 escolas), a Acadêmicos de Vigário Geral homenageou o jornalista Francisco Guimarães, o Vagalume.",
+  "narrador": "A própria voz-escrita de Vagalume, cuja \"caneta preta\" atravessa a madrugada, o subúrbio e as rodas de samba para iluminar quem não tem lugar ao sol.",
+  "tese_ensaio": [
+    "Com \"Ecos de um Vagalume\", a Acadêmicos de Vigário Geral prestou tributo a Francisco Guimarães (1877–1946), jornalista, escritor e cronista popular conhecido como Vagalume. Pioneiro na cobertura do Carnaval, do samba e do cotidiano das populações negras e suburbanas do Rio de Janeiro, ele usou a palavra como instrumento de visibilidade e cidadania.",
+    "A letra constrói um jogo elegante entre sombra e luz: a \"caneta preta na branquitude\", a mente acesa para redigir e a escuridão que ilumina como farol. Vagalume é apresentado como lona armada sobre os trilhos da escrita, alguém que registra tanto o lirismo das madrugadas e dos carnavais quanto as urgências sociais de quem vive à margem.",
+    "No encerramento, o samba projeta o legado do jornalista sobre o presente de Vigário Geral com um verso-manifesto de grande força: \"Um diploma na mão faz calar o fuzil\", transformando a educação e a imprensa negra em caminhos concretos de futuro."
+  ],
+  "bastidores": "Carnavalescos: Alexandre Costa, Marcus do Val e Lino Sales. Compositores: Marcelinho Santos, Tem-Tem Jr, João Vidal, Romeu d'Malandro, Julio Cesar, Telmo Augusto, Mauricio Amorim, Marcos Barbeiro, Edu Casa Leme, Ricardo Simpatia e Totonho. Direção de bateria: Luygui Silva. Casal de mestre-sala e porta-bandeira: Thainá Teixeira e Diego Jenkins. Presidente: Elizabeth da Cunha Soares.",
+  "na_avenida": [
+    "A Acadêmicos de Vigário Geral conquistou o 6º lugar na Série Ouro 2025, somando 268,6 pontos.",
+    "A escola gabaritou quatro quesitos: Alegorias e Adereços, Comissão de Frente, Enredo e Bateria — além de Samba-enredo (todos 10,0). Registrou ainda 9,95 em Harmonia, 9,83 em Evolução e 9,8 em Fantasias."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Caneta preta e lume na escuridão",
+      "resumo": "Apresentação metafórica de Vagalume como cronista que ilumina os subúrbios e dá voz aos invisibilizados."
+    },
+    {
+      "numero": 2,
+      "titulo": "Ecos noturnos e fé no morro",
+      "resumo": "Travessia pelos submundos boêmios e religiosos da cidade, evocando o orixá e o giro do samba."
+    },
+    {
+      "numero": 3,
+      "titulo": "Os antigos carnavais e o sino da igrejinha",
+      "resumo": "Memória afetiva das madrugadas de batucada e dos carnavais de outrora sob o som do sino."
+    },
+    {
+      "numero": 4,
+      "titulo": "O legado de Francisco Guimarães",
+      "resumo": "Síntese política e educacional que liga a pena do jornalista à esperança da comunidade de Vigário Geral."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba destaca-se pela riqueza metafórica ligada à escrita, à luz e à imprensa (\"caneta preta\", \"lume\", \"redigir\", \"trilhos da escrita\", \"jornais da história\"). O gabarito 10,0 no quesito recompensa a coerência poética e a força comunicativa do refrão final.",
+  "fontes": [
+    {
+      "label": "Sambario — Vigário Geral 2025",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=vigario2025"
+    },
+    {
+      "label": "Sambario — Acervo Vigário Geral",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=vigario#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Série Ouro 2025",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {"label": "Estrofe 1", "linhas": ["Caneta preta na branquitude"]},
+    {"label": "Estrofe 2", "linhas": ["Meu lume é atitude, vaga no ecoar"]},
+    {"label": "Estrofe 3", "linhas": ["A mente acesa pra redigir"]},
+    {"label": "Estrofe 4", "linhas": ["A lua a persistir, subúrbio de inspirar"]},
+    {"label": "Estrofe 5", "linhas": ["É que a escuridão ilumina à farol"]},
+    {"label": "Estrofe 6", "linhas": ["A quem não tem lugar ao sol"]},
+    {"label": "Estrofe 7", "linhas": ["Sou, por eles, lona armada"]},
+    {"label": "Estrofe 8", "linhas": ["Pelos trilhos da escrita"]},
+    {"label": "Estrofe 9", "linhas": ["Vou “servindo” um prato cheio por quem vive de marmita"]},
+    {"label": "Estrofe 10", "linhas": ["São ecos noturnos, pelos submundos eu vou bandear"]},
+    {"label": "Estrofe 11", "linhas": ["Deixa serenar...Vadeia! ( bis )"]},
+    {"label": "Estrofe 12", "linhas": ["Lá no alto do morro pedimos socorro para o orixá!"]},
+    {"label": "Estrofe 13", "linhas": ["Ô Deixa girar...Bambeia!"]},
+    {"label": "Estrofe 14", "linhas": ["Madrugadeou…onde o samba faz morada"]},
+    {"label": "Estrofe 15", "linhas": ["E ao som da batucada, copo cheio, pele nua"]},
+    {"label": "Estrofe 16", "linhas": ["É perfume da rua, lançado por notas musicais"]},
+    {"label": "Estrofe 17", "linhas": ["Nobre amor dos fevereiros. Dos antigos carnavais"]},
+    {"label": "Estrofe 18", "linhas": ["O sino da igrejinha faz belém-blém-blom"]},
+    {"label": "Estrofe 19", "linhas": ["O sino da igrejinha faz belém-blém-blom"]},
+    {"label": "Estrofe 20", "linhas": ["Astro Rei que anuncia, que o nego tem batente"]},
+    {"label": "Estrofe 21", "linhas": ["Com prazer sou vagalume pra acender a sua mente"]},
+    {"label": "Estrofe 22", "linhas": ["Eu vivi há muito tempo pra mudar os amanhãs"]},
+    {"label": "Estrofe 23", "linhas": ["E lembrar que quem quiser será Francisco Guimarães"]},
+    {"label": "Estrofe 24", "linhas": ["A cultura do povo… tem a cor do Brasil"]},
+    {"label": "Estrofe 25", "linhas": ["Um diploma na mão faz calar o fuzil ( bis )"]},
+    {"label": "Estrofe 26", "linhas": ["Nos jornais da história um lugar mais igual"]},
+    {"label": "Estrofe 27", "linhas": ["Pra não esquecer de quem deu a vida a Vigário Geral"]}
+  ],
+  "anotacoes": [
+    {
+      "id": "vg25-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Caneta preta",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A pena de Vagalume",
+      "texto": ["Metáfora que conjuga a tinta da escrita jornalística com a negritude do autor diante da hegemonia branca na imprensa de sua época."]
+    },
+    {
+      "id": "vg25-2",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "lume é atitude, vaga",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Trocadilho com Vagalume",
+      "texto": ["A decomposição poética do apelido transforma \"vagalume\" em programa de ação: luz própria que vaga para iluminar a cidade."]
+    },
+    {
+      "id": "vg25-3",
+      "secao_idx": 10,
+      "linha_idx": 0,
+      "match": "Vadeia!",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Vadiar na roda",
+      "texto": ["Verbo tradicional do samba e da capoeira que expressa liberdade corporal, cadência e celebração comunitária."]
+    },
+    {
+      "id": "vg25-4",
+      "secao_idx": 17,
+      "linha_idx": 0,
+      "match": "sino da igrejinha faz belém-blém-blom",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Onomatopeia clássica do samba",
+      "texto": ["Evocação sonora tradicional da alvorada carioca que anuncia o amanhecer e a transição entre a boemia e o trabalho."]
+    },
+    {
+      "id": "vg25-5",
+      "secao_idx": 22,
+      "linha_idx": 0,
+      "match": "Francisco Guimarães",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Francisco Guimarães, o Vagalume",
+      "texto": ["Nome civil do jornalista e cronista homenageado, figura pioneira da imprensa popular e da memória do samba carioca."]
+    },
+    {
+      "id": "vg25-6",
+      "secao_idx": 24,
+      "linha_idx": 0,
+      "match": "Um diploma na mão faz calar o fuzil",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Educação como resposta à violência",
+      "texto": ["Verso-manifesto que sintetiza o impacto social do enredo ao contrapor o acesso à educação à violência armada que marca as periferias."]
+    },
+    {
+      "id": "vg25-7",
+      "secao_idx": 26,
+      "linha_idx": 0,
+      "match": "Vigário Geral",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Identidade comunitária",
+      "texto": ["O fecho inscreve a escola e seu bairro na história de resistência e cultura evocada pela vida de Vagalume."]
+    }
+  ]
+}

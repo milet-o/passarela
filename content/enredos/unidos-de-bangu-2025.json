@@ -1,0 +1,158 @@
+{
+  "id": "unidos-de-bangu-2025",
+  "status": "anotado",
+  "compositores_full": "Junior Fionda, Romeu D'Malandro, Jonas Marques, Junior Falcão Fábio Bueno, Juca, JV Albuquerque, Gulle, Edu Casa Leme, Jorginho Via 13 e Marcelinho Santos",
+  "subtitulo_editorial": "O grito ancestral Tupinambá e o tributo a Darcy Ribeiro em Bangu",
+  "resumo_curto": "Na Série Ouro 2025, a Unidos de Bangu celebrou a resistência ancestral indígena e prestou tributo ao antropólogo Darcy Ribeiro com o enredo \"Maraka' Anandê: Resistência Ancestral\".",
+  "narrador": "Um guerreiro Tupinambá que revisita séculos de violência colonial, denuncia ameaças contemporâneas e afirma o pertencimento dos povos originários.",
+  "tese_ensaio": [
+    "Com \"Maraka' Anandê: Resistência Ancestral\", a Unidos de Bangu trouxe à Sapucaí uma narrativa de confronto histórico e memória indígena. A escola partiu das raízes Tupinambá e do próprio topônimo de Bangu e do Maracanã para situar a presença originária no coração do Rio de Janeiro.",
+    "O samba não suaviza o passado nem o presente: aponta a escravização sob a \"cruz na vela\", a violência do garimpo e do fogo, e atualiza a figura do \"capitão do mato\". A crítica ao \"conto da constituição\" expressa a frustração diante de direitos frequentemente descumpridos no papel.",
+    "Na parte final, a obra ganha fôlego esperançoso ao reverenciar Darcy Ribeiro como \"Marechal do resistir\", lembrando que a cura e a solução do mundo nascem junto ao povo da floresta."
+  ],
+  "bastidores": "Carnavalesco: Robson Goulart. Compositores: Junior Fionda, Romeu D'Malandro, Jonas Marques, Junior Falcão Fábio Bueno, Juca, JV Albuquerque, Gulle, Edu Casa Leme, Jorginho Via 13 e Marcelinho Santos. Direção de bateria: Laion Jorge. Casal de mestre-sala e porta-bandeira: Jorge Vinicius e Verônica Lima. Presidente: Leandro Augusto.",
+  "na_avenida": [
+    "A Unidos de Bangu desfilou na Série Ouro 2025 apresentando o enredo \"Maraka' Anandê: Resistência Ancestral\"."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Guerreiro Tupinambá e som do maracá",
+      "resumo": "Abertura que liga o ancestral Tupinambá à origem de Bangu e ao brado ritual do maracá."
+    },
+    {
+      "numero": 2,
+      "titulo": "A violência da colonização",
+      "resumo": "Denúncia da chegada das caravelas, da escravização e do extermínio em nome da cruz."
+    },
+    {
+      "numero": 3,
+      "titulo": "Garimpo, fogo e resistência atual",
+      "resumo": "Atualização do conflito territorial com críticas ao marco temporal, ao garimpo e à violência."
+    },
+    {
+      "numero": 4,
+      "titulo": "Tributo a Darcy e voz da floresta",
+      "resumo": "Homenagem a Darcy Ribeiro e afirmação da esperança que brota dos povos da floresta."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um samba aguerrido e politizado, com versos diretos e excelente cadência de protesto. O contraste entre denúncia contundente e ternura pelo pertencimento culmina num encerramento sereno e firme.",
+  "fontes": [
+    {
+      "label": "Sambario — Unidos de Bangu 2025",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=bangu2025"
+    },
+    {
+      "label": "Sambario — Acervo Unidos de Bangu",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=bangu#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {"label": "Estrofe 1", "linhas": ["Ancestral tupinambá! Um guerreiro anti servil"]},
+    {"label": "Estrofe 2", "linhas": ["Sou a taba de lutar pela Aldeia do Brasil ( bis )"]},
+    {"label": "Estrofe 3", "linhas": ["Pela honra desse chão! Por um novo amanhã"]},
+    {"label": "Estrofe 4", "linhas": ["Originária Bangú, Marakanã"]},
+    {"label": "Estrofe 5", "linhas": ["Vibra! Quando maraca brada jabebiracica"]},
+    {"label": "Estrofe 6", "linhas": ["É o passado e o futuro feito espelho"]},
+    {"label": "Estrofe 7", "linhas": ["Corpo Vermelho tinge o branco da história"]},
+    {"label": "Estrofe 8", "linhas": ["Sombrio! De senhorio me fizeram despejado"]},
+    {"label": "Estrofe 9", "linhas": ["A cruz na vela me tornou escravizado"]},
+    {"label": "Estrofe 10", "linhas": ["Na avidez de tomar tudo o que é meu"]},
+    {"label": "Estrofe 11", "linhas": ["Quem é teu Deus? que me deixou sangrar à terra do cocar"]},
+    {"label": "Estrofe 12", "linhas": ["Em nome dele quase me exterminar"]},
+    {"label": "Estrofe 13", "linhas": ["Sem piedade ou perdão"]},
+    {"label": "Estrofe 14", "linhas": ["É marco do tempo que há tempos"]},
+    {"label": "Estrofe 15", "linhas": ["Escrito com sangue nas mãos"]},
+    {"label": "Estrofe 16", "linhas": ["Enfeitam o conto da constituição"]},
+    {"label": "Estrofe 17", "linhas": ["Teu garimpo envenena"]},
+    {"label": "Estrofe 18", "linhas": ["O teu fogo me consome ( bis )"]},
+    {"label": "Estrofe 19", "linhas": ["Mais um dia teus herdeiros"]},
+    {"label": "Estrofe 20", "linhas": ["Passarão a minha fome"]},
+    {"label": "Estrofe 21", "linhas": ["Auê! Auê! sou coragem que não tarda"]},
+    {"label": "Estrofe 22", "linhas": ["Contra o capitão do mato que hoje em dia veste farda"]},
+    {"label": "Estrofe 23", "linhas": ["Aue aueee..."]},
+    {"label": "Estrofe 24", "linhas": ["Sou a arte em voz sedenta"]},
+    {"label": "Estrofe 25", "linhas": ["A raiz que dá a cura, a cultura que Sustenta"]},
+    {"label": "Estrofe 26", "linhas": ["Sobreviver é bem mais que sonhar"]},
+    {"label": "Estrofe 27", "linhas": ["É o dom de ministrar o pertencer"]},
+    {"label": "Estrofe 28", "linhas": ["Um tributo a Darcy! Marechal do resistir"]},
+    {"label": "Estrofe 29", "linhas": ["O amor a reerguer"]},
+    {"label": "Estrofe 30", "linhas": ["A esperança é devolver o que nos resta"]},
+    {"label": "Estrofe 31", "linhas": ["Pois a solução do mundo, vem do povo da floresta"]}
+  ],
+  "anotacoes": [
+    {
+      "id": "ub25-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "tupinambá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "tupinamba",
+      "titulo": "Ancestral Tupinambá",
+      "texto": ["Povo indígena de tradição guerreira que habitava o território do atual Rio de Janeiro antes da colonização europeia."]
+    },
+    {
+      "id": "ub25-2",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Bangú",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Origens de Bangu",
+      "texto": ["Aproximação do bairro sede da escola com sua herança indígena, lado a lado com a menção ao Maracanã."]
+    },
+    {
+      "id": "ub25-3",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "maraca",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "maraca",
+      "titulo": "Maracá",
+      "texto": ["Instrumento ritual de percussão central nas culturas indígenas brasileiras e evocado no próprio título do enredo."]
+    },
+    {
+      "id": "ub25-4",
+      "secao_idx": 8,
+      "linha_idx": 0,
+      "match": "cruz na vela",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Caravelas e colonização",
+      "texto": ["Referência direta à Cruz da Ordem de Cristo pintada nas velas das naus portuguesas, ligada à escravização e ao esbulho territorial."]
+    },
+    {
+      "id": "ub25-5",
+      "secao_idx": 15,
+      "linha_idx": 0,
+      "match": "conto da constituição",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Direitos no papel",
+      "texto": ["Crítica à distância entre as garantias indígenas previstas na Constituição e os ataques recorrentes aos territórios originários."]
+    },
+    {
+      "id": "ub25-6",
+      "secao_idx": 21,
+      "linha_idx": 0,
+      "match": "capitão do mato",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Persistência da violência",
+      "texto": ["Figura histórica da repressão escravocrata atualizada no verso para denunciar violências contemporâneas contra povos originários e periferias."]
+    },
+    {
+      "id": "ub25-7",
+      "secao_idx": 27,
+      "linha_idx": 0,
+      "match": "Darcy",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Darcy Ribeiro",
+      "texto": ["Homenagem ao antropólogo, educador e pensador brasileiro Darcy Ribeiro, defensor histórico da causa indígena e da educação pública."]
+    }
+  ]
+}

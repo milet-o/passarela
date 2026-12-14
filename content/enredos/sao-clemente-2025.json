@@ -1,0 +1,160 @@
+{
+  "id": "sao-clemente-2025",
+  "status": "anotado",
+  "compositores_full": "Lucas Thyerry, Gabrielzinho Poeta, Gabriel Ribeiro, Leonardo Bessa, Alexandre Araujo, Henrique Figueira, Rodrigo Telles, Edu da Curca, Rodrigo Gauz, João Pedro Figueira, Patrick Soares, Dude SG, Rod Torres e Paulo Beckham",
+  "subtitulo_editorial": "O afeto, a proteção aos animais e o vira-lata caramelo na voz da São Clemente",
+  "resumo_curto": "Décima segunda colocada na Série Ouro 2025 com 266,0 pontos (12º lugar entre 16 escolas), a São Clemente levou à avenida a causa animal sob a bênção de São Francisco.",
+  "narrador": "Um defensor da causa animal que clama em prece por proteção, respeito e adoção responsável, identificando-se com o cão vira-lata brasileiro.",
+  "tese_ensaio": [
+    "Com \"A São Clemente dá voz a quem não tem\", a escola da Zona Sul dedicou seu desfile de 2025 à proteção animal e ao combate aos maus-tratos. Abrindo com a bênção de São Francisco, o samba transforma os animais de estimação e de rua em protagonistas de uma mensagem de empatia e cidadania.",
+    "A letra alterna duas atmosferas: a ternura do convívio doméstico — o afeto curador do cão preto ou caramelo — e a denúncia direta do abandono e da crueldade humana. Ao chamar o cão de rua de \"anjo sem asas\", o texto busca sensibilizar o público para o gesto concreto do resgate e da adoção.",
+    "No encerramento, a escola assume a metáfora do \"brasileiro vira-lata\" como marca de raça, lealdade e superação, unindo o pavilhão amarelo e preto à bandeira do bem-viver."
+  ],
+  "bastidores": "Carnavalesco: Bruno de Oliveira. Compositores: Lucas Thyerry, Gabrielzinho Poeta, Gabriel Ribeiro, Leonardo Bessa, Alexandre Araujo, Henrique Figueira, Rodrigo Telles, Edu da Curca, Rodrigo Gauz, João Pedro Figueira, Patrick Soares, Dude SG, Rod Torres e Paulo Beckham. Direção de bateria: Caliquinho. Casal de mestre-sala e porta-bandeira: Raphaela Cabloco e Alex Marcelino. Presidente: Renato Almeida Gomes.",
+  "na_avenida": [
+    "A São Clemente encerrou a Série Ouro 2025 em 12º lugar entre 16 escolas, com 266,0 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Bênção de São Francisco e afeto",
+      "resumo": "Súplica inicial pela proteção dos animais e celebração da cumplicidade curadora dentro do lar."
+    },
+    {
+      "numero": 2,
+      "titulo": "O vira-lata nas ruas",
+      "resumo": "Denúncia do abandono e da crueldade contra cães sem dono que buscam abrigo longe do medo."
+    },
+    {
+      "numero": 3,
+      "titulo": "Respeito, resgate e humanidade",
+      "resumo": "Convocação ética para cuidar, proteger e levar esperança onde houver fome e tristeza."
+    },
+    {
+      "numero": 4,
+      "titulo": "O povo te adotou",
+      "resumo": "Encerramento que une a raça da São Clemente à figura do fiel companheiro adotado pelo povo."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba aposta em linguagem acessível, emotiva e direta, próxima de um canto de conscientização. Imagens populares como o cão caramelo e o apelo de adoção facilitam a conexão imediata com o público.",
+  "fontes": [
+    {
+      "label": "Sambario — São Clemente 2025",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=saoclemente2025"
+    },
+    {
+      "label": "Sambario — Acervo São Clemente",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=saoclemente#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Série Ouro 2025",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {"label": "Estrofe 1", "linhas": ["SÃO FRANCISCO ABENÇOA"]},
+    {"label": "Estrofe 2", "linhas": ["UM GRITO ECOA NO MEU CORAÇÃO"]},
+    {"label": "Estrofe 3", "linhas": ["PELOS ANIMAIS CLAMO EM PRECE"]},
+    {"label": "Estrofe 4", "linhas": ["O CARINHO A QUEM MERECE"]},
+    {"label": "Estrofe 5", "linhas": ["MUITO MAIS QUE ESTIMAÇÃO"]},
+    {"label": "Estrofe 6", "linhas": ["NO LAR DE FELICIDADĚ"]},
+    {"label": "Estrofe 7", "linhas": ["ALEGRIA E PAZ... CUMPLICIDADE"]},
+    {"label": "Estrofe 8", "linhas": ["TE APERTO EM MEUS BRAÇOS"]},
+    {"label": "Estrofe 9", "linhas": ["VOU SEGUINDO SEUS PASSOS"]},
+    {"label": "Estrofe 10", "linhas": ["MEU COMPANHEIRO ONDE QUER QUE EU VÁ"]},
+    {"label": "Estrofe 11", "linhas": ["É PRETO É CARAMELO"]},
+    {"label": "Estrofe 12", "linhas": ["TEU AFETO CURADOR ( bis )"]},
+    {"label": "Estrofe 13", "linhas": ["VIRA LATA CORRE E BRINCA"]},
+    {"label": "Estrofe 14", "linhas": ["LIVRE COMO UM SONHADOR"]},
+    {"label": "Estrofe 15", "linhas": ["PELAS RUAS A VAGAR..."]},
+    {"label": "Estrofe 16", "linhas": ["UM CÃO SEM DONO"]},
+    {"label": "Estrofe 17", "linhas": ["ANJO SEM ASAS À PROCURAR..."]},
+    {"label": "Estrofe 18", "linhas": ["UM LUGAR ONDE O MEDO NAO FAÇA MORADA"]},
+    {"label": "Estrofe 19", "linhas": ["LONGE DO HOMEM TÃO CRUEL"]},
+    {"label": "Estrofe 20", "linhas": ["E QUE A MALDADE SEJA ABANDONADA"]},
+    {"label": "Estrofe 21", "linhas": ["RESPEITAR É RESGATAR DIGNIDADE"]},
+    {"label": "Estrofe 22", "linhas": ["EM DOSES DE HUMANIDADE"]},
+    {"label": "Estrofe 23", "linhas": ["CUIDAR E PROTEGER (COMO EU AMO VOCÊ)"]},
+    {"label": "Estrofe 24", "linhas": ["ONDE HOUVER FOME, EU LEVO ESPERANÇA"]},
+    {"label": "Estrofe 25", "linhas": ["ONDE HOUVER TRISTEZA, QUE EU LEVE A FE"]},
+    {"label": "Estrofe 26", "linhas": ["PRO BEM-VIVER EU SOU A VOZ PRO AMOR VENCER"]},
+    {"label": "Estrofe 27", "linhas": ["SÃO CLEMENTE VAI NA RAÇA, BRASILEIRO VIRA-LATA"]},
+    {"label": "Estrofe 28", "linhas": ["O POVO TE ADOTOU, FIEL COMPANHEIRO ( bis )"]},
+    {"label": "Estrofe 29", "linhas": ["NO ESCURO MẸ GUIA, ÉS MINHA LUZ"]},
+    {"label": "Estrofe 30", "linhas": ["TEU OLHAR É O QUE ME SEDUZ!"]}
+  ],
+  "anotacoes": [
+    {
+      "id": "sc25-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "SÃO FRANCISCO",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "São Francisco de Assis",
+      "texto": ["Padroeiro dos animais e da ecologia na tradição católica, evocado para abençoar o desfile e inspirar a prece de abertura."]
+    },
+    {
+      "id": "sc25-2",
+      "secao_idx": 10,
+      "linha_idx": 0,
+      "match": "CARAMELO",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O vira-lata caramelo",
+      "texto": ["Referência ao ícone afetivo da cultura brasileira contemporânea, símbolo de carisma, resistência e adoção de cães sem raça definida."]
+    },
+    {
+      "id": "sc25-3",
+      "secao_idx": 11,
+      "linha_idx": 0,
+      "match": "CURADOR",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "curador",
+      "titulo": "Afeto curador",
+      "texto": ["Destaque ao papel terapêutico e emocional exercido pela companhia dos animais na vida cotidiana das pessoas."]
+    },
+    {
+      "id": "sc25-4",
+      "secao_idx": 12,
+      "linha_idx": 0,
+      "match": "VIRA LATA",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Protagonismo dos cães de rua",
+      "texto": ["A letra transforma o cão vira-lata em símbolo de liberdade e alerta contra a indiferença e o abandono nas cidades."]
+    },
+    {
+      "id": "sc25-5",
+      "secao_idx": 20,
+      "linha_idx": 0,
+      "match": "RESPEITAR É RESGATAR DIGNIDADE",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Ética do cuidado",
+      "texto": ["Verso-síntese que articula a defesa animal a uma ampliação do sentido de humanidade e responsabilidade coletiva."]
+    },
+    {
+      "id": "sc25-6",
+      "secao_idx": 26,
+      "linha_idx": 0,
+      "match": "SÃO CLEMENTE VAI NA RAÇA",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Identificação da escola",
+      "texto": ["Trocadilho com \"raça\" que aproxima a garra histórica da São Clemente da condição orgulhosa de \"vira-lata\"."]
+    },
+    {
+      "id": "sc25-7",
+      "secao_idx": 28,
+      "linha_idx": 0,
+      "match": "NO ESCURO MẸ GUIA",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Cão-guia e luz",
+      "texto": ["A imagem final amplia a relação de confiança entre humanos e cães, evocando o animal como guia e companheiro fiel."]
+    }
+  ]
+}

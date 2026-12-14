@@ -1,0 +1,145 @@
+{
+  "id": "unidos-da-ponte-2026",
+  "status": "anotado",
+  "compositores_full": "Serginho Aguiar, Naval, Alexandre Reis, Renne Barbosa, Leozinho Nunes, Jhonatan Tenório, Léo Freire, Gigi da Estiva, Chacal Do Sax, Gustavinho Oliveira, Marquinhos Beija-flor, Gabriel Simões, Raphael Gravino, Brayan Sá, Valtinho",
+  "subtitulo_editorial": "Do Afrobeat ao 150 BPM: a genealogia negra do baile funk carioca",
+  "resumo_curto": "Décima primeira colocada da Série Ouro 2026 com 268,1 pontos (11º de 15 escolas), a Unidos da Ponte gabaritou Comissão de Frente com o enredo 'Tamborzão – O Rio é Baile! O Poder é Black!', exaltando o funk e os bailes negros como cultura de resistência.",
+  "narrador": "Voz coletiva da periferia e da cultura black que traça a linhagem rítmica do tambor africano até o tamborzão e afirma o lugar do pobre no baile.",
+  "tese_ensaio": [
+    "Em 'Tamborzão – O Rio é Baile! O Poder é Black!', assinado por Nicolas Gonçalves, a Unidos da Ponte inscreve o funk carioca e o movimento black em uma longa genealogia diaspórica. A batida que ecoa nos paredões do Rio é apresentada como herdeira direta da África, do Afrobeat, do lundu e do maxixe.",
+    "O samba assume o vocabulário das favelas e dos bailes de subúrbio ('Pega a visão, meu irmão', 'fechar na vacilação', 'charme no viaduto', 'paredão'), tratando a pista de dança como território de autoestima, política e enfrentamento à segregação. A citação ao 'Rap da Felicidade' ('Sou mais um Silva, eu só quero é ser feliz') funciona como elo afetivo imediato com a memória popular carioca.",
+    "No fecho, a escola projeta a velocidade contemporânea dos bailes diretamente na Sapucaí: '150 BPM acelerado / No tamborzão da Ponte, ninguém fica parado'. A avenida vira baile e o samba confirma sua vocação para dialogar com as expressões vivas da juventude negra."
+  ],
+  "bastidores": "Carnavalesco: Nicolas Gonçalves. Compositores: Serginho Aguiar, Naval, Alexandre Reis, Renne Barbosa, Leozinho Nunes, Jhonatan Tenório, Léo Freire, Gigi da Estiva, Chacal Do Sax, Gustavinho Oliveira, Marquinhos Beija-flor, Gabriel Simões, Raphael Gravino, Brayan Sá, Valtinho.",
+  "na_avenida": [
+    "A Unidos da Ponte concluiu a Série Ouro 2026 na 11ª colocação entre as 15 escolas, somando 268,1 pontos (mesma pontuação da Unidos de Bangu, definida nos critérios de desempate).",
+    "A escola alcançou nota máxima em Comissão de Frente (10,0). Registrou ainda 9,97 em Bateria, 9,95 em Mestre-Sala e Porta-Bandeira e Harmonia, 9,93 em Evolução, 9,88 em Fantasias, 9,85 em Enredo e Alegorias e Adereços, e 9,82 em Samba-Enredo."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Raiz Africana, Lundu e Maxixe",
+      "resumo": "Liga o tamborzão à ancestralidade africana, passando por Afrobeat, lundu, maxixe e o orgulho da cultura black."
+    },
+    {
+      "numero": 2,
+      "titulo": "O Baile Vai Rolar",
+      "resumo": "Reafirma a consciência social e o direito da população pobre à festa, ao morro e ao espaço urbano."
+    },
+    {
+      "numero": 3,
+      "titulo": "Charme no Viaduto e Memória do Funk",
+      "resumo": "Celebra o grafite nos muros, o baile charme sob o viaduto e o hino 'Sou mais um Silva'."
+    },
+    {
+      "numero": 4,
+      "titulo": "Paredão e 150 BPM na Ponte",
+      "resumo": "Convida a Sapucaí a 'funkear' ao ritmo acelerado do 150 BPM e do tamborzão da Unidos da Ponte."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Com dicção urbana, direta e contagiosa, o samba integra gírias contemporâneas da periferia carioca à estrutura tradicional do samba-enredo. A progressão rítmica prepara a virada final para a referência ao 150 BPM, criando forte identificação com o público jovem.",
+  "fontes": [
+    {
+      "label": "Sambario — Unidos da Ponte 2026 (Letra e ficha)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=ponte2026"
+    },
+    {
+      "label": "Sambario — Resultados do Carnaval 2026",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=r2026"
+    }
+  ],
+  "secoes_letra": [
+    { "label": "Estrofe 1", "linhas": ["Botafogo e Mateus Pranto"] },
+    { "label": "Estrofe 2", "linhas": ["Nascido e criado nos berços da África"] },
+    { "label": "Estrofe 3", "linhas": ["Venci as mazelas, trilhei o caminho"] },
+    { "label": "Estrofe 4", "linhas": ["Essência que luta e resiste"] },
+    { "label": "Estrofe 5", "linhas": ["Sou filho valente do \"Afrobeat\""] },
+    { "label": "Estrofe 6", "linhas": ["Tentaram suprimir a minha voz"] },
+    { "label": "Estrofe 7", "linhas": ["A batida é negritude, tem fundamento"] },
+    { "label": "Estrofe 8", "linhas": ["Na ginga, dancei Lundu"] },
+    { "label": "Estrofe 9", "linhas": ["No Maxixe me requebrei"] },
+    { "label": "Estrofe 10", "linhas": ["Na força do Black onde o negro é rei"] },
+    { "label": "Estrofe 11", "linhas": ["Pega a visão, meu irmão"] },
+    { "label": "Estrofe 12", "linhas": ["Não venha afrontar, fechar na vacilação ( bis )"] },
+    { "label": "Estrofe 13", "linhas": ["A gente vai bater de frente e o baile vai rolar"] },
+    { "label": "Estrofe 14", "linhas": ["Tenha consciência que o pobre tem seu lugar!"] },
+    { "label": "Estrofe 15", "linhas": ["Vai, varar a madrugada até o dia amanhecer"] },
+    { "label": "Estrofe 16", "linhas": ["O nosso morro tem voz e poder"] },
+    { "label": "Estrofe 17", "linhas": ["É dia de graça pra tantos irmãos"] },
+    { "label": "Estrofe 18", "linhas": ["Vem botar abaixo a segregação"] },
+    { "label": "Estrofe 19", "linhas": ["Nossa arte estampa os muros"] },
+    { "label": "Estrofe 20", "linhas": ["Tem charme no viaduto"] },
+    { "label": "Estrofe 21", "linhas": ["Ninguém resiste ao nosso som"] },
+    { "label": "Estrofe 22", "linhas": ["Minha estrela sempre vai brilhar"] },
+    { "label": "Estrofe 23", "linhas": ["Não vou esquecer minha raiz"] },
+    { "label": "Estrofe 24", "linhas": ["“Sou mais um Silva”, eu só quero é ser feliz"] },
+    { "label": "Estrofe 25", "linhas": ["Paredão já tá formado, quem quiser pode chegar"] },
+    { "label": "Estrofe 26", "linhas": ["Todo mundo convidado a \"funkear\" ( bis )"] },
+    { "label": "Estrofe 27", "linhas": ["150 BPM acelerado"] },
+    { "label": "Estrofe 28", "linhas": ["No tamborzão da Ponte, ninguém fica parado"] }
+  ],
+  "anotacoes": [
+    {
+      "id": "pon26-1",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "Afrobeat",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Afrobeat",
+      "texto": ["Gênero musical nascido na Nigéria nos anos 1960–1970, ligado à afirmação pan-africanista e à fusão de percussão africana, jazz e funk."]
+    },
+    {
+      "id": "pon26-2",
+      "secao_idx": 7,
+      "linha_idx": 0,
+      "match": "Lundu",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Lundu",
+      "texto": ["Dança e gênero musical de raiz africana que marcou a formação da música popular urbana no Brasil, antecedendo o maxixe e o samba."],
+      "glossario_id": "lundu"
+    },
+    {
+      "id": "pon26-3",
+      "secao_idx": 8,
+      "linha_idx": 0,
+      "match": "Maxixe",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Maxixe",
+      "texto": ["Ritmo urbano carioca do final do século XIX, alvo de forte repressão moralista assim como posteriormente ocorreria com o samba e o funk."]
+    },
+    {
+      "id": "pon26-4",
+      "secao_idx": 19,
+      "linha_idx": 0,
+      "match": "charme no viaduto",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Baile charme do Viaduto de Madureira",
+      "texto": ["Referência ao tradicional Baile Charme realizado sob o Viaduto Negrão de Lima, em Madureira, patrimônio da cultura negra e suburbana do Rio de Janeiro."]
+    },
+    {
+      "id": "pon26-5",
+      "secao_idx": 23,
+      "linha_idx": 0,
+      "match": "Sou mais um Silva",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Rap da Felicidade",
+      "texto": ["Citação direta ao clássico 'Rap da Felicidade' (Cidinho e Doca), hino do funk carioca dos anos 1990 que reivindica paz e respeito às favelas."]
+    },
+    {
+      "id": "pon26-6",
+      "secao_idx": 26,
+      "linha_idx": 0,
+      "match": "150 BPM",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Funk 150 BPM",
+      "texto": ["Vertente mais acelerada do funk carioca (150 batidas por minuto), surgida nas favelas do Rio na década de 2010 e associada à explosão contemporânea do gênero."]
+    }
+  ]
+}

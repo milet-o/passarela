@@ -1,0 +1,155 @@
+{
+  "id": "portela-1962",
+  "status": "anotado",
+  "compositores_full": "Ze Kéti, Batatinha, Carlos Elias e Marques Balbino",
+  "subtitulo_editorial": "O Brasil retratado pelo pincel de Rugendas no título da Portela em 1962",
+  "resumo_curto": "Campeã do Grupo Especial em 1962 com 126,5 pontos (1º de 10 escolas), a Portela venceu homenageando a obra documental e artística de Johann Moritz Rugendas.",
+  "narrador": "O coletivo portelense em tom de admiração, celebrando o olhar estrangeiro que eternizou as paisagens e os tipos humanos do Brasil oitocentista.",
+  "tese_ensaio": [
+    "Com \"Rugendas ou Viagens pitorescas através do Brasil\", a Portela venceu o Grupo Especial em 1962 somando 126,5 pontos entre 10 escolas. Concebido por Nelson de Andrade, o enredo trouxe para a passarela o olhar artístico e etnográfico de um pintor viajante do século XIX.",
+    "A letra assinada por Ze Kéti, Batatinha, Carlos Elias e Marques Balbino segue uma lógica clara de homenagem: destaca as aquarelas, os retratos a óleo, o acervo preservado em Munique e a capacidade do artista de documentar \"as cenas tristes e alegres / das fazendas do Brasil / nos tempos da escravatura\".",
+    "Ao celebrar o registro dos \"vários tipos raciais\" e dos costumes regionais, o samba reconhece na obra de Rugendas uma memória visual preciosa do país, concluindo com a exaltação direta ao pintor: \"João Maurício Rugendas / Para nós é uma glória\"."
+  ],
+  "bastidores": "Carnavalesco: Nelson de Andrade. Compositores: Ze Kéti, Batatinha, Carlos Elias e Marques Balbino. Intérprete: Zé Keti e Marques Balbino. Casal de mestre-sala e porta-bandeira: Vilma e Benício. Presidente: Nelson de Andrade.",
+  "na_avenida": [
+    "A Portela venceu o Grupo Especial em 1962 em 1º lugar entre 10 escolas, totalizando 126,5 pontos na apuração oficial.",
+    "O samba contou com interpretação de Zé Keti e Marques Balbino e condução de Vilma e Benício como casal de mestre-sala e porta-bandeira."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Encantamento e técnica pictórica",
+      "resumo": "Destaca o fascínio de Rugendas pela natureza e pelos costumes, expressos em telas, aquarelas e retratos a óleo."
+    },
+    {
+      "numero": 2,
+      "titulo": "A memória das fazendas em Munique",
+      "resumo": "Recorda as pinturas preservadas na Europa que documentam cenas alegres e tristes do tempo da escravidão."
+    },
+    {
+      "numero": 3,
+      "titulo": "Divulgação do Brasil e glória ao pintor",
+      "resumo": "Salienta a catalogação dos trabalhos que apresentaram o Brasil ao mundo e encerra saudando Rugendas."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Construído em estrofe única e contínua na letra-fonte, o samba aposta na clareza expositiva e na nobreza de tom. A transição das cenas \"tristes e alegres\" da escravatura para a glória de divulgar o Brasil ao mundo confere equilíbrio crítico e celebrativo à homenagem.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1962",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1962/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1962",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1962/resultado/"
+    },
+    {
+      "label": "Sambario — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Achou tão maravilhoso",
+        "Os costumes e a nossa natureza",
+        "Que transportou para as telas",
+        "Toda a imensa beleza",
+        "Deixou muitas aquarelas",
+        "Retratos a óleo, paisagens diversas e composições",
+        "A arte de desenhar",
+        "Cresceu em suas mãos",
+        "Há de existir no museu de Munique",
+        "Documentado em pintura",
+        "As cenas tristes e alegres",
+        "Das fazendas do Brasil",
+        "Nos tempos da escravatura",
+        "Retratou vários tipos raciais",
+        "As paisagens e os costumes regionais",
+        "Do nosso Brasil de outrora",
+        "Catalogou os seus trabalhos e embevecido",
+        "Publicou-os, tornando conhecido",
+        "Um pouco do Brasil este mundo afora",
+        "João Maurício Rugendas",
+        "Para nós é uma glória",
+        "Cantar e reviver teu passado",
+        "Tua obra grandiosa e tua história"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "por62-1",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "aquarelas",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Registro visual de viagem",
+      "texto": [
+        "O verso valoriza a diversidade técnica de Rugendas, que recorreu a desenhos, aquarelas e óleos para registrar o Brasil do século XIX."
+      ]
+    },
+    {
+      "id": "por62-2",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "museu de Munique",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Acervo na Baviera",
+      "texto": [
+        "Natural da Baviera, Rugendas teve parte significativa de suas coleções e estudos brasileiros preservada em instituições de Munique, na Alemanha."
+      ]
+    },
+    {
+      "id": "por62-3",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "cenas tristes e alegres",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Olhar documental sobre a escravidão",
+      "texto": [
+        "A expressão reconhece a dualidade das gravuras de Rugendas, que tanto retrataram festas e paisagens quanto a violência do regime escravocrata."
+      ]
+    },
+    {
+      "id": "por62-4",
+      "secao_idx": 0,
+      "linha_idx": 13,
+      "match": "tipos raciais",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Interesse etnográfico",
+      "texto": [
+        "Em 'Viagem Pitoresca através do Brasil', Rugendas dedicou especial atenção à diversidade humana, registrando indígenas, africanos, afrodescendentes e europeus."
+      ]
+    },
+    {
+      "id": "por62-5",
+      "secao_idx": 0,
+      "linha_idx": 17,
+      "match": "Publicou-os",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Difusão europeia do Brasil",
+      "texto": [
+        "A publicação da obra na Europa ampliou enormemente o conhecimento internacional sobre a paisagem e a sociedade brasileira no século XIX."
+      ]
+    },
+    {
+      "id": "por62-6",
+      "secao_idx": 0,
+      "linha_idx": 19,
+      "match": "João Maurício Rugendas",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Nome aportuguesado do artista",
+      "texto": [
+        "O pintor alemão Johann Moritz Rugendas (1802–1858) tem seu nome carinhosamente aportuguesado no fecho do samba."
+      ]
+    }
+  ]
+}

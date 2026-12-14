@@ -1,0 +1,166 @@
+{
+  "id": "mocidade-independente-de-padre-miguel-1958",
+  "status": "anotado",
+  "compositores_full": "Toco e Cleber",
+  "subtitulo_editorial": "Do lamento no tronco à consagração institucional: o samba na Mocidade de 1958",
+  "resumo_curto": "Campeã entre 25 escolas no resultado de 1958 (1º lugar, com 70,0 pontos), a Mocidade Independente narrou a trajetória do samba desde a dor do cativeiro até o reconhecimento nacional.",
+  "narrador": "Um contador de histórias que parte de uma cena de fazenda no tempo da escravidão para explicar a ascensão moderna do samba.",
+  "tese_ensaio": [
+    "Em 1958, a Mocidade Independente de Padre Miguel ainda dava seus primeiros passos competitivos rumo ao topo do Carnaval carioca, e escolheu um tema de grande apelo popular: a apoteose do próprio samba. A letra de Toco e Cleber constrói uma parábola clara, opondo a brutalidade da senzala ao poder apaziguador da música.",
+    "Na primeira metade, o temido \"Coronel Trigueiro\" perde toda a fúria quando ouve no terreiro a melodia entoada por um preto-velho amarrado ao tronco. O samba nasce, portanto, como voz de sofrimento e resistência emocional capaz de desarmar até o opressor.",
+    "Na segunda metade, o foco salta para o século XX e cita instituições responsáveis pela difusão e oficialização do gênero: a radiofonia, a imprensa falada, as associações e o departamento de turismo. A passagem mostra como, em 1958, o reconhecimento institucional já era visto como parte da vitória cultural do samba."
+  ],
+  "bastidores": "Carnavalesco: Ari de Lima. Compositores: Toco e Cleber. Direção de bateria: André. Presidente: Sílvio Trindade (Tio Vivinho).",
+  "na_avenida": [
+    "A Mocidade Independente conquistou o 1º lugar entre 25 escolas com 70,0 pontos no resultado de 1958 registrado pela Galeria do Samba.",
+    "O desfile ajudou a consolidar a projeção da escola de Padre Miguel no fim dos anos 1950, sob a presidência de Sílvio Trindade (Tio Vivinho) e com Mestre André à frente da bateria. O Estandarte de Ouro ainda não existia."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "No tempo do cativeiro",
+      "resumo": "Apresentação do ambiente escravista e da fama cruel do Coronel Trigueiro."
+    },
+    {
+      "numero": 2,
+      "titulo": "O canto no terreiro",
+      "resumo": "O momento dramático em que a melodia do preto-velho amansa a fúria do senhor."
+    },
+    {
+      "numero": 3,
+      "titulo": "Do tronco ao rádio e às associações",
+      "resumo": "A propagação do samba pelo Brasil por meio da imprensa, do rádio e das entidades organizadoras."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba adota dicção de fábula popular, com virada narrativa marcada (\"Mas existia um porém\"). Da intimidade noturna do terreiro, a letra acelera para a enumeração moderna de rádio, imprensa e associações, encerrando na afirmação do samba como \"orgulho nacional\".",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Mocidade Independente 1958",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/mocidade-independente-de-padre-miguel/1958/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval de 1958",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1958/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Mocidade Independente de Padre Miguel",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mocidade#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Nas noites enluaradas",
+        "No tempo do cativeiro",
+        "Todos devem conhecer",
+        "A fama de carrasco",
+        "Do Coronel Trigueiro"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Mas existia um porém",
+        "É que o \"seu\" coronel, toda fúria perdia",
+        "Quando escutava no terreiro",
+        "Um preto velho amarrado no tronco",
+        "Que entoava sua melodia"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Era o samba, sim senhor",
+        "Entoado com sofrimento e dor",
+        "Neste ritmo cadenciado",
+        "Que pelo Brasil se propagou",
+        "Radiofonia, imprensa falada",
+        "Associação, departamento de turismo",
+        "Que com muito brilhantismo",
+        "Pelo nosso samba trabalhou",
+        "Confederação Brasileira",
+        "Lutou pelo mesmo ideal",
+        "Para que o samba se tornasse",
+        "O orgulho nacional"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "mi58-1",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Coronel Trigueiro",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Personagem do enredo",
+      "texto": [
+        "O \"Coronel Trigueiro\" encarna a figura do senhor de fazenda severo, criado ou retomado pela narrativa do enredo para contrastar com a doçura da melodia cantada no cativeiro."
+      ]
+    },
+    {
+      "id": "mi58-2",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "terreiro",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "terreiro",
+      "titulo": "Terreiro",
+      "texto": [
+        "Espaço aberto de convivência, batuque e religiosidade afro-brasileira nas antigas fazendas — e, por extensão, nome simbólico das quadras e sedes das escolas de samba."
+      ]
+    },
+    {
+      "id": "mi58-3",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "preto velho",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "preto-velho",
+      "titulo": "Preto-Velho",
+      "texto": [
+        "No samba, a figura do escravizado ancião que canta no tronco carrega tanto a memória histórica do cativeiro quanto a aura de sabedoria ancestral associada aos pretos-velhos na tradição afro-brasileira."
+      ]
+    },
+    {
+      "id": "mi58-4",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Radiofonia, imprensa falada",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A era do rádio",
+      "texto": [
+        "Entre as décadas de 1930 e 1950, o rádio foi o principal veículo de nacionalização do samba e de divulgação dos desfiles cariocas pelo país."
+      ]
+    },
+    {
+      "id": "mi58-5",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "departamento de turismo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Oficialização dos desfiles",
+      "texto": [
+        "A menção ao departamento de turismo e às associações alude ao processo de reconhecimento e regulamentação oficial do Carnaval das escolas de samba no Rio de Janeiro."
+      ]
+    },
+    {
+      "id": "mi58-6",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Confederação Brasileira",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Entidades do samba",
+      "texto": [
+        "A referência à Confederação Brasileira das Escolas de Samba (CBES), fundada em 1949, sublinha o papel das entidades representativas na defesa e na organização dos desfiles."
+      ]
+    }
+  ]
+}

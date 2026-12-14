@@ -1,0 +1,161 @@
+{
+  "id": "imperio-serrano-1972",
+  "status": "anotado",
+  "compositores_full": "Wilson Diabo, Heitor Rocha e Maneco",
+  "subtitulo_editorial": "O ícone pop da baiana internacional e a explosão irreverente que coroou o Império Serrano em 1972",
+  "resumo_curto": "Campeão da elite do carnaval carioca em 1972 com 68,0 pontos (1º de 12 escolas) e 4 Estandartes de Ouro, o Império Serrano celebrou Carmen Miranda com um samba ágil e comunicativo.",
+  "narrador": "O próprio coro imperiano, assumindo voz coloquial e brincalhona para incorporar o espírito irreverente da homenagem.",
+  "tese_ensaio": [
+    "Com \"Alô, alô, taí Carmem Miranda\", o Império Serrano conquistou o campeonato da elite do carnaval carioca em 1972 e levou 4 Estandartes de Ouro. A concepção visual de Fernando Pinto renovou a linguagem carnavalesca da época ao transformar um mito da cultura popular em festa vibrante, colorida e bem-humorada.",
+    "A letra de Wilson Diabo, Heitor Rocha e Maneco rompe com a solenidade histórica que dominava muitos sambas-enredo. Em vez de biografar datas e feitos, os versos fisgam imediatamente a iconografia de Carmen Miranda — pandeiro, camisa listrada, a baiana internacional — e aproximam o público com expressões urbanas e contemporâneas.",
+    "O refrão \"Cai, cai, cai, cai\" sintetiza essa aposta na comunicação imediata. Cantado por Marlene na avenida, o samba demonstrou como concisão, swing e irreverência podiam conduzir uma escola ao topo da apuração e ao reconhecimento máximo da crítica."
+  ],
+  "bastidores": "Carnavalesco: Fernando Pinto. Compositores: Wilson Diabo, Heitor Rocha e Maneco. Intérprete: Marlene. Direção de bateria: Fuleiro. Casal de mestre-sala e porta-bandeira: Alice e Sérgio Jamelão. Presidente: Irani Santos Ferreira.",
+  "na_avenida": [
+    "O Império Serrano sagrou-se campeão da elite do carnaval carioca em 1972, em 1º lugar entre 12 escolas, com 68,0 pontos.",
+    "A consagração foi reforçada pela conquista de 4 Estandartes de Ouro no mesmo desfile."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A Pequena Notável",
+      "resumo": "Apresenta Carmen Miranda pelos símbolos que projetaram a estética da baiana para o mundo."
+    },
+    {
+      "numero": 2,
+      "titulo": "O espírito imperiano na onda",
+      "resumo": "Usa gíria de época para assumir o tom descontraído da escola que homenageia a artista."
+    },
+    {
+      "numero": 3,
+      "titulo": "O refrão de brincadeira e superação",
+      "resumo": "O coro repetitivo convida a cantar, sambar e se levantar em ritmo contagiante."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba de 1972 é exemplar na economia verbal e no uso da coloquialidade. O salto de \"Pandeiro, camisa listrada\" para \"Que grilo é esse?\" cria um curto-circuito entre a memória dos anos 1930-1940 e a juventude carioca do início dos anos 1970, preparando o terreno para um refrão extremamente popular e fácil de memorizar.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Império Serrano 1972",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperio-serrano/1972/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1972",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1972/resultado/"
+    },
+    {
+      "label": "Sambario — Império Serrano",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperioserrano#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Uma pequena notável",
+        "Cantou muito samba",
+        "É motivo de carnaval",
+        "Pandeiro, camisa listrada",
+        "Tornou a baiana internacional",
+        "Seu nome corria chão",
+        "Na boca de toda gente"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Que grilo é esse?",
+        "Vou embarcar nessa onda",
+        "É o Império Serrano que canta",
+        "Dando uma de Carmen Miranda"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Cai, cai, cai, cai,",
+        "Quem mandou escorregar",
+        "Cai, cai, cai, cai,",
+        "É melhor se levantar",
+        "Cai, cai, cai, cai,",
+        "Quem mandou escorregar",
+        "Cai, cai, cai, cai,",
+        "É melhor se levantar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "imp72-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "pequena notável",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Alcunha célebre",
+      "texto": [
+        "\"Pequena Notável\" foi o apelido consagrado de Carmen Miranda no rádio, no teatro de revista e no cinema, exaltando sua presença cênica e força vocal."
+      ]
+    },
+    {
+      "id": "imp72-2",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Pandeiro, camisa listrada",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Ícones visuais e sonoros",
+      "texto": [
+        "Em apenas três palavras, o verso evoca o imaginário malandro e musical dos sambas urbanos que marcaram a carreira inicial de Carmen Miranda no Brasil."
+      ]
+    },
+    {
+      "id": "imp72-3",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "baiana internacional",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Projeção exterior",
+      "texto": [
+        "A estilização do traje da baiana tornou-se a marca registrada de Carmen Miranda em sua trajetória internacional, sobretudo em Hollywood."
+      ]
+    },
+    {
+      "id": "imp72-4",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Que grilo é esse?",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Gíria dos anos 1970",
+      "texto": [
+        "A expressão coloquial traz o samba para o presente do desfile, rompendo com a linguagem empolada tradicional do samba-enredo."
+      ]
+    },
+    {
+      "id": "imp72-5",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Império Serrano",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Assinatura da escola",
+      "texto": [
+        "A escola de Madureira se apresenta em primeira pessoa coletiva, assumindo o papel de intérprete irreverente da memória de Carmen Miranda."
+      ]
+    },
+    {
+      "id": "imp72-6",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Cai, cai, cai, cai,",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Efeito percussivo e de resposta",
+      "texto": [
+        "O refrão aposta na repetição rítmica e no humor direto, favorecendo o canto em uníssono da escola e das arquibancadas."
+      ]
+    }
+  ]
+}

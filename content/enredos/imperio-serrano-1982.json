@@ -1,0 +1,224 @@
+{
+  "id": "imperio-serrano-1982",
+  "status": "anotado",
+  "compositores_full": "Beto Sem Braço e Aluísio Machado",
+  "subtitulo_editorial": "Crônica nostálgica e sátira feroz à era das Super Escolas S.A.",
+  "resumo_curto": "Campeã da elite do carnaval carioca em 1982 com 187,0 pontos (entre 12 escolas) e 6 Estandartes de Ouro, o Império Serrano consagrou um dos sambas mais icônicos da história sob autoria de Beto Sem Braço e Aluísio Machado.",
+  "narrador": "Um folião nostálgico que revisita a história do carnaval carioca — da Praça Onze à Candelária — antes de denunciar a mercantilização das grandes escolas.",
+  "tese_ensaio": [
+    "Em 'Bum-bum paticumbum prugurundum', o Império Serrano de Rosa Magalhães e Lícia Lacerda realizou um raro encontro entre erudição histórica e manifesto popular. A primeira metade do samba percorre a memória do samba urbano carioca: a Praça Onze, as barricas convertidas em cuíca e surdo, a Candelária e quadros clássicos inspirados em Jean-Baptiste Debret.",
+    "O ponto de virada é também um dos versos mais célebres da história do gênero: 'Super Escolas de Samba S.A. / Super alegorias / Escondendo gente bamba / Que covardia'. A crítica explicita o incômodo com a profissionalização e a gigantização alegórica que começavam a sufocar a espontaneidade dos componentes.",
+    "A onomatopeia que dá título ao enredo — 'Bumbum Paticumbum Prugurundum' — funciona como afirmação estética definitiva. Mais do que um refrão contagiante, é a defesa do pulso percussivo e da brincadeira de chão contra a frieza do espetáculo industrializado."
+  ],
+  "bastidores": "Carnavalescas: Rosa Magalhães e Lícia Lacerda. Compositores: Beto Sem Braço e Aluísio Machado. Intérprete: Quinzinho. Direção de bateria: Natalino. Casal de mestre-sala e porta-bandeira: Maria e Sérgio Jamelão. Presidente: Jamil Salomão Maruff (Jamil Cheiroso).",
+  "na_avenida": [
+    "Embora o arquivo de origem apresente inconsistência no rótulo do grupo, o Império Serrano sagrou-se campeão do Grupo Especial (elite do carnaval carioca) em 1982, com 187,0 pontos em disputa com outras 11 agremiações.",
+    "O desfile foi consagrado também pela crítica com 6 Estandartes de Ouro na mesma edição, consolidando 'Bum-bum paticumbum prugurundum' como clássico absoluto da passarela."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A memória da Praça Onze",
+      "resumo": "Recordação afetiva do berço do samba, da Coroa Imperial e dos primeiros instrumentos improvisados com barricas."
+    },
+    {
+      "numero": 2,
+      "titulo": "Instrumental e baianas",
+      "resumo": "Síntese dos elementos essenciais que definem a formação clássica de uma escola de samba."
+    },
+    {
+      "numero": 3,
+      "titulo": "Apogeu visual na Candelária",
+      "resumo": "Crescimento do desfile com as burrinhas, os Moleques de Debret, 'As Africanas' e Iemanjá."
+    },
+    {
+      "numero": 4,
+      "titulo": "A folia e o manifesto contra as S.A.",
+      "resumo": "Convite à alegria seguido da célebre denúncia às 'Super Escolas de Samba S.A.' e da explosão do refrão onomatopeico."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Beto Sem Braço e Aluísio Machado constroem uma narrativa fluida que muda de tom com maestria: abre em clave lírica e memorialista, acelera na enumeração visual da Candelária e explode em sátira direta no refrão. A onomatopeia 'Bumbum Paticumbum Prugurundum' imita a batida do surdo e do tamborim, transformando a própria percussão em letra de samba.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Império Serrano 1982",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperio-serrano/1982/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1982",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1982/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Império Serrano",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperioserrano#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Enfeitei meu coração",
+        "De confete e serpentina",
+        "Minha mente se fez menina",
+        "Num mundo de recordação",
+        "Abracei a Coroa Imperial",
+        "Fiz meu carnaval",
+        "Extravasando toda minha emoção",
+        "Oh! Praça Onze tu es imortal",
+        "Teus braços embalaram o samba",
+        "A sua apoteose é triunfal",
+        "De uma barrica se fez uma cuíca",
+        "De outra barrica um surdo de marcação"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Com reco-reco, pandeiro e tamborim",
+        "E lindas baianas o samba ficou assim"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "E passo a passo no compasso o samba cresceu",
+        "Na Candelária construiu seu apogeu",
+        "As burrinhas que imagem, para os olhos um prazer",
+        "Pedem passagem pros Moleques de Debret",
+        "\"As Africanas\", que quadro original",
+        "Iemanjá, Iemanjá enriquecendo o visual"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Vem meu amor manda a tristeza embora",
+        "É carnaval, é folia neste dia ninguém chora"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Super Escolas de Samba S.A.",
+        "Super alegorias",
+        "Escondendo gente bamba",
+        "Que covardia",
+        "Bumbum Paticumbum Prugurundum",
+        "O nosso samba minha gente é isso aí",
+        "Bumbum Paticumbum Prugurundum",
+        "Contagiando a Marquês de Sapucaí"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "is82-1",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Coroa Imperial",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A Coroa Imperial",
+      "texto": [
+        "Símbolo máximo do Império Serrano, a Coroa Imperial é abraçada pelo narrador como emblema de identidade e pertencimento à escola da Serrinha."
+      ]
+    },
+    {
+      "id": "is82-2",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Praça Onze",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Praça Onze",
+      "texto": [
+        "Espaço mítico do nascimento do samba carioca e palco histórico dos primeiros desfiles antes das grandes avenidas do Centro."
+      ]
+    },
+    {
+      "id": "is82-3",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "barrica se fez uma cuíca",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Instrumentos de barrica",
+      "texto": [
+        "Referência à engenhosidade dos primeiros sambistas, que improvisavam cuícas e surdos de marcação a partir de barricas de madeira."
+      ]
+    },
+    {
+      "id": "is82-4",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Candelária",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Avenida Presidente Vargas / Candelária",
+      "texto": [
+        "A menção à Candelária remete ao período em que os desfiles das escolas de samba ganharam escala monumental no eixo central do Rio de Janeiro."
+      ]
+    },
+    {
+      "id": "is82-5",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "Moleques de Debret",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Moleques de Debret",
+      "texto": [
+        "Alusão ao pintor francês Jean-Baptiste Debret, cuja iconografia do Brasil oitocentista inspirou alegorias e alas carnavalescas clássicas."
+      ]
+    },
+    {
+      "id": "is82-6",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Iemanjá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Iemanjá",
+      "texto": [
+        "Orixá das águas salgadas e rainha do mar, figura recorrente no imaginário afro-brasileiro e nos cortejos carnavalescos."
+      ],
+      "glossario_id": "iemanja"
+    },
+    {
+      "id": "is82-7",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "Super Escolas de Samba S.A.",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Crítica à mercantilização",
+      "texto": [
+        "Verso-manifesto que ironiza o modelo empresarial e o gigantismo das alegorias, denunciando o apagamento dos sambistas populares ('gente bamba')."
+      ]
+    },
+    {
+      "id": "is82-8",
+      "secao_idx": 4,
+      "linha_idx": 4,
+      "match": "Bumbum Paticumbum Prugurundum",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Onomatopeia da bateria",
+      "texto": [
+        "A expressão imita o balanço e a batida dos instrumentos de percussão, servindo como síntese sonora da resistência do samba raiz."
+      ]
+    },
+    {
+      "id": "is82-9",
+      "secao_idx": 4,
+      "linha_idx": 7,
+      "match": "Marquês de Sapucaí",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Marquês de Sapucaí",
+      "texto": [
+        "Rua onde já aconteciam os desfiles antes mesmo da inauguração do Sambódromo (em 1984), celebrada como o grande palco da folia carioca."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "portela-1958",
+  "status": "anotado",
+  "compositores_full": "Simeão e Jorge Porqueiro",
+  "subtitulo_editorial": "Do descobrimento à República: uma linha do tempo cantada pela Portela",
+  "resumo_curto": "Campeã do Grupo Especial de 1958 (1º lugar entre 18 escolas, com 106,5 pontos), a Portela condensou quatro séculos de datas e personagens centrais da história brasileira.",
+  "narrador": "Um cronista escolar e cívico que percorre, em ordem cronológica, os marcos fundadores do Brasil.",
+  "tese_ensaio": [
+    "Em \"Vultos e efemérides do Brasil\", a Portela levou ao limite o formato de aula cantada típico dos anos 1950. Escrita por Simeão e Jorge Porqueiro, a única estrofe de dezessete versos funciona como uma linha do tempo acelerada, saltando de 22 de abril de 1500 à Proclamação da República em 1889.",
+    "Os cinco momentos escolhidos coincidem com o cânone escolar da época: a chegada portuguesa, a Inconfidência Mineira de Tiradentes, a Independência articulada por José Bonifácio e D. Pedro I, a Abolição da Princesa Isabel e a República de Deodoro, Rui Barbosa e Quintino Bocaiúva.",
+    "Mesmo dentro de uma visão tradicional e oficial da história, a cadência do samba transforma o manual didático em coro de exaltação popular, confirmando a fórmula vitoriosa da Portela no final da década."
+  ],
+  "bastidores": "Carnavalesco: Djalma Vogue. Compositores: Simeão e Jorge Porqueiro. Direção de bateria: Adalberto Ferreira (Betinho). Casal de mestre-sala e porta-bandeira: Vilma e Benício.",
+  "na_avenida": [
+    "A Portela conquistou o 1º lugar entre 18 escolas no Grupo Especial de 1958, alcançando 106,5 pontos segundo a apuração da Galeria do Samba.",
+    "Com Vilma e Benício e a bateria de Betinho, a escola emendou mais um título em seu ciclo dominante dos anos 1950. Não existia ainda o Estandarte de Ouro."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "1500 e o descobrimento",
+      "resumo": "A abertura data o ponto de partida da história oficial em 22 de abril de 1500."
+    },
+    {
+      "numero": 2,
+      "titulo": "Inconfidência e Independência",
+      "resumo": "Tiradentes, José Bonifácio e D. Pedro I em dois marcos da emancipação política."
+    },
+    {
+      "numero": 3,
+      "titulo": "Abolição e República",
+      "resumo": "A Princesa Isabel e os nomes de Deodoro, Rui Barbosa e Quintino Bocaiúva."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Em estrofe única e contínua, a letra encadeia rimas emparelhadas (edificou/revelou, inconfidente/independente, Mineira/brasileira, Abolição/Proclamação) para facilitar a memorização de nomes e datas em sequência.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1958",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1958/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval de 1958",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1958/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Em vinte e dois de abril de mil e quinhentos",
+        "Nosso gigante vi cair",
+        "Por diante com amor edificou",
+        "Essa grande pátria varonil",
+        "E Portugal ao mundo revelou",
+        "Brasil, ô meu Brasil",
+        "Tiradentes, o mártir inconfidente",
+        "O pioneiro do Brasil independente",
+        "Da Inconfidência Mineira",
+        "Pela página brasileira",
+        "Do exemplo de amor á liberdade",
+        "José Bonifácio mentor de inteligência",
+        "Influenciou Pedro I",
+        "A dar o grito da independência",
+        "A Princesa Isabel foi o anjo da Abolição",
+        "Deodoro, Rui Barbosa e Quintino Bocaiúva",
+        "Os baluartes da Proclamação"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt58-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "vinte e dois de abril de mil e quinhentos",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A efeméride inaugural",
+      "texto": [
+        "O verso abre com a data tradicional da chegada da esquadra de Pedro Álvares Cabral ao litoral baiano em 1500, marco recorrente nos enredos históricos da época."
+      ]
+    },
+    {
+      "id": "pt58-2",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "Tiradentes",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Mártir da Inconfidência",
+      "texto": [
+        "Joaquim José da Silva Xavier, o Tiradentes (1746–1792), foi consagrado pela narrativa republicana como símbolo precoce da luta pela independência brasileira."
+      ]
+    },
+    {
+      "id": "pt58-3",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "José Bonifácio",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O Patriarca da Independência",
+      "texto": [
+        "Estadista e cientista paulista que assessorou D. Pedro I na articulação política do rompimento com Portugal em 1822."
+      ]
+    },
+    {
+      "id": "pt58-4",
+      "secao_idx": 0,
+      "linha_idx": 14,
+      "match": "Princesa Isabel",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "princesa-isabel",
+      "titulo": "Princesa Isabel",
+      "texto": [
+        "Signatária da Lei Áurea em 13 de maio de 1888. O samba a retrata no tom laudatório hegemônico nos anos 1950, anterior às revisões críticas que enfatizam a luta negra pela abolição."
+      ]
+    },
+    {
+      "id": "pt58-5",
+      "secao_idx": 0,
+      "linha_idx": 15,
+      "match": "Deodoro, Rui Barbosa e Quintino Bocaiúva",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Trio da Proclamação da República",
+      "texto": [
+        "Marechal Deodoro da Fonseca (primeiro presidente), Rui Barbosa (jurista e ministro da Fazenda) e Quintino Bocaiúva (jornalista republicano) representam a articulação militar e civil do 15 de novembro de 1889."
+      ]
+    }
+  ]
+}

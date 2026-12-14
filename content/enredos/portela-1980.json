@@ -1,0 +1,177 @@
+{
+  "id": "portela-1980",
+  "status": "anotado",
+  "compositores_full": "David Correa, Norival Reis e Jorge Macedo",
+  "subtitulo_editorial": "O circo como palácio dourado e reino da infância em Madureira",
+  "resumo_curto": "Campeã do Grupo Especial em 1980 com 93,0 pontos (entre 10 escolas) e 3 Estandartes de Ouro, a Portela emocionou a avenida com o universo mágico do circo assinado por Viriato Ferreira.",
+  "narrador": "Um adulto que revisita a infância pela imaginação, tornando-se 'menino rei' no picadeiro para homenagear o palhaço e a alegria popular.",
+  "tese_ensaio": [
+    "Em 'Hoje tem marmelada', a Portela de Viriato Ferreira elevou o circo à condição de realeza poética. Longe de um olhar apenas pitoresco, o samba transforma a lona em 'palácio dourado' onde o narrador volta a ser criança e se coroa 'menino rei'.",
+    "O refrão apropria-se da célebre chamada circense ('Hoje tem marmelada? Tem, sim senhor!') para abrir as portas do espetáculo às crianças e à multidão da avenida, fundindo dois grandes rituais populares brasileiros: o circo itinerante e o desfile de escola de samba.",
+    "No encerramento, a figura do palhaço assume dimensão quase comovente: ele 'dá um laço' na tristeza para fazer a escola cantar. A saudação final 'O raia o sol, o Dim-Dim' evoca a leveza nostálgica de uma cantiga de despedida."
+  ],
+  "bastidores": "Carnavalesco: Viriato Ferreira. Compositores: David Correa, Norival Reis e Jorge Macedo. Intérpretes: Silvinho da Portela e David Correa. Direção de bateria: Cinco e Quincas. Casal de mestre-sala e porta-bandeira: Eni e Mauricinho. Presidente: Carlos Teixeira Martins.",
+  "na_avenida": [
+    "A Portela dividiu o título de campeã do Grupo Especial de 1980 ao somar 93,0 pontos entre 10 agremiações.",
+    "O desfile azul e branco de Madureira destacou-se também na premiação da crítica, conquistando 3 Estandartes de Ouro na edição."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O palácio dourado",
+      "resumo": "A brisa conduz o narrador ao reino encantado do circo, onde ele se faz menino rei."
+    },
+    {
+      "numero": 2,
+      "titulo": "A chamada do picadeiro",
+      "resumo": "Refrão direto convidando a criançada com o bordão clássico 'hoje tem marmelada'."
+    },
+    {
+      "numero": 3,
+      "titulo": "Homenagem ao palhaço",
+      "resumo": "Celebração da arte circense e da figura do palhaço, capaz de vencer a tristeza."
+    },
+    {
+      "numero": 4,
+      "titulo": "Dim-Dim e o palhaço na rua",
+      "resumo": "Coda lírica que despede a noite entre o sol, a lua e o palhaço solitário."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um dos sambas mais líricos da safra de 1980, construído sobre rimas doces e imagens de sonho ('rede do tempo', 'palácio dourado'). A transição do tom nostálgico da primeira estrofe para o refrão efusivo ('Vem de lá, oh criançada') reproduz na estrutura musical o próprio momento em que a cortina do picadeiro se abre.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1980",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1980/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1980",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1980/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "A brisa me levou, ôô",
+        "Para um reino encantado",
+        "Onde eu me fiz menino rei",
+        "E era o circo do meu palácio dourado",
+        "Como é doce ser criança outra vez",
+        "E me atirar nos braços da alegria",
+        "Quero me perder na minha imaginação",
+        "E brincar na ilusão"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Ôôôôô",
+        "Vem de lá, oh criançada",
+        "Que hoje tem tem marmelada",
+        "Pois o circo já chegou"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "E neste reino encantado",
+        "A arte se faz aplaudir",
+        "Me embala na rede do tempo",
+        "Feliz sonhador, sou criança e vou sorrir",
+        "Arranco do peito um aplauso",
+        "E num abraço venho homenagear",
+        "Hoje a alegria do palhaço",
+        "Na tristeza dá um laço",
+        "E faz minha escola cantar"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "O raia o sol, o Dim-Dim",
+        "Suspende a lua Dim-Dim",
+        "Salvo o palhaço",
+        "Que está lá no meio da rua"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "po80-1",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "palácio dourado",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Metáfora real do circo",
+      "texto": [
+        "A lona popular é elevada a 'palácio dourado', enobrecendo a memória afetiva do circo na abertura do enredo."
+      ]
+    },
+    {
+      "id": "po80-2",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "hoje tem tem marmelada",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Bordão do circo brasileiro",
+      "texto": [
+        "Releitura do clássico pregão de entrada dos circos populares ('Hoje tem marmelada? Tem, sim senhor!'), que dá título ao enredo."
+      ]
+    },
+    {
+      "id": "po80-3",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "rede do tempo",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Rede do tempo",
+      "texto": [
+        "Imagem delicada que une o movimento da memória ao embalo da infância e do trapézio."
+      ]
+    },
+    {
+      "id": "po80-4",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "alegria do palhaço",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Tributo ao palhaço",
+      "texto": [
+        "Figura central do picadeiro e do enredo, o palhaço é celebrado pela capacidade de transformar tristeza em canto coletivo."
+      ]
+    },
+    {
+      "id": "po80-5",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "minha escola cantar",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A Portela em cena",
+      "texto": [
+        "A homenagem circense desemboca no próprio ato de cantar da Portela na avenida, fundindo circo e escola de samba."
+      ]
+    },
+    {
+      "id": "po80-6",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "O raia o sol, o Dim-Dim",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Coda lírica de despedida",
+      "texto": [
+        "A repetição rítmica de 'Dim-Dim' fecha o samba com clima de cantiga popular e alusão à rotina itinerante do palhaço entre o dia e a noite."
+      ]
+    }
+  ]
+}

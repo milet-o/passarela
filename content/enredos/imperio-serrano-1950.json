@@ -1,0 +1,125 @@
+{
+  "id": "imperio-serrano-1950",
+  "status": "anotado",
+  "compositores_full": "Silas de Oliveira",
+  "subtitulo_editorial": "O tricampeonato do Império Serrano exaltando a Marinha e os heróis de 1865",
+  "resumo_curto": "Campeão da elite do carnaval carioca em 1950 com 320 pontos entre 44 escolas, o Império Serrano conquistou o tricampeonato com a homenagem de Silas de Oliveira à Batalha Naval do Riachuelo.",
+  "narrador": "Um orador cívico que rende homenagem solene à Marinha de Guerra e aos combatentes do Brasil imperial.",
+  "tese_ensaio": [
+    "No Carnaval de 1950, competindo na elite do carnaval carioca durante o período de cisão entre as entidades organizadoras dos desfiles, o Império Serrano alcançou seu tricampeonato consecutivo. O tema escolhia um episódio clássico da história militar: a Batalha Naval do Riachuelo, travada em 11 de junho de 1865.",
+    "Em apenas doze versos, Silas de Oliveira constrói uma pequena ode patriótica. Sem entrar em detalhes táticos ou diplomáticos da Guerra do Paraguai, o samba concentra-se no valor da coragem e na consagração de três nomes emblemáticos da Marinha brasileira: Tamandaré, Almirante Barroso e Marcílio Dias.",
+    "A concisão da letra reforça o caráter ritualístico da celebração: o samba funciona como monumento sonoro que transforma combatentes do século XIX em exemplos permanentes para a pátria."
+  ],
+  "bastidores": "Compositores: Silas de Oliveira (registrado como 'Silas de Oiliveira' em uma das transcrições de referência).",
+  "na_avenida": [
+    "O Império Serrano obteve o primeiro lugar em 1950 com 320 pontos entre 44 agremiações registradas pela Galeria do Samba, assegurando seu tricampeonato na elite do carnaval carioca.",
+    "O enredo militar e patriótico consolidou a identidade épica que acompanharia o samba imperiano nas décadas seguintes."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Saudação à Batalha e à Marinha",
+      "resumo": "Abertura dedicando homenagem aos defensores do Brasil imperial e às glórias da Marinha de Guerra."
+    },
+    {
+      "numero": 2,
+      "titulo": "Galeria dos heróis navais",
+      "resumo": "Evocação direta de Tamandaré, Almirante Barroso e Marcílio Dias como símbolos de bravura."
+    },
+    {
+      "numero": 3,
+      "titulo": "Hino aos que tombaram",
+      "resumo": "Segunda estrofe curta que sintetiza o sacrifício coletivo em defesa do Brasil."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Dividido em duas estrofes — uma oitava e uma quadra —, o samba adota cadência marcial e rimas diretas ('homenagem / coragem', 'imperial / Naval', 'Guerra / encerra', 'Barroso / garboso'). A brevidade favorece o coro imediato e a imponência da bateria.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Império Serrano 1950",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperio-serrano/1950/"
+    },
+    {
+      "label": "SAMBARIO — Império Serrano",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperioserrano#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 1950",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1950/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Hoje rendemos homenagem",
+        "Aos defensores do Brasil imperial",
+        "Pelo seu exemplo de coragem",
+        "Na Batalha Naval",
+        "Salve a Marinha de Guerra",
+        "Seu passado mil glórias encerra",
+        "Tamandaré, Almirante Barroso,",
+        "Marcílio Dias, marinheiro garboso"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Bravos heróis",
+        "Filhos varonis",
+        "Lutaram e tombaram",
+        "Em defesa do nosso Brasil"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "is50-1",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Batalha Naval",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Riachuelo, 11 de junho de 1865",
+      "texto": [
+        "Combate travado no rio Paraná entre a esquadra imperial brasileira e a marinha paraguaia durante a Guerra da Tríplice Aliança, considerado um ponto de virada decisivo no conflito."
+      ]
+    },
+    {
+      "id": "is50-2",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "Tamandaré, Almirante Barroso",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Comandantes da Armada Imperial",
+      "texto": [
+        "O Marquês de Tamandaré é o patrono da Marinha do Brasil; Francisco Manuel Barroso, o Almirante Barroso, comandou diretamente a esquadra brasileira na Batalha do Riachuelo."
+      ]
+    },
+    {
+      "id": "is50-3",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Marcílio Dias",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O marinheiro negro herói de Riachuelo",
+      "texto": [
+        "Imperial marinheiro nascido em Rio Grande (RS) que lutou bravamente na corveta Parnaíba e morreu em decorrência dos ferimentos em Riachuelo, tornando-se ícone popular da batalha."
+      ]
+    },
+    {
+      "id": "is50-4",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Filhos varonis",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Dicção épica do samba-enredo",
+      "texto": [
+        "Expressão elevada, típica da tradição cívica e da influência do Hino Nacional nos sambas-enredo das décadas de 1940 e 1950."
+      ]
+    }
+  ]
+}

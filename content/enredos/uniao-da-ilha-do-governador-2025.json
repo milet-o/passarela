@@ -1,0 +1,160 @@
+{
+  "id": "uniao-da-ilha-do-governador-2025",
+  "status": "anotado",
+  "compositores_full": "Romeu D`Malandro, Diego Nicolau, Carlinhos Fuzileiro, Geraldo M. Felicio, Inaldo Botelho, Richard Valença, Paulo Beckham, Fernando Tetê, Fábio Sol e Igor Leal",
+  "subtitulo_editorial": "A trajetória popular e irreverente de Maria Baderna na passarela insulana",
+  "resumo_curto": "Quarta colocada na Série Ouro 2025 com 268,9 pontos (4º lugar entre 16 escolas), a União da Ilha do Governador celebrou a bailarina italiana Maria Baderna e a força subversiva da arte popular.",
+  "narrador": "Um admirador e cronista do povo que saúda Maria Baderna diretamente em segunda pessoa, transformando sua biografia em bandeira de liberdade.",
+  "tese_ensaio": [
+    "\"BA-DER-NA! Maria do Povo\" resgata a história de Marietta Baderna, bailarina italiana que viveu no Brasil do século XIX e cujo sobrenome acabou incorporado ao vocabulário popular brasileiro. A União da Ilha do Governador subverte o sentido pejorativo da palavra \"baderna\" para celebrá-la como sinônimo de ousadia, liberdade artística e aproximação com as camadas populares.",
+    "O samba percorre os episódios centrais dessa trajetória: a chegada ao Rio de Janeiro, a epidemia de febre que esvaziou as ruas enquanto os salões da nobreza seguiam festejando, a viagem a Pernambuco — a \"Veneza do Brasil\" — e o arrebatamento diante do lundu. O retorno ao Rio marca tanto a perseguição quanto a consagração definitiva pela multidão.",
+    "Ao fundir o nome da artista ao da escola no fecho \"O samba te coroou\", a Ilha reafirma uma vocação histórica de seus grandes enredos: transformar personagens livres e solares em metáforas de alegria e resistência coletiva."
+  ],
+  "bastidores": "Carnavalesco: Cahê Rodrigues. Compositores: Romeu D`Malandro, Diego Nicolau, Carlinhos Fuzileiro, Geraldo M. Felicio, Inaldo Botelho, Richard Valença, Paulo Beckham, Fernando Tetê, Fábio Sol e Igor Leal. Direção de bateria: Marcelo Santos. Casal de mestre-sala e porta-bandeira: Amanda Poblete e Thiago Mendonça. Presidente: Ney Filardi.",
+  "na_avenida": [
+    "A União da Ilha do Governador encerrou a Série Ouro 2025 em 4º lugar entre 16 escolas, com 268,9 pontos.",
+    "A agremiação gabaritou Harmonia, Enredo e Bateria (todos 10,0). Registrou ainda 9,97 em Alegorias e Adereços, Comissão de Frente e Samba-enredo, 9,93 em Evolução e 9,9 em Fantasias."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Maria, estandarte da revolução",
+      "resumo": "Apresentação da personagem como símbolo de arte, liberdade e miscigenação no espelho d'água da Ilha."
+    },
+    {
+      "numero": 2,
+      "titulo": "A febre e a desigualdade nos salões",
+      "resumo": "Contraste entre a rua esvaziada pela epidemia e a indiferença da nobreza fechada nos salões."
+    },
+    {
+      "numero": 3,
+      "titulo": "O lundu em Pernambuco",
+      "resumo": "A passagem da bailarina por Pernambuco e o encontro arrebatador com a música e a dança popular."
+    },
+    {
+      "numero": 4,
+      "titulo": "De volta ao Rio: tudo vira BA-DER-NA!",
+      "resumo": "A consagração pelo povo que transforma a perseguição em mito e coroa a personagem no samba insulano."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba aposta em tom teatral e comunicativo, repleto de exclamações e jogos gráficos como \"maravILHA\" e \"BA-DER-NA!\". A cadência acompanha o vaivém da narrativa — da denúncia social ao êxtase do lundu e à catarse do refrão.",
+  "fontes": [
+    {
+      "label": "Sambario — União da Ilha 2025",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=ilha2025"
+    },
+    {
+      "label": "Sambario — Acervo União da Ilha",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=uniaodailha#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Série Ouro 2025",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {"label": "Estrofe 1", "linhas": ["Você, descrito estandarte"]},
+    {"label": "Estrofe 2", "linhas": ["Um grito à arte"]},
+    {"label": "Estrofe 3", "linhas": ["Codinome da revolução"]},
+    {"label": "Estrofe 4", "linhas": ["No mar, espelho d’água em maravILHA"]},
+    {"label": "Estrofe 5", "linhas": ["Encantada, és Maria, aclamada pela multidão"]},
+    {"label": "Estrofe 6", "linhas": ["Baila viva liberdade pelas ruas"]},
+    {"label": "Estrofe 7", "linhas": ["Mesmo quando as lutas não são suas"]},
+    {"label": "Estrofe 8", "linhas": ["Sobrevive a miscigenação"]},
+    {"label": "Estrofe 9", "linhas": ["Mas a febre recolheu a alegria"]},
+    {"label": "Estrofe 10", "linhas": ["Oh Meu Deus, que covardia"]},
+    {"label": "Estrofe 11", "linhas": ["A casa cheia e a rua vazia"]},
+    {"label": "Estrofe 12", "linhas": ["A gente da ralé sem aglomeração"]},
+    {"label": "Estrofe 13", "linhas": ["Enquanto a nobreza esbaldava no salão ( bis )"]},
+    {"label": "Estrofe 14", "linhas": ["Mas olha aqui senhor não vai ficar assim"]},
+    {"label": "Estrofe 15", "linhas": ["É todo mundo inimigo do fim"]},
+    {"label": "Estrofe 16", "linhas": ["É.. A luz não apaga, se o ” Rio” não paga, partiu Pernambuco!"]},
+    {"label": "Estrofe 17", "linhas": ["Inebriado no Lundu, o talento arrebatou"]},
+    {"label": "Estrofe 18", "linhas": ["E a Veneza do Brasil dançou"]},
+    {"label": "Estrofe 19", "linhas": ["De volta pro meu Rio de Janeiro"]},
+    {"label": "Estrofe 20", "linhas": ["O sucesso intriga é traiçoeiro"]},
+    {"label": "Estrofe 21", "linhas": ["Perseguida entristeceu o coração"]},
+    {"label": "Estrofe 22", "linhas": ["Mas o povo que lhe deu a mão"]},
+    {"label": "Estrofe 23", "linhas": ["Invadiu a cena, te fez eterna"]},
+    {"label": "Estrofe 24", "linhas": ["A massa toda gritou e te reverenciou"]},
+    {"label": "Estrofe 25", "linhas": ["Pra tudo virar BA-DER-NA!"]},
+    {"label": "Estrofe 26", "linhas": ["Hoje o sol nasceu mais cedo pra te ver"]},
+    {"label": "Estrofe 27", "linhas": ["Maria do Povo… O povo é você! ( bis )"]},
+    {"label": "Estrofe 28", "linhas": ["E ao final, o Samba te coroou"]},
+    {"label": "Estrofe 29", "linhas": ["Na União da Ilha do Governador"]}
+  ],
+  "anotacoes": [
+    {
+      "id": "ui25-1",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "maravILHA",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Trocadilho insulano",
+      "texto": ["O destaque tipográfico em \"ILHA\" inscreve o nome da União da Ilha do Governador na paisagem poética do mar que abre o samba."]
+    },
+    {
+      "id": "ui25-2",
+      "secao_idx": 8,
+      "linha_idx": 0,
+      "match": "a febre recolheu a alegria",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A epidemia de febre amarela",
+      "texto": ["Alusão ao surto de febre amarela que atingiu o Rio de Janeiro em meados do século XIX, expondo a desigualdade entre a população pobre e a elite."]
+    },
+    {
+      "id": "ui25-3",
+      "secao_idx": 15,
+      "linha_idx": 0,
+      "match": "partiu Pernambuco!",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A temporada em Pernambuco",
+      "texto": ["Durante sua trajetória no Brasil, Marietta Baderna apresentou-se no Recife, onde encontrou grande receptividade popular e contato com danças brasileiras."]
+    },
+    {
+      "id": "ui25-4",
+      "secao_idx": 16,
+      "linha_idx": 0,
+      "match": "Lundu",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "lundu",
+      "titulo": "Lundu",
+      "texto": ["Dança e gênero musical de matriz afro-brasileira que marcou o século XIX e dialoga diretamente com a estética popular exaltada pelo enredo."]
+    },
+    {
+      "id": "ui25-5",
+      "secao_idx": 17,
+      "linha_idx": 0,
+      "match": "Veneza do Brasil",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Recife, Veneza Brasileira",
+      "texto": ["Epíteto tradicional da cidade do Recife, conhecida por seus rios, canais e pontes que evocam a cidade italiana."]
+    },
+    {
+      "id": "ui25-6",
+      "secao_idx": 24,
+      "linha_idx": 0,
+      "match": "BA-DER-NA!",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Silabação de impacto",
+      "texto": ["A grafia separada em sílabas transforma o sobrenome da bailarina em grito de guerra e refrão de avenida."]
+    },
+    {
+      "id": "ui25-7",
+      "secao_idx": 26,
+      "linha_idx": 0,
+      "match": "Maria do Povo",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Identificação com a multidão",
+      "texto": ["O verso sintetiza o arco do enredo: a artista estrangeira é adotada e transformada em patrimônio afetivo popular."]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "portela-1964",
+  "status": "anotado",
+  "compositores_full": "Marques Balbino e Antônio Alves",
+  "subtitulo_editorial": "A corte engalanada, a Ordem da Rosa e o enlace imperial de D. Pedro I com a princesa Amélia",
+  "resumo_curto": "Campeã do Grupo Especial em 1964 com 59,0 pontos (1º de 10 escolas), a Portela venceu exaltando o fausto do segundo casamento de D. Pedro I.",
+  "narrador": "Um narrador cortesão e cerimonioso que reconstitui os festejos do casamento imperial em tom de crônica elegante.",
+  "tese_ensaio": [
+    "Em 1964, a Portela conquistou o campeonato do Grupo Especial somando 59,0 pontos entre 10 agremiações. Com enredo concebido por Nelson de Andrade, a escola levou à avenida \"O segundo casamento de D. Pedro I\", exemplo clássico da vertente histórica e aristocrática que marcou parte dos desfiles da época.",
+    "A letra de Marques Balbino e Antônio Alves estrutura o relato em dois movimentos claros. Na primeira parte, expõe o desejo popular de uma nova imperatriz e a vinda da princesa Amélia da Europa para se unir ao imperador. Na segunda, detém-se na solenidade da cerimônia: a criação da Ordem da Rosa, a corte engalanada, as alianças, o bolo, o ato religioso e a valsa nupcial.",
+    "A simplicidade linear dos versos, entremeada pelos vocativos melódicos \"Lá lá lá\" e \"Lá rá lá laiá\", evidencia um estilo direto e salão de época, bem adequado à condução de Abílio Martins e Dilson na avenida."
+  ],
+  "bastidores": "Carnavalesco: Nelson de Andrade. Compositores: Marques Balbino e Antônio Alves. Intérprete: Abílio Martins e Dilson. Direção de bateria: Jaburu. Casal de mestre-sala e porta-bandeira: Vilma e Benício. Presidente: Nelson de Andrade.",
+  "na_avenida": [
+    "A Portela venceu o Grupo Especial em 1964, ocupando o 1º lugar entre 10 escolas com 59,0 pontos na apuração oficial.",
+    "O desfile reforçou a força da dupla Nelson de Andrade (presidência e enredo) e do casal Vilma e Benício na década de 1960."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A busca pela nova imperatriz",
+      "resumo": "Expõe o anseio pela segunda união de D. Pedro I e a chegada da princesa Amélia da Europa."
+    },
+    {
+      "numero": 2,
+      "titulo": "Interlúdio melódico",
+      "resumo": "Breve vocalização que marca a transição entre o anúncio do enlace e os festejos do casamento."
+    },
+    {
+      "numero": 3,
+      "titulo": "A Ordem da Rosa e o baile imperial",
+      "resumo": "Descreve a criação da comenda, o ato religioso, as homenagens e a valsa no salão da corte."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Conciso e elegante, o samba evita digressões políticas ou dramas pessoais, concentrando-se na pompa cerimonial do casamento. As rimas regulares e os dois refrões de vocalização (\"Lá lá lá\" e \"Lá rá lá laiá\") dão leveza e cadência dançante a um tema de corte imperial.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 1964",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1964/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 1964",
+      "url": "https://www.galeriadosamba.com.br/carnaval/1964/resultado/"
+    },
+    {
+      "label": "Sambario — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Era desejo de todos",
+        "Que D. Pedro I",
+        "Desse ao povo brasileiro",
+        "Uma nova imperatriz",
+        "Para ser feliz",
+        "Embora o jovem imperador",
+        "Também sonhasse",
+        "Em conquistar um grande amor",
+        "Num principado da Europa",
+        "A sua esposa mandou buscar",
+        "Fazendo da princesa Amélia",
+        "Imperatriz do Brasil",
+        "E companheira do seu lar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Lá lá lá lá lá lá lá lá lá"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "No dia do seu casamento",
+        "A Ordem da Rosa ele criou",
+        "A corte estava engalanada",
+        "Era um lindo cenário",
+        "De raro esplendor",
+        "As ilustres personagens",
+        "Prestavam homenagens",
+        "Ao par imperial",
+        "Desde o ato religioso",
+        "Das alianças e do bolo",
+        "À valsa nupcial",
+        "A orquestra animava a festa",
+        "No salão da corte imperial"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Lá rá lá laiá..."
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "por64-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "D. Pedro I",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O primeiro imperador do Brasil",
+      "texto": [
+        "Após a morte de D. Leopoldina, o segundo casamento de D. Pedro I buscou consolidar tanto a sucessão dinástica quanto a aliança política da monarquia brasileira."
+      ]
+    },
+    {
+      "id": "por64-2",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "princesa Amélia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "D. Amélia de Leuchtenberg",
+      "texto": [
+        "Oriunda da nobreza europeia, a princesa Amélia de Leuchtenberg tornou-se a segunda imperatriz do Brasil ao se casar com D. Pedro I em 1829."
+      ]
+    },
+    {
+      "id": "por64-3",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Ordem da Rosa",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Condecoração imperial",
+      "texto": [
+        "A Imperial Ordem da Rosa foi instituída por D. Pedro I em 1829 justamente para celebrar seu segundo casamento e agraciar personalidades civis e militares."
+      ]
+    },
+    {
+      "id": "por64-4",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "corte estava engalanada",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Cenário de gala",
+      "texto": [
+        "A adjetivação solene traduz o esplendor visual da nobreza reunida, tema propício para o luxo de figurinos e alegorias na avenida."
+      ]
+    },
+    {
+      "id": "por64-5",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "valsa nupcial",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Música de salão no samba",
+      "texto": [
+        "A menção à valsa e à orquestra contrapõe o ambiente aristocrático do baile imperial ao ritmo popular do carnaval carioca."
+      ]
+    },
+    {
+      "id": "por64-6",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Lá rá lá laiá...",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Vocalização de fechamento",
+      "texto": [
+        "O fecho em sílabas melódicas prolongadas reforça a tradição de sambas de cadência elegante e canto aberto da Portela."
+      ]
+    }
+  ]
+}
