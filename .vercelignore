@@ -8,4 +8,6 @@ data/sambas.csv
 data/forecast_2027.json
 data/blind_test_10y.json
 data/validation_report.json
+data/enredos_tematica.json
+data/enredos_tematica_overrides.json
 *.md

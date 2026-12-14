@@ -1100,11 +1100,12 @@
         </div>
         <div class="front-index-col">
           <div>
-            <h3>Simulador &amp; História</h3>
-            <p>Teste mudanças de ordem de desfile, crítica pré-desfile ou barracão para 2027, ou navegue pela evolução década a década (1930s–2020s).</p>
+            <h3>Simulador &amp; Enredos</h3>
+            <p>Teste cenários para 2027, explore a classificação temática de 2.845 enredos (1932–2027) ou navegue pelas décadas (1930s–2020s).</p>
           </div>
           <div class="btn-row">
-            <button type="button" class="btn-link" data-goto="simulator">Abrir Simulador 2027 →</button>
+            <button type="button" class="btn-link" data-goto="enredos">Explorar Enredos →</button>
+            <button type="button" class="btn-link" data-goto="simulator">Simulador 2027 →</button>
             <button type="button" class="btn-link" data-goto="decades">Ver Décadas →</button>
           </div>
         </div>
@@ -1260,6 +1261,10 @@
     } else if (state.activeTab === "forecast2027" || state.activeTab === "simulator") {
       if (window.SAMBAS_MONEYBALL) {
         window.SAMBAS_MONEYBALL.renderTab(state.activeTab);
+      }
+    } else if (state.activeTab === "enredos") {
+      if (window.SAMBAS_TEMATICA) {
+        window.SAMBAS_TEMATICA.renderTab();
       }
     } else if (state.activeTab === "profiles") {
       if (window.SAMBAS_PROFILES) {

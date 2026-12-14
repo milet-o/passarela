@@ -1,0 +1,616 @@
+{
+  "estacao-primeira-de-mangueira-2027": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "Primeiro enredo da Mangueira dedicado diretamente a uma orixá (Oyá/Iansã), seus mitos e culto nos terreiros."
+  },
+  "imperatriz-leopoldinense-2027": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "Saga da calunga Dona Júlia entre o Maracatu-Nação Porto Rico, Nação Xambá, Oyá Igbalé e os terreiros do Recife."
+  },
+  "academicos-do-salgueiro-2027": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "Concebido como gira/ritual de evocação em força de Pambunjila (Exu-mulher) devolvendo a voz a Francisca da Silva."
+  },
+  "unidos-do-viradouro-2027": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Eixo na oralidade preta, Império do Mali, Ananse, jongo e escola de samba como griô; abertura saúda Exu, Nanã e Iroko."
+  },
+  "academicos-do-grande-rio-2027": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "História dos afro-brasileiros retornados à Costa do Ouro pós-Levante dos Malês, comunidade Tabon em Gana e pan-africanismo."
+  },
+  "paraiso-do-tuiuti-2027": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Celebração biográfica de Tia Ciata na Pequena África e no samba, com forte camada de iyabassê, yalodê e terreiro."
+  },
+  "unidos-de-vila-isabel-2027": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Adaptação do romance Torto Arado, de Itamar Vieira Junior, narrada pela encantada Santa Rita Pescadeira no universo do jarê."
+  },
+  "unidos-da-tijuca-2027": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
+    "justificativa": "Adaptação do romance A Cabeça do Santo, de Socorro Acioli, com forte camada de fé popular católica (Santo Antônio)."
+  },
+  "beija-flor-de-nilopolis-2027": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Outras espiritualidades / Mitologias",
+    "justificativa": "Homenagem em vida a Zeneida Lima, escritora, educadora e pajé do Marajó; camada de pajelança e encantaria dos Caruanas."
+  },
+  "portela-2027": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Carta-homenagem da Portela a Monarco, Velha Guarda e memória de Oswaldo Cruz."
+  },
+  "uniao-de-marica-2027": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem a Darcy Ribeiro (1922–1997), antropólogo, educador e criador da UnB e dos CIEPs."
+  },
+  "mocidade-independente-de-padre-miguel-2027": {
+    "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Manifesto decolonial latino-americano inspirado na América Invertida de Torres García; incorpora agueré e ofá de Oxóssi."
+  },
+
+  "academicos-do-grande-rio-2026": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Manguebeat e cultura recifense (A Nação do Mangue)."
+  },
+  "academicos-do-salgueiro-2026": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem lúdica à carnavalesca Rosa Magalhães."
+  },
+  "beija-flor-de-nilopolis-2026": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "Bembé do Mercado (Santo Amaro, BA), maior candomblé de rua do mundo."
+  },
+  "estacao-primeira-de-mangueira-2026": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Outras espiritualidades / Mitologias",
+    "justificativa": "Homenagem a Mestre Sacaca do Amapá (curandeiro, erveiro e encantarias da Amazônia Negra)."
+  },
+  "imperatriz-leopoldinense-2026": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem a Ney Matogrosso (Camaleônico)."
+  },
+  "mocidade-independente-de-padre-miguel-2026": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem a Rita Lee ('Padroeira' é metáfora pop/rock, não culto religioso)."
+  },
+  "paraiso-do-tuiuti-2026": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "Lonã Ifá Lukumi: vertente afrocubana da religiosidade de Ifá/orixás."
+  },
+  "portela-2026": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "Príncipe Custódio e o Bará (Exu) do Mercado Público de Porto Alegre; Batuque gaúcho."
+  },
+  "unidos-da-tijuca-2026": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem biográfica à escritora Carolina Maria de Jesus."
+  },
+  "unidos-de-vila-isabel-2026": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Homenagem a Heitor dos Prazeres, pintor e sambista da Pequena África, com camada afro-religiosa/macumba."
+  },
+  "unidos-do-viradouro-2026": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem a Mestre Ciça (Pra Cima, Ciça!)."
+  },
+  "academicos-de-niteroi-2026": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem biográfica ao presidente Luiz Inácio Lula da Silva."
+  },
+
+  "academicos-do-grande-rio-2025": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Outras espiritualidades / Mitologias",
+    "justificativa": "Pará e as Pororocas Parawaras; encantarias amazônicas e tambor de mina como camada espiritual."
+  },
+  "academicos-do-salgueiro-2025": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "Salgueiro de Corpo Fechado: ritos de proteção afro-brasileiros e de terreiro."
+  },
+  "beija-flor-de-nilopolis-2025": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Homenagem a Laíla, diretor de carnaval e harmonia; forte camada de fé sincrética/afro."
+  },
+  "estacao-primeira-de-mangueira-2025": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "História Bantu no Rio de Janeiro (Pequena África, herança cultural e espiritual)."
+  },
+  "imperatriz-leopoldinense-2025": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "Ómi Tútu ao Olúfon: itã iorubá da viagem de Oxalá ao reino de Oxaguiã."
+  },
+  "paraiso-do-tuiuti-2025": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "História de Xica Manicongo, considerada a primeira mulher trans documentada do Brasil."
+  },
+  "portela-2025": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao cantor e compositor Milton Nascimento."
+  },
+  "unidos-de-vila-isabel-2025": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Assombrações e lendas do imaginário popular brasileiro."
+  },
+  "unidos-do-viradouro-2025": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "Malunguinho: entidade da Jurema Sagrada e líder quilombola de Pernambuco."
+  },
+
+  "academicos-do-grande-rio-2024": {
+    "tema_principal": "Outras Mitologias & Espiritualidades",
+    "camada_religiosa": "Outras espiritualidades / Mitologias",
+    "justificativa": "Mito Tupinambá da onça (Meu Destino é Ser Onça, baseado em Alberto Mussa)."
+  },
+  "beija-flor-de-nilopolis-2024": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao carnavalesco popular alagoano Rás Gonguila (Maceió)."
+  },
+  "estacao-primeira-de-mangueira-2024": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem à cantora Alcione (A Negra Voz do Amanhã)."
+  },
+  "paraiso-do-tuiuti-2024": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "João Cândido e a Revolta da Chibata (1910)."
+  },
+  "portela-2024": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Adaptação do romance Um Defeito de Cor (Ana Maria Gonçalves), saga de Kehinde com forte camada vodum/candomblé."
+  },
+  "unidos-da-tijuca-2024": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Portugal, fado e história luso-brasileira (O Conto de Fados)."
+  },
+  "unidos-de-vila-isabel-2024": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "Reedição de Gbalá (1993): cosmologia iorubá da criação do mundo e dos orixás."
+  },
+
+  "academicos-do-salgueiro-2023": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
+    "justificativa": "Delírios de um Paraíso Vermelho: tributo a Joãosinho Trinta revisitando estética barroca/pecado/redenção."
+  },
+  "imperatriz-leopoldinense-2023": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
+    "justificativa": "Literatura de cordel sobre a chegada de Lampião ao céu e ao inferno."
+  },
+  "mocidade-independente-de-padre-miguel-2023": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Alto do Moura (Caruaru/PE) e a arte popular de barro dos discípulos de Mestre Vitalino."
+  },
+  "portela-2023": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Centenário da própria Portela (O Azul que Vem do Infinito)."
+  },
+  "unidos-de-vila-isabel-2023": {
+    "tema_principal": "Religiosidade Cristã, Bíblica & Fé Popular",
+    "camada_religiosa": "Cristã / Católica / Bíblica (central)",
+    "justificativa": "Nessa Festa, Eu Levo Fé!: panorâmica das festas religiosas brasileiras (com eixo forte em devoções populares, Círio, São Jorge, Iemanjá)."
+  },
+  "unidos-do-viradouro-2023": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Biografia de Rosa Maria Egipcíaca, mulher africana escravizada ligada ao Acotundá e à mística católica."
+  },
+  "paraiso-do-tuiuti-2023": {
+    "tema_principal": "História do Brasil & Povos Originários",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Búfalos de Marajó e encontro de culturas no Pará."
+  },
+
+  "paraiso-do-tuiuti-2022": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Histórias de luta e superação negra no Brasil e no mundo (Ka Ríba Tí Ÿe)."
+  },
+  "portela-2022": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Igi Osè Baobá: árvore sagrada da memória ancestral africana e negra no Brasil."
+  },
+  "sao-clemente-2022": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao humorista Paulo Gustavo."
+  },
+  "unidos-da-tijuca-2022": {
+    "tema_principal": "Outras Mitologias & Espiritualidades",
+    "camada_religiosa": "Outras espiritualidades / Mitologias",
+    "justificativa": "Mito indígena Sateré-Mawé da origem do guaraná (Waranã)."
+  },
+  "academicos-do-salgueiro-2022": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Lugares de memória e resistência negra no Rio de Janeiro."
+  },
+
+  "estacao-primeira-de-mangueira-2020": {
+    "tema_principal": "Religiosidade Cristã, Bíblica & Fé Popular",
+    "camada_religiosa": "Cristã / Católica / Bíblica (central)",
+    "justificativa": "Releitura crítica da vida e paixão de Jesus Cristo periférico e perseguido nos dias de hoje."
+  },
+  "mocidade-independente-de-padre-miguel-2020": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem à cantora Elza Soares."
+  },
+  "imperatriz-leopoldinense-2020": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem a Lamartine Babo (reedição de 1981)."
+  },
+  "unidos-do-viradouro-2020": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "As Ganhadeiras de Itapuã (Salvador/BA), com forte camada de lavagem do Bonfim e Iemanjá."
+  },
+  "portela-2020": {
+    "tema_principal": "História do Brasil & Povos Originários",
+    "camada_religiosa": "Outras espiritualidades / Mitologias",
+    "justificativa": "Guajupiá: terra sem males dos índios Tupinambás da Baía de Guanabara."
+  },
+  "unidos-da-tijuca-2020": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Arquitetura e urbanismo (Onde Moram os Sonhos)."
+  },
+
+  "estacao-primeira-de-mangueira-2019": {
+    "tema_principal": "História do Brasil & Povos Originários",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Revisão da História do Brasil exaltando heróis populares negros e indígenas."
+  },
+  "academicos-do-grande-rio-2019": {
+    "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Crítica social sobre intolerância e cotidiano ('Quem nunca...?')."
+  },
+  "paraiso-do-tuiuti-2019": {
+    "tema_principal": "História do Brasil & Povos Originários",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Sátira política sobre o Bode Ioiô (Fortaleza/CE)."
+  },
+  "unidos-de-vila-isabel-2019": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
+    "justificativa": "Petrópolis ('Cidade de Pedro'), com referências religiosas no título."
+  },
+  "uniao-da-ilha-do-governador-2019": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem literária a Rachel de Queiroz e José de Alencar (Ceará)."
+  },
+
+  "unidos-da-tijuca-2018": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao ator e diretor Miguel Falabella ('arcanjo das artes' é metáfora)."
+  },
+  "mocidade-independente-de-padre-miguel-2018": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Outras espiritualidades / Mitologias",
+    "justificativa": "Cultura e espiritualidade da Índia (Namastê)."
+  },
+  "uniao-da-ilha-do-governador-2017": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "Nzara Ndembu: divindade bantu Kitembo/Tempo e o culto ao tempo no candomblé Angola."
+  },
+  "unidos-do-viradouro-2016": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "O Alabê de Jerusalém: diálogo poético entre o alabê Ogundana (orixás) e a paixão de Cristo."
+  },
+  "estacio-de-sa-2016": {
+    "tema_principal": "Religiosidade Cristã, Bíblica & Fé Popular",
+    "camada_religiosa": "Cristã / Católica / Bíblica (central)",
+    "justificativa": "São Jorge Guerreiro na fé católica, com forte diálogo/sincretismo com Ogum ao longo do desfile."
+  },
+  "imperatriz-leopoldinense-2015": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Axé Nkenda: luta contra o racismo e Nelson Mandela."
+  },
+  "academicos-do-salgueiro-2014": {
+    "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+    "camada_religiosa": "Outras espiritualidades / Mitologias",
+    "justificativa": "Gaia: ecologia, preservação da Terra e mito grego de Gaia como camada simbólica."
+  },
+  "portela-2014": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "História urbana do Rio de Janeiro (do Cais do Valongo à Glória / Rio Branco)."
+  },
+  "estacao-primeira-de-mangueira-2013": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Cuiabá (MT) e a cultura mato-grossense."
+  },
+  "portela-2012": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Clara Nunes e as festas populares e religiosas da Bahia."
+  },
+  "beija-flor-de-nilopolis-2011": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao cantor Roberto Carlos."
+  },
+  "unidos-do-viradouro-2010": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Cultura, história e cores do México."
+  },
+  "beija-flor-de-nilopolis-2010": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "50 anos de Brasília."
+  },
+  "imperatriz-leopoldinense-2010": {
+    "tema_principal": "Outras Mitologias & Espiritualidades",
+    "camada_religiosa": "Outras espiritualidades / Mitologias",
+    "justificativa": "Brasil de Todos os Deuses: pluralidade religiosa brasileira (cristã, indígena e afro)."
+  },
+  "beija-flor-de-nilopolis-2014": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem a Boni (José Bonifácio de Oliveira Sobrinho)."
+  },
+  "imperatriz-leopoldinense-2014": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao ídolo do futebol Zico."
+  },
+  "unidos-da-tijuca-2014": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao piloto Ayrton Senna."
+  },
+  "unidos-de-vila-isabel-2010": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao compositor Noel Rosa."
+  },
+  "imperatriz-leopoldinense-2016": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem à dupla Zezé Di Camargo & Luciano."
+  },
+  "unidos-de-vila-isabel-2016": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao ex-governador Miguel Arraes ('Pai Arraia')."
+  },
+  "academicos-do-grande-rio-2016": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem à cidade de Santos (SP)."
+  },
+  "academicos-do-grande-rio-2017": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem à cantora Ivete Sangalo."
+  },
+
+  "beija-flor-de-nilopolis-1989": {
+    "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+    "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
+    "justificativa": "Ratos e Urubus, Larguem Minha Fantasia: crítica social histórica com o célebre Cristo mendigo."
+  },
+  "estacao-primeira-de-mangueira-1988": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "100 Anos de Liberdade, Realidade ou Ilusão?: centenário da Abolição."
+  },
+  "unidos-de-vila-isabel-1988": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Kizomba, Festa da Raça: celebração da cultura e resistência negra e da Lei Áurea."
+  },
+  "academicos-do-grande-rio-1989": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "O mito sagrado de Ifé: cosmologia iorubá da criação."
+  },
+  "beija-flor-de-nilopolis-2001": {
+    "tema_principal": "Religiosidade de Matriz Africana",
+    "camada_religiosa": "Afro-brasileira (central)",
+    "justificativa": "A saga de Agotime, Maria Mineira Naê: fundação do Tambor de Mina no Maranhão."
+  },
+  "estacao-primeira-de-mangueira-2000": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Dom Obá II: biografia histórica de Cândido da Fonseca Galvão, alferes negro."
+  },
+  "estacao-primeira-de-mangueira-2003": {
+    "tema_principal": "Religiosidade Cristã, Bíblica & Fé Popular",
+    "camada_religiosa": "Cristã / Católica / Bíblica (central)",
+    "justificativa": "Os Dez Mandamentos: eixo bíblico reinterpretado como samba da paz."
+  },
+  "uniao-da-ilha-do-governador-1998": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Fatumbi (Pierre Verger), fotógrafo e babalaô na Bahia."
+  },
+  "academicos-do-salgueiro-2007": {
+    "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Candaces: rainhas negras da Núbia e força feminina africana."
+  },
+  "imperio-serrano-2006": {
+    "tema_principal": "Religiosidade Cristã, Bíblica & Fé Popular",
+    "camada_religiosa": "Cristã / Católica / Bíblica (central)",
+    "justificativa": "O Império do Divino: Festa do Divino Espírito Santo e devoção popular brasileira."
+  },
+  "caprichosos-de-pilares-2000": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Brasil, teu Espírito é Santo: homenagem ao estado do Espírito Santo."
+  },
+  "beija-flor-de-nilopolis-2004": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Manaus e a Amazônia ('Terra Santa' em sentido metafórico/ecológico)."
+  },
+  "unidos-de-vila-isabel-2002": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao jogador Nilton Santos."
+  },
+  "academicos-do-salgueiro-1999": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "400 anos da cidade de Natal (RN)."
+  },
+  "imperatriz-leopoldinense-1992": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Tributo à frase/canção 'Não existe pecado do lado de baixo do Equador' e à sensualidade carioca."
+  },
+  "caprichosos-de-pilares-1993": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Sátira sobre a Zona Norte vs. Zona Sul do Rio de Janeiro."
+  },
+  "estacao-primeira-de-mangueira-1996": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Folclore, ritmos e encantarias do Maranhão (Bumba-meu-boi, Tambor de Mina)."
+  },
+  "estacao-primeira-de-mangueira-1997": {
+    "tema_principal": "Outras Mitologias & Espiritualidades",
+    "camada_religiosa": "Outras espiritualidades / Mitologias",
+    "justificativa": "O Olimpo é Verde e Rosa: mitologia grega aplicada ao carnaval."
+  },
+  "beija-flor-de-nilopolis-1985": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Boemia, história e cotidiano do bairro da Lapa."
+  },
+  "prazer-da-serrinha-1946": {
+    "tema_principal": "História do Brasil & Povos Originários",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Conferência de São Francisco (1945), fundação da ONU."
+  },
+  "capricho-do-centenario-1970": {
+    "tema_principal": "História do Brasil & Povos Originários",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Marquesa de Santos, figura histórica do Primeiro Reinado."
+  },
+  "tupy-de-bras-de-pina-1971": {
+    "tema_principal": "Regiões, Cidades & Países",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Rio São Francisco e o sertão."
+  },
+  "lins-imperial-1981": {
+    "tema_principal": "Religiosidade Cristã, Bíblica & Fé Popular",
+    "camada_religiosa": "Cristã / Católica / Bíblica (central)",
+    "justificativa": "Meu Padim Pade Ciço: devoção popular a Padre Cícero no Ceará."
+  },
+  "unidos-do-jacarezinho-1992": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem à dramaturga infantil Maria Clara Machado."
+  },
+  "unidos-do-jacarezinho-2008": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Reedição da homenagem a Maria Clara Machado."
+  },
+  "lins-imperial-1993": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem a Beto Carrero."
+  },
+  "unidos-de-lucas-1997": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Capela e Aprendizes: história das antigas escolas de samba que fundaram a Unidos de Lucas."
+  },
+  "academicos-do-engenho-da-rainha-1996": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Anjo Azul: filme clássico de Marlene Dietrich / cinema."
+  },
+  "mocidade-unida-do-santa-marta-2003": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao coreógrafo Carlinhos de Jesus."
+  },
+  "unidos-da-ilha-do-governador-2006": {
+    "tema_principal": "História do Brasil & Povos Originários",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "As Minas d'El Rei São João (ciclo do ouro em Minas Gerais)."
+  },
+  "imperio-serrano-2011": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem ao poeta e compositor Vinícius de Moraes."
+  },
+  "imperio-da-praca-seca-2011": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem à escola-madrinha Império Serrano."
+  },
+  "leao-de-nova-iguacu-2014": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Homenagem a Babi Cruz (porta-bandeira)."
+  },
+  "imperadores-rubro-negros-2020": {
+    "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+    "camada_religiosa": "Laico (sem eixo religioso)",
+    "justificativa": "Superstições populares brasileiras (bater na madeira, amuletos)."
+  },
+  "uniao-de-rocha-miranda-1991": {
+    "tema_principal": "Homenagens & Biografias",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Homenagem a Tia Ciata, matriarca do samba carioca."
+  },
+  "lins-imperial-1987": {
+    "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+    "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+    "justificativa": "Adaptação do romance Tenda dos Milagres, de Jorge Amado."
+  }
+}
