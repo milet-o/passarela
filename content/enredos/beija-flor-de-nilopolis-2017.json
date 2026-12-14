@@ -1,0 +1,237 @@
+{
+  "id": "beija-flor-de-nilopolis-2017",
+  "status": "anotado",
+  "compositores_full": "Claudemir, Maurição, Ronaldo Barcellos, Bruno Ribas, Fábio Alemão, Wilson Tatá, Alan Vinicius, Betinho Santos",
+  "subtitulo_editorial": "Iracema e Moacir chegam à Sapucaí como romance, origem literária e disputa de memória",
+  "resumo_curto": "A Beija-Flor leva à avenida o romance “Iracema”, de José de Alencar, articulando o encontro amoroso, a disputa entre povos e o nascimento de Moacir. A apuração da Galeria registra o sexto lugar, com 269,2 pontos.",
+  "narrador": "Uma voz coletiva que reencena Iracema e desloca a narrativa para o presente carnavalesco da Beija-Flor.",
+  "tese_ensaio": [
+    "O samba dramatiza a narrativa romântica de Alencar por cenas diretas: a aldeia estremece, Irapuã se enfurece, Iracema se encanta pelo europeu e o romance dá origem a Moacir. O desfile converte o livro em mito literário para o Ceará e matéria de espetáculo.",
+    "Essa reencenação também pede leitura crítica. O romance oitocentista constrói uma figura indígena idealizada e organiza o encontro entre indígena e europeu segundo códigos do romantismo nacional. Ao cantar “mameluco” e “pureza da pele vermelha”, o samba atualiza essa linguagem sem transformá-la em relato etnográfico.",
+    "No refrão, jandaia, Iracema e Jurema prolongam a memória da personagem para além do romance. A Beija-Flor transforma uma obra literária em identidade de avenida, aproximando a ficção da experiência coletiva do carnaval."
+  ],
+  "bastidores": "A ficha da Galeria identifica a Comissão de Carnaval como autora do enredo e carnavalesca. O samba foi composto por Claudemir, Maurição, Ronaldo Barcellos, Bruno Ribas, Fábio Alemão, Wilson Tatá, Alan Vinicius e Betinho Santos e interpretado por Neguinho da Beija-Flor. Carlos Fonseca avalia a obra como ousada e extensa, em sintonia com o romance levado à avenida.",
+  "na_avenida": [
+    "A Beija-Flor foi a sexta escola no domingo, 26 de fevereiro de 2017, segundo sua ficha na Galeria.",
+    "A página de resultados registra a escola em sexto lugar, com 269,2 pontos."
+  ],
+  "analise_samba": "A letra condensa personagens e cenas do romance em versos narrativos, alternando conflito, amor e nascimento. Carlos Fonseca ressalta o caráter extenso e ousado. Uma leitura contemporânea reconhece a eficácia dramática e mantém visível a idealização indígena herdada da obra romântica.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/beija-flor-de-nilopolis/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "A aldeia e o romance",
+      "linhas": [
+        "Araquém bateu no chão",
+        "A aldeia toda estremeceu",
+        "O ódio de Irapuã",
+        "Quando a virgem de Tupã se encantou com o europeu",
+        "Nessa casa de cabloco hoje é dia de ajucá",
+        "Duas tribos em conflito",
+        "De um romance tão bonito começou meu Ceará"
+      ]
+    },
+    {
+      "label": "Refrão — A língua da aldeia",
+      "linhas": [
+        "Pega no amerê, areté, anama",
+        "Pega no amerê, areté, anama"
+      ]
+    },
+    {
+      "label": "Iracema, Moacir e a disputa",
+      "linhas": [
+        "Bem no coração dessa nossa terra",
+        "A menina moça e o homem de guerra",
+        "Ele sente a flecha, ela acerta o alvo",
+        "Índia na floresta, branco apaixonado",
+        "Vem pra minha aldeia, Beija-flor",
+        "Tabajara, Pitiguara bate forte o tambor",
+        "Um chamado de guerra, minha tribo chegou",
+        "Reclamando a pureza da pele vermelha",
+        "No ventre bate o coração de Moacir",
+        "O milagre da vida, me faz um mameluco na Sapucaí",
+        "Oh linda Iracema morreu de saudade",
+        "Mulher brasileira de tanta coragem",
+        "Um raio de sol a luz do meu dia",
+        "Iluminada nessa minha fantasia"
+      ]
+    },
+    {
+      "label": "Refrão — Memória de Iracema",
+      "linhas": [
+        "A jandaia cantou no alto da palmeira",
+        "No nome de Iracema",
+        "Lábio de mel, riso mais doce que o jati",
+        "Linda demais cunhã-porã iterei",
+        "Vou cantar Jureme, Jureme, Jureme",
+        "Vou cantar Jurema, Jurema",
+        "Uma história de amor, meu amor",
+        "É o carnaval da Beija-flor"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "bf17-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Araquém bateu no chão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Araquém no romance",
+      "texto": [
+        "Araquém é personagem de Iracema, romance de José de Alencar. A abertura aciona o universo literário levado à avenida."
+      ]
+    },
+    {
+      "id": "bf17-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "ódio de Irapuã",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Irapuã e a rivalidade",
+      "texto": [
+        "Irapuã é personagem da narrativa de Alencar e rival de Martim; o conflito amoroso move o samba."
+      ]
+    },
+    {
+      "id": "bf17-03",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "virgem de Tupã",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Iracema e o imaginário romântico",
+      "texto": [
+        "A “virgem de Tupã” remete à protagonista indígena idealizada pelo romance. Uma leitura contemporânea também nota o enquadramento colonial da representação."
+      ],
+      "glossario_id": "iracema"
+    },
+    {
+      "id": "bf17-04",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "começou meu Ceará",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A origem literária do Ceará",
+      "texto": [
+        "A letra transforma o romance de Iracema em narrativa de origem para o Ceará; é construção literária, não explicação histórica da formação estadual."
+      ]
+    },
+    {
+      "id": "bf17-05",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Pega no amerê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A fórmula cantada",
+      "texto": [
+        "“Amerê, areté, anama” é preservado como fórmula do samba. As fontes não sustentam tradução segura para cada termo, então não se inventa uma."
+      ]
+    },
+    {
+      "id": "bf17-06",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "homem de guerra",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O casal em contraste",
+      "texto": [
+        "O verso organiza a cena entre jovem e guerreiro e traduz o romance em imagens cantáveis, sem apagar a tensão entre personagens."
+      ]
+    },
+    {
+      "id": "bf17-07",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Tabajara, Pitiguara",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Povos nomeados no romance",
+      "texto": [
+        "Tabajara e Pitiguara são nomes de povos indígenas incorporados ao romance. O samba reapresenta essa disputa literária, não uma descrição etnográfica completa."
+      ]
+    },
+    {
+      "id": "bf17-08",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "coração de Moacir",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Moacir, filho de Iracema",
+      "texto": [
+        "Moacir é filho de Iracema e Martim no romance. O coração no ventre faz da criança sinal de nascimento e encontro entre mundos."
+      ],
+      "glossario_id": "moacir"
+    },
+    {
+      "id": "bf17-09",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "mameluco na Sapucaí",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Mameluco e mestiçagem",
+      "texto": [
+        "Mameluco é denominação histórica para pessoa de ascendência indígena e europeia. Aqui, Moacir é transportado para a identidade brasileira em desfile."
+      ]
+    },
+    {
+      "id": "bf17-10",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "A jandaia cantou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A jandaia no romance",
+      "texto": [
+        "A ave aparece na narrativa de Iracema e associa-se ao nome da protagonista. Seu canto faz a memória literária reaparecer."
+      ],
+      "glossario_id": "iracema"
+    },
+    {
+      "id": "bf17-11",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "cunhã-porã",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "A expressão “moça bonita”",
+      "texto": [
+        "Cunhã-porã é expressão de origem tupi frequentemente traduzida como “moça bonita”. A letra a usa como elogio à personagem."
+      ],
+      "glossario_id": "cunha-poranga"
+    },
+    {
+      "id": "bf17-12",
+      "secao_idx": 3,
+      "linha_idx": 5,
+      "match": "Vou cantar Jurema",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Jurema e memória ritual",
+      "texto": [
+        "Jurema nomeia plantas e tradições religiosas indígenas e afro-indígenas, com sentidos contextuais diversos. A repetição aproxima o romance de memória ritual."
+      ],
+      "glossario_id": "jurema"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": "academicos-do-grande-rio-2019",
+  "status": "anotado",
+  "compositores_full": "Cláudio Russo, André Diniz, Moacyr Luz, Gê Martins, Licinho Júnior e Elias Bililico",
+  "subtitulo_editorial": "A responsabilidade compartilhada entre quem julga e quem erra",
+  "resumo_curto": "A Grande Rio converte uma pergunta moral em autocrítica coletiva: a letra aproxima julgamento, desigualdade, descuido ambiental e responsabilidade parental, terminando em pedido de paz e promessa de recomeço. A agremiação ficou em 9º lugar no Grupo Especial de 2019, com 267,9 pontos.",
+  "narrador": "Uma voz comunitária que admite falhas, observa danos sociais e ambientais e convoca a escola a recomeçar sem se colocar acima dos demais.",
+  "tese_ensaio": [
+    "“Quem nunca…? Que atire a primeira pedra” transforma uma pergunta cotidiana em princípio de composição: antes de condenar, a voz do samba inclui a si mesma entre os falíveis. O primeiro bloco faz a culpa circular entre pecado e pecador e usa o espelho para questionar a facilidade de atribuir o erro apenas ao outro.",
+    "A narrativa sai do julgamento abstrato e entra em problemas concretos. Garrafas no mar, pesca comprometida, distração pelo celular e abandono de um amigo aparecem como consequências de uma atenção voltada para si. O refrão converte esse diagnóstico em autocrítica coletiva, não em acusação dirigida a um grupo externo.",
+    "O gesto final muda a escala da reflexão: educar uma criança, pedir perdão e renascer são tarefas possíveis, ainda que difíceis. A Grande Rio não reivindica pureza; sua assinatura surge depois do pedido de desculpas, como promessa de continuidade e de paz."
+  ],
+  "bastidores": "A ficha da Galeria do Samba credita a composição a Cláudio Russo, André Diniz, Moacyr Luz, Gê Martins, Licinho Júnior e Elias Bililico. O intérprete indicado é Evandro Malandro.",
+  "na_avenida": [
+    "Na tabela de resultados da Galeria do Samba, Acadêmicos do Grande Rio ficou em 9º lugar, com 267.9 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O espelho e a falha",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 2,
+      "titulo": "A pedra e o arrependimento",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 3,
+      "titulo": "Consequências coletivas",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 4,
+      "titulo": "Perdão, paz e recomeço",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A letra alterna sentença e pergunta, mas evita o tom de tribunal porque a voz narradora admite participação no problema. Mar poluído, pescador sem sustento, tela do celular e amigo abandonado dão corpo ao tema ético. O refrão interrogativo liga culpa individual e retrato coletivo. A crítica do Sambario considerou o samba funcional e politicamente correto, mas julgou pouco persuasivo o pedido de desculpas; essa reserva ilumina a tensão entre apelo conciliador e autocrítica.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Acadêmicos do Grande Rio, 2019)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-grande-rio/2019/"
+    },
+    {
+      "label": "Resultado do Grupo Especial de 2019 — Galeria do Samba",
+      "url": "https://galeriadosamba.com.br/carnaval/2019/resultado/"
+    },
+    {
+      "label": "Críticas de sambas-enredo de 2019 — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2019claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Movimento 1 — O espelho e a falha",
+      "linhas": [
+        "Tá errado, não importa quem errou",
+        "O pecado e o pecador",
+        "Sempre estão do mesmo lado",
+        "Tá errado, sem lição nem professor",
+        "Se o espinho fere a flor",
+        "O amor é maculado",
+        "No jeitinho que impera nessas bandas",
+        "É mais fácil o mau caminho pra jogar no tabuleiro",
+        "Na verdade do espelho, quando a razão desanda",
+        "Vai seguindo em desalinho mesmo com sinal vermelho"
+      ]
+    },
+    {
+      "label": "Movimento 2 — A pedra e o arrependimento",
+      "linhas": [
+        "Atire a primeira pedra aquele que não erra",
+        "Quem nunca se arrependeu do que fez?",
+        "Na vida todo mundo escorrega",
+        "Melhor se machucar só uma vez"
+      ]
+    },
+    {
+      "label": "Movimento 3 — Consequências coletivas",
+      "linhas": [
+        "Cardume de garrafas pelo mar",
+        "Nem tarrafa nem puçá alimentam o pescador",
+        "E a cisma de atender o celular",
+        "Pra curtir, compartilhar",
+        "Zombar do perigo largar o amigo",
+        "Perder o pudor",
+        "Quem aí tá podendo julgar?",
+        "Não consegue ouvir outra voz",
+        "Cada um foi pensando em si",
+        "Olha o que fizemos de nós",
+        "Então pegue seu filho nas mãos",
+        "Educar é um desafio",
+        "Se errei, peço perdão",
+        "Renasce a Grande Rio"
+      ]
+    },
+    {
+      "label": "Movimento 4 — Perdão, paz e recomeço",
+      "linhas": [
+        "Quem nunca sorriu da desgraça alheia?",
+        "Quem nunca chorou de barriga cheia?",
+        "Eu sou Caxias de tantos carnavais",
+        "Falam de mim, eu falo de paz"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "academicos-do-grande-rio-2019-a01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Tá errado, não importa quem errou",
+      "categoria": "poetica",
+      "titulo": "A falha antes da acusação",
+      "texto": [
+        "A inversão desloca o foco de “quem foi o culpado” para o reconhecimento de que o erro atravessa a comunidade. O narrador inclui a própria voz na pergunta."
+      ]
+    },
+    {
+      "id": "academicos-do-grande-rio-2019-a02",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "O pecado e o pecador",
+      "categoria": "religiosidade",
+      "titulo": "Ação e agente no mesmo campo",
+      "texto": [
+        "A letra aproxima o ato de quem o pratica e recusa a separação confortável entre uma falta abstrata e um culpado alheio. “Pecado” empresta vocabulário moral à crítica social."
+      ]
+    },
+    {
+      "id": "academicos-do-grande-rio-2019-a03",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "No jeitinho que impera",
+      "categoria": "poetica",
+      "titulo": "O atalho normalizado",
+      "texto": [
+        "“Jeitinho” nomeia uma prática cotidiana que a composição apresenta como ambiente, não exceção. O verso introduz a ideia de que escolhas normalizadas também desviam a vida comum."
+      ]
+    },
+    {
+      "id": "academicos-do-grande-rio-2019-a04",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Atire a primeira pedra",
+      "categoria": "religiosidade",
+      "titulo": "A pergunta freia o julgamento",
+      "texto": [
+        "A formulação ecoa a passagem bíblica em que ninguém se apresenta sem pecado para condenar outra pessoa. A referência questiona a pretensão de julgar sem autocrítica."
+      ]
+    },
+    {
+      "id": "academicos-do-grande-rio-2019-a05",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Cardume de garrafas pelo mar",
+      "categoria": "poetica",
+      "titulo": "Poluição vista como paisagem",
+      "texto": [
+        "O cardume, imagem associada a peixes, é ocupado por garrafas. A troca visual transforma lixo em sinal de um ecossistema alterado."
+      ]
+    },
+    {
+      "id": "academicos-do-grande-rio-2019-a06",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Nem tarrafa nem puçá",
+      "categoria": "historia",
+      "titulo": "A pesca sem alimento",
+      "texto": [
+        "Tarrafa e puçá são instrumentos de pesca; nem eles garantem o sustento no verso. A imagem liga poluição à vida de quem depende do mar."
+      ]
+    },
+    {
+      "id": "academicos-do-grande-rio-2019-a07",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "Pra curtir, compartilhar",
+      "categoria": "poetica",
+      "titulo": "A economia da atenção",
+      "texto": [
+        "Os verbos comprimem a sociabilidade digital em gestos rápidos. A sequência mostra que registrar o momento pode coexistir com a perda de cuidado pelo outro."
+      ]
+    },
+    {
+      "id": "academicos-do-grande-rio-2019-a08",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Zombar do perigo",
+      "categoria": "poetica",
+      "titulo": "O custo da distração",
+      "texto": [
+        "A enumeração aproxima a zombaria do risco e o abandono de alguém. Não é a tecnologia em si que recebe a crítica, mas a indiferença que pode acompanhá-la."
+      ]
+    },
+    {
+      "id": "academicos-do-grande-rio-2019-a09",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "Educar é um desafio",
+      "categoria": "sinopse",
+      "titulo": "A responsabilidade entre gerações",
+      "texto": [
+        "Depois do inventário de falhas, a letra muda para um gesto de cuidado: pegar o filho pelas mãos. Educar aparece como compromisso capaz de interromper a repetição do descuido."
+      ]
+    },
+    {
+      "id": "academicos-do-grande-rio-2019-a10",
+      "secao_idx": 2,
+      "linha_idx": 12,
+      "match": "Se errei, peço perdão",
+      "categoria": "poetica",
+      "titulo": "Um pedido sem superioridade",
+      "texto": [
+        "A primeira pessoa retoma a admissão inicial e evita que a crítica vire sermão. O pedido oferece uma ação concreta, embora Sambario tenha questionado sua força persuasiva."
+      ]
+    },
+    {
+      "id": "academicos-do-grande-rio-2019-a11",
+      "secao_idx": 2,
+      "linha_idx": 13,
+      "match": "Renasce a Grande Rio",
+      "categoria": "escola",
+      "titulo": "A escola como promessa",
+      "texto": [
+        "A assinatura da agremiação aparece depois do pedido de perdão, como imagem de recomeço. A escola se inclui na comunidade que precisa rever seus atos."
+      ]
+    },
+    {
+      "id": "academicos-do-grande-rio-2019-a12",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Quem nunca sorriu da desgraça alheia?",
+      "categoria": "poetica",
+      "titulo": "A pergunta volta à plateia",
+      "texto": [
+        "A coda devolve ao público a pergunta do refrão, agora aplicada a crueldade e privilégio. A imagem da “barriga cheia” torna a provocação social mais concreta."
+      ]
+    }
+  ]
+}

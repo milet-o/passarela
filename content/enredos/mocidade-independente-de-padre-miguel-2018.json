@@ -1,0 +1,281 @@
+{
+  "id": "mocidade-independente-de-padre-miguel-2018",
+  "status": "anotado",
+  "compositores_full": "Altay Veloso, Paulo Cesar Feital, Zé Glória, J. Giovanni, Denilson do Rosário, Carlinhos da Chácara, Alex Saraiça e Leo Peres",
+  "subtitulo_editorial": "Namastê aproxima referências indianas e brasileiras",
+  "resumo_curto": "A Mocidade propõe um encontro entre referências religiosas, culturais e históricas da Índia e do Brasil. A saudação do título orienta uma narrativa de acolhimento e tolerância, que associa símbolos indianos a lugares, personagens e tradições brasileiras.",
+  "narrador": "Uma voz de saudação costura referências de diferentes tradições e convoca Índia e Brasil a se reconhecerem sem apagar suas particularidades.",
+  "tese_ensaio": [
+    "A letra se organiza por aproximações entre referências indianas e brasileiras: Kamadhenu, Ganesha e Ganges encontram Gandhi, Padre Miguel e o Gantois.",
+    "A saudação do título abre uma reflexão sobre convivência. Liberdade, resistência pacífica e tolerância permitem aproximar diferenças, enquanto figuras religiosas e políticas são convocadas como sinais de diálogo.",
+    "O refrão amplia o encontro para além de uma geografia específica. A Mocidade se apresenta como espaço de celebração, sem reduzir a Índia a repertório exótico ou as tradições a uma única fé."
+  ],
+  "bastidores": "Alexandre Louzada assinou o desfile; o samba é de Altay Veloso, Paulo Cesar Feital, Zé Glória, J. Giovanni, Denilson do Rosário, Carlinhos da Chácara, Alex Saraiça e Leo Peres. A gravação tem Wander Pires como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para domingo, na posição 7 da noite.",
+    "Na classificação do Grupo Especial, ficou em 6º lugar, com 269,3 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — A Índia no terreiro",
+      "resumo": "A letra apresenta divindades e imagens de diferentes origens."
+    },
+    {
+      "numero": 2,
+      "titulo": "Passagem — Travessias e encontros",
+      "resumo": "A viagem aproxima o Ganges, o Rio e referências afro-brasileiras."
+    },
+    {
+      "numero": 3,
+      "titulo": "Refrão — Resistência pacífica",
+      "resumo": "A letra associa liberdade e desobediência não violenta."
+    },
+    {
+      "numero": 4,
+      "titulo": "Desenvolvimento — Símbolos de tolerância",
+      "resumo": "Flores, festas e lideranças formam uma convocação à convivência."
+    },
+    {
+      "numero": 5,
+      "titulo": "Fecho — A eternidade do amor",
+      "resumo": "O tambor da Mocidade encerra o diálogo em chave celebratória."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "As críticas do Sambario divergiram sobre a relação entre letra e enredo: houve elogio à inspiração e à melodia, mas também a observação de que muitas referências não eram aprofundadas. A composição privilegia o encontro de símbolos; a saudação deve ser lida como convite ao diálogo, não como catálogo de equivalências religiosas.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/mocidade-independente-de-padre-miguel/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (claudio)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "As referências indianas chegam ao terreiro",
+      "linhas": [
+        "Kamadhenu derrama leite em nosso terreiro",
+        "Ganesha tem licença do cruzeiro",
+        "Desenboca o Ganges cá no Rio de Janeiro",
+        "Os filhos de Gandhi hoje são brasileiros",
+        "Brahma foi quem guiou velas de Portugal",
+        "E trouxe a índia ao Gantois da mãe querida",
+        "Padre Miguel chamou Shíva pro carnaval",
+        "E namastê pra todo povo da avenida"
+      ]
+    },
+    {
+      "label": "A travessia entre Índia e Brasil",
+      "linhas": [
+        "Hora de se benzer, hora de ir ao mar",
+        "Do sal à doce liberdade...",
+        "Há tempo ainda!",
+        "Desobedecer pra pacificar",
+        "Como um dia fez a Índia!"
+      ]
+    },
+    {
+      "label": "Resistência e figuras de luz",
+      "linhas": [
+        "Theresa de Calcutá",
+        "Ó santa senhora, ó madre de luz",
+        "Venha pra iluminar",
+        "Esse povo de Vera Cruz"
+      ]
+    },
+    {
+      "label": "Símbolos de paz e tolerância",
+      "linhas": [
+        "Clama o meu país,",
+        "À flor de lótus símbolo da paz",
+        "E a vitória régia da mesma raiz",
+        "Pela tolerância entre os desiguais",
+        "Nesse \"holi\"",
+        "Eis o triunfo do bem e da fé",
+        "Nerhu, Dom Hélder, Chico Xavier",
+        "Olhem pra Índia e pro Brasil! Ôô"
+      ]
+    },
+    {
+      "label": "A diversidade na Mocidade",
+      "linhas": [
+        "Bendita seja a santíssima trindade",
+        "Em Nova Deli ou no céu tupiniquim",
+        "Ronca na pele do tambor da eternidade",
+        "O amor da Mocidade sem início meio e fim!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "moc18-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Kamadhenu",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A vaca divina",
+      "texto": [
+        "Kamadhenu é uma vaca divina da mitologia hindu, associada à abundância e à realização de desejos."
+      ],
+      "glossario_id": "kamadhenu"
+    },
+    {
+      "id": "moc18-02",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Ganesha",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A divindade que abre caminhos",
+      "texto": [
+        "Ganesha é uma divindade hindu associada à sabedoria e à remoção de obstáculos."
+      ],
+      "glossario_id": "ganesha"
+    },
+    {
+      "id": "moc18-03",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Ganges",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O rio sagrado",
+      "texto": [
+        "O Ganges tem grande importância cultural e religiosa no sul da Ásia; o samba o conduz poeticamente ao Rio."
+      ],
+      "glossario_id": "ganges"
+    },
+    {
+      "id": "moc18-04",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "filhos de Gandhi",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A herança política de Gandhi",
+      "texto": [
+        "Gandhi é lembrado por sua liderança anticolonial e pela defesa da resistência não violenta."
+      ]
+    },
+    {
+      "id": "moc18-05",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Brahma",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A divindade criadora",
+      "texto": [
+        "Brahma é uma divindade associada à criação na tradição hindu."
+      ]
+    },
+    {
+      "id": "moc18-06",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Gantois",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Um terreiro de Candomblé",
+      "texto": [
+        "Gantois é o nome pelo qual é conhecido o terreiro Ilê Axé Iyá Omin Iyamassê, em Salvador."
+      ],
+      "glossario_id": "gantois"
+    },
+    {
+      "id": "moc18-07",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "Shíva",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A referência a Shiva",
+      "texto": [
+        "Shiva é uma das principais divindades do hinduísmo; a grafia do verso foi preservada."
+      ]
+    },
+    {
+      "id": "moc18-08",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "namastê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma saudação de respeito",
+      "texto": [
+        "Namastê é uma saudação usada no sul da Ásia, frequentemente acompanhada por gesto de respeito."
+      ],
+      "glossario_id": "namaste"
+    },
+    {
+      "id": "moc18-09",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Hora de se benzer",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A proteção antes da travessia",
+      "texto": [
+        "A benção conecta o percurso a práticas de proteção e cuidado antes de seguir viagem."
+      ]
+    },
+    {
+      "id": "moc18-10",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Theresa de Calcutá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A religiosa católica",
+      "texto": [
+        "A referência é a Madre Teresa de Calcutá, religiosa católica associada ao trabalho assistencial na cidade."
+      ]
+    },
+    {
+      "id": "moc18-11",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "flor de lótus",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Um símbolo de florescimento",
+      "texto": [
+        "A flor de lótus tem forte presença simbólica em tradições asiáticas e costuma ser associada ao florescimento."
+      ]
+    },
+    {
+      "id": "moc18-12",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "holi",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A festa das cores",
+      "texto": [
+        "Holi é uma festividade hindu conhecida pelo uso de pós coloridos em celebrações públicas."
+      ],
+      "glossario_id": "holi"
+    },
+    {
+      "id": "moc18-13",
+      "secao_idx": 3,
+      "linha_idx": 6,
+      "match": "Nerhu, Dom Hélder, Chico Xavier",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Lideranças reunidas",
+      "texto": [
+        "A enumeração aproxima Jawaharlal Nehru, Dom Hélder Câmara e Chico Xavier como referências políticas, religiosas e humanitárias."
+      ]
+    }
+  ]
+}

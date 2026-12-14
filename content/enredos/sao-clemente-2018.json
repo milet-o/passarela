@@ -1,0 +1,255 @@
+{
+  "id": "sao-clemente-2018",
+  "status": "anotado",
+  "compositores_full": "Ricardo Góes, Flavinho Segal, Naldo, Serginho Machado, Fabiano Paiva, Igor Marinho e Gustavo Clarão",
+  "subtitulo_editorial": "A arte de salão encontra o saber popular e o carnaval",
+  "resumo_curto": "“Academicamente Popular” aproxima a pintura, os salões de arte e a cultura popular. A letra percorre a história artística do Brasil, convoca Debret e D. João VI e apresenta a avenida como espaço em que diferentes tradições se misturam.",
+  "narrador": "Uma voz de artista revisita imagens e mestres da arte brasileira e leva o repertório dos salões para a avenida da São Clemente.",
+  "tese_ensaio": [
+    "A evocação de Debret e do Brasil colonial apresenta a arte como registro e interpretação do país. A letra usa imagens de moldura e arquitetura para construir uma visita guiada pela história.",
+    "A natureza, a população negra e os povos indígenas aparecem como elementos que constituem a imagem nacional. A arte não é neutra: quem pinta escolhe o que vê e quem merece ser representado.",
+    "No presente, os manuais encontram o carnaval e a escola transforma a história em criação. O paradoxo do título reúne repertório acadêmico e cultura popular como partes de uma mesma trajetória."
+  ],
+  "bastidores": "Jorge Silveira assinou o desfile; o samba é de Ricardo Góes, Flavinho Segal, Naldo, Serginho Machado, Fabiano Paiva, Igor Marinho e Gustavo Clarão. A gravação tem Léozinho Nunes como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para domingo, na posição 2 da noite.",
+    "Na classificação do Grupo Especial, ficou em 11º lugar, com 266,9 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — O convite a Debret",
+      "resumo": "A letra começa como uma visita à história da arte."
+    },
+    {
+      "numero": 2,
+      "titulo": "Refrão — A mata e a nação",
+      "resumo": "A paisagem e seus povos são incorporados à imagem nacional."
+    },
+    {
+      "numero": 3,
+      "titulo": "Desenvolvimento — Dos salões ao carnaval",
+      "resumo": "A memória artística se atualiza na avenida."
+    },
+    {
+      "numero": 4,
+      "titulo": "Fecho — O retrato da escola",
+      "resumo": "A São Clemente se apresenta como obra coletiva."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "Os registros de crítica de 2018 discutem a presença do tema artístico e a passagem da erudição à cultura popular. A letra faz esse percurso explícito: começa com o pintor e termina com o samba como retrato da escola.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/sao-clemente/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (carlos)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Debret e o Brasil colonial",
+      "linhas": [
+        "Vem ver! Convidei Debret",
+        "Pra pintar o desfile do meu carnaval",
+        "A arte neoclássica impera",
+        "No Brasil colonial",
+        "Dom João! Em nobres traços vê inspiração",
+        "E faz um Rio à francesa",
+        "Erguendo os pilares do saber",
+        "Emoldurando… A exuberante natureza",
+        "Onde toda forma se mistura",
+        "À mais perfeita arquitetura"
+      ]
+    },
+    {
+      "label": "A arte e a formação da imagem nacional",
+      "linhas": [
+        "É a força da mata! Salve, São Sebastião!",
+        "Onde o artista encontra o povo, a beleza desse chão",
+        "Viu no tom a negritude, viu no índio a atitude",
+        "O esplendor de uma nação"
+      ]
+    },
+    {
+      "label": "Dos salões à avenida",
+      "linhas": [
+        "Ao ver a minha obra na avenida",
+        "Relembro dos artistas imortais",
+        "É a brasilidade dando vida",
+        "À arte dos salões aos carnavais",
+        "Hoje “quem chorava vai sorrir”",
+        "Os manuais vão reluzir",
+        "A “missão” no peito de quem ama",
+        "Em manter acesa “chama”",
+        "Recriar os 200 anos de história",
+        "Numa linda trajetória",
+        "Academicamente popular"
+      ]
+    },
+    {
+      "label": "A São Clemente como retrato",
+      "linhas": [
+        "A mais bela arte o samba me deu",
+        "Fiz da São Clemente o retrato fiel",
+        "Os traços mais finos, com as bençãos de Deus",
+        "Deslizam no meu papel"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sc18-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Debret",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O pintor viajante",
+      "texto": [
+        "Jean-Baptiste Debret foi artista francês que viveu no Brasil no início do século XIX e registrou cenas da sociedade de seu tempo."
+      ],
+      "glossario_id": "debret"
+    },
+    {
+      "id": "sc18-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "arte neoclássica",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma linguagem artística",
+      "texto": [
+        "O neoclassicismo retomou modelos da Antiguidade clássica; o verso situa a estética no Brasil colonial."
+      ],
+      "glossario_id": "neoclassicismo"
+    },
+    {
+      "id": "sc18-03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Dom João",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A corte portuguesa no Rio",
+      "texto": [
+        "A referência é a D. João VI, cuja corte se transferiu para o Rio de Janeiro em 1808."
+      ]
+    },
+    {
+      "id": "sc18-04",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Rio à francesa",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A cidade como projeto cultural",
+      "texto": [
+        "A expressão resume uma imagem de cidade moldada por referências europeias, sem significar que o Rio tenha sido literalmente reconstruído como Paris."
+      ]
+    },
+    {
+      "id": "sc18-05",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "pilares do saber",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A cultura como construção",
+      "texto": [
+        "Os pilares figuram instituições e conhecimentos que sustentam a vida cultural."
+      ]
+    },
+    {
+      "id": "sc18-06",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "São Sebastião",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O padroeiro e a cidade",
+      "texto": [
+        "São Sebastião é padroeiro da cidade do Rio de Janeiro; a mata e a cidade se encontram na referência."
+      ]
+    },
+    {
+      "id": "sc18-07",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "negritude",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A presença negra na arte nacional",
+      "texto": [
+        "O verso destaca a contribuição e a presença negra na formação da cultura brasileira."
+      ]
+    },
+    {
+      "id": "sc18-08",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "índio a atitude",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A presença indígena",
+      "texto": [
+        "A referência reivindica os povos indígenas como agentes da história, não apenas elementos de paisagem."
+      ]
+    },
+    {
+      "id": "sc18-09",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "arte dos salões aos carnavais",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A travessia entre espaços artísticos",
+      "texto": [
+        "O verso liga espaços institucionais de arte à criação popular do carnaval."
+      ]
+    },
+    {
+      "id": "sc18-10",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Os manuais vão reluzir",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O conhecimento transmitido",
+      "texto": [
+        "Os manuais representam conhecimento registrado que pode ser reativado pela prática artística."
+      ]
+    },
+    {
+      "id": "sc18-11",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "200 anos de história",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O tempo como matéria do desfile",
+      "texto": [
+        "A expressão organiza a passagem histórica condensada pela composição."
+      ]
+    },
+    {
+      "id": "sc18-12",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "Academicamente popular",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O encontro dos dois termos",
+      "texto": [
+        "O título reúne cultura erudita e popular sem tratá-las como polos incompatíveis."
+      ]
+    }
+  ]
+}

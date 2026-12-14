@@ -1,0 +1,267 @@
+{
+  "id": "portela-2019",
+  "status": "anotado",
+  "compositores_full": "Jorge do Batuke, Valtinho Botafogo, Rogério Lobo, Beto Aquino, Claudinho Oliveira, José Carlos, Zé Miranda, D’Dousa e Araguaci",
+  "subtitulo_editorial": "Clara Nunes regressa como canto, fé e memória portelense",
+  "resumo_curto": "A Portela canta Clara Nunes como uma presença que conecta ancestralidade afro-brasileira, religiosidade, samba e a memória de Madureira. No resultado da Galeria do Samba, a escola ficou em 4º lugar, com 269,3 pontos.",
+  "narrador": "Uma voz que assume a identidade de Clara Nunes e retorna à Portela como filha, sambista e herdeira de uma comunidade que canta seus ancestrais.",
+  "tese_ensaio": [
+    "A letra constrói a homenageada por meio de imagens e pertencimentos, não por uma biografia cronológica. “Sou eu” se repete como declaração de identidade e reúne geografias, gêneros musicais e matrizes culturais numa mesma persona.",
+    "A travessia passa de Oswaldo Cruz a Madureira, do ijexá à festa de Ogum e da procissão da Velha Guarda aos nomes de Paulo, Natal e Candeia. Devoção e memória institucional coexistem: a escola aparece como casa espiritual e arquivo de gerações.",
+    "O retorno à Avenida se transforma em pedido à Padroeira e celebração das estrelas no céu. O desfecho nomeia Clara como filha de Ogum com Iansã e conclui a homenagem com uma genealogia religiosa que atravessa o samba."
+  ],
+  "bastidores": "A ficha da Galeria do Samba credita a composição a Jorge do Batuke, Valtinho Botafogo, Rogério Lobo, Beto Aquino, Claudinho Oliveira, José Carlos, Zé Miranda, D’Dousa e Araguaci. O intérprete indicado é Gilsinho.",
+  "na_avenida": [
+    "Na tabela de resultados da Galeria do Samba, Portela ficou em 4º lugar, com 269.3 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A voz de Clara",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 2,
+      "titulo": "Oyá e o retorno",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 3,
+      "titulo": "Velha Guarda e ancestralidade",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 4,
+      "titulo": "A filha de Ogum e Iansã",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A repetição de “sou eu” cria uma identidade em camadas, enquanto vento, mar, procissão e canto mantêm a letra em movimento. A Velha Guarda e os nomes de Paulo, Natal e Candeia ancoram a homenagem numa memória interna da Portela; Oyá, Ogum e Oxalá a situam num campo de devoção. Sambario reconheceu a força da homenagem e observou alterações de letra e melodia por direitos autorais: a versão gravada deve ser ouvida como texto trabalhado, não imutável.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Portela, 2019)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/2019/"
+    },
+    {
+      "label": "Resultado do Grupo Especial de 2019 — Galeria do Samba",
+      "url": "https://galeriadosamba.com.br/carnaval/2019/resultado/"
+    },
+    {
+      "label": "Críticas de sambas-enredo de 2019 — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2019claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Movimento 1 — A voz de Clara",
+      "linhas": [
+        "Axé... sou eu",
+        "Mestiça, morena de Angola, sou eu",
+        "No palco, no meio da rua, sou eu",
+        "Mineira, faceira, sereia a cantar, deixa serenar",
+        "Que o mar... de Oswaldo Cruz a Madureira",
+        "Mareia... a brasilidade do \"Meu lugar\"",
+        "Nos versos de um cantador",
+        "O canto das raças a me chamar",
+        "De pé descalço no templo do samba estou",
+        "É rosa, é renda, pra Águia se enfeitar",
+        "Folia, furdunço, ijexá",
+        "Na festa de Ogum Beira-mar",
+        "É ponto firmado pros meus orixás"
+      ]
+    },
+    {
+      "label": "Movimento 2 — Oyá e o retorno",
+      "linhas": [
+        "Eparrei Oyá, Eparrei...",
+        "Sopra o vento, me faz sonhar",
+        "Deixa o povo se emocionar",
+        "Sua filha voltou, minha mãe"
+      ]
+    },
+    {
+      "label": "Movimento 3 — Velha Guarda e ancestralidade",
+      "linhas": [
+        "Pra ver a Portela tão querida",
+        "E ficar feliz da vida",
+        "Quando a Velha Guarda passar",
+        "A negritude aguerrida em procissão",
+        "Mais uma vez deixei levar meu coração",
+        "A Paulo, meu professor",
+        "Natal, nosso guardião",
+        "Candeia que ilumina o meu caminhar",
+        "Voltei à Avenida saudosista,",
+        "Pro Azul e Branco modernista... eternizar",
+        "Voltei, fiz um pedido à Padroeira",
+        "Nas Cinzas desta Quarta-feira... comemorar",
+        "Nossas estrelas no céu estão em festa"
+      ]
+    },
+    {
+      "label": "Movimento 4 — A filha de Ogum e Iansã",
+      "linhas": [
+        "Lá vem Portela com as bênçãos de Oxalá",
+        "No canto de um Sabiá",
+        "Sambando até de manhã",
+        "Sou Clara Guerreira, a filha de Ogum com Iansã"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "portela-2019-a01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Axé... sou eu",
+      "categoria": "religiosidade",
+      "titulo": "Força vital em primeira pessoa",
+      "texto": [
+        "Axé pode nomear força vital e princípio sagrado em tradições afro-brasileiras. A voz assume essa energia como identidade, em vez de falar sobre Clara de fora."
+      ],
+      "glossario_id": "axe"
+    },
+    {
+      "id": "portela-2019-a02",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Mestiça, morena de Angola",
+      "categoria": "historia",
+      "titulo": "Identidade em camadas",
+      "texto": [
+        "A sequência reúne referências de mestiçagem e África sem reduzir a personagem a uma origem única. O samba faz da pluralidade cultural uma forma de presença."
+      ]
+    },
+    {
+      "id": "portela-2019-a03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "de Oswaldo Cruz a Madureira",
+      "categoria": "escola",
+      "titulo": "A geografia portelense",
+      "texto": [
+        "Oswaldo Cruz e Madureira são bairros da Zona Norte associados à história da Portela. O deslocamento entre eles vira maré de brasilidade.",
+        "aguia-portela"
+      ]
+    },
+    {
+      "id": "portela-2019-a04",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "templo do samba",
+      "categoria": "poetica",
+      "titulo": "O samba como lugar sagrado",
+      "texto": [
+        "O templo é metáfora para a roda e a escola. Os pés descalços acrescentam humildade e proximidade corporal à imagem devocional."
+      ]
+    },
+    {
+      "id": "portela-2019-a05",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "ijexá",
+      "categoria": "religiosidade",
+      "titulo": "Festa e matriz rítmica",
+      "texto": [
+        "Ijexá é um ritmo de matriz afro-baiana que também marca repertórios de afoxé. A enumeração põe o carnaval em diálogo com práticas musicais negras.",
+        "ijexa"
+      ]
+    },
+    {
+      "id": "portela-2019-a06",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "Ogum Beira-mar",
+      "categoria": "religiosidade",
+      "titulo": "Ogum junto ao mar",
+      "texto": [
+        "Ogum é orixá ligado ao ferro, ao trabalho e à guerra; “Beira-mar” aproxima a invocação da paisagem litorânea."
+      ],
+      "glossario_id": "ogum"
+    },
+    {
+      "id": "portela-2019-a07",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Eparrei Oyá",
+      "categoria": "religiosidade",
+      "titulo": "A saudação a Oyá/Iansã",
+      "texto": [
+        "“Eparrei” é saudação a Oyá, orixá associada aos ventos e também conhecida como Iansã. O verso se alinha às imagens de sopro e retorno."
+      ],
+      "glossario_id": "eparrey"
+    },
+    {
+      "id": "portela-2019-a08",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Quando a Velha Guarda passar",
+      "categoria": "escola",
+      "titulo": "A memória em movimento",
+      "texto": [
+        "A Velha Guarda representa gerações antigas e experientes da escola. Sua passagem é ocasião para a comunidade lembrar e sentir."
+      ],
+      "glossario_id": "velha-guarda"
+    },
+    {
+      "id": "portela-2019-a09",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "A Paulo, meu professor",
+      "categoria": "escola",
+      "titulo": "Paulo da Portela como mestre",
+      "texto": [
+        "Paulo da Portela foi liderança e compositor ligado à formação da agremiação. Chamá-lo de professor transforma a memória institucional em aprendizado."
+      ],
+      "glossario_id": "paulo-da-portela"
+    },
+    {
+      "id": "portela-2019-a10",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "Natal, nosso guardião",
+      "categoria": "escola",
+      "titulo": "Natal como guardião",
+      "texto": [
+        "Natal da Portela foi dirigente histórico da agremiação. O epíteto o coloca como figura de proteção da memória portelense."
+      ],
+      "glossario_id": "natal-da-portela"
+    },
+    {
+      "id": "portela-2019-a11",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "Candeia que ilumina",
+      "categoria": "poetica",
+      "titulo": "Nome próprio e imagem de luz",
+      "texto": [
+        "Candeia é o nome artístico do compositor portelense Antônio Candeia Filho; a palavra também evoca uma luz que orienta. A memória individual vira guia coletivo."
+      ],
+      "glossario_id": "candeia"
+    },
+    {
+      "id": "portela-2019-a12",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Sou Clara Guerreira",
+      "categoria": "historia",
+      "titulo": "A homenageada assume a voz",
+      "texto": [
+        "A letra faz Clara Nunes falar em primeira pessoa e a associa a uma imagem guerreira. A homenagem é retorno simbólico, não autobiografia literal."
+      ],
+      "glossario_id": "clara-nunes"
+    },
+    {
+      "id": "portela-2019-a13",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "a filha de Ogum com Iansã",
+      "categoria": "religiosidade",
+      "titulo": "Genealogia religiosa no encerramento",
+      "texto": [
+        "Ogum e Iansã (Oyá) são orixás distintos. A filiação poética reúne força guerreira e vento numa imagem final de Clara; não é parentesco biográfico."
+      ],
+      "glossario_id": "oya"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "academicos-do-grande-rio-2017",
+  "status": "anotado",
+  "compositores_full": "Paulo Onça, Kaká, Alan Vasconcelos, Dinho Artigliri, Rubem Gordinho e Marco Moreno",
+  "subtitulo_editorial": "Ivete percorre do Velho Chico à Baixada e transforma trajetória pessoal em festa coletiva",
+  "resumo_curto": "A Grande Rio homenageia Ivete Sangalo com uma narrativa em primeira pessoa que parte de Juazeiro, atravessa a música baiana e desemboca na comunidade de Caxias. A apuração da Galeria do Samba registra o quinto lugar, com 269,4 pontos.",
+  "narrador": "Uma voz em primeira pessoa que encena passagens da vida artística de Ivete Sangalo e termina incorporada à comunidade caxiense.",
+  "tese_ensaio": [
+    "O samba constrói a homenagem como travessia: da infância em Juazeiro e das lembranças do São Francisco ao deslocamento para Salvador e à consagração nos palcos. Em vez de uma biografia minuciosa, seleciona família, festas, estrada e música para produzir um retrato cantável.",
+    "A trajetória individual liga-se a uma identidade musical baiana marcada por frevo, percussão e africanidade. A Banda Eva e o timbau apresentam a cantora em redes de criação coletiva; o sucesso internacional expande uma sonoridade já enraizada em comunidade.",
+    "O ponto de chegada é Caxias, que acolhe a personagem e inscreve a Grande Rio na homenagem. O refrão transforma o percurso de Ivete em celebração de fé e axé, aproximando a artista do território da escola sem apagar sua origem baiana."
+  ],
+  "bastidores": "A Galeria registra Fábio Ricardo como carnavalesco e Fábio Ricardo e Helenise Guimarães na autoria do enredo. O samba é de Paulo Onça, Kaká, Alan Vasconcelos, Dinho Artigliri, Rubem Gordinho e Marco Moreno, interpretado por Emerson Dias. Carlos Fonseca, no Sambario, considera a obra contagiante e observa que ganhou força na interpretação de Emerson Dias; trata-se de crítica, não dado do desfile.",
+  "na_avenida": [
+    "A ficha da Galeria registra a Grande Rio como segunda escola no domingo, 26 de fevereiro de 2017. O enredo foi “Ivete do rio ao Rio!”, com Fábio Ricardo como carnavalesco.",
+    "Na página de resultados de 2017, a escola aparece em quinto lugar, com 269,4 pontos."
+  ],
+  "analise_samba": "A primeira pessoa alterna memória de infância, deslocamento e referências musicais. Carlos Fonseca elogia o caráter contagiante e o efeito da interpretação de Emerson Dias. A estrada e o refrão final aproximam a homenagem da identidade da Grande Rio.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-grande-rio/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Juazeiro, família e a estrada",
+      "linhas": [
+        "Brilha minha estrela",
+        "alumia o meu caminhar",
+        "menina baiana do Juazeiro",
+        "saudade mandou um cheiro",
+        "Velho Chico... histórias fez lembrar",
+        "Nossa Senhora sempre a me guiar",
+        "sol inclemente",
+        "terra seca era o sertão",
+        "adolescente, abraço o violão",
+        "forroziei, pulei fogueira, viva São João",
+        "minha família, doce inspiração"
+      ]
+    },
+    {
+      "label": "Travessia até Salvador",
+      "linhas": [
+        "E lá vou eu, pé na estrada",
+        "e lá vou eu, meu amor",
+        "olhos de fogo da serpente encantada",
+        "iluminavam meu destino a Salvador"
+      ]
+    },
+    {
+      "label": "Música, maternidade e acolhida de Caxias",
+      "linhas": [
+        "Cantei a noite buscando o que eu queria",
+        "alegria! alegria!",
+        "guitarra, frevo, tambores que têm magia",
+        "ê Bahia! ê Bahia!",
+        "com a Eva encantei toda cidade",
+        "no trio arrastei as multidões",
+        "canto a minha verdade, africanidade",
+        "mistura de emoções",
+        "meu Timbau... virou sucesso internacional",
+        "nos palcos do mundo o estrelato, a consagração",
+        "mãe preta no seu acalanto",
+        "me fez mainha, embalei toda nação",
+        "comunidade, povo do gueto, eu sou",
+        "Caxias me abraçou"
+      ]
+    },
+    {
+      "label": "Refrão — O banho de axé",
+      "linhas": [
+        "A Grande Rio vem dar um banho de axé",
+        "salve toda essa gente de fé",
+        "o tambor da invocada promete",
+        "levanta a poeira Ivete"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "gr17-01",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "menina baiana do Juazeiro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Juazeiro como origem",
+      "texto": [
+        "A voz situa a personagem em Juazeiro, no interior baiano, e faz do percurso para Salvador a moldura de uma narrativa de origem e carreira."
+      ]
+    },
+    {
+      "id": "gr17-02",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Velho Chico",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O São Francisco na memória",
+      "texto": [
+        "“Velho Chico” é nome corrente para o rio São Francisco. A lembrança aproxima a trajetória da paisagem do sertão baiano."
+      ]
+    },
+    {
+      "id": "gr17-03",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Nossa Senhora",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Devoção mariana",
+      "texto": [
+        "A invocação católica aparece como companhia e proteção durante a caminhada, aproximando fé cotidiana e destino artístico."
+      ]
+    },
+    {
+      "id": "gr17-04",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "terra seca era o sertão",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A paisagem sertaneja",
+      "texto": [
+        "A seca é apresentada como memória, não descrição total do sertão. O verso prepara a saída da protagonista para outros espaços."
+      ]
+    },
+    {
+      "id": "gr17-05",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "viva São João",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A festa junina",
+      "texto": [
+        "Fogueira e São João evocam celebrações populares, especialmente fortes no Nordeste, ligando lembrança familiar e cultura de origem."
+      ]
+    },
+    {
+      "id": "gr17-06",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "serpente encantada",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Travessia em chave mítica",
+      "texto": [
+        "A imagem transforma o caminho até Salvador em passagem fabulosa. O texto não identifica uma lenda específica; ela funciona como sinal de destino."
+      ]
+    },
+    {
+      "id": "gr17-07",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "com a Eva encantei",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A passagem pela Banda Eva",
+      "texto": [
+        "A frase alude à fase de Ivete Sangalo como vocalista da Banda Eva, etapa anterior à carreira solo e à projeção nacional."
+      ]
+    },
+    {
+      "id": "gr17-08",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "africanidade",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Matriz afro-baiana",
+      "texto": [
+        "A palavra nomeia uma dimensão da música e cultura baiana evocada pelo samba, sem reduzi-la a uma única tradição."
+      ]
+    },
+    {
+      "id": "gr17-09",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "meu Timbau",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "O timbau na sonoridade",
+      "texto": [
+        "Timbau é instrumento de percussão associado a grupos e ritmos afro-baianos; a letra destaca a sonoridade ligada à trajetória da cantora."
+      ],
+      "glossario_id": "timbau"
+    },
+    {
+      "id": "gr17-10",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "me fez mainha",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Mainha, maternidade e afeto",
+      "texto": [
+        "“Mainha” é forma afetiva de chamar a mãe, frequente no falar nordestino. O verso atribui à maternidade dimensão coletiva."
+      ],
+      "glossario_id": "mainha"
+    },
+    {
+      "id": "gr17-11",
+      "secao_idx": 2,
+      "linha_idx": 13,
+      "match": "Caxias me abraçou",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Acolhida em Caxias",
+      "texto": [
+        "Duque de Caxias aparece como espaço de acolhida da artista e referência direta à comunidade da Grande Rio."
+      ]
+    },
+    {
+      "id": "gr17-12",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "banho de axé",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Axé como energia e bênção",
+      "texto": [
+        "Axé é força vital e potência de realização em tradições afro-brasileiras. O refrão transforma a homenagem em celebração comunitária."
+      ],
+      "glossario_id": "axe"
+    }
+  ]
+}

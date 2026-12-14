@@ -1,4 +1,11 @@
 {
+  "abaete": {
+    "termo": "Abaeté",
+    "origem": "Toponímia de Itapuã, Salvador",
+    "categoria": "historia",
+    "resumo": "Lagoa e paisagem de dunas em Itapuã, Salvador, evocada no samba da Viradouro.",
+    "definicao": "No enredo de 2020, o Abaeté situa a memória das ganhadeiras em uma paisagem de trabalho, água e circulação. “Quilombo no Abaeté” funciona como construção poética de comunidade e resistência, não como classificação histórica formal do local."
+  },
   "abebe": {
     "termo": "Abebê",
     "origem": "Iorubá (Àbẹ̀bẹ̀)",
@@ -20,12 +27,26 @@
     "resumo": "Iguaria ritual de milho branco cozido envolto em folha de bananeira, símbolo de paz e purificação.",
     "definicao": "Oferenda fundamental no candomblé (associada especialmente a Oxalá e à firmeza do Ori), utilizada também para limpar o corpo físico ou ritualístico de impurezas e cargas negativas."
   },
+  "academia-do-samba": {
+    "termo": "Academia",
+    "origem": "Carnaval carioca e cultura das escolas de samba",
+    "categoria": "escola",
+    "resumo": "A Academia do Samba",
+    "definicao": "“Academia” é o apelido tradicional do Salgueiro, reconhecido como Academia do Samba. A imagem transforma a formação carnavalesca em título de saber e pertencimento."
+  },
   "acotunda": {
     "termo": "Acotundá",
     "origem": "Tradição afro-mineira (século XVIII)",
     "categoria": "religiosidade",
     "resumo": "Dança ritual e culto sincrético setecentista praticado por africanos escravizados em Minas Gerais, ao qual Rosa Maria Egipcíaca esteve ligada.",
     "definicao": "Manifestação mágico-religiosa documentada por Luiz Mott na Fazenda Cata Preta (MG), na qual pessoas negras giravam ao redor de fogueiras ao som de tambores, fumando cachimbo e entrando em transe para saudar almas e entidades ancestrais."
+  },
+  "adake": {
+    "termo": "Adakê",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A invocação no refrão",
+    "definicao": "Adakê integra a saudação ritual do refrão a Exu. O verso encadeia fórmulas litúrgicas como canto de louvação e abertura de caminhos."
   },
   "adaro": {
     "termo": "Adaró (Daró)",
@@ -90,6 +111,13 @@
     "resumo": "Entidade caruana primordial ligada à origem das cores e à pigmentação vermelha da ave guará.",
     "definicao": "Na tradição oral marajoara transmitida por Zeneida Lima, Aguaguara foi a energia primordial que desceu à Terra para colorir tudo o que existe, batizada em referência à coloração escarlate que deu ao guará, ave emblemática das águas do Marajó."
   },
+  "aguare-aluja": {
+    "termo": "aguarê e alujá",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Toques e ritmos de matriz africana",
+    "definicao": "A sequência aproxima nomes de toques e ritmos ligados a tradições afro-brasileiras; alujá é toque associado a Xangô. O contraste com o azul e branco afirma que a Portela também carrega essa herança."
+  },
   "aguere": {
     "termo": "Agueré (Aguerê)",
     "origem": "Iorubá / Candomblé Ketu",
@@ -104,6 +132,13 @@
     "resumo": "Símbolo maior da Portela, ave altaneira associada à majestade e ao Espírito Santo.",
     "definicao": "Adotada desde as primeiras décadas da escola de Oswaldo Cruz e Madureira, a Águia personifica a altivez da Portela nos abre-alas da Sapucaí e dialoga com a tradição devocional de que a agremiação nasceu sob a graça do Espírito Santo."
   },
+  "aguidavi": {
+    "termo": "Aguidavi",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A baqueta que faz falar o tambor",
+    "definicao": "Aguidavi é a vareta usada para tocar atabaques em tradições de Candomblé. O verso transforma o instrumento em elo entre os terreiros e a bateria da escola."
+  },
   "ajapa": {
     "termo": "Ajapá",
     "origem": "Iorubá (Àjàpá)",
@@ -117,6 +152,13 @@
     "categoria": "religiosidade",
     "resumo": "Ritual e tacho com fogo equilibrado na cabeça por Oyá em festejos ligados a Xangô.",
     "definicao": "Cerimônia presente em festas dedicadas a Xangô na qual Oyá dança em volta da fogueira carregando na cabeça um recipiente perfurado com brasas acesas — demonstrando domínio sobre o fogo sem se queimar. O termo também nomeia o próprio tacho ritual."
+  },
+  "ajeum": {
+    "termo": "ajeum",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A comida compartilhada no terreiro",
+    "definicao": "Ajeum é palavra de origem iorubá associada ao ato de comer e à refeição. No contexto do verso, preparar o ajeum participa do cuidado e da hospitalidade ritual."
   },
   "ajuda": {
     "termo": "Ajudá (Ouidah)",
@@ -167,6 +209,20 @@
     "resumo": "Título real atribuído ao soberano supremo do histórico Império de Oyó.",
     "definicao": "Designação tradicional do monarca de Oyó-Ilé ('Senhor do Palácio'), posição mítica e histórica associada a Xangô e ao apogeu político da civilização iorubá antes da fragmentação imperial no século XIX."
   },
+  "alaketu": {
+    "termo": "alaketu",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Uma referência a Ketu e à tradição nagô",
+    "definicao": "Alaketu remete a Ketu, região e tradição associada à formação de casas de Candomblé no Brasil. No verso, a palavra integra a memória religiosa da Mocidade."
+  },
+  "alegoria": {
+    "termo": "Alegoria ironizando a lucidez",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "A palavra entre o carro alegórico e a figura de linguagem",
+    "definicao": "“Alegoria” pode nomear tanto um carro do desfile quanto uma representação simbólica. A crítica de Bruno Malta considerou o verso pouco claro; a anotação registra essa ambiguidade em vez de impor um sentido definitivo."
+  },
   "alfaia": {
     "termo": "Alfaia",
     "origem": "Árabe / Pernambuco (Maracatu-Nação)",
@@ -188,6 +244,13 @@
     "resumo": "Epíteto consagrado a João Cândido, marinheiro gaúcho que comandou a esquadra sublevada durante a Revolta da Chibata.",
     "definicao": "Cunhada pelo jornalista João do Rio na Gazeta de Notícias em 1910 para descrever a maestria naval de João Cândido na Baía de Guanabara, a alcunha tornou-se símbolo da luta contra o racismo e os resquícios da escravidão no Brasil republicano."
   },
+  "alua-coite": {
+    "termo": "Pê aluá no coitê e dandá",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Bebida e recipientes de oferenda",
+    "definicao": "A crítica do Sambario identifica o aluá como bebida de milho ou arroz servida em terreiros e o coité como recipiente associado a esse serviço. “Dandá” aparece na letra, mas não recebe tradução segura nas fontes consultadas."
+  },
   "aluja": {
     "termo": "Alujá (Alujá Ligeiro)",
     "origem": "Iorubá / Candomblé e Jurema Sagrada",
@@ -201,6 +264,13 @@
     "categoria": "religiosidade",
     "resumo": "Saudação ritual tradicional dirigida a Bará nas casas de Batuque afro-gaúcho.",
     "definicao": "Brado litúrgico entoado para saudar e pedir licença a Bará antes da abertura do xirê e dos trabalhos no Batuque sul-rio-grandense. Equivale funcionalmente a 'Laroyê' nos cultos do Sudeste e expressa respeito ao dono das chaves e encruzilhadas."
+  },
+  "alvorada": {
+    "termo": "Alvorada",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "A manhã que virou samba",
+    "definicao": "“Alvorada” é um samba de Cartola, Carlos Cachaça e Hermínio Bello de Carvalho. A canção transforma o nascer do dia no Morro da Mangueira em imagem de esperança e renovação."
   },
   "amassador": {
     "termo": "Amassador",
@@ -216,6 +286,13 @@
     "resumo": "Desenho-manifesto de Joaquín Torres García que coloca o Sul no topo do mapa.",
     "definicao": "Célebre desenho a nanquim de 1943 do artista uruguaio Joaquín Torres García (1874–1949), ligado ao manifesto da Escuela del Sur ('Nuestro norte es el Sur'). Ao virar o continente sul-americano de cabeça para baixo, questiona a cartografia eurocêntrica e afirma a autonomia estética e política latino-americana."
   },
+  "amon": {
+    "termo": "Amon",
+    "origem": "Religião do antigo Egito",
+    "categoria": "religiosidade",
+    "resumo": "Divindade importante do antigo Egito.",
+    "definicao": "Amon é uma divindade importante da religião do antigo Egito, evocada no samba como referência cultural."
+  },
   "ananse": {
     "termo": "Ananse (Kwaku Ananse)",
     "origem": "Akan / Ashanti (Gana)",
@@ -230,12 +307,26 @@
     "resumo": "Força ancestral protetora da floresta e dos animais que pune quem desrespeita seus mistérios.",
     "definicao": "Entidade antiga da cosmologia tupi e amazônica; guarda a biodiversidade e cobra rigorosamente dos humanos o respeito às matas e aos chamados espirituais, podendo manifestar sua advertência por meio de provações ou marcas físicas ('flecha de Anhanga')."
   },
+  "anhia": {
+    "termo": "Anhiã",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A personagem da lenda do guaraná",
+    "definicao": "Anhiã é nomeada no samba como figura bela e habilidosa da narrativa de origem do guaraná. A sinopse do desfile deve ser a referência para esse papel, sem confundir a personagem com histórias de outros povos."
+  },
   "antropofagia": {
     "termo": "Antropofagia (Manifesto Antropofágico)",
     "origem": "Modernismo brasileiro (Oswald de Andrade, 1928)",
     "categoria": "historia",
     "resumo": "Conceito cultural de devoração crítica da cultura estrangeira para recriar identidade própria.",
     "definicao": "Formulado por Oswald de Andrade no Manifesto Antropófago (1928) — 'Tupi or not tupi, that is the question' — a partir do episódio histórico de 1556 em que os indígenas Caetés devoraram o bispo português Dom Pero Fernandes Sardinha. Propõe assimilar e transformar criticamente as referências do colonizador em força autônoma."
+  },
+  "apaoka": {
+    "termo": "Apaoká",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A guardiã da árvore sagrada",
+    "definicao": "A crítica do Sambario identifica Apaoká como entidade protetora da jaqueira sagrada da Portela. Sua descida no xirê mistura a memória religiosa da escola com a imagem de uma árvore ancestral."
   },
   "aperreio": {
     "termo": "Aperreio",
@@ -250,6 +341,20 @@
     "categoria": "glossario",
     "resumo": "Anotador das apostas do jogo do bicho nas esquinas e bancas urbanas.",
     "definicao": "Figura típica da economia informal do Rio de Janeiro desde o fim do século XIX, responsável por registrar no papel os palpites dos apostadores do jogo do bicho — prática criada pelo Barão de Drummond em 1892 no Jardim Zoológico e logo difundida pelas ruas do Centro."
+  },
+  "are": {
+    "termo": "no Arê",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A rua como espaço de celebração",
+    "definicao": "A crítica do Sambario interpreta “Arê” neste verso como as ruas e encruzilhadas por onde a batucada se espalha. A palavra faz a passagem do espaço ritual para o carnaval público."
+  },
+  "arlindo-rodrigues": {
+    "termo": "Eu ainda era menino",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A voz de Arlindo Rodrigues",
+    "definicao": "A sinopse de Rosa Magalhães apresenta o homenageado como um jovem que entrou para o Theatro Municipal e encontrou no carnaval uma vocação. A primeira pessoa do samba encena essa trajetória de Arlindo Rodrigues."
   },
   "arraia": {
     "termo": "Arraiá",
@@ -271,6 +376,13 @@
     "categoria": "religiosidade",
     "resumo": "Plano espiritual elevado e morada de luz, paz e sabedoria ancestral na cosmologia umbandista.",
     "definicao": "Derivada historicamente da memória de Luanda (Angola) na diáspora africana no Brasil, Aruanda representa na Umbanda a dimensão sagrada de onde descem os pretos-velhos, caboclos e demais falanges de luz para trabalhar nos terreiros."
+  },
+  "as-rosas-nao-falam": {
+    "termo": "As rosas não falam",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "A canção de Cartola em uma frase",
+    "definicao": "“As rosas não falam” é uma das composições mais conhecidas de Cartola. O verso transforma o título da canção em imagem para a poesia que a Mangueira associa ao compositor."
   },
   "atabaque": {
     "termo": "Atabaque",
@@ -307,6 +419,20 @@
     "resumo": "O mundo material, terreno e visível habitado pelos seres vivos.",
     "definicao": "Contraponto complementar do Òrun na filosofia iorubá; é o espaço concreto onde a humanidade celebra, trabalha e acolhe a descida ritual dos orixás e ancestrais."
   },
+  "aye-orun": {
+    "termo": "Ayê e Orum",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Terra e dimensão espiritual",
+    "definicao": "Ayê (Àiyé) designa o mundo terreno; Orum (Òrun), a dimensão espiritual em cosmologias iorubás. A árvore articula os dois planos como ponte de memória."
+  },
+  "ayeraye": {
+    "termo": "ayeraye",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A palavra de louvor no refrão",
+    "definicao": "“Ayeraye” integra a sequência de louvação à gente de fé. Como as fontes consultadas não fixam uma tradução única para a forma registrada na letra, a anotação preserva seu uso como expressão cantada."
+  },
   "ayi": {
     "termo": "Ayi",
     "origem": "Fom",
@@ -328,12 +454,33 @@
     "resumo": "Sacerdote iniciado nos mistérios de Ifá ('pai do segredo'); título atribuído no Amapá a Mestre Sacaca.",
     "definicao": "Na tradição iorubá, designa o sacerdote encarregado da consulta oracular a Orunmilá-Ifá. No universo tucuju, Mestre Sacaca ficou consagrado como 'Xamã Babalaô' pela fusão entre curandeirismo florestal, pajelança indígena e espiritualidade afro-amapaense."
   },
+  "bahia-carnaval": {
+    "termo": "altar da Bahia",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A Bahia no repertório de Arlindo",
+    "definicao": "A sinopse destaca a presença da Bahia e de temas nacionais na obra do carnavalesco. O “altar” transforma essa referência cultural em imagem de celebração e pertencimento."
+  },
   "baiao": {
     "termo": "Baião",
     "origem": "Português brasileiro (de baiano)",
     "categoria": "glossario",
     "resumo": "Gênero musical e dança nordestina consagrados nacionalmente por Luiz Gonzaga.",
     "definicao": "Ritmo estruturado sobre o diálogo de sanfona, zabumba e triângulo, nascido das tradições rurais do Nordeste e projetado pelo país a partir da década de 1940 em parceria com compositores como Humberto Teixeira."
+  },
+  "balanganda": {
+    "termo": "Balangandã",
+    "origem": "Cultura afro-baiana",
+    "categoria": "historia",
+    "resumo": "Conjunto de pequenos adornos metálicos usados como joias e amuletos, associado à cultura afro-baiana.",
+    "definicao": "Balangandãs podiam reunir pingentes de valor decorativo, simbólico e protetor. No samba, participam da imagem das mulheres negras de Itapuã e de sua presença cultural."
+  },
+  "banto": {
+    "termo": "banto",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Uma herança linguística e cultural africana",
+    "definicao": "Banto designa um amplo conjunto de povos e línguas da África Central e Austral. O samba usa a palavra para nomear uma herança africana presente na identidade brasileira."
   },
   "baoba": {
     "termo": "Baobá",
@@ -355,6 +502,13 @@
     "categoria": "religiosidade",
     "resumo": "Orixá mensageiro e senhor das encruzilhadas, cultuado como primeiro entre todos no Batuque do Rio Grande do Sul.",
     "definicao": "Correspondente a Exu na tradição religiosa afro-gaúcha, Bará rege a comunicação, o movimento, o trabalho, os mercados e a abertura dos caminhos (com manifestações como Lodê, Elegibô, Agelú e Lanã). Assentado por Príncipe Custódio no Mercado Público de Porto Alegre, tornou-se símbolo de resistência espiritual e cidadania negra no Sul."
+  },
+  "barracao": {
+    "termo": "Barracão",
+    "origem": "Espaço de trabalho das escolas de samba para a preparação de fantasias e alegorias.",
+    "categoria": "escola",
+    "resumo": "Oficina coletiva onde se materializa parte do desfile.",
+    "definicao": "O barracão é o espaço em que profissionais e integrantes da escola trabalham na criação e montagem de elementos do desfile. No samba da Mangueira, o termo também funciona como lugar de memória e criação de heróis populares."
   },
   "barril-dobrado": {
     "termo": "Barril dobrado",
@@ -391,6 +545,13 @@
     "resumo": "Celebração afro-religiosa anual realizada em 13 de maio no Largo do Mercado de Santo Amaro, o maior candomblé de rua do mundo.",
     "definicao": "Iniciado em 13 de maio de 1889 — exatamente um ano após a assinatura da Lei Áurea — pelo babalorixá João de Obá, o Bembé reúne terreiros das diversas nações do candomblé em praça pública durante vários dias de xirê, feiras e manifestações populares do Recôncavo, culminando na entrega de balaios a Yemanjá e Oxum na praia de Itapema. É reconhecido como Patrimônio Cultural do Brasil pelo IPHAN."
   },
+  "benjamin-de-oliveira": {
+    "termo": "mil Benjamins",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Benjamin de Oliveira e o teatro negro",
+    "definicao": "A sinopse evoca Benjamin de Oliveira, artista negro pioneiro do circo-teatro brasileiro. O plural transforma sua trajetória em imagem de muitos talentos que resistiram ao apagamento."
+  },
   "bessen": {
     "termo": "Bessen (Bessém)",
     "origem": "Fom / Jeje-Mahi",
@@ -419,6 +580,13 @@
     "resumo": "Apelido de infância de Carolina Maria de Jesus que significa 'de cor preta' na língua changana.",
     "definicao": "Nome afetivo pelo qual Carolina Maria de Jesus era chamada na infância em Sacramento (MG) e que dá título às suas memórias póstumas, 'Diário de Bitita' (publicadas originalmente na França em 1982 e no Brasil em 1986). Na sinopse tijucana, simboliza a raiz familiar e a sabedoria oral aprendida com seu avô Benedito."
   },
+  "bode-ioio": {
+    "termo": "Bode Ioiô",
+    "origem": "Personagem popular da memória urbana de Fortaleza, Ceará.",
+    "categoria": "historia",
+    "resumo": "Bode transformado em figura de sátira e lenda política cearense.",
+    "definicao": "Bode Ioiô é lembrado em narrativas populares de Fortaleza como animal associado à boemia, vida urbana e sátira política. Histórias de sua aclamação circularam como anedota e não devem ser tomadas automaticamente como resultado eleitoral oficial."
+  },
   "bogum": {
     "termo": "Terreiro do Bogum (Zoogodô Bogum Malê Rundó)",
     "origem": "Salvador (Bahia)",
@@ -433,12 +601,33 @@
     "resumo": "Auto popular dramático em torno da morte e ressurreição de um boi, celebrado com destaque no Festival de Parintins.",
     "definicao": "Folguedo brasileiro de raízes indígenas, africanas e ibéricas centrado na lenda de Pai Francisco, Mãe Catirina e do boi ressuscitado pelo pajé. Em Parintins (AM), ganhou formato grandioso na disputa anual entre os bois Garantido e Caprichoso."
   },
+  "bombogira-aluvaia": {
+    "termo": "Bombogira, Aluvaiá",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Nomes de caminhos em tradições distintas",
+    "definicao": "O samba aproxima Bombogira e Aluvaiá na gira de Exu. São referências construídas em tradições afro-brasileiras diversas; a aproximação poética não deve apagar suas diferenças históricas e religiosas."
+  },
+  "borel": {
+    "termo": "no Borel",
+    "origem": "Carnaval carioca e cultura das escolas de samba",
+    "categoria": "escola",
+    "resumo": "O território da Unidos da Tijuca",
+    "definicao": "Borel é o morro e território comunitário ligado à história da Unidos da Tijuca. O verso aproxima a mata da lenda e o chão onde a escola constrói seu carnaval."
+  },
   "bota-abaixo": {
     "termo": "Bota-Abaixo",
     "origem": "Histórico-carioca (1902–1906)",
     "categoria": "historia",
     "resumo": "Reforma urbana de Pereira Passos que demoliu cortiços e remodelou o Centro do Rio.",
     "definicao": "Apelido popular das intervenções urbanas conduzidas pelo prefeito Francisco Pereira Passos durante o governo Rodrigues Alves para criar uma 'Paris Tropical' na capital republicana. A abertura de avenidas demoliu cortiços e moradias populares, empurrando a população negra e pobre para os morros e subúrbios e alimentando tensões como a Revolta da Vacina (1904)."
+  },
+  "boulevard-28-setembro": {
+    "termo": "Pela 28",
+    "origem": "Carnaval carioca e cultura das escolas de samba",
+    "categoria": "escola",
+    "resumo": "O Boulevard 28 de Setembro",
+    "definicao": "A avenida 28 de Setembro é o eixo do bairro de Vila Isabel. A imagem do chinelo de dedo aproxima a celebração do cotidiano do bairro."
   },
   "brejo": {
     "termo": "Brejo",
@@ -453,6 +642,13 @@
     "categoria": "glossario",
     "resumo": "Artista popular que dança, canta, representa e conduz folguedos tradicionais como cavalo-marinho, bumba-meu-boi, maracatu rural e frevo.",
     "definicao": "Designação dada ao praticante e guardião das manifestações cênico-musicais populares do Brasil, especialmente no Nordeste. No enredo do Porto da Pedra em 2024, sintetiza a trajetória de Antônio Nóbrega na recriação cênica da cultura popular."
+  },
+  "caboclo": {
+    "termo": "Caboclo, andarilho, mensageiro",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "O caboclo como figura de passagem",
+    "definicao": "Caboclo nomeia entidades e figuras espirituais presentes em diferentes tradições brasileiras. A sequência o aproxima de viajantes e mensageiros, reforçando o tema dos caminhos; não define uma única entidade."
   },
   "caboclo-dagua": {
     "termo": "Caboclo d'Água",
@@ -503,6 +699,13 @@
     "resumo": "Título das antigas rainhas-mães e governantes guerreiras do Reino de Cuxe, na Núbia.",
     "definicao": "Designação real das soberanas da antiga Etiópia/Núbia que lideraram exércitos, resistiram ao Império Romano e exerceram poder político e religioso. Na cultura afro-brasileira contemporânea, especialmente em blocos afros como o Olodum, simboliza a realeza e a liderança da mulher negra."
   },
+  "candango": {
+    "termo": "Candango",
+    "origem": "História da construção de Brasília",
+    "categoria": "historia",
+    "resumo": "Nome associado aos trabalhadores que migraram para construir Brasília.",
+    "definicao": "A palavra passou a designar pessoas que trabalharam na construção da nova capital. No samba, os candangos são lembrados como agentes da cidade, não apenas como figurantes de um projeto arquitetônico."
+  },
   "candeia": {
     "termo": "Candeia (Antônio Candeia Filho)",
     "origem": "Oswaldo Cruz / Memória Portelense",
@@ -517,6 +720,13 @@
     "resumo": "Tambor sagrado e manifestação rítmico-devocional ligada aos reinados negros e ao congado em Minas Gerais.",
     "definicao": "Conjunto de tambores de tronco escavado e rito de fundamento preservado pelas irmandades e guardas do Rosário em Minas Gerais (também presente no Uruguai e na Argentina), associado à coroação dos Reis Congos e às louvações ancestrais."
   },
+  "candomble": {
+    "termo": "Candomblé",
+    "origem": "Religiões afro-brasileiras formadas a partir de tradições africanas diversas e de suas histórias no Brasil.",
+    "categoria": "religiosidade",
+    "resumo": "Religião afro-brasileira de tradições e comunidades plurais.",
+    "definicao": "Candomblé designa diferentes tradições religiosas afro-brasileiras, com comunidades, liturgias e nações distintas. A menção no samba do Salgueiro situa Xangô em uma prática de devoção, sem equiparar religiões diferentes."
+  },
   "caninde": {
     "termo": "Canindé (Favela do Canindé)",
     "origem": "São Paulo (Margem do Rio Tietê)",
@@ -524,12 +734,47 @@
     "resumo": "Primeira grande favela paulistana, às margens do Tietê, onde Carolina Maria de Jesus viveu e escreveu 'Quarto de Despejo'.",
     "definicao": "Comunidade erguida na década de 1940 na várzea do Rio Tietê, na zona norte de São Paulo. Foi em um barraco construído com tábuas e restos na Rua A, nº 9 do Canindé que Carolina trabalhou como catadora de papel nos anos 1950 e redigiu seus diários, antes de a favela ser removida nos anos 1960 para obras viárias."
   },
+  "carajas": {
+    "termo": "Carajás",
+    "origem": "Geografia e mineração no Pará",
+    "categoria": "historia",
+    "resumo": "Região do Pará conhecida por sua atividade mineral.",
+    "definicao": "O samba associa a região à cobiça e à devastação ambiental. A referência ressalta a tensão entre extração de riqueza e preservação do território, sem reduzir Carajás a uma única atividade ou experiência social."
+  },
   "cardea": {
     "termo": "Cardeá",
     "origem": "Regionalismo Matuto / Agreste Pernambucano",
     "categoria": "glossario",
     "resumo": "Termo regional do Agreste que designa a queima contínua das peças de barro nas fornalhas.",
     "definicao": "Registrado no vocabulário da sinopse da Mocidade (2023), refere-se ao fogo incessante das fornalhas alimentadas com lenha de marmeleiro-do-mato para cozinhar e endurecer a cerâmica no Alto do Moura."
+  },
+  "cariri": {
+    "termo": "Cariri",
+    "origem": "Nome de povos indígenas e de regiões culturais no Nordeste brasileiro.",
+    "categoria": "historia",
+    "resumo": "Referência indígena e regional convocada pela Mangueira.",
+    "definicao": "Cariri é nome associado a diferentes povos indígenas e a regiões culturais do Nordeste, especialmente no Ceará. O termo não deve ser tomado como identidade única e homogênea; a letra o usa para afirmar presença indígena na história do Brasil."
+  },
+  "carnaval": {
+    "termo": "Carnaval, te amo",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "A declaração ao destinatário",
+    "definicao": "A carta revela enfim seu destinatário: o próprio Carnaval. A declaração converte a saudade do pierrot em afirmação de amor pela festa e por sua capacidade de renovar os afetos."
+  },
+  "carnaval-1919": {
+    "termo": "Rio de Janeiro, 5 de março de 1919",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A carta no pós-gripe espanhola",
+    "definicao": "O enredo evoca o Carnaval de 1919, realizado após a epidemia de gripe espanhola e a Primeira Guerra Mundial. A data final da carta dá ao pierrot uma moldura histórica para sua declaração ao Carnaval."
+  },
+  "carta-carnaval": {
+    "termo": "carta sincera",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "A forma de carta organiza o enredo",
+    "definicao": "A composição se apresenta como uma carta do pierrot ao Carnaval. A escolha epistolar cria uma voz íntima para falar de uma festa coletiva e da saudade acumulada durante a interrupção dos desfiles."
   },
   "cartola": {
     "termo": "Cartola",
@@ -587,6 +832,13 @@
     "resumo": "Rede articulada de aldeamentos quilombolas nas matas ao norte do Recife, liderada pelos malungos.",
     "definicao": "Conjunto de mocambos erguidos entre o fim do século XVIII e a década de 1830 nas matas pernambucanas e às margens do rio Beberibe, próximo aos engenhos açucareiros. Seus comandantes eram chamados malungos, destacando-se João Batista (Malunguinho) como último e mais célebre líder."
   },
+  "cauim": {
+    "termo": "Cauim",
+    "origem": "Tradições indígenas brasileiras",
+    "categoria": "historia",
+    "resumo": "Nome de bebidas fermentadas tradicionais em diferentes povos indígenas.",
+    "definicao": "Ingredientes, preparos e usos variam entre povos e contextos. No samba da Portela, o cauim aparece numa cena de celebração; a referência não deve ser generalizada como prática única de todos os povos indígenas."
+  },
   "cavalo-marinho": {
     "termo": "Cavalo-Marinho",
     "origem": "Zona da Mata e Agreste de Pernambuco",
@@ -601,12 +853,54 @@
     "resumo": "Instrumento de quatro cordas dedilhadas, base harmônica e rítmica do samba e do choro.",
     "definicao": "Adaptado no Brasil desde o século XIX, o cavaquinho — ou cavaco — tornou-se indispensável nas rodas de partido-alto, nos sambas de quadra e na cozinha harmônica das escolas de samba."
   },
+  "caxambu": {
+    "termo": "Caxambu e jongo",
+    "origem": "Contexto cultural do samba-enredo",
+    "categoria": "glossario",
+    "resumo": "Dois patrimônios de canto e dança",
+    "definicao": "Caxambu e jongo são manifestações afro-brasileiras de música, dança e percussão, com raízes em comunidades negras do Sudeste. O verso aproxima diferentes tradições sem tratá-las como idênticas."
+  },
   "caxixi": {
     "termo": "Caxixi (Caxiri)",
     "origem": "Línguas Indígenas Amazônicas / Regionalismo do Oiapoque",
     "categoria": "glossario",
     "resumo": "Grafia regional usada na sinopse amapaense para a bebida fermentada de mandioca (caxiri) servida em cuias no Turé.",
     "definicao": "No contexto dos rituais do Turé no Amapá descritos pela sinopse da Mangueira (2026), refere-se à bebida fermentada tradicional à base de mandioca distribuída em cuias aos participantes para o canto e o transe ritual. Em outros contextos brasileiros, 'caxixi' designa também o pequeno chocalho de palha trançada usado na capoeira."
+  },
+  "chacrinha": {
+    "termo": "Chacrinha",
+    "origem": "Brasil; rádio e televisão",
+    "categoria": "historia",
+    "resumo": "Apelido de Abelardo Barbosa, comunicador e apresentador.",
+    "definicao": "Abelardo Barbosa (1917–1988), conhecido como Chacrinha ou Velho Guerreiro, foi comunicador e apresentador brasileiro cuja linguagem popular ficou marcada por bordões e programas de auditório."
+  },
+  "chibata": {
+    "termo": "feito chibata",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A marca que atravessa os séculos",
+    "definicao": "A chibata foi instrumento de castigo físico e tornou-se símbolo da violência escravista. Ao aproximá-la da bala, o samba conecta formas históricas distintas de violência racial."
+  },
+  "chica-da-silva": {
+    "termo": "Chica e Zumbi",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Enredos negros que marcaram a obra de Arlindo",
+    "definicao": "A sinopse cita os desfiles sobre Zumbi dos Palmares e Chica da Silva entre os temas de Arlindo que deram destaque a histórias negras pouco presentes nos livros escolares."
+  },
+  "chimu": {
+    "termo": "Chimu",
+    "origem": "Civilização pré-colombiana dos Andes",
+    "categoria": "historia",
+    "resumo": "Civilização que floresceu na costa norte do atual Peru.",
+    "definicao": "Chimu designa uma civilização pré-colombiana dos Andes, especialmente conhecida por sua presença na costa norte do atual Peru."
+  },
+  "clara-nunes": {
+    "termo": "Canindé Jesus, ô Clara!!",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Fé popular e Clara Nunes",
+    "definicao": "O verso aproxima referências devocionais de Clara Nunes, cantora ligada à valorização de tradições afro-brasileiras. A montagem é poética; as fontes não identificam uma cena única a que a frase se refira."
   },
   "clube-da-esquina": {
     "termo": "Clube da Esquina",
@@ -629,6 +923,27 @@
     "resumo": "Saudação tradicional que afirma a força, firmeza e vitória de um terreiro de Mina.",
     "definicao": "Expressão entoada em cantos e aberturas rituais do Tambor de Mina para proclamar respeito, proteção e potência espiritual da casa de santo diante dos encantados e da assistência."
   },
+  "conceicao": {
+    "termo": "conceição no altar",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Devoção católica e memória negra",
+    "definicao": "Conceição remete à devoção mariana da Imaculada Conceição. No verso, a referência religiosa surge ao lado de outras memórias negras e populares, compondo um campo de fé plural."
+  },
+  "conga": {
+    "termo": "no gongá do meu amor",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "O altar como destino do canto",
+    "definicao": "Gongá (também chamado congá) é o altar ou espaço consagrado de um terreiro de Umbanda. O verso encerra o samba colocando a Portela dentro de um espaço de devoção e afeto."
+  },
+  "conto-do-vigario": {
+    "termo": "Conto do vigário",
+    "origem": "Expressão popular brasileira",
+    "categoria": "glossario",
+    "resumo": "Expressão popular para um golpe baseado em uma história convincente e na confiança da vítima.",
+    "definicao": "A letra da São Clemente usa a expressão como eixo de uma sátira sobre fraudes antigas e contemporâneas. A origem exata do dito não é afirmada; o verbete registra seu sentido corrente."
+  },
   "contra-egum": {
     "termo": "Contra-Egum",
     "origem": "Candomblé / Língua Portuguesa",
@@ -636,12 +951,26 @@
     "resumo": "Trançado protetor de palha-da-costa usado nos braços para blindar o corpo contra espíritos desencarnados.",
     "definicao": "Paramento defensivo confeccionado em palha-da-costa — frequentemente adornado com búzios ou contas de orixás — vestido nos braços durante rituais de Candomblé para resguardar iniciados e médiuns contra energias negativas e eguns."
   },
+  "cordel": {
+    "termo": "Literatura de cordel",
+    "origem": "Tradição de poesia popular impressa e oral, especialmente forte no Nordeste brasileiro.",
+    "categoria": "glossario",
+    "resumo": "Poesia narrativa em folhetos, ligada à oralidade, rima e circulação popular.",
+    "definicao": "A literatura de cordel circula tradicionalmente em folhetos e se relaciona com a oralidade, a rima, a cantoria e as feiras. A letra da União da Ilha transforma essa tradição em metáfora de seu próprio caderno de histórias."
+  },
   "coura": {
     "termo": "Courá (Courana)",
     "origem": "Costa da Mina / Tráfico atlântico (século XVIII)",
     "categoria": "historia",
     "resumo": "Etnônimo colonial dado no Brasil aos africanos embarcados na Costa da Mina, associados aos povos mahi e vizinhos do atual Benim.",
     "definicao": "Designação utilizada em registros setecentistas de batismo, cartórios e processos inquisitoriais para identificar africanos oriundos da região da Costa da Mina. Rosa Maria Egipcíaca era originalmente conhecida como Rosa Courana."
+  },
+  "cruz": {
+    "termo": "Aos pés da cruz",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A gratidão pela saúde",
+    "definicao": "A cruz introduz uma imagem de oração e agradecimento. No enredo, essa gratidão convive com a memória de 1919, ano do Carnaval que voltou após a gripe espanhola, e com a experiência recente de uma pandemia."
   },
   "cuaraci": {
     "termo": "Cuaraci",
@@ -664,6 +993,13 @@
     "resumo": "Expressão tupi que significa 'mulher bonita', utilizada na tradição indígena, em lendas regionais e nos festejos folclóricos brasileiros.",
     "definicao": "Termo composto pelas raízes tupis kunhã (mulher) e poranga (bela). Aparece em narrativas originárias e festejos populares — como na lenda piauiense de Jacira ligada ao Cajueiro-Rei do Delta do Parnaíba e nos cortejos amazônicos."
   },
+  "cunhata": {
+    "termo": "Cunhatã",
+    "origem": "Línguas indígenas do tronco tupi",
+    "categoria": "historia",
+    "resumo": "Forma que pode designar menina ou moça em repertórios de línguas tupi.",
+    "definicao": "No samba da Vila Isabel, Cunhatã é apresentada como personagem da narrativa ao lado de Jaçanã. O dossiê não identifica uma tradição oral específica para essa dupla."
+  },
   "curador": {
     "termo": "Curador",
     "origem": "Português / Tradição do Jarê",
@@ -685,6 +1021,13 @@
     "resumo": "Tambor amazônico feito de tronco escavado e couro, tocado com as mãos pelo percussionista sentado sobre o instrumento; dá nome ao carimbó.",
     "definicao": "Instrumento percussivo central das rodas de carimbó no Pará e na Ilha de Marajó. Esculpido em tora de madeira oca recoberta por pele animal tencionada, é executado em pares ou conjuntos com batida direta das mãos, conduzindo a pulsação sincopada da dança."
   },
+  "curumim": {
+    "termo": "o curumim",
+    "origem": "Contexto cultural do samba-enredo",
+    "categoria": "glossario",
+    "resumo": "A criança na narrativa indígena",
+    "definicao": "Curumim é palavra de origem tupi usada no português brasileiro para menino ou criança. No samba, nomeia Kahu’ê e reforça a centralidade da infância na lenda."
+  },
   "curupira": {
     "termo": "Curupira",
     "origem": "Tupi (Kuru'pira)",
@@ -699,12 +1042,26 @@
     "resumo": "Pedido respeitoso de licença espiritual ('dê licença' ou 'com sua permissão') variante de Agô.",
     "definicao": "Expressão litúrgica empregada em cantigas e saudações de Umbanda e Candomblé para pedir passagem e autorização aos orixás, guias e ancestrais antes de adentrar o terreiro ou abrir os trabalhos rituais."
   },
+  "dalva-de-oliveira": {
+    "termo": "Sonhei com Dalva",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A estrela Dalva no último ciclo de Arlindo",
+    "definicao": "Dalva de Oliveira é lembrada no título do enredo e no espetáculo “Dalva”, que, segundo a sinopse, lotava o Teatro João Caetano durante o período em que Arlindo voltou a criar para a Imperatriz."
+  },
   "dama-do-paco": {
     "termo": "Dama do Paço",
     "origem": "Maracatu-Nação (Pernambuco)",
     "categoria": "religiosidade",
     "resumo": "Personagem central do cortejo do maracatu que conduz e dança com a calunga sagrada.",
     "definicao": "Vestida com trajes reais, a Dama do Paço vai à frente do rei e da rainha sustentando a calunga em movimento giratório, atuando como guardiã visível da ponte com os mundos invisíveis."
+  },
+  "dandara": {
+    "termo": "Dandara",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Dandara, liderança de Palmares",
+    "definicao": "A sinopse nomeia Dandara como guerreira e liderança associada à história de Palmares. O samba a invoca pela espada e pela palavra, reunindo luta e inteligência."
   },
   "dangbe": {
     "termo": "Dangbé",
@@ -726,6 +1083,27 @@
     "categoria": "religiosidade",
     "resumo": "Centro cultural afro-pernambucano cujo nome une uma dança ritual de Xangô ('daruê') a 'malungo' ('companheiro').",
     "definicao": "Fundado em outubro de 1988 por Mestre Meia-Noite (Gilson Santana) e Vilma Carijós na comunidade de Chão de Estrelas/Peixinhos, na divisa entre Recife e Olinda. Ponto de educação popular, capoeira angola, dança afro e percussão, teve papel decisivo na formação rítmica que impulsionou o Manguebeat."
+  },
+  "dea-lucia": {
+    "termo": "Divina “iDéa”",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Déa Lúcia, mãe e inspiração",
+    "definicao": "Déa Lúcia, mãe de Paulo Gustavo, inspirou Dona Hermínia. O jogo gráfico “iDéa” faz dela a primeira plateia e a interlocutora da obra do filho."
+  },
+  "debret": {
+    "termo": "Jean-Baptiste Debret",
+    "origem": "França / Brasil",
+    "categoria": "historia",
+    "resumo": "Artista francês que registrou cenas da sociedade brasileira no século XIX.",
+    "definicao": "Jean-Baptiste Debret (1768–1848) foi artista francês e integrante da Missão Artística Francesa; viveu no Brasil e produziu pinturas e gravuras sobre a sociedade de seu tempo."
+  },
+  "delegado-mestre-sala": {
+    "termo": "seu Laurindo",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Laurindo, o mestre-sala Delegado",
+    "definicao": "Laurindo é o nome de infância de Delegado, mestre-sala histórico da Mangueira. O beijo na bandeira associa a homenagem à defesa do pavilhão e à memória do desfile."
   },
   "dende": {
     "termo": "Dendê",
@@ -755,6 +1133,13 @@
     "resumo": "Data da consolidação da Independência da Bahia com a expulsão definitiva das tropas portuguesas de Salvador em 2 de julho de 1823.",
     "definicao": "Após meses de combates terrestres e navais no Recôncavo, em Pirajá e em Itaparica, o Exército Pacificador composto por tropas populares, negros, indígenas, milícias locais e heroínas como Maria Felipa, Maria Quitéria e Joana Angélica entrou triunfante em Salvador em 2 de julho de 1823. A data é celebrada anualmente em cortejo cívico encabeçado pelos carros do Caboclo e da Cabocla."
   },
+  "dona-herminia": {
+    "termo": "Dona Hermínia",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A personagem mais conhecida de Paulo Gustavo",
+    "definicao": "Dona Hermínia é a protagonista da série “Minha Mãe é uma Peça”, criada e interpretada por Paulo Gustavo. A personagem foi inspirada na mãe do ator, Déa Lúcia, e converte intimidade familiar em humor popular."
+  },
   "dragao-do-mar": {
     "termo": "Dragão do Mar",
     "origem": "Ceará (século XIX) / MPB (João Bosco e Aldir Blanc, 1974)",
@@ -769,12 +1154,26 @@
     "resumo": "Saudação respeitosa em iorubá que significa 'Boa noite'.",
     "definicao": "Cumprimento utilizado após o anoitecer, trazendo o pronome honorífico 'Ẹ' em sinal de cortesia e respeito aos mais velhos e à assembleia reunida."
   },
+  "ebano": {
+    "termo": "Ébano",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "A nobreza negra em uma imagem",
+    "definicao": "Ébano é uma madeira escura e densa; no verso, a palavra funciona como metáfora de negritude, dignidade e valor, invertendo a hierarquia racial que desumaniza pessoas negras."
+  },
   "ebo": {
     "termo": "Ebó",
     "origem": "Iorubá (Ẹbọ)",
     "categoria": "religiosidade",
     "resumo": "Oferenda ritual destinada a limpar caminhos, restaurar o equilíbrio ou propiciar os orixás.",
     "definicao": "Prática litúrgica central do Candomblé e da Umbanda que reúne alimentos, folhas, pós e elementos simbólicos para afastar negatividades (despacho), agradecer graças ou restabelecer a harmonia entre o consulente e o mundo espiritual."
+  },
+  "egba": {
+    "termo": "Egbá",
+    "origem": "Povos iorubás",
+    "categoria": "historia",
+    "resumo": "Nome associado a um grupo e território iorubá.",
+    "definicao": "Egbá designa um grupo iorubá. No samba, a referência aparece na expressão “rei Egbá”, que dramatiza uma identidade anterior ao cativeiro."
   },
   "egbe": {
     "termo": "Egbé",
@@ -797,6 +1196,13 @@
     "resumo": "Saudação tradicional da comunidade Tabon que significa \"Estejamos reunidos\".",
     "definicao": "Expressão em língua gã (ekome feemɔ, unidade/união) adotada como saudação de abertura nas reuniões e cerimônias da comunidade afro-brasileira Tabon em Acra. Invoca a coesão coletiva antes dos ritos e deliberações comunitárias."
   },
+  "elegbara": {
+    "termo": "Elegbará",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A força de Exu no nome Elegbará",
+    "definicao": "Elegbará é um título de Exu ligado à ideia de poder e domínio dos caminhos. A repetição do nome intensifica o caráter de louvação do refrão."
+  },
   "elegua": {
     "termo": "Eleguá",
     "origem": "Lucumí / Regra de Ocha-Ifá (Cuba)",
@@ -818,6 +1224,13 @@
     "resumo": "Forma abreviada de encruzilhada, território sagrado de passagem, escolha e proteção regido por Exu.",
     "definicao": "Nas tradições de terreiro, o cruzamento de ruas ou caminhos pertence a Exu, senhor do movimento que transforma interditos em passagens. Dizer-se 'povo da encruza' afirma pertencimento à dinâmica da rua, à proteção espiritual e à resistência contra a intolerância."
   },
+  "entrada-de-servico": {
+    "termo": "entrada de serviço",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A segregação cotidiana dos espaços",
+    "definicao": "“Entrada de serviço” nomeia a separação social que, em muitos edifícios brasileiros, reservou acessos distintos a trabalhadores e moradores. A letra usa a imagem para denunciar o lugar subordinado imposto à população negra."
+  },
   "eparrey": {
     "termo": "Eparrey (Epahey)",
     "origem": "Iorubá / Candomblé",
@@ -838,6 +1251,13 @@
     "categoria": "historia",
     "resumo": "Bairro e morro cariocas consagrados como berço do samba moderno e das escolas de samba.",
     "definicao": "Nos anos 1920, músicos do Largo do Estácio e do Morro de São Carlos fundaram a Deixa Falar (1928), adotando o leão como símbolo e consolidando a cadência de surdo, cuíca e tamborim adaptada ao cortejo. Dessa linhagem nasceu a Unidos de São Carlos, atual G.R.E.S. Estácio de Sá."
+  },
+  "estamira": {
+    "termo": "Tantas Estamiras desse chão",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Estamira como imagem de vozes apagadas",
+    "definicao": "A referência pode evocar Estamira Gomes de Sousa, personagem do documentário de Marcos Prado, cuja fala expõe exclusão e desigualdade. No verso pluralizado, seu nome se torna imagem de outras vozes que resistem."
   },
   "estrela-guia": {
     "termo": "Estrela-Guia",
@@ -867,12 +1287,47 @@
     "resumo": "Orixá mensageiro da comunicação, das encruzilhadas, do movimento e da abertura de caminhos.",
     "definicao": "Divindade fundamental da cosmologia iorubá e das religiões afro-brasileiras, responsável por mediar a comunicação entre o mundo humano (Àiyé) e o espiritual (Òrun). Senhor das encruzilhadas e da transformação dinâmica, é sempre o primeiro a ser saudado para abrir qualquer rito ou caminho."
   },
+  "exus-de-rua": {
+    "termo": "Capa Preta, Tiriri, sou Tranca-Rua",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Uma linhagem plural de Exus de rua",
+    "definicao": "Capa Preta, Tiriri e Tranca-Rua são nomes de entidades ou linhas presentes em diferentes casas. A enumeração afirma uma identidade espiritual plural, sem sugerir que os nomes sejam intercambiáveis."
+  },
+  "fake-news": {
+    "termo": "Fake news",
+    "origem": "Vocabulário contemporâneo da mídia",
+    "categoria": "historia",
+    "resumo": "Informação falsa ou enganosa apresentada e compartilhada como notícia.",
+    "definicao": "A São Clemente aproxima a desinformação digital das formas mais antigas de fraude. O termo aponta para circulação e manipulação de conteúdo, sem atribuir o verso a um episódio político específico."
+  },
+  "falsa-abolicao": {
+    "termo": "falsa liberdade",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A abolição formal e a liberdade incompleta",
+    "definicao": "A expressão distingue o fim legal da escravidão das desigualdades e violências que continuaram a limitar a vida negra depois de 1888. É a chave histórica do enredo “Resistência”."
+  },
   "fazimento": {
     "termo": "Fazimento",
     "origem": "Português brasileiro / Vocabulário de Darcy Ribeiro",
     "categoria": "glossario",
     "resumo": "Ato de materializar ideias em obras concretas; termo-chave da práxis de Darcy Ribeiro.",
     "definicao": "Substantivo de sabor popular e literário adotado por Darcy Ribeiro (especialmente em 'Confissões') para nomear suas realizações práticas — como o Museu do Índio, o Parque do Xingu, a UnB e os CIEPs — em recusa à teoria desligada da transformação social."
+  },
+  "fernando-pamplona": {
+    "termo": "grande professor",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Fernando Pamplona, mestre e parceiro",
+    "definicao": "A sinopse relata que Fernando Pamplona acolheu Arlindo no trabalho de cenografia e o levou ao Salgueiro. “Grande professor” resume essa relação de aprendizado e parceria."
+  },
+  "filhos-martinho": {
+    "termo": "Do Pinduca à alegria",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Pinduca e Alegria, nomes de família",
+    "definicao": "A crítica do Sambario explica que Pinduca e Alegria são codinomes familiares dos filhos mais velho e mais nova de Martinho. O verso transforma a reunião familiar em parte da festa da Vila."
   },
   "frevo": {
     "termo": "Frevo",
@@ -908,6 +1363,34 @@
     "categoria": "glossario",
     "resumo": "Embarcação a vapor mítica do Velho Chico que surge iluminada nas brumas para conduzir almas afogadas.",
     "definicao": "Lenda ribeirinha inspirada nos antigos vapores de roda de pás — chamados popularmente de 'gaiolas' — que navegavam pelo Rio São Francisco, transformados pelo imaginário popular em navios fantasmagóricos encantados."
+  },
+  "ganesha": {
+    "termo": "Ganesha",
+    "origem": "Tradições hindus",
+    "categoria": "religiosidade",
+    "resumo": "Divindade hindu associada à sabedoria e à remoção de obstáculos.",
+    "definicao": "Ganesha é uma das divindades mais conhecidas do hinduísmo, geralmente representada com cabeça de elefante e associada à sabedoria e à remoção de obstáculos."
+  },
+  "ganges": {
+    "termo": "Ganges",
+    "origem": "Sul da Ásia",
+    "categoria": "religiosidade",
+    "resumo": "Rio de grande importância cultural e religiosa no sul da Ásia.",
+    "definicao": "O Ganges é um dos principais rios do sul da Ásia e possui grande importância cultural e religiosa, especialmente para comunidades hindus."
+  },
+  "ganhadeira": {
+    "termo": "Ganhadeira",
+    "origem": "História social da Bahia",
+    "categoria": "historia",
+    "resumo": "Mulher negra que obtinha renda vendendo produtos ou prestando serviços, em contextos históricos diversos da Bahia.",
+    "definicao": "Mulheres escravizadas, libertas e livres participaram de atividades de ganho, com experiências distintas. O samba destaca trabalho, autonomia e agência das ganhadeiras; o termo não resume uma única ocupação nem uma trajetória uniforme."
+  },
+  "gantois": {
+    "termo": "No Gantois",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "O Gantois, terreiro de Salvador",
+    "definicao": "Gantois é o nome pelo qual ficou conhecido o Ilê Iyá Omi Axé Iyamassê, importante terreiro de Candomblé em Salvador. O verso situa a memória de Ibualama em uma tradição religiosa concreta."
   },
   "ganza": {
     "termo": "Ganzá",
@@ -965,6 +1448,13 @@
     "resumo": "Apelido dado ao engraxate e folião alagoano Benedito dos Santos, derivado de 'gonga' (pião que tomba), líder do bloco Cavaleiro dos Montes.",
     "definicao": "Em Maceió, dizia-se 'gonga' quando o pião não girava direito e caía; pela falta de traquejo com o brinquedo, Benedito recebeu o apelido de Gonguila, ao qual somou o título etíope 'Rás' após a coroação de Haile Selassie em 1930."
   },
+  "grande-otelo": {
+    "termo": "Atuar com Otelo e Dercy",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Grande Otelo e Dercy Gonçalves no palco",
+    "definicao": "Grande Otelo e Dercy Gonçalves foram artistas centrais do teatro, do cinema e do humor brasileiros. O verso coloca Paulo Gustavo em diálogo com uma tradição de comédia popular e presença cênica."
+  },
   "greda": {
     "termo": "Greda",
     "origem": "Português / Ofício Oleiro",
@@ -992,6 +1482,13 @@
     "categoria": "religiosidade",
     "resumo": "Vodum guerreiro ligado ao ferro e à liderança espiritual feminina, no qual Ludovina Pessoa era iniciada.",
     "definicao": "Manifestação de Gu (divindade da guerra, da forja e dos caminhos, correspondente a Ogum na tradição iorubá) cultuada na tradição jeje baiana. Em trono de Gu Rainha, Ludovina Pessoa atravessou o Atlântico e tornou-se pilar do Seja Hundé e do Bogum."
+  },
+  "guajupia": {
+    "termo": "Guajupiá",
+    "origem": "Título e narrativa do enredo da Portela",
+    "categoria": "sinopse",
+    "resumo": "Nome dado pelo samba à terra sem males que a Portela imagina em 2020.",
+    "definicao": "O enredo articula Guajupiá à busca por um mundo em equilíbrio e depois o aproxima de Madureira. Essa construção artística não deve ser tomada como descrição única das diversas concepções indígenas de terra ideal."
   },
   "gume-kujo": {
     "termo": "Gumê-Kujô",
@@ -1021,6 +1518,13 @@
     "resumo": "Apelidado 'Lalau de Ouro', foi líder da comunidade baiana no Rio e criador dos ranchos carnavalescos modernos.",
     "definicao": "Baiano radicado na Pedra do Sal e na Saúde, fundou em 1893 o Rancho Rei de Ouros — trazendo enredo, mestre-sala, porta-estandarte, instrumentos de sopro e cordas dos pastoris e reisados nordestinos para o Carnaval carioca. Foi padrinho e mentor decisivo de Heitor dos Prazeres."
   },
+  "holi": {
+    "termo": "Holi",
+    "origem": "Índia; tradições hindus",
+    "categoria": "religiosidade",
+    "resumo": "Festa conhecida pelas celebrações públicas com cores.",
+    "definicao": "Holi é uma festividade celebrada em diferentes comunidades do sul da Ásia, frequentemente associada à chegada da primavera e ao uso de pós coloridos."
+  },
   "homem-com-h": {
     "termo": "Homem com H",
     "origem": "Música Popular Brasileira (Antônio Barros e Cecéu, 1981)",
@@ -1035,6 +1539,13 @@
     "resumo": "A nova terra-floresta sólida recriada por Omama após a queda do primeiro céu na cosmologia yanomami.",
     "definicao": "Termo cosmológico yanomami que designa tanto o céu original de cuja queda se formou a terra atual quanto a floresta mais firme recriada por Omama. Nomeia também a Hutukara Associação Yanomami (HAY), presidida por Davi Kopenawa."
   },
+  "iaia": {
+    "termo": "Tempero de iaiá",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Iaiá como forma de tratamento",
+    "definicao": "Iaiá é uma forma histórica de tratamento, especialmente dirigida a mulheres, cuja carga varia conforme a região e o período. No verso, o termo participa de uma cena de ruptura com as hierarquias de sinhô e sinhá."
+  },
   "ibeji": {
     "termo": "Ibeji",
     "origem": "Iorubá (Ìbejì)",
@@ -1048,6 +1559,13 @@
     "categoria": "religiosidade",
     "resumo": "Saudação solene a Orunmilá e aos babalaôs desejando que súplicas e oferendas sejam aceitas e realizadas.",
     "definicao": "Fórmula litúrgica composta em homenagem às três mulheres (Iboru, Iboya e Ibosheshe) que, segundo os patakís, salvaram Orunmilá e asseguraram seus ebós. Significa desejar que o sacrifício e a prece sejam ouvidos, acolhidos com vida e transformados em realidade."
+  },
+  "ibualama": {
+    "termo": "Ibualama",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Uma qualidade de Oxóssi",
+    "definicao": "Ibualama é nome de uma qualidade de Oxóssi em tradições de Candomblé. A referência conduz o samba do mito do caçador para a memória de casas e comunidades religiosas."
   },
   "idefa": {
     "termo": "Idefá",
@@ -1084,6 +1602,13 @@
     "resumo": "Cabaça ou receptáculo sagrado onde se assenta a energia de um orixá.",
     "definicao": "Literalmente 'cabaça' em iorubá, o termo designa o recipiente consagrado (em louça, barro, madeira ou cabaça) que guarda os objetos rituais e a força vital de uma divindade no terreiro. Nos enredos afro-brasileiros, aparece tanto nos preceitos de assentamento quanto em diálogo simbólico com a cabaça de Ananse."
   },
+  "igi-ose": {
+    "termo": "Igi Osè",
+    "origem": "Contexto cultural do samba-enredo",
+    "categoria": "glossario",
+    "resumo": "A árvore no título portelense",
+    "definicao": "Igi Osè é a expressão em iorubá que nomeia o baobá no título do enredo. Ela amarra o vocabulário ancestral à identidade da Portela e à árvore como memória."
+  },
   "ijexa": {
     "termo": "Ijexá",
     "origem": "Iorubá (Ìjẹ̀ṣà)",
@@ -1119,6 +1644,13 @@
     "resumo": "Tambor sagrado de matriz africana percutido com as mãos nos cultos de candomblé e cortejos tradicionais.",
     "definicao": "Termo iorubá que significa tambor e designa instrumentos de percussão de corpo cônico ou cilíndrico — muito presentes nas tradições Ijexá e do Nordeste brasileiro — responsáveis por sustentar toques e louvações aos orixás."
   },
+  "iluaye": {
+    "termo": "Iluayê",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "A ginga que ocupa o território",
+    "definicao": "“Iluayê” surge como palavra de canto ligada ao universo afro-brasileiro. No verso, a ginga faz a ancestralidade soar no lugar vivido pela comunidade."
+  },
   "inquice": {
     "termo": "Inquice (Nkisi)",
     "origem": "Línguas bantas (Kikongo / Kimbundu)",
@@ -1126,12 +1658,26 @@
     "resumo": "Divindade e força sagrada da natureza e da ancestralidade no Candomblé de nação Angola.",
     "definicao": "Adaptação portuguesa do termo kikongo nkisi, designa as potências espirituais que regem os elementos naturais, a cura e os caminhos humanos nas tradições congo-angolanas no Brasil — como Kavungo, Kaiango, Matamba, Kitembo e Roxi Mukumbi."
   },
+  "iracema": {
+    "termo": "Iracema",
+    "origem": "Personagem do romance Iracema (1865), de José de Alencar.",
+    "categoria": "historia",
+    "resumo": "Heroína indígena do romance que inspira o enredo da Beija-Flor.",
+    "definicao": "Iracema é protagonista do romance de José de Alencar, que articula uma história de amor com uma narrativa literária de origem para o Ceará. Sua representação deve ser lida no contexto romântico do século XIX."
+  },
   "ire": {
     "termo": "Irê",
     "origem": "Iorubá / Lucumí (Ire)",
     "categoria": "religiosidade",
     "resumo": "Condição oracular favorável que anuncia bênção, saúde, prosperidade e caminho aberto.",
     "definicao": "Nos jogos divinatórios de Ifá e dos búzios (diloggún), 'irê' designa o estado positivo e alinhado do Odù revelado, indicando sorte, firmeza espiritual e proteção, em contraste com os desequilíbrios ou advertências de 'osogbo' (ou 'ibi')."
+  },
+  "irim-mage": {
+    "termo": "Irim Magé",
+    "origem": "Narrativa do enredo da Portela",
+    "categoria": "sinopse",
+    "resumo": "Figura nomeada na narrativa do samba “Guajupiá, Terra sem Males”.",
+    "definicao": "A letra apresenta Irim Magé como alguém que pode ser feliz após a renovação da terra. As fontes consultadas não detalham a origem ou o significado do nome; o verbete se limita ao papel textual."
   },
   "iroko": {
     "termo": "Iroko",
@@ -1161,6 +1707,13 @@
     "resumo": "Sacerdotisa de origem iorubá considerada cofundadora do Terreiro da Casa Branca do Engenho Velho.",
     "definicao": "Liderança espiritual ligada ao culto de Xangô vinda do Império de Oyó para Salvador, que ao lado de Iyá Adetá, Iyá Akalá e Babá Assiká plantou os fundamentos do Candomblé Ketu na Barroquinha e originou o Ilê Axé Iyá Nassô Oká."
   },
+  "jacana-enredo": {
+    "termo": "Jaçanã",
+    "origem": "Narrativa do enredo da Vila Isabel",
+    "categoria": "sinopse",
+    "resumo": "Personagem do enredo da Vila Isabel “Gigante pela própria natureza”.",
+    "definicao": "No samba, Jaçanã sussurra ao destino e integra a moldura alegórica que apresenta um índio chamado Brasil. Embora o nome também designe uma ave, a letra não estabelece relação literal entre personagem e animal."
+  },
   "jaguara": {
     "termo": "Jaguara",
     "origem": "Tupi (Îagûara)",
@@ -1175,12 +1728,33 @@
     "resumo": "Epíteto sagrado de Xangô como o lançador de pedras e guardião da justiça.",
     "definicao": "Título litúrgico atribuído a Xangô ('aquele que atira ou luta com pedras'), associado ao raio, ao trovão e às pedras de corisco (edun ará), invocado em pedidos de justiça, retidão e defesa."
   },
+  "jamelao": {
+    "termo": "Lustrando sapato, vendendo jornal",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Trabalho e infância na memória dos homenageados",
+    "definicao": "A imagem remete a trajetórias de trabalho precoce atribuídas a figuras do samba, especialmente Jamelão, que foi engraxate e vendedor de jornais. O verso reconhece a dignidade dessas experiências sem romantizar a pobreza."
+  },
   "jare": {
     "termo": "Jarê",
     "origem": "Afro-brasileira (Chapada Diamantina, BA)",
     "categoria": "religiosidade",
     "resumo": "Religião de matriz africana exclusiva da Chapada Diamantina que une raízes nagôs, bantas, caboclos e catolicismo popular.",
     "definicao": "Surgido no século XIX entre garimpeiros e trabalhadores libertos em cidades como Lençóis e Andaraí (BA), o jarê é estruturado em torno de curadores, atabaques, carurus e da incorporação de encantados, caboclos e orixás."
+  },
+  "jave": {
+    "termo": "Javé",
+    "origem": "Tradição judaico-cristã",
+    "categoria": "religiosidade",
+    "resumo": "Forma portuguesa de um nome divino.",
+    "definicao": "Javé é uma forma portuguesa tradicional do nome divino representado pelas consoantes YHWH na Bíblia hebraica."
+  },
+  "jesus-da-gente": {
+    "termo": "Jesus da gente",
+    "origem": "Enredo da Mangueira de 2020",
+    "categoria": "religiosidade",
+    "resumo": "Imagem poética de Jesus reconstruída a partir de experiências populares brasileiras.",
+    "definicao": "A Mangueira o apresenta com rosto negro, sangue indígena e corpo de mulher, aproximando a figura sagrada de grupos marginalizados. É uma escolha artística e política do enredo, não uma definição doutrinária do cristianismo."
   },
   "jimbanda": {
     "termo": "Jimbanda",
@@ -1203,6 +1777,13 @@
     "resumo": "Carnavalesco revolucionário que marcou o Salgueiro (1974–1975) e a Beija-Flor ao unir luxo, grandiosidade operística e protagonismo dos marginalizados.",
     "definicao": "João Clemente Jorge Trinta começou no balé do Theatro Municipal e tornou-se assistente de Fernando Pamplona e Arlindo Rodrigues no Salgueiro antes de conquistar o bicampeonato de 1974–1975 pela escola. Na Beija-Flor, revolucionou a estética da Sapucaí com enredos monumentais como 'Ratos e Urubus, Larguem Minha Fantasia' (1989), sintetizados na máxima 'o povo gosta de luxo, quem gosta de miséria é intelectual'."
   },
+  "joaozinho-trinta": {
+    "termo": "João noutro tempo rasgou",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "João Jorge Trinta na trajetória de Arlindo",
+    "definicao": "A sinopse identifica João Jorge Trinta como aderecista na equipe de Arlindo antes de se tornar carnavalesco. O verso evoca essa convivência e a circulação de ideias entre gerações."
+  },
   "jogo-do-bicho": {
     "termo": "Jogo do Bicho",
     "origem": "Brasil (Rio de Janeiro)",
@@ -1216,6 +1797,13 @@
     "categoria": "glossario",
     "resumo": "Dança e expressão poético-musical afro-brasileira guiada por tambores e 'pontos' enigmáticos.",
     "definicao": "Também conhecido como caxambu, consolidou-se entre comunidades negras escravizadas e libertas nas fazendas do Sudeste (sobretudo no Vale do Paraíba e no Rio de Janeiro). Na roda de jongo, cantadores lançam 'pontos' metafóricos que funcionavam como código de resistência e saber ancestral."
+  },
+  "jose-de-alencar": {
+    "termo": "José de Alencar",
+    "origem": "Escritor brasileiro (1829–1877), nascido no Ceará.",
+    "categoria": "historia",
+    "resumo": "Autor cearense lembrado pela Ilha como uma das vozes literárias do enredo.",
+    "definicao": "José de Alencar nasceu em Fortaleza e escreveu romances como Iracema, que associa a paisagem cearense à imaginação da formação nacional. A letra o convoca como referência literária."
   },
   "jurema": {
     "termo": "Jurema (Catimbó-Jurema)",
@@ -1245,6 +1833,13 @@
     "resumo": "Herói civilizador e legislador mítico indígena, demonizado pelos catequistas europeus.",
     "definicao": "Figura ancestral de grande relevância entre povos indígenas amazônicos (como no Alto Rio Negro) e tradições tupi, associada ao Sol, às flautas sagradas e às leis morais e rituais comunitárias (Tecô-munhangaua). Missionários europeus converteram seu nome em sinônimo de diabo, apagando seu papel original de ordenador social."
   },
+  "ka-riba-ti-ye": {
+    "termo": "Ka Riba Tí Ye",
+    "origem": "Enredo do Carnaval carioca",
+    "categoria": "sinopse",
+    "resumo": "Que nossos caminhos se abram",
+    "definicao": "O título do enredo é apresentado no próprio dossiê como “Que nossos caminhos se abram”. O samba o converte em lema de abertura e continuidade, retomado no caminho do sol."
+  },
   "kaapor": {
     "termo": "Urubu-Kaapor (Ka'apor)",
     "origem": "Tupi-Guarani (Maranhão)",
@@ -1266,6 +1861,13 @@
     "resumo": "Povo indígena do Pantanal sul-mato-grossense admirado pela arte gráfica corporal e cerâmica.",
     "definicao": "Último grupo remanescente dos antigos Guaicuru ('índios cavaleiros') no Mato Grosso do Sul. Estudados por Darcy Ribeiro entre 1947 e 1948, inspiraram reflexões sobre a autonomia estética ('tudo era feito mais belo do que o uso exigia') em obras como 'Kadiwéu: Ensaios etnológicos sobre o saber, o azar e a beleza'."
   },
+  "kahue": {
+    "termo": "Kahu’ê",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "O menino no centro da lenda",
+    "definicao": "Kahu’ê é o curumim cuja morte e renascimento estruturam a narrativa do samba. A figura liga perda, memória e a origem do fruto vermelho."
+  },
   "kaiango-matamba": {
     "termo": "Kaiango / Matamba",
     "origem": "Línguas bantas / Candomblé de Angola",
@@ -1279,6 +1881,27 @@
     "categoria": "historia",
     "resumo": "Histórico terreiro baiano de nação Ijexá fundado em 1933 por Pai Severiano de Logun-Edé.",
     "definicao": "Localizado no bairro de Plataforma, no Subúrbio Ferroviário de Salvador, o Ilê Axé Kalè Bokùn foi fundado por Severiano Santana Porto e tornou-se o primeiro terreiro de nação Ijexá tombado como patrimônio cultural, sendo referência central do culto a Logun-Edé no Brasil."
+  },
+  "kamadhenu": {
+    "termo": "Kamadhenu",
+    "origem": "Mitologia hindu",
+    "categoria": "religiosidade",
+    "resumo": "Vaca divina associada à abundância.",
+    "definicao": "Kamadhenu é uma vaca divina da mitologia hindu, associada à abundância e à capacidade de conceder aquilo de que se necessita."
+  },
+  "kao-kabecile": {
+    "termo": "Kao Cabecilê",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A saudação a Xangô",
+    "definicao": "“Kaô Kabecilê” é uma saudação a Xangô, orixá associado à justiça, ao trovão e à realeza. O verso une devoção e reivindicação de igualdade."
+  },
+  "katende": {
+    "termo": "Katendê",
+    "origem": "Inquice cultuado em tradições religiosas de matriz bantu.",
+    "categoria": "religiosidade",
+    "resumo": "Divindade relacionada às folhas e aos saberes vegetais.",
+    "definicao": "Katendê é inquice associado às folhas e ao conhecimento de plantas em tradições de matriz bantu. No samba da União da Ilha, seu nome aparece ligado à preservação de segredos."
   },
   "kehinde-luiza-mahin": {
     "termo": "Kehinde / Luiza Mahin",
@@ -1301,6 +1924,20 @@
     "resumo": "Nome indígena dado pelos Tupinambás à Baía de Todos-os-Santos, traduzido como 'grande mar interior'.",
     "definicao": "Antes da expedição portuguesa de 1º de novembro de 1501, os povos tupinambás designavam a baía como Kirimurê — ligada à narrativa mítica de uma ave encantada caída do céu cujo coração aberto formou o espelho de águas mornas e abrigadas."
   },
+  "kitembo": {
+    "termo": "Kitembo",
+    "origem": "Inquice cultuado em tradições religiosas de matriz bantu.",
+    "categoria": "religiosidade",
+    "resumo": "Divindade associada ao tempo e à passagem dos ciclos em tradições bantu-brasileiras.",
+    "definicao": "Kitembo é inquice relacionado ao tempo, aos ciclos e às estações em tradições de Candomblé de matriz bantu. Sentidos e formas de culto variam entre comunidades."
+  },
+  "kizomba": {
+    "termo": "Kizomba e capoeira",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Festa, encontro e luta cultural",
+    "definicao": "Kizomba é palavra de origem bantu associada a festa e encontro; capoeira reúne jogo, luta, música e sociabilidade negra. O verso apresenta práticas culturais como formas de resistência."
+  },
   "kolofe": {
     "termo": "Kolofé",
     "origem": "Fom / Candomblé Jeje",
@@ -1321,6 +1958,13 @@
     "categoria": "historia",
     "resumo": "Uma das mais antigas e prestigiadas dinastias de griôs (djéli) da África Ocidental.",
     "definicao": "Linhagem inaugurada por Bala Fasseké Kouyaté, conselheiro e contador de histórias que eternizou os feitos do mansa Sundiata Keita no século XIII. Até a contemporaneidade, seus descendentes mantêm o ofício na música, no teatro e na oralidade, como o ator e griô Sotigui Kouyaté."
+  },
+  "kuarup": {
+    "termo": "Kuarup",
+    "origem": "Rito associado a povos indígenas do Alto Xingu.",
+    "categoria": "historia",
+    "resumo": "Celebração ritual de memória e homenagem aos mortos.",
+    "definicao": "Kuarup é ritual de homenagem aos mortos praticado por povos do Alto Xingu, com formas e sentidos próprios em cada comunidade; não é cerimônia uniforme de todos os povos indígenas."
   },
   "ladroes-marabaixo": {
     "termo": "Ladrões de Marabaixo",
@@ -1364,6 +2008,13 @@
     "resumo": "Nação afro-cubana de raiz iorubá, língua litúrgica e tradição religiosa da Regra de Ocha-Ifá.",
     "definicao": "Termo derivado da saudação iorubá 'olùkù mi' ('meu amigo') com que o regime escravista espanhol passou a designar os africanos traficados das regiões de Ifé, Oyó, Egba, Ekiti e Ijebu para Cuba. Deu origem à nação Lucumí, à língua litúrgica homônima e à Regra de Ocha-Ifá (Santería)."
   },
+  "lugar-de-fala": {
+    "termo": "lugar de fala",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "Quem narra também reivindica escuta",
+    "definicao": "“Lugar de fala” indica que a posição social de quem fala influencia a experiência e o conhecimento que pode expressar. O samba reivindica que a Beija-Flor e a população negra contem a própria história."
+  },
   "lunario-perpetuo": {
     "termo": "Lunário Perpétuo",
     "origem": "Espanhol (Jerónimo Cortés, 1594) / Tradição Sertaneja",
@@ -1378,12 +2029,26 @@
     "resumo": "Dança e gênero cancional afro-brasileiro de raiz banta, matriz rítmica do maxixe e do samba.",
     "definicao": "Trazido por africanos centro-ocidentais e transformado nas cidades brasileiras entre os séculos XVIII e XIX, combinava viola ou cavaquinho, palmas, requebros e umbigada com letras satíricas e sincopadas. Heitor dos Prazeres o reivindicava na genealogia do baião e do samba."
   },
+  "luzia": {
+    "termo": "Luzia",
+    "origem": "Arqueologia brasileira",
+    "categoria": "historia",
+    "resumo": "Nome dado a um antigo esqueleto humano encontrado em Lagoa Santa.",
+    "definicao": "Luzia é o nome dado a um esqueleto humano antigo encontrado na região de Lagoa Santa, em Minas Gerais, conhecido por sua importância para os estudos arqueológicos sobre o povoamento das Américas."
+  },
   "macumba": {
     "termo": "Macumba",
     "origem": "Banto (Kimbundu / Kikongo) -> Português brasileiro",
     "categoria": "religiosidade",
     "resumo": "Designação histórica dos ritos afro-brasileiros urbanos do Rio de Janeiro e também de antigo instrumento de percussão.",
     "definicao": "Termo de raiz banto que designava originalmente um instrumento de percussão (reco-reco) e passou a nomear, entre os séculos XIX e XX, as práticas religiosas sincréticas de matriz africana no Sudeste — reunindo orixás, caboclos e pretos-velhos. Historicamente estigmatizado e perseguido, foi reivindicado por sambistas como Heitor dos Prazeres e por enredos contemporâneos como matriz criadora do samba."
+  },
+  "macunaima": {
+    "termo": "Macunaíma",
+    "origem": "Personagem central do livro Macunaíma (1928), de Mário de Andrade.",
+    "categoria": "historia",
+    "resumo": "Figura modernista mobilizada pelo samba como imagem de criação cultural.",
+    "definicao": "Macunaíma é protagonista do livro de Mário de Andrade, publicado em 1928. A referência aproxima a personagem da ideia de absorver e transformar repertórios culturais."
   },
   "mae-do-ouro": {
     "termo": "Mãe do Ouro",
@@ -1392,6 +2057,13 @@
     "resumo": "Entidade encantada do folclore brasileiro associada à proteção de veios auríferos, serras e rios.",
     "definicao": "Figura mítica descrita ora como mulher luminosa, ora como bola de fogo que sobrevoa montanhas e cursos d'água indicando ou ocultando jazidas de ouro, punindo a ganância predatória e guardando os segredos minerais das Gerais."
   },
+  "mae-preta": {
+    "termo": "Mãe Preta, Mãe Baiana",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Mães e guardiãs da memória negra",
+    "definicao": "As figuras de Mãe Preta e Mãe Baiana condensam cuidado, transmissão cultural e presença negra na história do país. O verso as convoca como agentes da própria narrativa, não como imagens passivas."
+  },
   "mainha": {
     "termo": "Mainha",
     "origem": "Português brasileiro (Nordeste)",
@@ -1399,12 +2071,33 @@
     "resumo": "Forma carinhosa e familiar de chamar a mãe no falar nordestino.",
     "definicao": "Termo afetivo amplamente difundido na Bahia, no Ceará e em todo o Nordeste brasileiro para se referir à figura materna, carregando intimidade, respeito e vínculo familiar."
   },
+  "mairamuana": {
+    "termo": "Mairamuãna",
+    "origem": "Narrativa do enredo da Portela",
+    "categoria": "sinopse",
+    "resumo": "Nome citado como detentor da chave do futuro na letra da Portela.",
+    "definicao": "O samba o insere na narrativa de uma tribo que busca transformar o mundo. As fontes consultadas não esclarecem o significado tradicional do nome, por isso o verbete não lhe atribui uma etimologia."
+  },
+  "male": {
+    "termo": "baobá malê",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Malês e a memória afro-muçulmana",
+    "definicao": "Malê é designação histórica associada a africanos muçulmanos, especialmente na Bahia do século XIX. O baobá “malê” combina uma árvore ancestral com a memória de resistência e circulação africana."
+  },
   "males": {
     "termo": "Malês",
     "origem": "Iorubá (Imale) / Afro-baiano",
     "categoria": "historia",
     "resumo": "Africanos muçulmanos da Bahia que protagonizaram o Levante dos Malês em 1835.",
     "definicao": "Designação dada na Bahia do século XIX aos africanos escravizados e libertos praticantes do Islã — em sua maioria iorubás (nagôs) e hauçás. Em janeiro de 1835, lideraram em Salvador a Revolta dos Malês; a repressão imperial levou à deportação de centenas de africanos de volta à costa oeste africana, impulsionando comunidades de retornados como os Tabons."
+  },
+  "maluco-beleza": {
+    "termo": "Maluco Beleza",
+    "origem": "Brasil; música popular",
+    "categoria": "historia",
+    "resumo": "Canção de Raul Seixas e expressão popular de irreverência.",
+    "definicao": "“Maluco Beleza” é uma canção de Raul Seixas, lançada em 1977, cujo título também passou a circular como expressão cultural de irreverência."
   },
   "malunguinho": {
     "termo": "Malunguinho (Reis Malunguinho)",
@@ -1426,6 +2119,13 @@
     "categoria": "glossario",
     "resumo": "Cacto colunar emblemático do semiárido nordestino, símbolo de resistência na seca e prenúncio de chuva ao florescer.",
     "definicao": "Espécie nativa da caatinga (Cereus jamacaru) que serve de alimento ao gado na estiagem e floresce à noite. Na cultura popular, no baião de Luiz Gonzaga e no cordel, representa a tenacidade do povo sertanejo."
+  },
+  "mandela-zumbi": {
+    "termo": "Mandela e de Zumbi",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Dois símbolos de resistência",
+    "definicao": "Nelson Mandela e Zumbi dos Palmares aparecem como referências históricas de luta contra a opressão. A letra os aproxima sem apagar a diferença entre seus tempos e contextos."
   },
   "mandinga": {
     "termo": "Mandinga",
@@ -1462,6 +2162,13 @@
     "resumo": "Manifestação músico-coreográfica e religiosa afro-amapaense conduzida por caixas, saias rodadas e versos chamados 'ladrões'.",
     "definicao": "Registrado como Patrimônio Cultural do Brasil pelo IPHAN em 2018, articula devoção ao Divino Espírito Santo e à Santíssima Trindade, levantamento de mastros com murta, bebida de gengibirra e dança em roda no sentido anti-horário nos bairros históricos do Laguinho e da Favela, em Macapá."
   },
+  "marabo": {
+    "termo": "Marabô",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Mais um nome de guardião",
+    "definicao": "Marabô é apresentado entre nomes de entidades de encruzilhada. As tradições variam em suas narrativas e atribuições, por isso o verso funciona como invocação, não como catálogo teológico."
+  },
   "maraca": {
     "termo": "Maracá",
     "origem": "Tupi (mbaraká)",
@@ -1476,6 +2183,27 @@
     "resumo": "Cortejo afro-pernambucano de coroação real, batuque e dança, matriz rítmica fundamental do Manguebeat.",
     "definicao": "Expressão cultural secular de Pernambuco ligada às antigas coroações de Reis do Congo e aos terreiros de matriz africana (Maracatu-Nação ou de Baque Virado, com alfaias, gonguês e calungas) e às tradições canavieiras da Zona da Mata (Maracatu Rural ou de Baque Solto, com os caboclos de lança)."
   },
+  "maria-padilha": {
+    "termo": "Padilha da saia rodada",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Maria Padilha e a rua",
+    "definicao": "Padilha evoca Maria Padilha, nome de entidade feminina de encruzilhada em tradições de Umbanda e Quimbanda. A saia rodada reforça a imagem de movimento e autonomia criada pelo samba."
+  },
+  "martinho-angola": {
+    "termo": "Canta, negro rei",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "O “negro rei” de Angola",
+    "definicao": "A crítica relaciona a imagem ao enredo da Vila sobre Angola em 2012, que celebrou Martinho como “negro rei”. O refrão transforma a lembrança em canto de esperança coletiva."
+  },
+  "martinho-da-vila": {
+    "termo": "Ferreira, chega aí",
+    "origem": "Carnaval carioca e cultura das escolas de samba",
+    "categoria": "escola",
+    "resumo": "O chamado a Martinho",
+    "definicao": "O sobrenome é usado como vocativo familiar para Martinho Ferreira. A crítica do Sambario lê o verso como convite direto ao homenageado para chegar à festa da escola."
+  },
   "marujada-e-carimbo": {
     "termo": "Marujada e Carimbó",
     "origem": "Pará (Bragança e tradição amazônica)",
@@ -1489,6 +2217,13 @@
     "categoria": "glossario",
     "resumo": "Árvore amazônica de grande porte, tronco retilíneo e madeira clara muito presente no Pará.",
     "definicao": "Nativa da floresta amazônica, destaca-se pela estatura imponente e versatilidade na marcenaria leve e em instrumentos. Simboliza altivez, raiz firme e abrigo duradouro."
+  },
+  "mascara-carnaval": {
+    "termo": "Tirei a máscara",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "A máscara do folião e o reencontro",
+    "definicao": "A máscara é parte da fantasia carnavalesca e, no contexto do enredo, também ressoa com a experiência recente da pandemia. O verso marca a passagem da espera para o contato e a alegria do reencontro."
   },
   "massape": {
     "termo": "Massapê",
@@ -1518,6 +2253,27 @@
     "resumo": "Entidade espiritual ligada às encruzilhadas e à falange feminina de Pambu Njila.",
     "definicao": "Figura reverenciada em terreiros de matriz bantu, umbanda e quimbanda como guardiã dos caminhos e da resistência popular, frequentemente evocada ao lado das pombagiras de rua."
   },
+  "melanina": {
+    "termo": "força da melanina",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "A cor como afirmação de vida",
+    "definicao": "Melanina é o pigmento que dá cor à pele. No verso, a palavra transforma uma característica corporal em força simbólica e afirmação contra a opressão racial."
+  },
+  "mercedes-baptista": {
+    "termo": "Onde Mercedes, Stellas",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Mercedes Baptista e Mãe Stella",
+    "definicao": "A sinopse identifica Mercedes Baptista como pioneira da dança negra no teatro brasileiro e Mãe Stella de Oxóssi como ialorixá, escritora e contadora de itans. O plural “Stellas” amplia a homenagem a mulheres negras que iluminam a cultura."
+  },
+  "mestre-andre": {
+    "termo": "Mestre André",
+    "origem": "Carnaval carioca e cultura das escolas de samba",
+    "categoria": "escola",
+    "resumo": "O mestre de bateria lembrado no refrão",
+    "definicao": "Mestre André foi mestre de bateria histórico da Mocidade Independente de Padre Miguel. O refrão transforma a memória de sua batuta em linhagem: os ogãs e ritmistas da escola são “crias” desse legado."
+  },
   "mestre-cica": {
     "termo": "Mestre Ciça (Mestre Caveira)",
     "origem": "Moacyr da Silva Pinto (Rio de Janeiro, 1956)",
@@ -1532,12 +2288,33 @@
     "resumo": "Poeta, cantador de carimbó e artista popular quilombola da Ilha de Marajó, criador do folguedo do Búfalo-Bumbá.",
     "definicao": "Damasceno Gregório dos Santos, nascido na comunidade quilombola do Salvá em Salvaterra (PA), criou o Búfalo-Bumbá ao adaptar o tradicional Auto do Boi para celebrar o búfalo marajoara, tornando-se referência viva da cultura amazônica e homenageado no desfile da Paraíso do Tuiuti em 2023."
   },
+  "mestre-sala": {
+    "termo": "mestre-sala",
+    "origem": "Carnaval carioca e cultura das escolas de samba",
+    "categoria": "escola",
+    "resumo": "A dança diante do pavilhão",
+    "definicao": "O mestre-sala corteja e protege simbolicamente o pavilhão durante o desfile, em diálogo coreográfico com a porta-bandeira. O verso reúne criação, canto e dança como dimensões da memória mangueirense."
+  },
   "mestre-vitalino": {
     "termo": "Mestre Vitalino",
     "origem": "Caruaru, Pernambuco (1909–1963)",
     "categoria": "historia",
     "resumo": "Ceramista pernambucano (Vitalino Pereira dos Santos) que transformou o Alto do Moura em referência mundial da arte figurativa em barro.",
     "definicao": "Nascido em Caruaru, Mestre Vitalino transformou a loiçaria utilitária agrestina em esculturas que retratam retirantes, cangaceiros, vaqueiros, bandas de pífanos e cenas cotidianas do sertão. Homenageado em 'O Deus do Barro', de Petrúcio Amorim, deixou escola viva em seu filho Severino Vitalino e em discípulos como Zé Caboclo e Manuel Eudócio."
+  },
+  "midas": {
+    "termo": "Midas",
+    "origem": "Personagem da mitologia grega, rei associado ao poder de transformar em ouro aquilo que tocava.",
+    "categoria": "historia",
+    "resumo": "Rei cujo toque dourado se converte em maldição.",
+    "definicao": "Na tradição mitológica, Midas recebe o poder de transformar em ouro o que toca. O dom ameaça aquilo que ama e simboliza a ambição que destrói os próprios vínculos."
+  },
+  "miguel-arraes": {
+    "termo": "Pai Arraia",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Miguel Arraes no enredo de 2016",
+    "definicao": "“Pai Arraia” é uma forma de referência a Miguel Arraes. A crítica identifica o verso como alusão ao desfile de 2016 da Vila, para o qual Martinho compôs um samba sobre o político pernambucano."
   },
   "mino": {
     "termo": "Guerreiras Mino (Agoojié)",
@@ -1546,12 +2323,33 @@
     "resumo": "Corpo militar feminino do Reino do Daomé, consagrado por pacto místico de lealdade pelas sacerdotisas voduns.",
     "definicao": "Chamadas de Mino ('Nossa Mãe'), Ahosi ('esposas do rei') ou Agoojié ('última muralha de resistência'), eram guerreiras, guardiãs do palácio real e caçadoras de elefantes iniciadas em assembleias sagradas onde juravam lealdade absoluta entre si."
   },
+  "minuano": {
+    "termo": "Minuano",
+    "origem": "Vocabulário regional do Sul do Brasil",
+    "categoria": "glossario",
+    "resumo": "Vento frio associado à região Sul do Brasil.",
+    "definicao": "O nome aparece no samba da Vila Isabel como elemento de paisagem. A letra o usa para ampliar a travessia regional do personagem chamado Brasil."
+  },
   "mironga": {
     "termo": "Mironga",
     "origem": "Banto (Kimbundu)",
     "categoria": "glossario",
     "resumo": "Mistério, segredo ritual, feitiço ou fundamento oculto nas tradições afro-brasileiras e na linguagem do samba.",
     "definicao": "Vocábulo de raiz banto usado nos terreiros e na boemia sambista para nomear encantos, mandingas e segredos de proteção ou sabedoria popular."
+  },
+  "moacir": {
+    "termo": "Moacir",
+    "origem": "Personagem do romance Iracema, de José de Alencar.",
+    "categoria": "historia",
+    "resumo": "Filho de Iracema e Martim na narrativa literária.",
+    "definicao": "No romance, Moacir é filho da indígena Iracema e do europeu Martim. A figura simboliza literariamente a descendência entre os dois personagens."
+  },
+  "mocambo": {
+    "termo": "Mocambo de crioulo",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Mocambo como comunidade de resistência",
+    "definicao": "Mocambo nomeou, em diferentes contextos históricos, comunidades formadas por pessoas negras em busca de autonomia e proteção. O verso usa a palavra para afirmar pertencimento coletivo, sem reduzir a história dos quilombos a uma única forma."
   },
   "moforibale": {
     "termo": "Moforibalé",
@@ -1574,12 +2372,40 @@
     "resumo": "Saudação ritual de reverência que significa \"eu te apresento meus respeitos\".",
     "definicao": "Composta por mo (eu) e júbà (homenagear, render respeito), é uma fórmula de reverência e reconhecimento de autoridade espiritual usada em preces, orikis e na saudação tradicional a Exu (\"Laroyê, Exu é mojubá\")."
   },
+  "mona": {
+    "termo": "monã",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A energia que equilibra a criação",
+    "definicao": "Na letra, Monã é a força que equilibra bem e mal. A anotação acompanha a cosmologia narrada pelo enredo, sem atribuir a palavra a uma tradição indígena universal."
+  },
+  "mona-portela": {
+    "termo": "Monã",
+    "origem": "Narrativa do enredo da Portela",
+    "categoria": "sinopse",
+    "resumo": "Figura nomeada na narrativa de criação e renovação do samba da Portela.",
+    "definicao": "A letra associa a ira de Monã à destruição e ao dilúvio, depois descreve a renovação da vida. Como as fontes consultadas não fixam uma tradição única para essa figura, o verbete registra apenas sua função no enredo."
+  },
+  "moringa": {
+    "termo": "moringa",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "O samba como recipiente de Axé",
+    "definicao": "Moringa é um recipiente usado para guardar água. No verso, o samba transforma-se em vaso que contém e oferece a força do baobá e do Axé."
+  },
   "motumba": {
     "termo": "Motumbá",
     "origem": "Iorubá (Mo túbà)",
     "categoria": "religiosidade",
     "resumo": "Saudação tradicional de respeito e pedido de bênção no Candomblé.",
     "definicao": "Cumprimento reverente trocado entre iniciados e dirigido aos mais velhos e aos orixás, significando \"eu vos saúdo\" ou \"peço a sua bênção\" — respondido tradicionalmente com \"Motumbá axé\"."
+  },
+  "mucua": {
+    "termo": "mucua",
+    "origem": "Contexto cultural do samba-enredo",
+    "categoria": "glossario",
+    "resumo": "O fruto do baobá",
+    "definicao": "Mucua é o fruto do baobá. A crítica de Marco Maciel identifica o termo e lê a árvore como elo ancestral entre o céu (Orum) e a Terra (Ayê)."
   },
   "muiraquita": {
     "termo": "Muiraquitã",
@@ -1623,12 +2449,33 @@
     "resumo": "Nome popular amazônico para plantas aquáticas flutuantes de igarapés e várzeas, celebradas pela floração sobre as águas.",
     "definicao": "Designação regional aplicada a macrófitas aquáticas flutuantes (como o aguapé e espécies afins) comuns em rios, lagos e igarapés da Amazônia e do Marajó. Sua floração sobre o espelho d'água é motivo recorrente em toadas e letras de carimbó."
   },
+  "mutalambo": {
+    "termo": "mutalambô",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Uma referência banto ao caçador",
+    "definicao": "Mutalambô é uma divindade de tradição banto ligada à caça e às matas, aproximada de Oxóssi em algumas leituras afro-brasileiras. A aproximação não torna as tradições idênticas."
+  },
+  "mutirao": {
+    "termo": "Mutirão",
+    "origem": "Cultura comunitária brasileira",
+    "categoria": "glossario",
+    "resumo": "Trabalho coletivo realizado em benefício comum.",
+    "definicao": "A palavra evoca cooperação entre pessoas de uma comunidade. Na letra da Tijuca, o samba se torna mutirão de amor: imagem de criação artística e solidariedade compartilhadas."
+  },
   "nago": {
     "termo": "Nagô",
     "origem": "África Ocidental (Iorubá)",
     "categoria": "religiosidade",
     "resumo": "Designação dada no Brasil aos povos de língua e cultura iorubá e às suas tradições religiosas.",
     "definicao": "Oriundos da região hoje correspondente à Nigéria e ao Benim, os nagôs moldaram profundamente o candomblé baiano, o Xangô pernambucano e o léxico litúrgico do maracatu, somando-se às matrizes banto já presentes no país."
+  },
+  "namaste": {
+    "termo": "Namastê",
+    "origem": "Sul da Ásia",
+    "categoria": "religiosidade",
+    "resumo": "Saudação de respeito usada em contextos do sul da Ásia.",
+    "definicao": "Namastê é uma saudação usada em várias línguas e contextos do sul da Ásia; pode ser acompanhada pelo gesto de juntar as mãos diante do peito."
   },
   "nana": {
     "termo": "Nanã",
@@ -1644,6 +2491,20 @@
     "resumo": "Designação yanomami para estrangeiros, brancos ou não indígenas ('povo da mercadoria').",
     "definicao": "Termo usado pelos Yanomami para nomear os não indígenas e suas instituições. Nos escritos de Davi Kopenawa, interpela a sociedade ocidental diante da destruição ambiental e da crise humanitária na Amazônia."
   },
+  "natal-da-portela": {
+    "termo": "Natal da Portela",
+    "origem": "Natalino José do Nascimento (1905–1975), dirigente e figura histórica da Portela.",
+    "categoria": "escola",
+    "resumo": "Dirigente portelense lembrado como guardião da escola.",
+    "definicao": "Natal da Portela foi liderança histórica da agremiação. A letra o nomeia como “guardião”, colocando sua memória entre as referências que sustentam a identidade portelense."
+  },
+  "ndandalunda": {
+    "termo": "Ndandalunda",
+    "origem": "Designação religiosa de matriz bantu, presente no vocabulário de inquices.",
+    "categoria": "religiosidade",
+    "resumo": "Entidade associada às águas em algumas tradições bantu-brasileiras.",
+    "definicao": "Ndandalunda é nome de uma entidade/inquice ligada às águas em tradições religiosas de matriz bantu. Os atributos variam conforme a comunidade."
+  },
   "negrinho-do-pastoreio": {
     "termo": "Negrinho do Pastoreio",
     "origem": "Tradição Oral Gaúcha / Simões Lopes Neto & Jayme Caetano Braun",
@@ -1657,6 +2518,13 @@
     "categoria": "escola",
     "resumo": "Lema histórico que define a identidade inventiva do Acadêmicos do Salgueiro.",
     "definicao": "Parte da célebre divisa 'Salgueiro: nem melhor, nem pior, apenas uma escola diferente', consolidada após a Revolução Salgueirense dos anos 1960 liderada por Fernando Pamplona, Arlindo Rodrigues e Dirceu Neri, na qual Rosa Magalhães deu seus primeiros passos como carnavalesca."
+  },
+  "neoclassicismo": {
+    "termo": "Neoclassicismo",
+    "origem": "Europa; artes visuais",
+    "categoria": "historia",
+    "resumo": "Corrente artística inspirada em modelos da Antiguidade clássica.",
+    "definicao": "O neoclassicismo foi uma corrente artística e cultural que retomou modelos da Antiguidade greco-romana e ganhou força na Europa entre os séculos XVIII e XIX."
   },
   "nganga": {
     "termo": "Nganga (N Ganga)",
@@ -1678,6 +2546,27 @@
     "categoria": "religiosidade",
     "resumo": "Deus supremo, criador e senhor do céu na cosmologia tradicional dos povos akan.",
     "definicao": "Na espiritualidade dos povos akan (como os ashanti e fanti), Nyame ou Onyame é a divindade suprema e criadora do universo, fonte de sabedoria, proteção e justiça, frequentemente associada ao céu e à luz."
+  },
+  "nzazi": {
+    "termo": "Nzazi",
+    "origem": "Inquice cultuado em tradições religiosas de matriz bantu.",
+    "categoria": "religiosidade",
+    "resumo": "Divindade associada ao trovão e à força do raio.",
+    "definicao": "Nzazi é inquice relacionado ao trovão e à força do raio em tradições bantu-brasileiras. No samba da União da Ilha, sua aparição liga a tempestade à ideia de justiça."
+  },
+  "obaluae": {
+    "termo": "Obaluaê",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Saúde, doença e renovação",
+    "definicao": "Obaluaê, também chamado Omolu em algumas tradições, é orixá relacionado à doença, à cura e à transformação. A invocação surge quando o narrador pede proteção e espera rever a festa."
+  },
+  "obatala": {
+    "termo": "Obatalá colofé",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A saudação ao criador",
+    "definicao": "Obatalá é orixá associado à criação em tradições iorubás. A crítica do Sambario lê “colofé” como bênção e liga a saudação ao desfile pelas ruas."
   },
   "obirin": {
     "termo": "Obirín",
@@ -1721,6 +2610,13 @@
     "resumo": "Sacerdote não-rodante do candomblé, guardião dos atabaques, cânticos e ritos.",
     "definicao": "Título masculino conferido nos terreiros a homens confirmados que não entram em transe de incorporação. Entre suas funções centrais estão o toque dos atabaques sagrados (Alabê), o canto litúrgico, os sacrifícios rituais (Axogun) e a proteção civil e espiritual do terreiro."
   },
+  "ogboju-ode": {
+    "termo": "Ogboju Odé",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "O caçador como guardião do ori",
+    "definicao": "A expressão aparece como nome de força protetora no verso. A leitura da letra a relaciona ao campo simbólico de Odé/Oxóssi e do ori; não se impõe uma tradução única sem apoio da sinopse."
+  },
   "ogue": {
     "termo": "Oguê",
     "origem": "Iorubá / Candomblé",
@@ -1734,6 +2630,34 @@
     "categoria": "religiosidade",
     "resumo": "Orixá guerreiro do ferro, da forja, das estradas, do trabalho e da abertura de caminhos.",
     "definicao": "Senhor dos metais, dos trilhos e das batalhas na tradição iorubá e no candomblé, saudado com 'Ogunhê!' ou 'Patacori!'. No Rio de Janeiro, é amplamente sincretizado com São Jorge Guerreiro, padroeiro de escolas como o Império Serrano."
+  },
+  "ogunhie": {
+    "termo": "Ogunhiê!",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A saudação a Ogum",
+    "definicao": "Ogunhiê é saudação a Ogum, orixá ligado ao ferro, à luta e aos caminhos. O refrão reúne sua energia à de Oxóssi e Exu."
+  },
+  "oke-aro": {
+    "termo": "Okê arô",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Saudação a Oxóssi",
+    "definicao": "“Okê arô” é uma saudação associada a Oxóssi em cantigas e tradições afro-brasileiras. O samba abre como louvação ao orixá caçador."
+  },
+  "olobe": {
+    "termo": "Olobé",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Fundamentos e ofício ritual",
+    "definicao": "O termo aparece entre preceitos e fundamentos do terreiro. Seu uso e atribuições podem variar entre casas e tradições; aqui funciona como referência a um saber ritual, não como definição universal."
+  },
+  "olodumare": {
+    "termo": "Olodumarê",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Olodumarê na narrativa da criação",
+    "definicao": "A sinopse do enredo apresenta Olodumarê como divindade suprema que cria o mundo e confia tarefas a outros orixás. O samba abre com esse princípio de criação e orientação."
   },
   "olokun": {
     "termo": "Olokun",
@@ -1783,6 +2707,13 @@
     "categoria": "poetica",
     "resumo": "Figura mítica do 'Romance d'A Pedra do Reino', de Ariano Suassuna, que amamentou o herdeiro do trono do Sol.",
     "definicao": "Representada pelas figuras de Caetana e Castanha na obra armorial de Ariano Suassuna, a Onça-Loba encarna a síntese sertaneja entre a realeza popular, o mito da Pedra do Reino e as onças encantadas do folclore nordestino."
+  },
+  "onde-canta-o-sabia": {
+    "termo": "Sabiá cantou meu apogeu",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "“Onde canta o Sabiá”, de 1982",
+    "definicao": "A sinopse liga Arlindo à inspiração de “Onde canta o Sabiá”, desfile da Imperatriz em 1982 influenciado pela Canção do Exílio. O pássaro torna-se sinal de memória da obra do carnavalesco."
   },
   "opele": {
     "termo": "Opelê (Òpelè-Ifá)",
@@ -1952,6 +2883,13 @@
     "resumo": "Povo indígena de tronco linguístico Aruaque habitante da região fronteiriça entre o norte do Amapá e a Guiana Francesa.",
     "definicao": "Estabelecidos historicamente ao longo do rio Urucauá e da Terra Indígena Uaçá, no município de Oiapoque (AP), os Palikur-Arukwayene mantêm forte conexão com a cosmologia dos seres Karuãnas, a cestaria e a memória do ritual do Turé."
   },
+  "palmares": {
+    "termo": "Palmares, Zumbi Agbá!",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Palmares e a memória de Zumbi",
+    "definicao": "Palmares evoca o território de resistência à escravidão associado a Zumbi. “Agbá” dá ao verso uma tonalidade de respeito ancestral; a letra celebra essa memória sem converter a história do quilombo em simples alegoria."
+  },
   "panama": {
     "termo": "Chapéu Panamá",
     "origem": "Equador (palha toquilla) / Moda do Samba",
@@ -1965,6 +2903,13 @@
     "categoria": "glossario",
     "resumo": "Gentílico e designação cultural ligada ao Pará e aos povos de suas águas.",
     "definicao": "Termo de raiz indígena empregado para nomear o paraense e as manifestações culturais do Grão-Pará, evocando a identidade ribeirinha, a encantaria amazônica e a confluência entre rios e mar."
+  },
+  "partideiro": {
+    "termo": "Partideiro, partideiro",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "O partido-alto e a obra de Martinho",
+    "definicao": "Partideiro é o sambista que participa do partido-alto, forma de samba marcada por refrões e improviso. A crítica liga o verso ao samba de Martinho “Onde o Brasil Aprendeu a Liberdade” (1972)."
   },
   "partido-alto": {
     "termo": "Partido-Alto",
@@ -1986,6 +2931,41 @@
     "categoria": "historia",
     "resumo": "Caminhão adaptado com tábuas na carroceria que transportou milhões de migrantes nordestinos rumo ao Sudeste no século XX.",
     "definicao": "Meio de transporte precário e emblemático das grandes ondas migratórias do Nordeste para São Paulo e Rio de Janeiro entre as décadas de 1940 e 1970. Numa viagem de treze dias e treze noites em um pau de arara, em dezembro de 1952, Dona Lindu levou os oito filhos — entre eles Luiz Inácio — de Pernambuco ao litoral paulista."
+  },
+  "paulo-da-portela": {
+    "termo": "Paulo da Portela",
+    "origem": "Paulo Benjamin de Oliveira (1901–1949), compositor e liderança ligada à formação da Portela.",
+    "categoria": "escola",
+    "resumo": "Sambista e referência fundadora da memória portelense.",
+    "definicao": "Paulo da Portela foi compositor, cantor e liderança central na história da escola. A letra o chama de “professor”, convertendo sua memória em aprendizado transmitido entre gerações."
+  },
+  "paulo-gustavo": {
+    "termo": "Paulo Gustavo pra sempre!",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Uma despedida coletiva",
+    "definicao": "O refrão final fala em nome da comunidade e afirma a permanência da obra do artista. O desfile de 2022 homenageou Paulo Gustavo, morto em 2021."
+  },
+  "pavilhao": {
+    "termo": "nosso pavilhão",
+    "origem": "Carnaval carioca e cultura das escolas de samba",
+    "categoria": "escola",
+    "resumo": "A bandeira como identidade da escola",
+    "definicao": "Pavilhão é a bandeira oficial da agremiação, conduzida pela porta-bandeira e cortejada pelo mestre-sala. Guardá-lo é preservar um símbolo compartilhado de identidade e pertencimento."
+  },
+  "pe-da-cova": {
+    "termo": "Pé na Cova",
+    "origem": "Televisão brasileira",
+    "categoria": "historia",
+    "resumo": "Série de comédia criada e protagonizada por Miguel Falabella.",
+    "definicao": "“Pé na Cova” é uma série de comédia criada e protagonizada por Miguel Falabella, exibida pela televisão brasileira."
+  },
+  "pedra-bonita": {
+    "termo": "Pedra Bonita",
+    "origem": "Samba-enredo e imaginário popular brasileiro",
+    "categoria": "historia",
+    "resumo": "Expressão ligada, no verso do Tuiuti, a imagens de terra ferida, conflito e promessa.",
+    "definicao": "A letra associa a pedra ao sangue e à guerra, enquanto o enredo aborda o retorno de Sebastião. Como o verso não identifica um episódio específico, o verbete evita fixar uma localização ou acontecimento único."
   },
   "pedra-do-sal": {
     "termo": "Pedra do Sal",
@@ -2015,6 +2995,13 @@
     "resumo": "Território negro entre a zona portuária e a Praça Onze, berço do samba carioca.",
     "definicao": "Expressão imortalizada pelo artista e sambista Heitor dos Prazeres para designar o circuito urbano que ia do Cais do Valongo, Saúde e Gamboa até a Cidade Nova e a Praça Onze. No pós-abolição, recebeu migrantes baianos e ex-escravizados, abrigando terreiros, ranchos carnavalescos e a casa de Tia Ciata."
   },
+  "pierrot": {
+    "termo": "pierrot apaixonado",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Pierrot e a tradição carnavalesca",
+    "definicao": "Pierrot é personagem da commedia dell’arte, de rosto branco e temperamento melancólico, tradicionalmente associado ao amor não correspondido por Colombina. O samba o transforma em folião apaixonado pelo Carnaval."
+  },
   "pindorama": {
     "termo": "Pindorama",
     "origem": "Tupi antigo (pindó-rama / pindó-retama)",
@@ -2036,12 +3023,26 @@
     "resumo": "Entidade espiritual feminina das encruzilhadas na Umbanda e Quimbanda, ligada à liberdade e à quebra de estigmas.",
     "definicao": "Figura feminina da linha de esquerda nas religiões afro-brasileiras, associada à autonomia, à sensualidade não submissa, à força da rua e à abertura de caminhos. Seu nome deriva historicamente de Pambunjila (Mpambu Njila), inquice banto dos caminhos e das encruzilhadas equivalente a Exu."
   },
+  "ponto-cantado": {
+    "termo": "Firmei o ponto",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Ponto cantado e assentamento de intenção",
+    "definicao": "Na Umbanda, ponto pode ser um canto ritual e, em certos contextos, também um sinal riscado. “Firmar o ponto” indica estabelecer a intenção e sustentar o trabalho espiritual."
+  },
   "ponto-de-cigana": {
     "termo": "Ponto da Cigana (Barraca Velha)",
     "origem": "Umbanda / Brasil",
     "categoria": "religiosidade",
     "resumo": "Tradicional ponto cantado dedicado ao Povo Cigano na Umbanda, marcado pelo verso 'O que é meu é da cigana, o que é dela não é meu'.",
     "definicao": "Cântico ritual dos terreiros de Umbanda que celebra a proteção e a partilha com as entidades ciganas ('Ganhei uma barraca velha / Foi a cigana quem me deu'), reafirmando o vínculo de guarda espiritual entre o devoto e sua guia."
+  },
+  "preceito": {
+    "termo": "Preceito",
+    "origem": "Uso religioso e cotidiano",
+    "categoria": "religiosidade",
+    "resumo": "Orientação, regra ou obrigação que guia uma prática religiosa ou uma conduta.",
+    "definicao": "No samba da Beija-Flor, a palavra abre a caminhada em registro de fé. O verso não especifica uma tradição ritual única, por isso o termo é explicado em seu sentido amplo."
   },
   "preto-velho": {
     "termo": "Preto-Velho",
@@ -2050,6 +3051,13 @@
     "resumo": "Entidade espiritual ancestral associada à sabedoria, paciência, cura e resistência dos idosos escravizados.",
     "definicao": "Presente desde as antigas macumbas cariocas até a Umbanda, manifesta-se na figura de anciãos e anciãs (como Pai Joaquim, Vovó Cambinda e Pai Benedito) com cachimbo de barro ou pito, rosário e ramos de ervas, trazendo aconselhamento, benzimento e memória africana."
   },
+  "pretos-forros": {
+    "termo": "pretos forros",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Pessoas negras libertas",
+    "definicao": "“Forro” era a pessoa escravizada que obteve alforria. A expressão situa a imagem da roça numa história de liberdade conquistada e de continuidade negra."
+  },
   "pretos-novos": {
     "termo": "Pretos Novos",
     "origem": "História do Rio de Janeiro (Valongo / Gamboa)",
@@ -2057,12 +3065,33 @@
     "resumo": "Designação histórica dos africanos recém-desembarcados no tráfico atlântico e memória do cemitério na Gamboa.",
     "definicao": "Termo colonial aplicado aos africanos recém-chegados aos portos escravistas brasileiros. Aqueles que morriam logo após o desembarque no Cais do Valongo eram sepultados de forma precária no Cemitério dos Pretos Novos, na Gamboa, redescoberto arqueologicamente em 1996."
   },
+  "princesa-isabel": {
+    "termo": "Princesa Isabel",
+    "origem": "Isabel Cristina Leopoldina de Bragança (1846–1921), princesa imperial do Brasil.",
+    "categoria": "historia",
+    "resumo": "Figura monárquica associada à assinatura da Lei Áurea e ao nome de Vila Isabel.",
+    "definicao": "A princesa Isabel assinou a Lei Áurea em 1888, que aboliu legalmente a escravidão no Brasil sem garantir reparação ou igualdade à população negra. O samba evoca sua memória e a identidade da Vila Isabel."
+  },
   "puraque": {
     "termo": "Puraquê",
     "origem": "Tupi (pora'ké)",
     "categoria": "glossario",
     "resumo": "Peixe-elétrico típico dos rios e igarapés da Amazônia.",
     "definicao": "Espécie amazônica (Electrophorus electricus) capaz de gerar fortes descargas elétricas. No imaginário ribeirinho, simboliza os perigos ocultos sob as águas que exigem respeito e destreza de quem navega."
+  },
+  "quarar": {
+    "termo": "Quarar",
+    "origem": "Vocabulário do trabalho doméstico",
+    "categoria": "glossario",
+    "resumo": "Deixar roupa ensaboada exposta ao sol para clarear ou alvejar.",
+    "definicao": "A prática aparece no refrão final da Viradouro como cantiga de lavar roupa. O samba transforma uma tarefa cotidiana em memória cantada e celebração coletiva."
+  },
+  "quaritere": {
+    "termo": "Quariterê",
+    "origem": "Mato Grosso; história quilombola",
+    "categoria": "historia",
+    "resumo": "Quilombo associado à liderança de Tereza de Benguela.",
+    "definicao": "Quariterê, também referido como Quilombo do Quariterê, foi uma comunidade quilombola na região do atual Mato Grosso, associada à liderança de Tereza de Benguela no século XVIII."
   },
   "quarto-de-despejo": {
     "termo": "Quarto de Despejo",
@@ -2099,6 +3128,34 @@
     "resumo": "Espírito atrasado, zombeteiro ou obsessor associado a perturbações espirituais e demandas negativas.",
     "definicao": "Designação utilizada nos terreiros de Umbanda para entidades desencarnadas sem esclarecimento que atuam em vibrações densas, sendo afastadas ou encaminhadas pelo trabalho firme dos guias protetores."
   },
+  "rachel-de-queiroz": {
+    "termo": "Rachel de Queiroz",
+    "origem": "Escritora cearense (1910–2003), autora de romances e crônicas.",
+    "categoria": "historia",
+    "resumo": "Escritora nordestina evocada pela União da Ilha como voz literária do Ceará.",
+    "definicao": "Rachel de Queiroz foi escritora e jornalista nascida em Fortaleza. A letra da União da Ilha registra o nome como “Raquel”, numa forma ajustada à dicção cantada, e evoca sua obra como parte da imaginação do sertão."
+  },
+  "raizes-pretos-forros": {
+    "termo": "fazer sem rima",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "A liberdade formal de “Raízes”",
+    "definicao": "A referência é ao samba de Martinho para o enredo “Raízes” (Vila Isabel, 1987), lembrado pela escolha deliberada de versos sem rima. O jogo transforma a quebra de regra em assinatura de invenção."
+  },
+  "rambositores": {
+    "termo": "Rambo-sitores",
+    "origem": "Neologismo criado no samba “E o samba sambou”, da São Clemente, em 2019.",
+    "categoria": "poetica",
+    "resumo": "Jogo de palavras que aproxima Rambo e compositores para ironizar fórmulas comerciais.",
+    "definicao": "A palavra combina “Rambo”, associado a um imaginário de ação comercial, e “compositores”. No contexto, satiriza a produção musical percebida como artificial e dirigida pelo mercado; não é uma categoria profissional."
+  },
+  "raoni": {
+    "termo": "Raoni",
+    "origem": "Raoni Metuktire, liderança indígena Mebêngôkre (Kayapó).",
+    "categoria": "historia",
+    "resumo": "Liderança conhecida por sua atuação em defesa de povos e territórios indígenas.",
+    "definicao": "Raoni Metuktire é liderança do povo Mebêngôkre, também conhecido como Kayapó. A letra o convoca como referência de ensinamento, coragem e defesa do território."
+  },
   "rei-do-congo": {
     "termo": "Rei do Congo",
     "origem": "África Centro-Ocidental / Brasil Colonial",
@@ -2134,12 +3191,33 @@
     "resumo": "Levante liderado por João Cândido a bordo de navios da Marinha brasileira contra os castigos corporais e a má alimentação.",
     "definicao": "Deflagrada em 22 de novembro de 1910 após a punição de 250 chibatadas a um marinheiro, levou à tomada dos encouraçados Minas Gerais, São Paulo, Bahia e Deodoro na Baía de Guanabara e à abolição efetiva da chibata na Armada, seguida de traição governamental à anistia aprovada pelo Congresso."
   },
+  "ribalta": {
+    "termo": "da ribalta à avenida",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "Do teatro ao desfile",
+    "definicao": "Ribalta é a linha de luz diante do palco teatral. O verso condensa a passagem de Arlindo do teatro para a avenida, aproximando cenografia, fantasia e espetáculo carnavalesco."
+  },
+  "rir-e-resistir": {
+    "termo": "Rir é resistir",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "O riso como continuidade",
+    "definicao": "A frase resume o projeto do samba: preservar a potência cômica de Paulo Gustavo mesmo diante da ausência. O riso não apaga a dor; converte a memória em gesto de continuidade."
+  },
   "rococo": {
     "termo": "Rococó",
     "origem": "Francês (rocaille) / História da Arte",
     "categoria": "historia",
     "resumo": "Estilo artístico europeu do século XVIII marcado por ornatos delicados, volutas, conchas e leveza cromática.",
     "definicao": "Desdobramento tardio do barroco europeu associado às cortes e salões do século XVIII, caracterizado por curvas assimétricas, douramentos, porcelanas e motivos florais. Na estética carnavalesca de Rosa Magalhães, o rococó aparece tanto em reconstituições históricas quanto em jogos visuais bem-humorados sobre luxo e nobreza."
+  },
+  "romeu-gael": {
+    "termo": "Semente que gerou Romeu",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Os filhos de Paulo Gustavo",
+    "definicao": "Romeu e Gael são os filhos de Paulo Gustavo e Thales Bretas. A imagem da semente celebra a família que o casal construiu."
   },
   "ronco": {
     "termo": "Roncó",
@@ -2176,6 +3254,13 @@
     "resumo": "Vodum da terra, das moléstias e da cura na tradição jeje; entidade a que era consagrado Príncipe Custódio.",
     "definicao": "Divindade ancestral dos povos fon do antigo Daomé (atual Benim), correspondendo a Omolu/Obaluaiê no Candomblé nagô e a Xapanã no Batuque gaúcho. Guardião do solo, dos segredos da vida e da morte e da restauração da saúde, aparece na sinopse portelense como o soberano espiritual de Osuanlele Okizi Erupê."
   },
+  "saluba": {
+    "termo": "Saluba, mamãe!",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "A saudação a Nanã",
+    "definicao": "Saluba é uma saudação dirigida a Nanã, orixá associada à ancestralidade, à lama primordial e à sabedoria dos mais velhos. “Mamãe” reforça a intimidade devocional do verso."
+  },
   "sankofa": {
     "termo": "Sankofa",
     "origem": "Twi (Akan)",
@@ -2196,6 +3281,13 @@
     "categoria": "religiosidade",
     "resumo": "Santo mártir guerreiro de enorme devoção popular no Rio de Janeiro, sincretizado com Ogum nas religiões afro-brasileiras.",
     "definicao": "Celebrado em 23 de abril e representado montado em cavalo branco enfrentando o dragão, São Jorge tornou-se protetor emblemático do povo carioca, das escolas de samba e dos devotos que o associam à força abridora de caminhos de Ogum."
+  },
+  "sao-sebastiao": {
+    "termo": "São Sebastião",
+    "origem": "Tradição cristã e devoção carioca",
+    "categoria": "religiosidade",
+    "resumo": "Santo cristão celebrado em 20 de janeiro e padroeiro da cidade do Rio de Janeiro.",
+    "definicao": "A data festiva estrutura a abertura do samba do Tuiuti. A letra aproxima a devoção ao santo do mito do rei Dom Sebastião, mas são referências distintas que o enredo põe em diálogo."
   },
   "saraieie-bokunan": {
     "termo": "Saraiéié Bokunan",
@@ -2218,6 +3310,20 @@
     "resumo": "Sequência de cantigas sagradas dedicadas a Ossain para despertar o axé das folhas.",
     "definicao": "Sem o canto das sassanhas e a maceração ritual das ervas (como boldo e colônia), as plantas não liberam plenamente sua força espiritual para banhos, lavagens de cabeça e consagração de assentamentos."
   },
+  "satere-mawe": {
+    "termo": "força Mawé",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "O povo Sateré-Mawé",
+    "definicao": "Sateré-Mawé é um povo indígena da região do médio Amazonas, historicamente ligado à origem e ao cultivo do guaraná. A letra celebra sua força sem tratar a lenda como curiosidade exótica."
+  },
+  "sebastianismo": {
+    "termo": "Sebastianismo",
+    "origem": "História e imaginário português e brasileiro",
+    "categoria": "historia",
+    "resumo": "Crença na volta de Dom Sebastião, rei português desaparecido na batalha de Alcácer Quibir em 1578.",
+    "definicao": "A expectativa de retorno do rei atravessou expressões políticas e religiosas em Portugal e no Brasil. O samba do Tuiuti cruza esse imaginário com a devoção a São Sebastião e narrativas de encantaria, sem torná-los uma mesma tradição."
+  },
   "secos-e-molhados": {
     "termo": "Secos & Molhados",
     "origem": "Música Popular Brasileira (São Paulo, 1971–1974)",
@@ -2232,12 +3338,26 @@
     "resumo": "Terreiro jeje no Recôncavo Baiano fundado com participação ativa de Ludovina Pessoa.",
     "definicao": "Casa sagrada de nome africano Zoogodô Bogum Malê Seja Hundé, erguida em Cachoeira de São Félix, na Bahia. Funcionou como elo entre irmandades matriarcais e casas de matriz africana na preservação dos cultos aos voduns."
   },
+  "senzala": {
+    "termo": "Senzala",
+    "origem": "Termo usado para alojamentos de pessoas escravizadas em engenhos e outras propriedades coloniais.",
+    "categoria": "historia",
+    "resumo": "Espaço material da escravização e da violência colonial.",
+    "definicao": "Senzala era o nome dado a alojamentos destinados a pessoas escravizadas em muitas propriedades coloniais. A referência deve ser lida como memória de violência e resistência, não como imagem romantizada."
+  },
   "sertao": {
     "termo": "Sertão",
     "origem": "Português brasileiro",
     "categoria": "glossario",
     "resumo": "Interior semiárido e espaço simbólico central da cultura, fé e literatura brasileiras.",
     "definicao": "Mais que uma zona climática do interior nordestino, o sertão constitui um território cultural marcado por romarias, literatura de cordel, vaquejadas e utopias messiânicas como a profecia de que \"o sertão vai virar mar\"."
+  },
+  "sinho-sinha": {
+    "termo": "não tenho mais sinhô",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A recusa da relação senhorial",
+    "definicao": "Sinhô e sinhá eram formas de tratamento ligadas a senhor e senhora. A recusa do verso transforma a memória da escravidão em afirmação de liberdade e autonomia."
   },
   "siria": {
     "termo": "Siriá",
@@ -2260,6 +3380,13 @@
     "resumo": "Opostos complementares da mitologia tupinambá, pais do trabalho e da guerra, ligados ao domínio do fogo e à onça celeste.",
     "definicao": "Maíra, herói civilizador que ensinou o fogo e o cultivo do solo, e Sumé, poderoso caraíba capaz de transformar-se em onça e que persegue eternamente Jaci (a Lua) no firmamento como a estrela vermelha Jaguar para vingar seus parentes."
   },
+  "surdo-de-terceira": {
+    "termo": "surdo de terceira",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "O pulso da bateria na avenida",
+    "definicao": "O surdo de terceira é um dos surdos de marcação usados pelas baterias de escola de samba, com desenho rítmico que dialoga com os demais surdos. A imagem une o culto dos guardiões ao som concreto do desfile."
+  },
   "tabon": {
     "termo": "Tabon (Tabom)",
     "origem": "Português / Gã (Acra, Gana)",
@@ -2273,6 +3400,13 @@
     "categoria": "glossario",
     "resumo": "Clava alongada de madeira dura usada tradicionalmente por povos indígenas em combates e rituais.",
     "definicao": "Arma contundente esculpida em madeira resistente e frequentemente ornamentada com trançados de fibras ou plumas, presente em rituais guerreiros e cerimoniais de diversas etnias originárias do Brasil."
+  },
+  "tambor": {
+    "termo": "Resistência no Tambor",
+    "origem": "Linguagem poética do samba-enredo",
+    "categoria": "poetica",
+    "resumo": "O tambor como arquivo coletivo",
+    "definicao": "O tambor conduz a ideia de que ritmo, canto e dança preservam memória. O verso aproxima resistência histórica da linguagem musical da escola."
   },
   "tambor-de-congo": {
     "termo": "Tambor de Congo",
@@ -2302,6 +3436,13 @@
     "resumo": "Tambor cilíndrico de mão que substituiu o surdo nas rodas de samba e originou a sonoridade do pagode.",
     "definicao": "Criado por Sereno no Cacique de Ramos nos anos 1970 a partir do corte de uma marcação de surdo tocada sobre o colo com as duas mãos, o tantan revolucionou a cozinha rítmica do samba urbano ao lado do repique de mão e do banjo com braço de cavaquinho."
   },
+  "tapera": {
+    "termo": "Tapera",
+    "origem": "Vocabulário regional brasileiro",
+    "categoria": "glossario",
+    "resumo": "Moradia em ruínas, abandonada ou muito simples, conforme o uso regional.",
+    "definicao": "A palavra aparece no samba da Tijuca como lembrança de uma construção de palha e sapê. O verbete não transforma a precariedade da moradia em idealização da pobreza."
+  },
   "tarol": {
     "termo": "Tarol",
     "origem": "Percussão das Escolas de Samba",
@@ -2315,6 +3456,13 @@
     "categoria": "glossario",
     "resumo": "Argila e pigmento mineral de tonalidade alaranjada ou avermelhada usada na cerâmica popular.",
     "definicao": "Definido no 'Vocabulário Matuto do Agreste' da sinopse da Mocidade (2023) como o tom alaranjado característico da cerâmica modelada e queimada pelos artesãos do Alto do Moura, em Caruaru (PE)."
+  },
+  "teresa-martinho": {
+    "termo": "Filho de Teresa",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A origem familiar do homenageado",
+    "definicao": "Teresa é a mãe de Martinho da Vila. A filiação aparece como parte de uma biografia afetiva e liga a origem familiar ao talento reconhecido pela comunidade."
   },
   "terra-brasilis": {
     "termo": "Terra Brasilis",
@@ -2337,6 +3485,13 @@
     "resumo": "Clássico folheto de cordel de Leandro Gomes de Barros que compila ensinamentos sobre sonhos, quiromancia, astros e dias de sorte ou azar.",
     "definicao": "Obra popular escrita há mais de um século pelo poeta paraibano Leandro Gomes de Barros (1865–1918), difundida pelo Brasil como manual místico cotidiano para decifrar sonhos, prever a fortuna nas linhas da mão e observar o movimento dos astros."
   },
+  "thales-bretas": {
+    "termo": "DeThales",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Thales Bretas, companheiro de Paulo Gustavo",
+    "definicao": "“DeThales” é um jogo sonoro com o nome de Thales Bretas, médico e marido de Paulo Gustavo. O samba faz do vínculo amoroso parte pública da memória do artista."
+  },
   "tia-ciata": {
     "termo": "Tia Ciata",
     "origem": "Hilária Batista de Almeida (1854–1924)",
@@ -2350,6 +3505,13 @@
     "categoria": "glossario",
     "resumo": "Tambor cônico portátil de pele esticada e som agudo e cortante, consagrado nos cortejos da Bahia.",
     "definicao": "Instrumento de percussão manual em formato de cálice alongado, tradicionalmente de madeira e hoje também de alumínio com pele sintética, popularizado mundialmente nos anos 1990 pela Timbalada nas ruas do Candeal e do Pelourinho."
+  },
+  "toma-la-da-ca": {
+    "termo": "Toma Lá, Dá Cá",
+    "origem": "Televisão brasileira",
+    "categoria": "historia",
+    "resumo": "Série de comédia associada à carreira de Miguel Falabella.",
+    "definicao": "“Toma Lá, Dá Cá” é uma série brasileira de comédia criada por Miguel Falabella e Maria Carmem Barbosa, exibida pela televisão."
   },
   "tome-tenencia": {
     "termo": "Tomar tenência",
@@ -2365,12 +3527,26 @@
     "resumo": "Conceito de Darcy Ribeiro sobre a reinvenção e persistência dos povos indígenas após o contato.",
     "definicao": "Categoria teórica formulada por Darcy Ribeiro nos estudos sobre o contato interétnico para refutar a tese da 'assimilação' inevitável. Demonstra que povos indígenas alteram língua, objetos e estratégias diante da violência colonial, mas mudam de pele sem abandonar sua autoidentificação étnica e memória coletiva."
   },
+  "trofeu-abacaxi": {
+    "termo": "Troféu Abacaxi",
+    "origem": "Brasil; televisão",
+    "categoria": "historia",
+    "resumo": "Objeto humorístico ligado à memória dos programas de Chacrinha.",
+    "definicao": "O Troféu Abacaxi é lembrado como um dos objetos e bordões humorísticos associados aos programas de auditório de Chacrinha."
+  },
   "tropicalia": {
     "termo": "Tropicália (Tropicalismo)",
     "origem": "Brasil (1967–1968)",
     "categoria": "historia",
     "resumo": "Movimento cultural de vanguarda que fundiu psicodelia, guitarra elétrica, tradição brasileira e crítica social em plena ditadura.",
     "definicao": "Articulado por Caetano Veloso, Gilberto Gil, Gal Costa, Tom Zé, Torquato Neto, Rogério Duprat e Os Mutantes (com Rita Lee) — inspirado também por Hélio Oiticica e Oswald de Andrade —, rompeu fronteiras entre o erudito e o pop, entre a música nacional e o rock, culminando no álbum-manifesto 'Tropicália ou Panis et Circenses' (1968)."
+  },
+  "tropicalismo": {
+    "termo": "Tropicalismo",
+    "origem": "Brasil; cultura popular",
+    "categoria": "historia",
+    "resumo": "Movimento cultural brasileiro de experimentação artística.",
+    "definicao": "Tropicalismo foi um movimento cultural brasileiro de fins da década de 1960, marcado pelo diálogo entre tradições locais, cultura de massa e referências internacionais."
   },
   "tucuju": {
     "termo": "Tucuju",
@@ -2386,6 +3562,13 @@
     "resumo": "Designação histórica dada aos navios negreiros que cruzavam o Atlântico, associados a 'tumbas flutuantes'.",
     "definicao": "Empregada para denunciar as condições mortíferas dos porões durante a travessia escravista; no enredo do Tuiuti (2024), evoca também a reedição do cativeiro na cela da Ilha das Cobras e no navio Satélite após a Revolta da Chibata."
   },
+  "tupana-yurupary": {
+    "termo": "tupana e yrupary",
+    "origem": "Tradi??es religiosas e culturais",
+    "categoria": "religiosidade",
+    "resumo": "Duas forças na cosmogonia do enredo",
+    "definicao": "A sinopse e a crítica apresentam Tupana e Yurupary como forças opostas que organizam a lenda escolhida pela escola. O samba as situa dentro de uma narrativa específica, não como crenças idênticas de todos os povos indígenas."
+  },
   "tupinamba": {
     "termo": "Tupinambá",
     "origem": "Tupi (Brasil)",
@@ -2393,12 +3576,26 @@
     "resumo": "Povo originário de língua tupi que ocupava extensa faixa do litoral brasileiro e cujos mitos inspiraram o enredo da Grande Rio de 2024.",
     "definicao": "Conjunto de nações tupi-guaranis que realizaram grandes migrações da Amazônia até a costa atlântica, mantendo complexas narrativas cosmogônicas, rituais antropofágicos de devoração e arte plumária cerimonial registrada desde o século XVI."
   },
+  "tupiniquim": {
+    "termo": "Tupiniquim",
+    "origem": "Etnônimo indígena associado a povos da costa do atual Espírito Santo.",
+    "categoria": "historia",
+    "resumo": "Povo indígena cuja designação também aparece, no uso contemporâneo, como referência coloquial ao Brasil.",
+    "definicao": "Tupiniquim é nome de um povo indígena historicamente localizado na costa do atual Espírito Santo. No samba do Tuiuti, a palavra funciona como autoidentificação brasileira; não deve ser confundida com Tupinambá."
+  },
   "ture": {
     "termo": "Turé",
     "origem": "Tradição Indígena do Baixo Oiapoque (Amapá)",
     "categoria": "religiosidade",
     "resumo": "Ritual sagrado de agradecimento aos seres invisíveis Karuãnas praticado por povos indígenas do norte do Amapá.",
     "definicao": "Celebrado por etnias da região do Uaçá e Oiapoque — como Palikur, Karipuna, Galibi-Marworno e Galibi-Kali'nã —, o Turé reúne cantos, flautas, buzinas de bambu, bancos xamânicos, cigarros de tawari, caxiri e dança circular em torno de um mastro ornamentado para agradecer curas e colheitas."
+  },
+  "unidos-de-vila-isabel": {
+    "termo": "Canta forte, minha Vila",
+    "origem": "Carnaval carioca e cultura das escolas de samba",
+    "categoria": "escola",
+    "resumo": "A Vila assume o canto",
+    "definicao": "O encerramento desloca o foco do homenageado para a comunidade: a Vila canta em primeira pessoa e transforma a homenagem em promessa coletiva de melhora."
   },
   "vatapa": {
     "termo": "Vatapá",
@@ -2421,6 +3618,13 @@
     "resumo": "Entidade criadora primordial do mito tupinambá restaurado por Alberto Mussa, associada ao céu, ao fogo e ao dilúvio.",
     "definicao": "Na reconstrução cosmogônica de 'Meu destino é ser onça', o Velho solitário que caminhava pelo céu com um cajado criou a humanidade, destruiu-a com chuva de fogo diante de sua ingratidão e criou o trovão Tupã para desencadear o aguaceiro primordial."
   },
+  "versailhes": {
+    "termo": "Versalhes",
+    "origem": "Palácio e cidade franceses ligados à monarquia, especialmente à corte de Luís XIV.",
+    "categoria": "historia",
+    "resumo": "Referência europeia usada como comparação para o imaginário imperial de Petrópolis.",
+    "definicao": "Versalhes evoca o palácio francês que se tornou símbolo de poder monárquico e arquitetura cortesã. A comparação do samba ressalta o projeto aristocrático associado à paisagem de Petrópolis."
+  },
   "vila-vintem": {
     "termo": "Vila Vintém",
     "origem": "Padre Miguel (Zona Oeste do Rio de Janeiro)",
@@ -2434,6 +3638,13 @@
     "categoria": "religiosidade",
     "resumo": "Divindades ou forças espirituais invisíveis cultuadas pelos povos do Golfo do Benim e no Candomblé Jeje.",
     "definicao": "Designação das entidades sagradas nas línguas gbe (como o fon) da antiga Costa dos Escravos, atual Benim. Trazidos ao Brasil pelos povos jejes, os voduns regem a natureza, o destino e a ancestralidade em casas centenárias como o Bogum e o Seja Hundé."
+  },
+  "warana": {
+    "termo": "Waranã da Tijuca",
+    "origem": "Carnaval carioca e cultura das escolas de samba",
+    "categoria": "escola",
+    "resumo": "A lenda indígena encontra o bairro",
+    "definicao": "O refrão liga o Waranã à Unidos da Tijuca e ao Borel. A escola assume a narrativa indígena como tema de desfile e a reinscreve em sua própria comunidade."
   },
   "wera": {
     "termo": "Werá",
@@ -2477,12 +3688,26 @@
     "resumo": "Idiofone feito de cabaça oca envolta em rede de contas ou sementes que percutem ao ser sacudidas.",
     "definicao": "Instrumento afro-atlântico também conhecido como agbê ou afoxé, muito utilizado nos terreiros de candomblé, nos cortejos de maracatu e nos blocos afros da Bahia para produzir chocalhado brilhante e marcação sincopada."
   },
+  "xica-da-silva": {
+    "termo": "Rainha Xica",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "A memória de Xica da Silva",
+    "definicao": "Xica da Silva, figura histórica do século XVIII em Minas Gerais, foi transformada em personagem de um enredo pioneiro do Salgueiro em 1963. O samba a coloca ao lado de Zumbi como imagem de protagonismo negro."
+  },
   "xica-manicongo": {
     "termo": "Xica Manicongo",
     "origem": "Brasil Colonial (Século XVI, Salvador)",
     "categoria": "historia",
     "resumo": "Africana escravizada do Reino do Congo reconhecida como a primeira travesti documentada no Brasil.",
     "definicao": "Registrada nos processos da Inquisição na Bahia sob o nome imposto de Francisco Manicongo, recusou as vestes masculinas e preservou os modos das jimbandas congolesas em Salvador, tornando-se símbolo histórico da resistência trans no país."
+  },
+  "xingu": {
+    "termo": "Xingu",
+    "origem": "Topônimo amazônico relacionado ao rio, à bacia hidrográfica e a povos da região.",
+    "categoria": "historia",
+    "resumo": "Território amazônico de grande diversidade cultural e ambiental.",
+    "definicao": "Xingu nomeia um rio e uma região amazônica brasileira, além de povos e culturas diversos. No samba da Imperatriz, concentra ideias de território, floresta e defesa ambiental."
   },
   "xire": {
     "termo": "Xirê",
@@ -2504,6 +3729,13 @@
     "categoria": "religiosidade",
     "resumo": "Título honorífico dado às orixás femininas mães ancestrais no Candomblé.",
     "definicao": "Contração de Ìyá ('mãe') e àgbà ('anciã/respeitável'), designa o conjunto das divindades femininas veneradas nos terreiros — como Yemanjá, Oxum, Oyá e Nanã — ligadas às águas, à fertilidade, à criação e à condução comunitária."
+  },
+  "yabas": {
+    "termo": "Yabás",
+    "origem": "Iorubá / religiões afro-brasileiras",
+    "categoria": "religiosidade",
+    "resumo": "Designação corrente para orixás femininas.",
+    "definicao": "Yabás é uma designação corrente, sobretudo no Brasil, para orixás femininas; a palavra aparece em contextos de louvação e referência às divindades."
   },
   "yakoana": {
     "termo": "Yãkoana (Yakoana)",
@@ -2560,6 +3792,13 @@
     "categoria": "religiosidade",
     "resumo": "Entidade espiritual cultuada como mestre da Jurema, advogado dos pobres e guardião da boemia carioca.",
     "definicao": "Originário do Catimbó e da Jurema nordestina e consagrado na Umbanda do Rio de Janeiro com terno de linho branco, gravata vermelha e chapéu panamá. Trabalha tanto na direita quanto na esquerda como médico das almas, protetor contra demandas e símbolo da malandragem."
+  },
+  "zumbi-dos-palmares": {
+    "termo": "o Zumbi lá do morro",
+    "origem": "Contexto histórico e cultural do enredo",
+    "categoria": "historia",
+    "resumo": "Zumbi como imagem de liderança negra",
+    "definicao": "A crítica do Sambario lê Zumbi como referência negra aplicada a Martinho e ao Morro dos Macacos, território próximo à Vila. O verso cria uma comparação simbólica, não afirma que o homenageado seja a figura histórica."
   },
   "zungu": {
     "termo": "Zungu",

@@ -1,0 +1,268 @@
+{
+  "id": "beija-flor-de-nilopolis-2020",
+  "status": "anotado",
+  "compositores_full": "Magal Clareou, Diogo Rosa, Julio Assis, Jean Costa, Dario Jr, Thiago Soares e Junior Fionda",
+  "subtitulo_editorial": "Uma romaria de afetos faz da rua o caminho de volta à Beija-Flor",
+  "resumo_curto": "“Se essa rua fosse minha...” transforma a caminhada do nilopolitano em travessia de fé, lembrança e pertencimento. A rua é caminho cotidiano e espaço simbólico da escola. No resultado do Grupo Especial de 2020, ficou em 4º lugar, com 269,4 pontos.",
+  "narrador": "Um nilopolitano peregrino caminha entre promessas e lembranças; encontra na comunidade da Beija-Flor uma forma de não seguir sozinho.",
+  "tese_ensaio": [
+    "A Beija-Flor concebe a rua como percurso de transformação. O eu lírico parte de uma prece e atravessa tormentas, promessas e altares; a caminhada é experiência em que a fé oferece orientação e companhia.",
+    "A romaria mistura práticas devocionais com uma dimensão afetiva ligada à escola. O samba admite saudade e extravio, e a possibilidade de reencontro na comunidade. A Beija-Flor surge como ninho e horizonte sem apagar as barreiras que ainda existem.",
+    "No refrão final, a rua se torna objeto de disputa e pertencimento. As saudações a Exu abrem passagem para uma afirmação coletiva: a cidade é feita por quem nela vive e caminha."
+  ],
+  "bastidores": "A ficha de 2020 registra Magal Clareou, Diogo Rosa, Julio Assis, Jean Costa, Dario Jr, Thiago Soares e Junior Fionda como compositores e Luiz Antônio Feliciano Marcondes (Neguinho da Beija-Flor) como intérprete. Carlos Fonseca destaca a força do refrão de saudação a Exu e a combinação de melodia vibrante e letra construída como percurso.",
+  "na_avenida": [
+    "A classificação da Galeria do Samba coloca Beija-Flor de Nilópolis em 4º lugar no Grupo Especial de 2020, com 269,4 pontos.",
+    "A ficha da obra identifica Luiz Antônio Feliciano Marcondes (Neguinho da Beija-Flor) como intérprete. Não se acrescentam detalhes de pista sem confirmação nos registros consultados."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Prece e travessia",
+      "resumo": "A caminhada começa sob proteção e cruza promessas, tormentas e altares."
+    },
+    {
+      "numero": 2,
+      "titulo": "Romaria e reencontro",
+      "resumo": "A saudade leva o peregrino a reconhecer a comunidade da Beija-Flor como companhia."
+    },
+    {
+      "numero": 3,
+      "titulo": "A rua como pertencimento",
+      "resumo": "As saudações finais transformam a rua em lugar de passagem e presença coletiva."
+    }
+  ],
+  "analise_samba": "Carlos Fonseca destaca a força do refrão de saudação a Exu e a combinação de melodia vibrante e letra construída como percurso. A segmentação editorial acompanha as mudanças da letra, sem pretender reproduzir uma setorização oficial.",
+  "fontes": [
+    {
+      "label": "Letra e ficha — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/beija-flor-de-nilopolis/2020/"
+    },
+    {
+      "label": "Resultado do Grupo Especial 2020 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Carlos Fonseca)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020carlos"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Marco Maciel)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "Prece e abertura do caminho",
+      "linhas": [
+        "Preceito!",
+        "Minha fé pra seguir nessa Estrada",
+        "Odara ê! Reina firme na encruzilhada",
+        "Abram os caminhos do meu Beija-Flor",
+        "Por rotas já trilhadas no passado",
+        "O tempo de tormenta que esse mar levou",
+        "Revela este novo Eldorado",
+        "Nas trilhas da vida, desbravador!",
+        "Destino traçado, vencedor!",
+        "Nos becos da solidão",
+        "Moleque de pé no chão"
+      ]
+    },
+    {
+      "label": "Andanças e promessa",
+      "linhas": [
+        "E nessas andanças, eu sigo teus passos",
+        "São tantas promessas de um peregrino",
+        "É crer no milagre, sagrados valores",
+        "Em tantos altares, em tantos andores",
+        "A vela que acende, a dor que se apaga",
+        "A mão que afaga se torna corrente"
+      ]
+    },
+    {
+      "label": "A romaria nilopolitana",
+      "linhas": [
+        "Nilopolitano em romaria",
+        "A fé me guia! A fé me guia!"
+      ]
+    },
+    {
+      "label": "Saudade e reencontro",
+      "linhas": [
+        "Em meus devaneios",
+        "Entre o real e a imaginação",
+        "Saudade persiste, insiste em passear no coração",
+        "Feito um poema à beira-mar",
+        "Canto pra te ver passar",
+        "Me vejo em teu caminho",
+        "Nessa imensidão azul do teu amor",
+        "E às vezes perdido,",
+        "Eu me encontro em tuas asas, Beija-Flor",
+        "Por mais que existam barreiras",
+        "Eu vim pra vencer no teu ninho",
+        "É bom lembrar, eu não estou sozinho"
+      ]
+    },
+    {
+      "label": "A rua como pertencimento",
+      "linhas": [
+        "Ê Laroyê Ina Mojubá",
+        "Adakê Exu ÔÔÔ",
+        "Segura o povo que o povo é o dono da rua",
+        "Ô corre gira que a rua é do Beija-Flor!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "beij20-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Preceito",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A regra que prepara o caminho",
+      "texto": [
+        "“Preceito” pode designar orientação ou obrigação ritual; a palavra instala um registro de fé antes da estrada."
+      ],
+      "glossario_id": "preceito"
+    },
+    {
+      "id": "beij20-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Odara",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Invocação de bem-estar",
+      "texto": [
+        "Odara é palavra associada a beleza ou condição positiva em contextos afro-brasileiros; aqui abre o caminho com proteção."
+      ],
+      "glossario_id": "odara"
+    },
+    {
+      "id": "beij20-03",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "encruzilhada",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Lugar de escolha e passagem",
+      "texto": [
+        "A encruzilhada é espaço concreto e imagem de decisão e abertura de caminhos."
+      ],
+      "glossario_id": "encruza"
+    },
+    {
+      "id": "beij20-04",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "Eldorado",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A promessa de uma terra ideal",
+      "texto": [
+        "Eldorado é uma terra imaginada de riqueza e abundância; no samba surge como horizonte, não destino geográfico confirmado."
+      ]
+    },
+    {
+      "id": "beij20-05",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "peregrino",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A caminhada como busca",
+      "texto": [
+        "O peregrino viaja movido por devoção ou busca; a palavra dá unidade ao percurso do eu lírico."
+      ]
+    },
+    {
+      "id": "beij20-06",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "tantos altares",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma fé de muitas paradas",
+      "texto": [
+        "Altares e andores materializam diferentes devoções; a repetição amplia o mapa religioso sem especificar uma instituição."
+      ]
+    },
+    {
+      "id": "beij20-07",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "romaria",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A comunidade em movimento",
+      "texto": [
+        "Romaria é peregrinação coletiva ligada a um lugar ou devoção; aqui aproxima identidade local e caminhada."
+      ]
+    },
+    {
+      "id": "beij20-08",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "devaneios",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Entre lembrança e imaginação",
+      "texto": [
+        "A memória persiste e passeia; a saudade interfere no presente do narrador, não é simples nostalgia."
+      ]
+    },
+    {
+      "id": "beij20-09",
+      "secao_idx": 3,
+      "linha_idx": 8,
+      "match": "tuas asas, Beija-Flor",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A escola como abrigo simbólico",
+      "texto": [
+        "As asas prolongam o nome da agremiação e transformam a escola em imagem de acolhimento."
+      ]
+    },
+    {
+      "id": "beij20-10",
+      "secao_idx": 3,
+      "linha_idx": 11,
+      "match": "eu não estou sozinho",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A descoberta do coletivo",
+      "texto": [
+        "O encontro com a comunidade responde à solidão da abertura e transforma companhia em esperança."
+      ]
+    },
+    {
+      "id": "beij20-11",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "Laroyê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação que abre a passagem",
+      "texto": [
+        "Laroyê é uma saudação a Exu; a sequência reafirma a rua como lugar de circulação e abertura."
+      ],
+      "glossario_id": "laroye"
+    },
+    {
+      "id": "beij20-12",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "Adakê Exu",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A invocação de Exu",
+      "texto": [
+        "A expressão integra uma saudação a Exu e liga a proteção inicial à afirmação de pertencimento à rua."
+      ],
+      "glossario_id": "adake"
+    }
+  ]
+}

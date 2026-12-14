@@ -1,0 +1,286 @@
+{
+  "id": "estacao-primeira-de-mangueira-2018",
+  "status": "anotado",
+  "compositores_full": "Lequinho, Júnior Fionda, Alemão do Cavaco, Gabriel Machado, Wagner Santos, Gabriel Martins e Igor Leal",
+  "subtitulo_editorial": "A festa popular reivindica a rua e enfrenta a desigualdade",
+  "resumo_curto": "Mangueira afirma o direito de brincar carnaval com ou sem dinheiro. O samba revisita a marginalização histórica da festa popular, contrapõe o luxo à invenção comunitária e reivindica a rua como território de expressão, respeito e alegria.",
+  "narrador": "Uma voz coletiva fala desde a escola e o botequim, reivindicando o samba como saber popular e chamando a multidão para uma festa sem barreiras econômicas.",
+  "tese_ensaio": [
+    "A frase do título recusa fazer da fantasia cara uma condição para brincar. A memória de cetim barato sustenta uma crítica à desigualdade, sem transformar a festa em nostalgia: a letra quer recuperá-la como prática viva.",
+    "A escola de vida no botequim e o tambor improvisado deslocam o centro da cultura. A criação nasce da mão, da voz, da palma e do encontro, e pode produzir arte tão legítima quanto a reconhecida pelas instituições.",
+    "A rua surge como direito, não apenas cenário. Derrubar o portão e sacudir a poeira são imagens de retomada; a Mangueira transforma sua identidade em argumento contra o silenciamento do povo."
+  ],
+  "bastidores": "Leandro Vieira assinou o desfile; o samba é de Lequinho, Júnior Fionda, Alemão do Cavaco, Gabriel Machado, Wagner Santos, Gabriel Martins e Igor Leal. A gravação tem Ciganerei como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para domingo, na posição 6 da noite.",
+    "Na classificação do Grupo Especial, ficou em 5º lugar, com 269,3 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — A bandeira do samba",
+      "resumo": "A tradição é convocada como força de resistência."
+    },
+    {
+      "numero": 2,
+      "titulo": "Passagem — O carnaval marginalizado",
+      "resumo": "A lembrança do cetim barato afirma a legitimidade da festa popular."
+    },
+    {
+      "numero": 3,
+      "titulo": "Estrofe — A escola do botequim",
+      "resumo": "A criação surge da convivência e da improvisação."
+    },
+    {
+      "numero": 4,
+      "titulo": "Refrão — A voz do povo",
+      "resumo": "A multidão é convidada a embarcar no cordão."
+    },
+    {
+      "numero": 5,
+      "titulo": "Desenvolvimento — A rua como direito",
+      "resumo": "O samba confronta barreiras econômicas e sociais."
+    },
+    {
+      "numero": 6,
+      "titulo": "Chamada — A lata e o batuque",
+      "resumo": "A alegria e o ritmo persistem mesmo sem fantasia."
+    },
+    {
+      "numero": 7,
+      "titulo": "Fecho — Brincar é um direito",
+      "resumo": "O carnaval aparece como valor coletivo essencial."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "O Sambario apontou a proposta diferente da construção melódica e a relação direta com o momento do carnaval e da cidade. A letra assume a improvisação e o cotidiano como fontes de arte, em vez de imitar o brilho das fantasias caras.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (victor)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018victor"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Abertura — A bandeira do samba",
+      "linhas": [
+        "Chegou a hora de mudar",
+        "Erguer a bandeira do Samba",
+        "Vem a luz à consciência",
+        "Que ilumina a resistência dessa gente bamba",
+        "Pergunte aos seus ancestrais",
+        "Dos antigos carnavais, nossa raça costumeira"
+      ]
+    },
+    {
+      "label": "Outrora — O carnaval marginalizado",
+      "linhas": [
+        "Outrora marginalizado já usei cetim barato",
+        "Pra desfilar na Mangueira"
+      ]
+    },
+    {
+      "label": "A escola de vida no botequim",
+      "linhas": [
+        "A minha escola de vida é um botequim",
+        "Com garfo e prato eu faço meu tamborim",
+        "Firmo na palma da mão, cantando laiálaiá",
+        "Sou mestre-sala na arte de improvisar"
+      ]
+    },
+    {
+      "label": "O povo no cordão",
+      "linhas": [
+        "Ôôô",
+        "Somos a voz do povo",
+        "Embarque nesse cordão",
+        "Pra ser feliz de novo",
+        "Vem como pode no meio da multidão"
+      ]
+    },
+    {
+      "label": "A festa sem pudor",
+      "linhas": [
+        "Não... Não liga não!",
+        "Que a minha festa é sem pudor e sem pena",
+        "Volta a emoção",
+        "Pouco me importam o brilho e a renda",
+        "Vem pode chegar...",
+        "Que a rua é nossa, mas é por direito",
+        "Vem vadiar por opção, derrubar esse portão, resgatar nosso respeito",
+        "O morro desnudo e sem vaidade",
+        "Sambando na cara da sociedade",
+        "Levanta o tapete e sacode a poeira",
+        "Pois ninguém vai calar a Estação Primeira"
+      ]
+    },
+    {
+      "label": "A lata e o batuque",
+      "linhas": [
+        "Se faltar fantasia alegria há de sobrar",
+        "Bate na lata pro povo sambar"
+      ]
+    },
+    {
+      "label": "Brincar é um direito",
+      "linhas": [
+        "Eu sou Mangueira meu senhor, não me leve a mal",
+        "Pecado é não brincar o carnaval!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "man18-01",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Erguer a bandeira do Samba",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O samba como causa coletiva",
+      "texto": [
+        "A bandeira transforma o samba em princípio de mobilização, não apenas em trilha sonora."
+      ]
+    },
+    {
+      "id": "man18-02",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "ancestrais",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória que sustenta o presente",
+      "texto": [
+        "A tradição aparece como experiência a consultar e atualizar, não como modelo imóvel."
+      ]
+    },
+    {
+      "id": "man18-03",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "cetim barato",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O carnaval de poucos recursos",
+      "texto": [
+        "O cetim barato materializa a fantasia feita com recursos limitados e contesta que o preço defina a legitimidade."
+      ]
+    },
+    {
+      "id": "man18-04",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "botequim",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Um espaço de aprendizagem popular",
+      "texto": [
+        "O botequim é lugar de convivência e saber cotidiano, apresentado como escola de vida."
+      ]
+    },
+    {
+      "id": "man18-05",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "garfo e prato",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A invenção de instrumentos",
+      "texto": [
+        "Talheres e louça tornam-se matéria sonora para imaginar o tamborim."
+      ]
+    },
+    {
+      "id": "man18-06",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "palma da mão",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O corpo como instrumento",
+      "texto": [
+        "A palma marca o compasso; corpo e voz sustentam o samba sem recursos sofisticados."
+      ]
+    },
+    {
+      "id": "man18-07",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "mestre-sala",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A arte do improviso",
+      "texto": [
+        "O título associa dança e representação da escola, ampliando-se aqui para o improviso popular."
+      ]
+    },
+    {
+      "id": "man18-08",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "cordão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A multidão que se reúne",
+      "texto": [
+        "O cordão evoca antigas formas de agrupamento carnavalesco e o cortejo popular."
+      ]
+    },
+    {
+      "id": "man18-09",
+      "secao_idx": 4,
+      "linha_idx": 5,
+      "match": "a rua é nossa, mas é por direito",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A rua como território reivindicado",
+      "texto": [
+        "A presença popular na rua é tratada como direito, não como concessão."
+      ]
+    },
+    {
+      "id": "man18-10",
+      "secao_idx": 4,
+      "linha_idx": 6,
+      "match": "derrubar esse portão",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A barreira contra a participação",
+      "texto": [
+        "O portão representa a separação entre a festa popular e seus limites; derrubá-lo abre a participação."
+      ]
+    },
+    {
+      "id": "man18-11",
+      "secao_idx": 4,
+      "linha_idx": 7,
+      "match": "morro desnudo e sem vaidade",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A comunidade sem ornamento",
+      "texto": [
+        "A imagem põe em primeiro plano a comunidade que samba, não a aparência luxuosa."
+      ]
+    },
+    {
+      "id": "man18-12",
+      "secao_idx": 6,
+      "linha_idx": 1,
+      "match": "Pecado é não brincar o carnaval",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A brincadeira como valor",
+      "texto": [
+        "O fecho afirma que a verdadeira perda não é a falta de luxo, mas deixar de brincar."
+      ]
+    }
+  ]
+}

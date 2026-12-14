@@ -1,0 +1,278 @@
+{
+  "id": "unidos-da-tijuca-2019",
+  "status": "anotado",
+  "compositores_full": "Márcio André, Júlio Alves, Daniel Katar, Diego Moura, Dr. Jairo, Nego, Elias Lopes e Junior Trindade",
+  "subtitulo_editorial": "O pão e a fé como pedidos por igualdade",
+  "resumo_curto": "A Unidos da Tijuca transforma fome, partilha e oração em narrativa sobre cuidado: a esperança espiritual só se completa quando há alimento e dignidade para todos. A ficha da Galeria do Samba registra 7º lugar e 268,8 pontos.",
+  "narrador": "Uma voz que fala como pai, filho e comunidade, alternando oração e apelo por alimento, justiça e paz para quem sofre.",
+  "tese_ensaio": [
+    "O samba abre com uma fala íntima — “Meu filho” — e associa o amanhecer à criação e à renovação. O pavão, símbolo visual da Tijuca, oferece o ponto de vista da escola, mas a esperança é dirigida à massa e àqueles que passam fome.",
+    "A narrativa aproxima sofrimento e fé: cruz, cordeiro e prece integram o vocabulário religioso, enquanto o alimento aparece como necessidade concreta. A frase sobre as migalhas do poder desloca a culpa do indivíduo para uma desigualdade que também se encontra “dentro de você”.",
+    "O pedido por pão na mesa, igualdade e prosperidade é apresentado como oração e compromisso. Quando a Tijuca veste fantasia para fazer o bem e pede que o pão se multiplique, a festa torna-se linguagem de solidariedade, não fuga da fome."
+  ],
+  "bastidores": "A ficha da Galeria do Samba credita a composição a Márcio André, Júlio Alves, Daniel Katar, Diego Moura, Dr. Jairo, Nego, Elias Lopes e Junior Trindade. O intérprete indicado é Wantuir.",
+  "na_avenida": [
+    "Na tabela de resultados da Galeria do Samba, Unidos da Tijuca ficou em 7º lugar, com 268.8 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O amanhecer e o pavão",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 2,
+      "titulo": "Fome e compaixão",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 3,
+      "titulo": "Destino e perdão",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 4,
+      "titulo": "O pouco dividido",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 5,
+      "titulo": "Pão, igualdade e Borel",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 6,
+      "titulo": "O pão multiplicado",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A composição alterna versos narrativos, chamado coral e prece, e constrói uma mudança de escala: do pai que fala ao filho para a voz de uma comunidade que pede alimento. As imagens cristãs são confrontadas com a fome e com a partilha do pouco. O “amém” funciona como resposta do coro, enquanto o Borel situa a oração numa comunidade concreta.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Unidos da Tijuca, 2019)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-da-tijuca/2019/"
+    },
+    {
+      "label": "Resultado do Grupo Especial de 2019 — Galeria do Samba",
+      "url": "https://galeriadosamba.com.br/carnaval/2019/resultado/"
+    },
+    {
+      "label": "Críticas de sambas-enredo de 2019 — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2019claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Movimento 1 — O amanhecer e o pavão",
+      "linhas": [
+        "Meu filho",
+        "Como é lindo o amanhecer",
+        "Reflete o sol, a criação",
+        "Um bom dia a renascer",
+        "Pelos olhos do Pavão",
+        "Sou a fé na vida",
+        "Esperança da massa",
+        "Aquele que na dor te abraça",
+        "Sou eu, a verdade pra quem pede luz",
+        "Carregando a sua cruz",
+        "O alimento em comunhão",
+        "Princípio da salvação"
+      ]
+    },
+    {
+      "label": "Movimento 2 — Fome e compaixão",
+      "linhas": [
+        "Ouço chamar meu nome",
+        "Ouço um clamor de prece",
+        "Choro ao te ver com fome",
+        "Sou o cordeiro que a alma fortalece"
+      ]
+    },
+    {
+      "label": "Movimento 3 — Destino e perdão",
+      "linhas": [
+        "Só existe um caminho (por favor)",
+        "Cada um faz seu destino (meu senhor)",
+        "As migalhas do poder que o diabo amassou",
+        "Estão dentro de você",
+        "As mãos unidas vem pedindo o perdão",
+        "Gente sofrida com a paz no coração"
+      ]
+    },
+    {
+      "label": "Movimento 4 — O pouco dividido",
+      "linhas": [
+        "Dividem o pouco que tem pra comer"
+      ]
+    },
+    {
+      "label": "Movimento 5 — Pão, igualdade e Borel",
+      "linhas": [
+        "Ó meu pai o seu amor é a receita",
+        "Iluminai, que não me falte o pão na mesa",
+        "Derrame igualdade, prosperidade",
+        "As bênçãos do céu",
+        "Se Deus é por nós, escute a voz",
+        "Que vem do meu Borel"
+      ]
+    },
+    {
+      "label": "Movimento 6 — O pão multiplicado",
+      "linhas": [
+        "Hoje a Tijuca pede em oração",
+        "Veste a fantasia pra fazer o bem",
+        "Multiplica o sagrado pão",
+        "Amém ( amém)"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "unidos-da-tijuca-2019-a01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Meu filho",
+      "categoria": "poetica",
+      "titulo": "Uma conversa de intimidade",
+      "texto": [
+        "O vocativo aproxima a narrativa de uma fala familiar. A figura paterna pode ser lida como voz de cuidado, sem fixá-la num personagem específico."
+      ]
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a02",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "lindo o amanhecer",
+      "categoria": "poetica",
+      "titulo": "A renovação antes do conflito",
+      "texto": [
+        "O amanhecer oferece uma imagem de começo e esperança, logo contrastada com fome e sofrimento. A composição não separa beleza e necessidade."
+      ]
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Pelos olhos do Pavão",
+      "categoria": "escola",
+      "titulo": "A escola como ponto de vista",
+      "texto": [
+        "O pavão é símbolo da Unidos da Tijuca e aparece como lente para observar o renascimento. A escola entra sem substituir as pessoas cuja vida a narrativa quer acolher."
+      ]
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a04",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "Esperança da massa",
+      "categoria": "historia",
+      "titulo": "A comunidade no centro",
+      "texto": [
+        "“Massa” nomeia a coletividade popular, cuja esperança está no centro. O verso amplia a fala íntima do início para um sujeito social."
+      ]
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a05",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Carregando a sua cruz",
+      "categoria": "religiosidade",
+      "titulo": "A dor em linguagem cristã",
+      "texto": [
+        "Carregar a cruz é imagem cristã de sofrimento e provação. A frase aproxima o símbolo religioso da experiência de quem pede luz e alimento.",
+        "cruz"
+      ]
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a06",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "O alimento em comunhão",
+      "categoria": "religiosidade",
+      "titulo": "Comer como partilha",
+      "texto": [
+        "“Comunhão” pode remeter ao sacramento cristão, mas também descreve o ato de repartir alimento. A letra liga a mesa material à ideia de comunidade."
+      ]
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a07",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Sou o cordeiro",
+      "categoria": "religiosidade",
+      "titulo": "O cordeiro como imagem de amparo",
+      "texto": [
+        "O cordeiro é imagem cristã associada a sacrifício e salvação. A voz o apresenta como fonte de fortalecimento, conectado à realidade da fome."
+      ]
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a08",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "migalhas do poder",
+      "categoria": "poetica",
+      "titulo": "Uma frase feita reorientada",
+      "texto": [
+        "As migalhas tornam visível uma distribuição desigual do poder. A composição pergunta se o mal está apenas fora ou também nas escolhas humanas."
+      ]
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a09",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Cada um faz seu destino",
+      "categoria": "poetica",
+      "titulo": "Agência e responsabilidade",
+      "texto": [
+        "O verso atribui agência a cada pessoa, mas a estrofe não ignora o sofrimento. A tensão entre escolha individual e desigualdade permanece aberta."
+      ]
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a10",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Dividem o pouco que tem",
+      "categoria": "historia",
+      "titulo": "Partilha em condições de escassez",
+      "texto": [
+        "A solidariedade aparece sem romantizar a pobreza: o que se divide é pouco, e a fome continua sendo problema."
+      ]
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a11",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "não me falte o pão na mesa",
+      "categoria": "religiosidade",
+      "titulo": "O pedido material dentro da oração",
+      "texto": [
+        "A oração pede alimento básico, não riqueza abstrata. O pão evoca a tradição cristã, mas a mesa torna literal a necessidade diária."
+      ],
+      "glossario_id": "borel"
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a12",
+      "secao_idx": 4,
+      "linha_idx": 2,
+      "match": "Derrame igualdade, prosperidade",
+      "categoria": "religiosidade",
+      "titulo": "Uma bênção com dimensão social",
+      "texto": [
+        "A prece não se limita à proteção individual: pede igualdade e prosperidade para a coletividade."
+      ]
+    },
+    {
+      "id": "unidos-da-tijuca-2019-a13",
+      "secao_idx": 4,
+      "linha_idx": 5,
+      "match": "meu Borel",
+      "categoria": "escola",
+      "titulo": "A oração ganha endereço",
+      "texto": [
+        "Borel localiza a voz e impede que a súplica fique abstrata. A escola e seu território entram na oração coletiva."
+      ],
+      "glossario_id": "borel"
+    }
+  ]
+}

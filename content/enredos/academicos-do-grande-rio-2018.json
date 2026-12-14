@@ -1,0 +1,262 @@
+{
+  "id": "academicos-do-grande-rio-2018",
+  "status": "anotado",
+  "compositores_full": "Edispuma, Licinho JR, JL Escafura, Marcelinho Santos, Gylnei Bueno e Hélio Oliveira",
+  "subtitulo_editorial": "Chacrinha transforma a avenida em cassino de memória popular",
+  "resumo_curto": "A Grande Rio homenageia Abelardo Barbosa, o Chacrinha, e converte o desfile em um programa de auditório imaginado. A letra percorre bordões, televisão, rádio, personagens e a cidade natal do comunicador, celebrando a comunicação popular como festa coletiva.",
+  "narrador": "Uma voz de apresentador e fã mistura lembrança afetiva, referências biográficas e participação do público; a própria escola assume o papel de cassino e palco.",
+  "tese_ensaio": [
+    "A composição organiza a homenagem como quadros de um programa de auditório. Bordões, chamadas ao público e a memória da televisão fazem a letra avançar por associação, não como biografia linear.",
+    "O refrão transforma a pergunta-título em convite à brincadeira. Baianas, chacretes, espectadores e foliões entram numa cena em que palco e plateia se confundem.",
+    "O cassino encerra o percurso como síntese da persona televisiva e da festa carnavalesca. A irreverência, o improviso e o contato direto com o público são também a linguagem da homenagem."
+  ],
+  "bastidores": "Renato Lage e Márcia Lage assinou o desfile; o samba é de Edispuma, Licinho JR, JL Escafura, Marcelinho Santos, Gylnei Bueno e Hélio Oliveira. A gravação tem Emerson Dias como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para domingo, na posição 5 da noite.",
+    "Na classificação do Grupo Especial, ficou em 12º lugar, com 266,8 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — O show continua",
+      "resumo": "A voz começa como chamada de palco e convoca o povo a participar."
+    },
+    {
+      "numero": 2,
+      "titulo": "Refrão — A baiana e a roda",
+      "resumo": "O desfile incorpora a dança e a resposta coletiva."
+    },
+    {
+      "numero": 3,
+      "titulo": "Desenvolvimento — Lembranças do Velho Guerreiro",
+      "resumo": "A televisão, o rádio e a trajetória do homenageado viram quadros de memória."
+    },
+    {
+      "numero": 4,
+      "titulo": "Refrão final — O cassino do Chacrinha",
+      "resumo": "A escola se transforma no palco e fecha a homenagem com um bordão."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "As avaliações do Sambario foram divididas: uma considerou a obra simples diante do homenageado; outra valorizou o caráter alegre, direto e comunicável. A letra escolhe chamadas, bordões e brincadeiras, aproximando a forma do desfile da própria linguagem de Chacrinha.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-grande-rio/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (carlos)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "A chamada do apresentador",
+      "linhas": [
+        "O show não terminou",
+        "Vou desfilar nos braços do meu povo",
+        "Outra vez vou ficar maluco beleza",
+        "Agora aguenta coração",
+        "Alegria, alegria era o tom da canção,",
+        "Sou o velho guerreiro, um tropicalista,",
+        "Eu não vim pra explicar, vou te confundir",
+        "Se eu buzinar... Leva o troféu abacaxi"
+      ]
+    },
+    {
+      "label": "A baiana e a plateia",
+      "linhas": [
+        "Ê baiana... O seu balancê me encanta,",
+        "BIS Roda e avisa, vem pro meu samba,",
+        "Quero vê-la sorrir, quero vê-la cantar",
+        "Se é Maria ou João deixa pra lá"
+      ]
+    },
+    {
+      "label": "A televisão e a memória de Abelardo",
+      "linhas": [
+        "E por falar em saudade",
+        "O preto e o branco da televisão",
+        "Nas ondas do rádio, tocando amores",
+        "A luta pelos bastidores",
+        "Minha Florinda, a flor mais linda, desabrochou",
+        "Chacrinha, morada que batiza o meu sucesso",
+        "São tantas emoções eu te confesso",
+        "Sou Abelardo, aquele abraço,",
+        "Recife... em surubim nasceu o rei menino,",
+        "No frevo dessa gente arretada,",
+        "Vou me acabar no galo da madrugada",
+        "Meu iaiá, quando a sirene tocar",
+        "A massa toda cantar",
+        "Vai para o trono ou vai?",
+        "Vem chacrete, o bumbum rebolar",
+        "Eu vou brilhar na TV, ouvir de novo dizer"
+      ]
+    },
+    {
+      "label": "O cassino ocupa a avenida",
+      "linhas": [
+        "Oh, Therezinha! Oh, Therezinha!",
+        "Vai começar mais um cassino do Chacrinha",
+        "Oh, Therezinha! Oh, Therezinha!",
+        "A Grande Rio é o cassino do Chacrinha"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "gr18-01",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "velho guerreiro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O apelido do comunicador",
+      "texto": [
+        "“Velho Guerreiro” é um apelido consagrado de Abelardo Barbosa, o Chacrinha."
+      ],
+      "glossario_id": "chacrinha"
+    },
+    {
+      "id": "gr18-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "maluco beleza",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma referência musical",
+      "texto": [
+        "“Maluco Beleza” também é o título de uma canção de Raul Seixas; aqui funciona como marca cultural da época evocada."
+      ],
+      "glossario_id": "maluco-beleza"
+    },
+    {
+      "id": "gr18-03",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "tropicalista",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O ambiente cultural da homenagem",
+      "texto": [
+        "A palavra situa a lembrança no universo de experimentação cultural associado ao Tropicalismo."
+      ],
+      "glossario_id": "tropicalismo"
+    },
+    {
+      "id": "gr18-04",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "troféu abacaxi",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O prêmio humorístico",
+      "texto": [
+        "O “Troféu Abacaxi” integra a memória dos bordões e brincadeiras televisivas associados ao programa de Chacrinha."
+      ],
+      "glossario_id": "trofeu-abacaxi"
+    },
+    {
+      "id": "gr18-05",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Roda e avisa",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A chamada à plateia",
+      "texto": [
+        "A frase tem forma de comando e convoca o público, como se o samba reproduzisse a comunicação direta de um programa de auditório."
+      ]
+    },
+    {
+      "id": "gr18-06",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Maria ou João",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Participação sem distinção",
+      "texto": [
+        "A escolha entre nomes cotidianos amplia o convite: qualquer pessoa pode entrar na roda."
+      ]
+    },
+    {
+      "id": "gr18-07",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "preto e o branco da televisão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória da TV",
+      "texto": [
+        "A imagem remete à experiência histórica da televisão em preto e branco e transforma a saudade em detalhe sensorial."
+      ]
+    },
+    {
+      "id": "gr18-08",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Florinda",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma lembrança de personagem",
+      "texto": [
+        "O nome próprio participa do inventário afetivo; o verso o aproxima de uma imagem de florescimento."
+      ]
+    },
+    {
+      "id": "gr18-09",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "Sou Abelardo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A identificação do homenageado",
+      "texto": [
+        "Abelardo Barbosa é o nome civil de Chacrinha. A primeira pessoa faz a homenagem assumir a voz do personagem."
+      ],
+      "glossario_id": "chacrinha"
+    },
+    {
+      "id": "gr18-10",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "surubim",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A cidade natal evocada",
+      "texto": [
+        "Surubim, em Pernambuco, é a cidade associada ao nascimento de Abelardo Barbosa."
+      ]
+    },
+    {
+      "id": "gr18-11",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "galo da madrugada",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O carnaval do Recife",
+      "texto": [
+        "O Galo da Madrugada é um tradicional bloco carnavalesco do Recife; a referência aproxima a origem pernambucana da festa."
+      ]
+    },
+    {
+      "id": "gr18-12",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "A Grande Rio é o cassino do Chacrinha",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O palco final da homenagem",
+      "texto": [
+        "O cassino converte a Grande Rio em palco de auditório e chama o público para dentro da festa."
+      ],
+      "glossario_id": "chacrinha"
+    }
+  ]
+}

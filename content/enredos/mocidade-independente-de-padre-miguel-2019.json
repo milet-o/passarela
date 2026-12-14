@@ -1,0 +1,260 @@
+{
+  "id": "mocidade-independente-de-padre-miguel-2019",
+  "status": "anotado",
+  "compositores_full": "Jefinho Rodrigues, Diego Nicolau, Marquinho Índio, Jonas Marques, Richard Valença, Roni Pit'Stop, Orlando Ambrosio e Cabeça do Ajax",
+  "subtitulo_editorial": "O tempo envelhece o menino, mas preserva o sonho",
+  "resumo_curto": "A Mocidade transforma o tempo em narrador de uma vida ligada à escola: infância, composição, memória e amor à Estrela se cruzam sem abandonar a possibilidade de recomeço. A agremiação ficou em 6º lugar, com 269 pontos.",
+  "narrador": "Um menino conversa com o Tempo e, adulto, revisita a infância, a vocação de compositor e o amor pela Mocidade Independente.",
+  "tese_ensaio": [
+    "O samba personifica o Tempo e o trata como interlocutor de uma história que começa com os pés descalços de um menino. O passado não é bloco encerrado: uma pequena semente de verso faz nascer a poesia e acompanha a formação do narrador.",
+    "A Mocidade ocupa o centro dessa memória como lugar de passagem e identidade. O ponteiro que se gostaria de fazer voltar expressa saudade, mas a letra não se rende à nostalgia: seguir caminhando é aceitar as viradas da vida e manter aberto o desejo de reencontrar o mestre na avenida.",
+    "Na parte final, a voz reconhece que já não caminha tão depressa, mas conclui que nunca é tarde para sonhar. Trilhos e estrela convertem o amor pela escola em orientação para o futuro; o tempo não pode ser revertido, porém pode ser cantado."
+  ],
+  "bastidores": "A ficha da Galeria do Samba credita a composição a Jefinho Rodrigues, Diego Nicolau, Marquinho Índio, Jonas Marques, Richard Valença, Roni Pit'Stop, Orlando Ambrosio e Cabeça do Ajax. O intérprete indicado é Wander Pires.",
+  "na_avenida": [
+    "Na tabela de resultados da Galeria do Samba, Mocidade Independente de Padre Miguel ficou em 6º lugar, com 269 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O menino e o Tempo",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 2,
+      "titulo": "A flor da idade",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 3,
+      "titulo": "Caminhar e voltar",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 4,
+      "titulo": "Composição e identidade",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 5,
+      "titulo": "Amor que guia",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A composição estrutura a memória como conversa com o Tempo, alternando reminiscência e refrão de avanço. Ponteiro, caminhar e trilhos formam uma rede de movimento, enquanto “relicário da memória” dá a esse percurso um lugar de guarda. “Mocidade” funciona em dois planos: nome da escola e promessa juvenil que persiste. O efeito final não é voltar à infância, mas seguir adiante com a memória preservada.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Mocidade Independente de Padre Miguel, 2019)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/mocidade-independente-de-padre-miguel/2019/"
+    },
+    {
+      "label": "Resultado do Grupo Especial de 2019 — Galeria do Samba",
+      "url": "https://galeriadosamba.com.br/carnaval/2019/resultado/"
+    },
+    {
+      "label": "Críticas de sambas-enredo de 2019 — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2019claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Movimento 1 — O menino e o Tempo",
+      "linhas": [
+        "Olha lá, menino tempo",
+        "Tenho tanto pra contar",
+        "Era eu, guri pequeno",
+        "Pés descalços, meu lugar",
+        "Quando um \"toco\" de verso (ôôô)",
+        "Semeou a poesia (ê láiá)"
+      ]
+    },
+    {
+      "label": "Movimento 2 — A flor da idade",
+      "linhas": [
+        "Eu colhi a flor da idade",
+        "Vi na minha Mocidade",
+        "O raiar de um novo dia"
+      ]
+    },
+    {
+      "label": "Movimento 3 — Caminhar e voltar",
+      "linhas": [
+        "Baila no vento, deixa o tempo marcar",
+        "Nas viradas dessa vida",
+        "Vou seguir meu caminhar",
+        "Ah! Quem me dera o ponteiro voltar",
+        "E reencontrar o mestre na avenida"
+      ]
+    },
+    {
+      "label": "Movimento 4 — Composição e identidade",
+      "linhas": [
+        "Desmedido coração",
+        "No contratempo dessa ilusão",
+        "Ora machuca, ora \"cura dor\"",
+        "Do meu destino, compositor",
+        "Tempo que faz a vida virar saudade",
+        "Guarda minha identidade",
+        "Independente relicário da memória",
+        "Padre Miguel, o teu guri já não caminha tão depressa",
+        "Mas nunca é tarde pra sonhar",
+        "Vamos lá, a hora é essa!"
+      ]
+    },
+    {
+      "label": "Movimento 5 — Amor que guia",
+      "linhas": [
+        "Senhor da razão, a luz que me guia",
+        "Nos trilhos da vida escolhi amar",
+        "Estrela maior, paixão que inebria",
+        "Eu conto o tempo pra te ver passar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "menino tempo",
+      "categoria": "poetica",
+      "titulo": "O interlocutor que mede uma vida",
+      "texto": [
+        "“Menino Tempo” aproxima infância e passagem dos anos. O narrador conversa com o tempo como quem encontra um antigo companheiro."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a02",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Pés descalços, meu lugar",
+      "categoria": "poetica",
+      "titulo": "A origem lembrada pelo corpo",
+      "texto": [
+        "Os pés descalços dão uma imagem física da infância e do pertencimento. “Meu lugar” marca intimidade, sem precisar indicar um endereço específico."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "um \"toco\" de verso",
+      "categoria": "poetica",
+      "titulo": "A poesia começa pequena",
+      "texto": [
+        "“Toco” sugere um fragmento ou broto, não uma obra completa. A imagem da semente transforma o primeiro verso em início de uma vocação."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a04",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Semeou a poesia",
+      "categoria": "poetica",
+      "titulo": "Uma imagem de cultivo",
+      "texto": [
+        "O verbo semear liga criação poética ao tempo de crescimento. A poesia não surge pronta; amadurece junto com o menino."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a05",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "colhi a flor da idade",
+      "categoria": "poetica",
+      "titulo": "A juventude como colheita",
+      "texto": [
+        "“Flor da idade” é expressão para juventude e torna-se algo colhido pelo narrador. A metáfora se encaixa no campo de sementes e flores da estrofe."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a06",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "na minha Mocidade",
+      "categoria": "escola",
+      "titulo": "Escola e idade no mesmo nome",
+      "texto": [
+        "“Mocidade” nomeia a agremiação e também a juventude do narrador. A experiência pessoal floresce dentro da história da escola."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a07",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "o ponteiro voltar",
+      "categoria": "poetica",
+      "titulo": "Saudade sem máquina do tempo",
+      "texto": [
+        "O ponteiro materializa o desejo de rever o passado. É anseio, não promessa de retorno: o refrão escolhe seguir caminhando."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a08",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "reencontrar o mestre na avenida",
+      "categoria": "escola",
+      "titulo": "A lembrança do mestre",
+      "texto": [
+        "O verso convoca uma figura de mestre ligada à memória da avenida, mas não fornece seu nome. O reencontro é desejo de continuidade entre gerações."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a09",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Ora machuca, ora \"cura dor\"",
+      "categoria": "poetica",
+      "titulo": "O tempo como experiência ambivalente",
+      "texto": [
+        "A expressão coloquial faz a lembrança oscilar entre ferida e remédio. O tempo não apaga tudo: às vezes machuca, às vezes permite reorganizar a experiência."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a10",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "destino, compositor",
+      "categoria": "poetica",
+      "titulo": "A composição como destino assumido",
+      "texto": [
+        "A vírgula abre uma leitura dupla: o narrador vê o compositor como destino e também nomeia quem o é. A criação musical integra sua identidade."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a11",
+      "secao_idx": 3,
+      "linha_idx": 6,
+      "match": "relicário da memória",
+      "categoria": "escola",
+      "titulo": "A escola como lugar de guarda",
+      "texto": [
+        "Relicário guarda algo precioso. Aplicada à escola, a imagem transforma a Mocidade em espaço de preservação de lembranças."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a12",
+      "secao_idx": 3,
+      "linha_idx": 8,
+      "match": "nunca é tarde pra sonhar",
+      "categoria": "poetica",
+      "titulo": "O presente ainda abre futuro",
+      "texto": [
+        "Depois de reconhecer o corpo mais lento, a letra evita tratar envelhecimento como encerramento. Sonhar continua sendo ação possível."
+      ]
+    },
+    {
+      "id": "mocidade-independente-de-padre-miguel-2019-a13",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "Nos trilhos da vida escolhi amar",
+      "categoria": "poetica",
+      "titulo": "Amor como escolha e direção",
+      "texto": [
+        "Os trilhos retomam a imagem de caminho. Amar não surge como acaso: o verbo “escolhi” atribui agência ao narrador."
+      ]
+    }
+  ]
+}

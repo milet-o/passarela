@@ -1,0 +1,277 @@
+{
+  "id": "imperatriz-leopoldinense-2022",
+  "status": "anotado",
+  "compositores_full": "Gabriel Melo",
+  "subtitulo_editorial": "A memória de Arlindo Rodrigues como reencontro da Imperatriz com sua própria história",
+  "resumo_curto": "De volta ao Grupo Especial, a Imperatriz Leopoldinense homenageou o carnavalesco Arlindo Rodrigues, figura central de sua trajetória. Abriu a primeira noite, na sexta-feira, 22 de abril de 2022, e encerrou o carnaval em 10º lugar, com 266,9 pontos.",
+  "narrador": "Uma voz de lembrança em primeira pessoa dá tom íntimo à homenagem, aproximando a trajetória de Arlindo Rodrigues da memória da escola. A leitura se apoia na avaliação crítica do samba e não pressupõe que o narrador seja literalmente o carnavalesco.",
+  "tese_ensaio": [
+    "A Imperatriz escolheu a memória como caminho de retorno à elite. Após vencer a Série A de 2020, voltou ao Grupo Especial com um enredo dedicado a Arlindo Rodrigues, carnavalesco responsável por dois dos primeiros títulos da escola. A homenagem, conduzida por Rosa Magalhães em seu retorno à agremiação, situou uma história individual dentro da identidade visual e afetiva de Ramos.",
+    "A narrativa não se limita à biografia: ela articula o legado de Arlindo à história do carnaval e a referências musicais associadas aos trabalhos do homenageado, entre elas Dalva de Oliveira e Lamartine Babo, como registra a crítica de Bruno Malta. O samba de Gabriel Melo assume um registro memorial, cuja força depende de converter lembranças e alusões em uma linha narrativa coesa.",
+    "Essa ambição dividiu a recepção crítica. Marco Maciel percebeu passagens delicadas e um desenho de homenagem afetuoso, enquanto Cláudio Carvalho apontou a sensação de colagem de referências e João Marcos considerou a melodia pesada para a leveza pretendida. A tensão entre memória abrangente e fluidez ajuda a explicar o caráter do samba, sem diminuir o valor simbólico do reencontro da Imperatriz com Arlindo."
+  ],
+  "bastidores": "Rosa Magalhães voltou à Imperatriz Leopoldinense para assinar o enredo, depois de uma passagem anterior de grande sucesso pela escola. Arlindo Rodrigues, homenageado, morreu em 1987; a agremiação havia retornado ao Grupo Especial após conquistar a Série A de 2020. Gabriel Melo assinou sozinho o samba-enredo. A ficha local registra Arthur Franco e Bruno Ribas como intérpretes, Iza como rainha de bateria e Rafaela Teodoro e Thiaguinho Mendonça como primeiro casal.",
+  "na_avenida": [
+    "A Imperatriz abriu os desfiles do Grupo Especial na sexta-feira, 22 de abril de 2022. Terminou em 10º lugar, com 266,9 pontos. O resultado marcou seu retorno à divisão principal, mas não há, nas fontes consultadas, base suficiente para atribuir a colocação a um problema específico de apresentação."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — Memória de Arlindo",
+      "resumo": "A homenagem apresenta Arlindo Rodrigues como referência para a Imperatriz e para o carnaval, situando o desfile como um retorno da escola à própria memória."
+    },
+    {
+      "numero": 2,
+      "titulo": "Trajetória e criação carnavalesca",
+      "resumo": "O percurso do homenageado é tratado por meio de seu legado artístico e das lembranças ligadas a trabalhos que marcaram a história da escola."
+    },
+    {
+      "numero": 3,
+      "titulo": "Ecos musicais e afetivos",
+      "resumo": "Dalva de Oliveira e Lamartine Babo aparecem como referências relacionadas à obra de Arlindo, ampliando a homenagem para além de uma cronologia biográfica."
+    },
+    {
+      "numero": 4,
+      "titulo": "Imperatriz — Continuidade do legado",
+      "resumo": "O fechamento concentra o tributo na permanência da memória de Arlindo na agremiação e na retomada da Imperatriz no Grupo Especial."
+    }
+  ],
+  "analise_samba": "A crítica de Marco Maciel encontrou no samba de Gabriel Melo um tom de lembrança e soluções melódicas pontualmente expressivas. Cláudio Carvalho, por outro lado, avaliou que a sucessão de referências podia soar como uma colagem, enquanto João Marcos julgou que a melodia alongada e dramática não encontrava sempre a leveza sugerida pelo tema. As leituras convergem na percepção de que a homenagem é emocionalmente central, mas divergem sobre a capacidade do samba de organizá-la com concisão e movimento.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e resultado — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/2022/"
+    },
+    {
+      "label": "Resultado do Carnaval 2022 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2022/resultado/"
+    },
+    {
+      "label": "Resultados do Carnaval do Rio de Janeiro em 2022 — Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2022"
+    },
+    {
+      "label": "Crítica da safra 2022 — Marco Maciel, Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022maciel"
+    },
+    {
+      "label": "Crítica da safra 2022 — Cláudio Carvalho, Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022claudio"
+    },
+    {
+      "label": "Crítica da safra 2022 — João Marcos, Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022joao"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "Primeira parte — O menino e o destino de Arlindo",
+      "linhas": [
+        "Eu ainda era menino",
+        "À luz de um nobre destino",
+        "O dom de tocar corações",
+        "E você era menina, suspirando poesias",
+        "Entre versos e estações",
+        "Quando a mão do grande professor",
+        "Nosso caminho em ouro enfeitou",
+        "Fui da ribalta à avenida",
+        "Você tão linda, foi cenário de amor (lá lá lá lauê)",
+        "Fiz da orquestra da folia, manequim das fantasias",
+        "Que João noutro tempo rasgou"
+      ]
+    },
+    {
+      "label": "Memória de enredos — Chica, Zumbi e as escolas",
+      "linhas": [
+        "Pega na saia rendada, pra ver o que vi",
+        "Espelho da raça encarnada... Chica e Zumbi!",
+        "E descobrir novos Brasis na identidade",
+        "Canta Salgueiro! Ó... Salve a Mocidade!"
+      ]
+    },
+    {
+      "label": "Dalva, Lamartine e o palco",
+      "linhas": [
+        "Lembro que o Imperador",
+        "Me levou pra ser rei em sua Assíria",
+        "Amanheceu e nós dois",
+        "Fomos uma só voz no altar da Bahia",
+        "Brilhei... Nesse palco iluminado",
+        "Dancei... Sabiá cantou meu apogeu",
+        "Numa derradeira serenata"
+      ]
+    },
+    {
+      "label": "Refrão — O reencontro com a Imperatriz",
+      "linhas": [
+        "Sonhei com Dalva e fui morar com Deus"
+      ]
+    },
+    {
+      "label": "Saudade e legado",
+      "linhas": [
+        "Seu samba nascendo do morro",
+        "Ecoa do povo e ressoa no céu",
+        "Desperto em seus braços de novo",
+        "No mais belo traço da flor do papel",
+        "Se a saudade é certeza",
+        "Um dia tristeza será cicatriz",
+        "Eterna seja, amada Imperatriz!"
+      ]
+    },
+    {
+      "label": "Refrão final — O manto e a promessa",
+      "linhas": [
+        "Vem me encantar, volta pra seu lugar!",
+        "Seu manto é meu bem querer",
+        "E lá do alto o pai maior mandou dizer",
+        "Quem viveu pra te amar seguirá com você!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "imp22-arlin",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Eu ainda era menino",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A voz de Arlindo Rodrigues",
+      "texto": [
+        "A sinopse de Rosa Magalhães apresenta o homenageado como um jovem que entrou para o Theatro Municipal e encontrou no carnaval uma vocação. A primeira pessoa do samba encena essa trajetória de Arlindo Rodrigues."
+      ],
+      "glossario_id": "arlindo-rodrigues"
+    },
+    {
+      "id": "imp22-professor",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "grande professor",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Fernando Pamplona, mestre e parceiro",
+      "texto": [
+        "A sinopse relata que Fernando Pamplona acolheu Arlindo no trabalho de cenografia e o levou ao Salgueiro. “Grande professor” resume essa relação de aprendizado e parceria."
+      ],
+      "glossario_id": "fernando-pamplona"
+    },
+    {
+      "id": "imp22-ribalta",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "da ribalta à avenida",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Do teatro ao desfile",
+      "texto": [
+        "Ribalta é a linha de luz diante do palco teatral. O verso condensa a passagem de Arlindo do teatro para a avenida, aproximando cenografia, fantasia e espetáculo carnavalesco."
+      ],
+      "glossario_id": "ribalta"
+    },
+    {
+      "id": "imp22-joao",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "João noutro tempo rasgou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "João Jorge Trinta na trajetória de Arlindo",
+      "texto": [
+        "A sinopse identifica João Jorge Trinta como aderecista na equipe de Arlindo antes de se tornar carnavalesco. O verso evoca essa convivência e a circulação de ideias entre gerações."
+      ],
+      "glossario_id": "joaozinho-trinta"
+    },
+    {
+      "id": "imp22-chica",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Chica e Zumbi",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Enredos negros que marcaram a obra de Arlindo",
+      "texto": [
+        "A sinopse cita os desfiles sobre Zumbi dos Palmares e Chica da Silva entre os temas de Arlindo que deram destaque a histórias negras pouco presentes nos livros escolares."
+      ],
+      "glossario_id": "chica-da-silva"
+    },
+    {
+      "id": "imp22-escolas",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Canta Salgueiro! Ó... Salve a Mocidade!",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Duas escolas na memória do carnavalesco",
+      "texto": [
+        "Arlindo trabalhou no Salgueiro com Fernando Pamplona e depois assinou desfiles da Mocidade, incluindo o campeonato de 1979. O verso resume essa travessia entre agremiações."
+      ],
+      "glossario_id": "arlindo-rodrigues"
+    },
+    {
+      "id": "imp22-assiria",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "ser rei em sua Assíria",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A imagem de realeza e cenografia",
+      "texto": [
+        "A Assíria aparece como cenário de uma lembrança de desfile. A documentação consultada não identifica com segurança a alegoria específica; a nota preserva a imagem sem inventar uma atribuição."
+      ]
+    },
+    {
+      "id": "imp22-bahia",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "altar da Bahia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A Bahia no repertório de Arlindo",
+      "texto": [
+        "A sinopse destaca a presença da Bahia e de temas nacionais na obra do carnavalesco. O “altar” transforma essa referência cultural em imagem de celebração e pertencimento."
+      ],
+      "glossario_id": "bahia-carnaval"
+    },
+    {
+      "id": "imp22-sabia",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Sabiá cantou meu apogeu",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "“Onde canta o Sabiá”, de 1982",
+      "texto": [
+        "A sinopse liga Arlindo à inspiração de “Onde canta o Sabiá”, desfile da Imperatriz em 1982 influenciado pela Canção do Exílio. O pássaro torna-se sinal de memória da obra do carnavalesco."
+      ],
+      "glossario_id": "onde-canta-o-sabia"
+    },
+    {
+      "id": "imp22-dalva",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Sonhei com Dalva",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A estrela Dalva no último ciclo de Arlindo",
+      "texto": [
+        "Dalva de Oliveira é lembrada no título do enredo e no espetáculo “Dalva”, que, segundo a sinopse, lotava o Teatro João Caetano durante o período em que Arlindo voltou a criar para a Imperatriz."
+      ],
+      "glossario_id": "dalva-de-oliveira"
+    },
+    {
+      "id": "imp22-manto",
+      "secao_idx": 5,
+      "linha_idx": 1,
+      "match": "Seu manto é meu bem querer",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O manto como pavilhão e afeto",
+      "texto": [
+        "O manto é a imagem afetiva da escola e de seu pavilhão. No fechamento, o narrador associa a memória de Arlindo à continuidade da Imperatriz e de sua comunidade."
+      ],
+      "glossario_id": "pavilhao"
+    }
+  ]
+}

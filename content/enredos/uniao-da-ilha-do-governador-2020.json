@@ -1,0 +1,263 @@
+{
+  "id": "uniao-da-ilha-do-governador-2020",
+  "status": "anotado",
+  "compositores_full": "Marcio André, Marcio André Filho, Rafael Prates, J Alves, Daniel e Marinho",
+  "subtitulo_editorial": "A Ilha dá voz a quem atravessa becos, trabalha e ainda espera justiça",
+  "resumo_curto": "“Nas encruzilhadas da vida… Salve-se quem puder!” personifica a comunidade como mãe que fala pelos filhos. O samba aborda trabalho, violência e desigualdade, mas reserva espaço para a festa e para a esperança de um novo amanhã. No resultado do Grupo Especial de 2020, ficou em 13º lugar, com 264,2 pontos.",
+  "narrador": "A própria Ilha, em voz materna, fala por pessoas que acordam cedo, trabalham e enfrentam discursos oportunistas e violência; imagina a comunidade celebrando em liberdade.",
+  "tese_ensaio": [
+    "A União da Ilha toma para si a voz de uma mãe que observa os filhos saírem para trabalhar antes do sol nascer. A personificação torna audível a vida nos becos e vielas e reúne experiências diversas sob uma mesma preocupação: a dignidade de quem costuma permanecer invisível.",
+    "A letra evita uma divisão simples entre culpados e inocentes. Chumbo trocado, nó na garganta e discurso oportunista descrevem medo e manipulação sem atribuir responsabilidade a um grupo único. A crítica aponta para estruturas de ganância e hipocrisia que produzem miséria e fome.",
+    "Quando o morro desce o asfalto, a imagem inverte a direção habitual e abre uma possibilidade de encontro e reivindicação. A comunidade conquista seu dia de festa e projeta um novo amanhã como direito à paz, à infância e à felicidade."
+  ],
+  "bastidores": "A ficha de 2020 registra Marcio André, Marcio André Filho, Rafael Prates, J Alves, Daniel e Marinho como compositores e Acraílson Forde (Ito Melodia) como intérprete. Carlos Fonseca descreve o samba como composição de melodia intensa e letra bem construída, destacando a caminhada e o desejo de recuperação da escola. A leitura privilegia o narrador materno e a passagem do medo à celebração.",
+  "na_avenida": [
+    "A classificação da Galeria do Samba coloca União da Ilha do Governador em 13º lugar no Grupo Especial de 2020, com 264,2 pontos.",
+    "A ficha da obra identifica Acraílson Forde (Ito Melodia) como intérprete. Não se acrescentam detalhes de pista sem confirmação nos registros consultados."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A voz da Ilha",
+      "resumo": "A escola assume uma voz materna para tornar audível a vida cotidiana nos becos."
+    },
+    {
+      "numero": 2,
+      "titulo": "Violência e desigualdade",
+      "resumo": "A letra expõe medo, fome e discursos oportunistas sem simplificar a divisão entre vítimas e culpados."
+    },
+    {
+      "numero": 3,
+      "titulo": "O morro ocupa a cidade",
+      "resumo": "A comunidade conquista espaço para um dia de festa e projeta um amanhã de liberdade."
+    }
+  ],
+  "analise_samba": "Carlos Fonseca descreve o samba como composição de melodia intensa e letra bem construída, destacando a caminhada e o desejo de recuperação da escola. A leitura privilegia o narrador materno e a passagem do medo à celebração. A segmentação editorial acompanha as mudanças da letra, sem pretender reproduzir uma setorização oficial.",
+  "fontes": [
+    {
+      "label": "Letra e ficha — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/uniao-da-ilha-do-governador/2020/"
+    },
+    {
+      "label": "Resultado do Grupo Especial 2020 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Carlos Fonseca)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020carlos"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Marco Maciel)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "A Ilha e a vida invisível",
+      "linhas": [
+        "Senhor, eu sou a Ilha",
+        "E no meu ventre essa verdade que impera",
+        "Que é invisível entre becos e vielas",
+        "De quem desperta pra viver a mesma ilusão",
+        "E vai trabalhar"
+      ]
+    },
+    {
+      "label": "A mãe e os filhos",
+      "linhas": [
+        "Antes do Sol levantar de novo",
+        "A voz do rancor não cala meu povo não",
+        "Sou mãe; dignidade é meu destino",
+        "Rogo em prece meus meninos",
+        "Ao longe alguém ouviu",
+        "Meus filhos são filhos dessa mãe gentil"
+      ]
+    },
+    {
+      "label": "Culpados, inocentes e violência",
+      "linhas": [
+        "Inocentes, culpados, são todos irmãos",
+        "Esse nó na garganta vou desabafar",
+        "O chumbo trocado, o lenço na mão",
+        "Nessa terra de Deus dará"
+      ]
+    },
+    {
+      "label": "O discurso oportunista",
+      "linhas": [
+        "Eu sei o seu discurso oportunista",
+        "É a ganância, hipocrisia",
+        "O seu abraço é minha dor (seu doutor)",
+        "Eu sei que todo mal que vem do homem",
+        "Traz a miséria e causa fome"
+      ]
+    },
+    {
+      "label": "O morro desce o asfalto e a comunidade",
+      "linhas": [
+        "Será justiça de quem esperou",
+        "O morro desce o asfalto e dessa vez",
+        "Esquece a tristeza agora",
+        "É hoje, o dia da comunidade",
+        "Um novo amanhã",
+        "Num canto de liberdade"
+      ]
+    },
+    {
+      "label": "A riqueza da comunidade",
+      "linhas": [
+        "A nossa riqueza e ser feliz",
+        "Por todos os cantos do país",
+        "Na paz da criança, o amor da mulher",
+        "De gente humilde que pede com fé"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "unia20-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "eu sou a Ilha",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A agremiação assume a voz",
+      "texto": [
+        "A Ilha fala em primeira pessoa e se apresenta como território que conhece a vida dos becos. É uma voz coletiva, não a afirmação de que a escola fale literalmente por todos."
+      ]
+    },
+    {
+      "id": "unia20-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "invisível entre becos e vielas",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A vida que quase não aparece",
+      "texto": [
+        "O verso descreve pessoas invisíveis apesar de sustentarem a rotina da cidade. A letra transforma essa invisibilidade em ponto de partida para denúncia."
+      ]
+    },
+    {
+      "id": "unia20-03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "vai trabalhar",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O cotidiano antes do amanhecer",
+      "texto": [
+        "A frase curta fecha a estrofe com uma rotina de trabalho que se repete; o sol ainda não nasceu e os moradores já atravessam a cidade."
+      ]
+    },
+    {
+      "id": "unia20-04",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Sou mãe; dignidade",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A Ilha como mãe protetora",
+      "texto": [
+        "A voz materna promete dignidade aos filhos, dando forma afetiva a uma reivindicação política."
+      ]
+    },
+    {
+      "id": "unia20-05",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "filhos dessa mãe gentil",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Uma alusão à pátria e à maternidade",
+      "texto": [
+        "A frase ecoa a “mãe gentil” do Hino Nacional e a desloca para a voz da Ilha, perguntando se o país acolhe de fato todos os seus filhos."
+      ]
+    },
+    {
+      "id": "unia20-06",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Inocentes, culpados",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A humanidade diante da violência",
+      "texto": [
+        "A letra recusa uma resposta simplista e reconhece laços entre pessoas classificadas como culpadas ou inocentes; não absolve crimes, pede compreensão sem desumanização."
+      ]
+    },
+    {
+      "id": "unia20-07",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "chumbo trocado",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A escalada da violência",
+      "texto": [
+        "“Chumbo trocado” sugere violência recíproca e um ciclo que alimenta novas perdas; o nó na garganta e o lenço dão à cena dimensão de luto."
+      ]
+    },
+    {
+      "id": "unia20-08",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "discurso oportunista",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A crítica à retórica política",
+      "texto": [
+        "O narrador identifica discursos que se aproveitam da vulnerabilidade, sem nomear partido ou pessoa."
+      ]
+    },
+    {
+      "id": "unia20-09",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "miséria e causa fome",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A fome como consequência social",
+      "texto": [
+        "A composição liga o mal produzido pelos homens à miséria e à fome, não a uma fatalidade natural."
+      ]
+    },
+    {
+      "id": "unia20-10",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "O morro desce o asfalto",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A inversão do caminho cotidiano",
+      "texto": [
+        "A imagem inverte o movimento de trabalhadores que deixam o morro para chegar ao asfalto; agora a comunidade ocupa a cidade para reivindicar justiça."
+      ]
+    },
+    {
+      "id": "unia20-11",
+      "secao_idx": 4,
+      "linha_idx": 3,
+      "match": "dia da comunidade",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A celebração como direito coletivo",
+      "texto": [
+        "O dia da comunidade é tempo de encontro e alegria que pertence a quem vive o território, não apenas a quem o visita."
+      ]
+    },
+    {
+      "id": "unia20-12",
+      "secao_idx": 4,
+      "linha_idx": 5,
+      "match": "canto de liberdade",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A liberdade como horizonte cantado",
+      "texto": [
+        "O canto projeta um amanhã em que a comunidade pode falar sem medo. A esperança fecha a travessia como desejo ainda por realizar."
+      ]
+    }
+  ]
+}

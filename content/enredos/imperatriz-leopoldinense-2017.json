@@ -1,0 +1,234 @@
+{
+  "id": "imperatriz-leopoldinense-2017",
+  "status": "anotado",
+  "compositores_full": "Moisés Santiago, Adriano Ganso, Jorge do Finge e Aldir Senna",
+  "subtitulo_editorial": "O Xingu fala em primeira pessoa contra a cobiça e afirma território, memória e preservação",
+  "resumo_curto": "A Imperatriz apresenta o Xingu como território de vida e memória e faz da letra um clamor contra a tomada das terras e a destruição ambiental. A escola ficou em sétimo lugar, com 268,5 pontos, conforme a apuração da Galeria.",
+  "narrador": "Uma voz indígena coletiva que denuncia a invasão, reivindica ancestralidade e convoca a defesa do território.",
+  "tese_ensaio": [
+    "A abertura cria um Xingu de rituais, sons e vida que brota. Kuarup, flautas e maracás apresentam uma cultura viva, mas não representam todos os povos da região: a diversidade indígena não cabe num único quadro carnavalesco.",
+    "A ruptura vem quando o “belo monstro” rouba terras, devora matas e seca rios. A personificação da cobiça transforma devastação ambiental em conflito político. Ao assumir a primeira pessoa, a voz reivindica presença e autoridade sobre o território.",
+    "Raoni surge como mestre de resistência e a memória torna-se razão de viver. O encerramento troca o lamento por um chamado à preservação, fazendo da Imperatriz uma caixa de ressonância para o clamor anunciado no título."
+  ],
+  "bastidores": "A ficha da Galeria identifica Cahê Rodrigues como carnavalesco e Marta Queiroz e Cláudio Vieira na autoria do enredo. O samba é de Moisés Santiago, Adriano Ganso, Jorge do Finge e Aldir Senna, com interpretação de Arthur Franco. Carlos Fonseca elogia a melodia, mas não se entusiasma com a versão gravada; é crítica do álbum, não dado do desfile.",
+  "na_avenida": [
+    "A Imperatriz foi a terceira escola no domingo, 26 de fevereiro de 2017, segundo sua ficha na Galeria.",
+    "A página de resultados registra a escola em sétimo lugar, com 268,5 pontos."
+  ],
+  "analise_samba": "O samba contrasta a harmonia inicial da floresta com a denúncia de invasão, rios secos e destruição. Carlos Fonseca considera a melodia bonita, embora não se entusiasme com a gravação. A voz coletiva transforma a dor em convocação à preservação.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Xingu: território e ritual",
+      "linhas": [
+        "Brilhou... a coroa na luz do luar!",
+        "nos troncos a eternidade... a reza e a magia do pajé!",
+        "na aldeia com flautas e maracás",
+        "Kuarup é festa, louvor em rituais",
+        "na floresta... harmonia, a vida a brotar",
+        "sinfonia de cores e cantos no ar",
+        "o paraíso fez aqui o seu lugar",
+        "jardim sagrado o caraíba descobriu",
+        "sangra o coração do meu Brasil",
+        "o belo monstro rouba as terras dos seus filhos",
+        "devora as matas e seca os rios",
+        "tanta riqueza que a cobiça destruiu"
+      ]
+    },
+    {
+      "label": "Refrão — A voz indígena",
+      "linhas": [
+        "Sou o filho esquecido do mundo",
+        "minha cor é vermelha de dor",
+        "o meu canto é bravo e forte",
+        "mas é hino de paz e amor"
+      ]
+    },
+    {
+      "label": "A continuidade de um povo",
+      "linhas": [
+        "Sou guerreiro imortal derradeiro",
+        "deste chão o senhor verdadeiro",
+        "semente eu sou a primeira",
+        "da pura alma brasileira"
+      ]
+    },
+    {
+      "label": "Raoni e resistência",
+      "linhas": [
+        "Jamais se curvar, lutar e aprender",
+        "escuta menino, Raoni ensinou",
+        "liberdade é o nosso destino",
+        "memória sagrada, razão de viver",
+        "\"andar aonde ninguém andou\"",
+        "\"chegar aonde ninguém chegou\"",
+        "lembrar a coragem e o amor dos irmãos",
+        "e outros heróis guardiões",
+        "aventuras de fé e paixão",
+        "o sonho de integrar uma nação",
+        "kararaô... kararaô... o índio luta pela sua terra",
+        "da Imperatriz vem o seu grito de guerra!"
+      ]
+    },
+    {
+      "label": "Refrão — Preservar o Xingu",
+      "linhas": [
+        "Salve o verde do Xingu... a esperança",
+        "a semente do amanhã... herança",
+        "o clamor da natureza",
+        "a nossa voz vai ecoar... preservar!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "imp17-01",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Kuarup é festa",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Kuarup, rito de memória",
+      "texto": [
+        "Kuarup é ritual de homenagem aos mortos praticado por povos do Alto Xingu, com variações entre comunidades."
+      ],
+      "glossario_id": "kuarup"
+    },
+    {
+      "id": "imp17-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "maracás",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "O maracá",
+      "texto": [
+        "Maracá é instrumento de chocalho presente em diversas culturas indígenas das Américas; a letra o associa à sonoridade ritual."
+      ],
+      "glossario_id": "maraca"
+    },
+    {
+      "id": "imp17-03",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "o caraíba descobriu",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A perspectiva indígena",
+      "texto": [
+        "“Caraíba” aparece como nome dado ao estrangeiro/branco em diferentes contextos indígenas. O verbo “descobriu” é lido criticamente: o território já era habitado."
+      ]
+    },
+    {
+      "id": "imp17-04",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "sangra o coração do meu Brasil",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A ferida nacional",
+      "texto": [
+        "A violência contra o território torna-se ferida do país. A metáfora amplia o conflito sem identificar um episódio único."
+      ]
+    },
+    {
+      "id": "imp17-05",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "belo monstro rouba as terras",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A ameaça que toma o território",
+      "texto": [
+        "O “monstro” personifica a cobiça e a invasão descritas pela própria letra, não um agente histórico específico."
+      ]
+    },
+    {
+      "id": "imp17-06",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "minha cor é vermelha de dor",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Dor na voz coletiva",
+      "texto": [
+        "A cor vermelha pode ser ouvida como marca de ferida e resistência no eu lírico indígena."
+      ]
+    },
+    {
+      "id": "imp17-07",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "semente eu sou a primeira",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Reivindicação de anterioridade",
+      "texto": [
+        "A semente “primeira” afirma a presença indígena como origem da história do país e contrasta com a ideia colonial de território vazio."
+      ]
+    },
+    {
+      "id": "imp17-08",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "Raoni ensinou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Raoni como voz de defesa",
+      "texto": [
+        "Raoni Metuktire, liderança do povo Mebêngôkre (Kayapó), é conhecido por sua atuação em defesa dos povos indígenas e da floresta."
+      ],
+      "glossario_id": "raoni"
+    },
+    {
+      "id": "imp17-09",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "andar aonde ninguém andou",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Memória de outros cantos",
+      "texto": [
+        "A citação funciona como chamado à coragem. A letra não indica a origem da frase, por isso não se atribui autor."
+      ]
+    },
+    {
+      "id": "imp17-10",
+      "secao_idx": 3,
+      "linha_idx": 10,
+      "match": "kararaô",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O grito do refrão",
+      "texto": [
+        "“Kararaô” é mantido como palavra de chamada e grito de guerra. Sem tradução segura nas fontes consultadas, preserva-se seu uso vocal."
+      ]
+    },
+    {
+      "id": "imp17-11",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "verde do Xingu",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Xingu: território e floresta",
+      "texto": [
+        "Xingu designa região e bacia amazônica, além de povos e culturas diversos. O samba associa seu verde à defesa ambiental e territorial."
+      ],
+      "glossario_id": "xingu"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "paraiso-do-tuiuti-2019",
+  "status": "anotado",
+  "compositores_full": "Moacyr Luz, Cláudio Russo, Dona Zezé, Jurandir e Aníbal",
+  "subtitulo_editorial": "Bode Ioiô vira protagonista de uma sátira sobre a pátria",
+  "resumo_curto": "O Paraíso do Tuiuti narra, em tom de cantoria popular, a trajetória de um bode nordestino convertido em figura simbólica da política e cultura cearense. A escola ficou em 8º lugar em 2019, com 268,5 pontos.",
+  "narrador": "Um cantador de feira apresenta o Bode, atravessa imagens de seca, boemia e política e canta o Ceará como escolha de pertencimento.",
+  "tese_ensaio": [
+    "A abertura define o tom: a pátria foi “vendida” num palanque e deixa marcas de ferro, lodo e mordaça. Em vez de seguir um governante convencional, a letra apresenta um bode vindo do interior como protagonista capaz de expor desigualdade e farsa política.",
+    "A narrativa combina memória do Ceará — sertão, Fortaleza, Dragão do Mar e Iracema — com uma estética de cantoria. Viola, verso, boemia e mafuás deslocam o centro da história para os espaços de rua e feira. O humor não apaga fome e seca; faz da sátira um modo de narrá-las.",
+    "Quando o bode aparece aclamado vencedor, a letra brinca com a ideia de salvador da pátria e com a distância entre resultado e responsabilidade. O final assume o Ceará como escolha do Tuiuti e transforma o animal em emblema de representação."
+  ],
+  "bastidores": "A ficha da Galeria do Samba credita a composição a Moacyr Luz, Cláudio Russo, Dona Zezé, Jurandir e Aníbal. O intérprete indicado é Celsinho Moddy.",
+  "na_avenida": [
+    "Na tabela de resultados da Galeria do Samba, Paraíso do Tuiuti ficou em 8º lugar, com 268.5 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A pátria no palanque",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 2,
+      "titulo": "Sertão, Fortaleza e boemia",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 3,
+      "titulo": "O salvador da pátria",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 4,
+      "titulo": "Aclamação e ironia",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 5,
+      "titulo": "Tuiuti e Ceará",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A narrativa alterna submissão e refrões de cantoria que dão ao Bode uma presença crescente. O personagem condensa humor político, memória local e a figura do retirante; “salvador da pátria” fica suspenso entre celebração e ironia. O refrão final troca a escala nacional pela escolha do Ceará. Viola, verso e oralidade sugerem a forma de cordel sem reduzi-la a um rótulo.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Paraíso do Tuiuti, 2019)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/paraiso-do-tuiuti/2019/"
+    },
+    {
+      "label": "Resultado do Grupo Especial de 2019 — Galeria do Samba",
+      "url": "https://galeriadosamba.com.br/carnaval/2019/resultado/"
+    },
+    {
+      "label": "Críticas de sambas-enredo de 2019 — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2019claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Movimento 1 — A pátria no palanque",
+      "linhas": [
+        "Vendeu-se o Brasil num palanque da praça",
+        "E ao homem serviu ferro, lodo e mordaça…",
+        "Vendeu-se o Brasil do sertão até o mangue",
+        "E o homem servil verteu lágrimas de sangue",
+        "Do nada um Bode vindo lá do interior",
+        "Destino pobre, nordestino sonhador",
+        "Vazou da fome, retirante ao Deus dará",
+        "Soprou as chamas do dragão do mar",
+        "Passava o dia ruminando poesia",
+        "Batendo cascos no calor dos mafuás",
+        "Bafo de bode perfumando a boemia",
+        "Levou no colo Iracema até o cais",
+        "Com luxo não! Chão de capim!",
+        "Nasceu Muderna Fortaleza pro Bichim"
+      ]
+    },
+    {
+      "label": "Movimento 2 — Sertão, Fortaleza e boemia",
+      "linhas": [
+        "Pega na viola, diz um verso pra iô iô",
+        "O salvador! O salvador! (Da pátria)"
+      ]
+    },
+    {
+      "label": "Movimento 3 — O salvador da pátria",
+      "linhas": [
+        "Ora, meu patrão, vida de gado desse povo tão marcado",
+        "Não precisa de dotô",
+        "Quando clareou o resultado",
+        "Tava o bode ali sentado aclamado vencedor"
+      ]
+    },
+    {
+      "label": "Movimento 4 — Aclamação e ironia",
+      "linhas": [
+        "Nem berrar, berrou, sequer assumiu",
+        "Isso aqui iô iô é um pouquinho de Brasil"
+      ]
+    },
+    {
+      "label": "Movimento 5 — Tuiuti e Ceará",
+      "linhas": [
+        "O meu Bode tem cabelo na venta",
+        "O Tuiuti me representa",
+        "Meu Paraíso escolheu o Ceará",
+        "Vou bodejar, lá iá lá iá"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "paraiso-do-tuiuti-2019-a01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Vendeu-se o Brasil num palanque da praça",
+      "categoria": "historia",
+      "titulo": "A pátria como mercadoria política",
+      "texto": [
+        "A política aparece como cena pública de venda e negociação. O palanque torna-se metáfora para um país cuja população paga o custo das decisões."
+      ]
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a02",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "ferro, lodo e mordaça",
+      "categoria": "poetica",
+      "titulo": "Três imagens de opressão",
+      "texto": [
+        "Ferro sugere coerção, lodo degradação e mordaça silenciamento. A enumeração compacta traduz a condição servil descrita na letra."
+      ]
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "um Bode vindo lá do interior",
+      "categoria": "sinopse",
+      "titulo": "A entrada do protagonista improvável",
+      "texto": [
+        "O Bode surge como personagem de origem humilde e sertaneja, em contraste com o palanque da abertura. A composição muda quem ocupa o centro da história."
+      ],
+      "glossario_id": "bode-ioio"
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a04",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "retirante ao Deus dará",
+      "categoria": "historia",
+      "titulo": "Migração e abandono",
+      "texto": [
+        "O verso aproxima fome e deslocamento forçado. “Ao Deus dará” expressa a precariedade de quem parte sem garantia de acolhimento ou sustento."
+      ],
+      "glossario_id": "sertao"
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a05",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "dragão do mar",
+      "categoria": "historia",
+      "titulo": "Uma memória abolicionista no percurso",
+      "texto": [
+        "Dragão do Mar remete ao jangadeiro cearense Francisco José do Nascimento, associado à luta abolicionista. A memória entra na trajetória do Bode."
+      ],
+      "glossario_id": "dragao-do-mar"
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a06",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "calor dos mafuás",
+      "categoria": "glossario",
+      "titulo": "A rua como cenário popular",
+      "texto": [
+        "“Mafuá” pode designar feira ou parque popular de diversões, com barracas e atrações. O termo instala o personagem num ambiente de comércio e festa de rua.",
+        "mafuas"
+      ]
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a07",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "Iracema até o cais",
+      "categoria": "historia",
+      "titulo": "A personagem literária encontra a cidade",
+      "texto": [
+        "Iracema é a protagonista do romance de José de Alencar, publicado no século XIX e ambientado no Ceará. O verso mistura literatura e geografia afetiva.",
+        "iracema"
+      ]
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a08",
+      "secao_idx": 0,
+      "linha_idx": 13,
+      "match": "Nasceu Muderna Fortaleza",
+      "categoria": "poetica",
+      "titulo": "Fortaleza dita em voz popular",
+      "texto": [
+        "A grafia “Muderna” preserva a dicção brincalhona do samba. A cidade é vista pela intimidade do personagem, não por uma afirmação urbanística literal."
+      ]
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a09",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "O salvador!",
+      "categoria": "sinopse",
+      "titulo": "A promessa política em chave de sátira",
+      "texto": [
+        "A repetição dá ao Bode uma aclamação grandiosa, mas o personagem improvável mantém a frase ambígua. A letra usa a expectativa para rir da política."
+      ]
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a10",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "vida de gado desse povo",
+      "categoria": "historia",
+      "titulo": "A população como rebanho",
+      "texto": [
+        "A imagem do gado apresenta o povo como massa conduzida e submetida. O vocabulário dialoga com o protagonista animal e faz a sátira atravessar a canção."
+      ]
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a11",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "bode ali sentado aclamado vencedor",
+      "categoria": "poetica",
+      "titulo": "O resultado impossível",
+      "texto": [
+        "O bode sentado no lugar de vencedor é a inversão cômica central. A aclamação é narrada como sátira, não como prova documental de resultado eleitoral."
+      ],
+      "glossario_id": "bode-ioio"
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a12",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "um pouquinho de Brasil",
+      "categoria": "sinopse",
+      "titulo": "Da anedota ao retrato nacional",
+      "texto": [
+        "A frase transforma a história local em espelho do país. A escala é pequena, mas nela cabem contradições maiores."
+      ]
+    },
+    {
+      "id": "paraiso-do-tuiuti-2019-a13",
+      "secao_idx": 4,
+      "linha_idx": 2,
+      "match": "Meu Paraíso escolheu o Ceará",
+      "categoria": "escola",
+      "titulo": "Território como pertencimento",
+      "texto": [
+        "A coda troca o protagonista por uma escolha coletiva da escola. O Ceará deixa de ser cenário e torna-se lugar de identificação do Tuiuti."
+      ],
+      "glossario_id": "sertao"
+    }
+  ]
+}

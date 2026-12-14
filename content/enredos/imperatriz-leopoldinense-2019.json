@@ -1,0 +1,244 @@
+{
+  "id": "imperatriz-leopoldinense-2019",
+  "status": "anotado",
+  "compositores_full": "Elymar Santos, Maninho do Ponto, Julinho Maestro, Dudu Miler, Márcio Pessi e Jorge Arthur",
+  "subtitulo_editorial": "O dinheiro troca de forma, mas a desigualdade permanece",
+  "resumo_curto": "A Imperatriz percorre imagens de riqueza e ambição — do toque de Midas ao dinheiro virtual — para contrapor preço e valor afetivo. A escola ficou em 13º lugar em 2019, com 266,6 pontos.",
+  "narrador": "Um observador que percorre a tentação do ouro, as trocas de mercadoria e a economia contemporânea, até afirmar que o amor pela escola não está à venda.",
+  "tese_ensaio": [
+    "O samba parte do poder sedutor do dinheiro e observa como a riqueza transforma relações. Mitologia, moedas, comércio e especulação moderna se sucedem; o dinheiro aparece como força capaz de ordenar quem manda e quem fica sem paz.",
+    "A troca de espelho por cocar aproxima a narrativa da história colonial, enquanto “ouro no mercado negro” combina circulação econômica e racialização. Mais adiante, o pato mergulhado em dinheiro e o povo nadando por migalhas traduzem a desigualdade em imagens de abundância para poucos.",
+    "A coda não rejeita todo valor material: menciona investimento, renda e fantasia, mas estabelece um limite. Sentimento tem valor e não se vende nem se empresta; o vínculo com a escola não cabe numa cotação."
+  ],
+  "bastidores": "A ficha da Galeria do Samba credita a composição a Elymar Santos, Maninho do Ponto, Julinho Maestro, Dudu Miler, Márcio Pessi e Jorge Arthur. O intérprete indicado é Arthur Franco.",
+  "na_avenida": [
+    "Na tabela de resultados da Galeria do Samba, Imperatriz Leopoldinense ficou em 13º lugar, com 266.6 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Ambição e mito",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 2,
+      "titulo": "Trocas na beira da praia",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 3,
+      "titulo": "Riqueza e desigualdade",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 4,
+      "titulo": "Dinheiro, fantasia e valor",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A letra alterna mito antigo, moeda corrente, mercado e hashtag no espaço sideral. O humor do pato e do porquinho virtual suaviza o percurso sem neutralizar a crítica à concentração de riqueza. A repetição da troca na beira da praia faz a questão colonial entrar na narrativa; no fechamento, a composição distingue preço de valor ao afirmar o amor pela escola como algo inalienável.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Imperatriz Leopoldinense, 2019)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/2019/"
+    },
+    {
+      "label": "Resultado do Grupo Especial de 2019 — Galeria do Samba",
+      "url": "https://galeriadosamba.com.br/carnaval/2019/resultado/"
+    },
+    {
+      "label": "Críticas de sambas-enredo de 2019 — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2019claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Movimento 1 — Ambição e mito",
+      "linhas": [
+        "A tentação seduziu a poesia",
+        "Da volta todo dia é a oferta e a demanda",
+        "Pecado capital da humanidade",
+        "Senhor da desigualdade",
+        "Sempre diz quem é que manda",
+        "O arqueiro ergueu, aquela gente oprimida e sem paz",
+        "Perdeu meu bem, pobre fortuna, nobres ideais",
+        "Midas com o seu dedo de ouro",
+        "Condenou a própria filha a viver numa prisão",
+        "Prata, pixulé, papel moeda e o homem escorrega",
+        "Mete o pé na ambição"
+      ]
+    },
+    {
+      "label": "Movimento 2 — Trocas na beira da praia",
+      "linhas": [
+        "Troca-troca ê na beira da praia",
+        "Troca-troca ê na beira da praia",
+        "Um espelho por cocar, o negocio é um pecado",
+        "Ouro no mercado negro, negro é ouro no mercado"
+      ]
+    },
+    {
+      "label": "Movimento 3 — Riqueza e desigualdade",
+      "linhas": [
+        "Tempos modernos, onde vidas valem menos",
+        "Boas ações não representam dividendos",
+        "A roda gira pro mais forte, poucos tem a sorte",
+        "De virar o jogo que o destino fez",
+        "Tem pato mergulhado no dinheiro",
+        "E o povo brasileiro nada por migalhas outra vez",
+        "Se é pra poupar",
+        "O porquinho pode até ser virtual",
+        "Haishtag no infinito, com cascalho, eu to bonito",
+        "No espaço sideral",
+        "Imperatriz, sentimento não tem preço, tem valor",
+        "Eu não vendo e não empresto, o meu eterno amor"
+      ]
+    },
+    {
+      "label": "Movimento 4 — Dinheiro, fantasia e valor",
+      "linhas": [
+        "Me dá, me dá, me dá me dá um dinheiro aí",
+        "Gostei da comissão, me dá meu faz-me rir",
+        "Pra investir no sonho e vestir a fantasia",
+        "Quero renda na baiana, nota 10 na bateria"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "imperatriz-leopoldinense-2019-a01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "A tentação seduziu a poesia",
+      "categoria": "poetica",
+      "titulo": "A sedução em vez da posse",
+      "texto": [
+        "A tentação é personificada e capaz de seduzir a poesia. A abertura apresenta a riqueza como força que muda relações, não como objeto neutro."
+      ]
+    },
+    {
+      "id": "imperatriz-leopoldinense-2019-a02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Pecado capital da humanidade",
+      "categoria": "religiosidade",
+      "titulo": "A ambição como vício",
+      "texto": [
+        "“Pecado capital” convoca a tradição cristã dos vícios fundamentais; aqui, a ambição é ligada à desigualdade e ao poder de decidir quem manda."
+      ]
+    },
+    {
+      "id": "imperatriz-leopoldinense-2019-a03",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "O arqueiro ergueu",
+      "categoria": "sinopse",
+      "titulo": "Uma figura mítica em cena",
+      "texto": [
+        "A imagem do arqueiro introduz um personagem de fábula, mas a letra não o nomeia. A leitura preserva essa abertura em vez de atribuí-lo a alguém sem apoio no texto."
+      ]
+    },
+    {
+      "id": "imperatriz-leopoldinense-2019-a04",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Midas com o seu dedo de ouro",
+      "categoria": "historia",
+      "titulo": "O toque que transforma tudo",
+      "texto": [
+        "Na mitologia grega, Midas recebe o poder de transformar em ouro aquilo que toca; o dom se torna maldição quando ameaça o que ama."
+      ],
+      "glossario_id": "midas"
+    },
+    {
+      "id": "imperatriz-leopoldinense-2019-a05",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Condenou a própria filha",
+      "categoria": "poetica",
+      "titulo": "O custo humano da riqueza",
+      "texto": [
+        "A filha aprisionada mostra que o ouro não é uma vitória sem consequência. A letra aponta a perda da liberdade como preço do desejo sem medida."
+      ],
+      "glossario_id": "midas"
+    },
+    {
+      "id": "imperatriz-leopoldinense-2019-a06",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Prata, pixulé, papel moeda",
+      "categoria": "glossario",
+      "titulo": "Formas sucessivas do dinheiro",
+      "texto": [
+        "A enumeração passa do metal precioso à gíria “pixulé” e ao papel-moeda. O dinheiro muda de material e de nome, mas continua como medida de poder."
+      ]
+    },
+    {
+      "id": "imperatriz-leopoldinense-2019-a07",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Um espelho por cocar",
+      "categoria": "historia",
+      "titulo": "Troca e assimetria colonial",
+      "texto": [
+        "A imagem evoca relatos de trocas entre europeus e povos indígenas durante a colonização. A palavra “pecado” insere a cena numa crítica à desigualdade."
+      ]
+    },
+    {
+      "id": "imperatriz-leopoldinense-2019-a08",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Ouro no mercado negro",
+      "categoria": "poetica",
+      "titulo": "A ambiguidade do “negro”",
+      "texto": [
+        "O verso permite ouvir a expressão econômica “mercado negro” e a presença de pessoas negras numa economia racializada. A repetição expõe como raça e valor circulam juntos."
+      ]
+    },
+    {
+      "id": "imperatriz-leopoldinense-2019-a09",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Tempos modernos",
+      "categoria": "historia",
+      "titulo": "A crítica chega ao presente",
+      "texto": [
+        "A transição para o presente mostra que a letra não trata apenas do ouro antigo: a sociedade ainda atribui preços e tolera vidas desiguais."
+      ]
+    },
+    {
+      "id": "imperatriz-leopoldinense-2019-a10",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Tem pato mergulhado no dinheiro",
+      "categoria": "poetica",
+      "titulo": "Fábula da abundância desigual",
+      "texto": [
+        "O pato submerso em dinheiro funciona como caricatura visual da riqueza acumulada. A imagem seguinte contrapõe essa abundância ao povo que nada por migalhas."
+      ]
+    },
+    {
+      "id": "imperatriz-leopoldinense-2019-a11",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Haishtag no infinito",
+      "categoria": "poetica",
+      "titulo": "Riqueza em linguagem digital",
+      "texto": [
+        "A grafia preservada na letra transforma o sinal de rede social em imagem de riqueza virtual e sem fronteira. O exagero ironiza a promessa tecnológica de dissolver desigualdades."
+      ]
+    },
+    {
+      "id": "imperatriz-leopoldinense-2019-a12",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "sentimento não tem preço, tem valor",
+      "categoria": "poetica",
+      "titulo": "Preço não é valor",
+      "texto": [
+        "A frase distingue medida de troca e valor afetivo. A escola reivindica essa diferença no momento em que fala do próprio amor."
+      ]
+    }
+  ]
+}

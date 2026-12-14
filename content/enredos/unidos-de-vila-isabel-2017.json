@@ -1,0 +1,225 @@
+{
+  "id": "unidos-de-vila-isabel-2017",
+  "status": "anotado",
+  "compositores_full": "Artur das Ferragens, Gustavinho Oliveira, Danilo Garcia, Braguinha e Rafael Zimmerman",
+  "subtitulo_editorial": "A cor vira som: Vila Isabel encadeia ritmos da diáspora e memória negra",
+  "resumo_curto": "Em “O som da cor”, a Vila Isabel faz do ritmo uma herança ancestral e aproxima reggae, tango, soul, lundu, ijexá e kizomba. A escola terminou em décimo lugar, com 267,4 pontos.",
+  "narrador": "Uma voz coletiva da Vila que escuta a cor como ritmo e faz a memória ancestral ressoar na avenida.",
+  "tese_ensaio": [
+    "O título troca o sentido habitual da percepção: a cor pode ser ouvida. A letra liga essa sinestesia à herança dos ancestrais e ao tambor, depois percorre maracas, reggae, tango e guitarra. A variedade funciona como mapa de encontros, não lista sem relação.",
+    "Na segunda parte, as referências aproximam-se de matrizes afro-brasileiras: tradição Nagô, lundu, ijexá, afoxé e kizomba. A ginga e o terreiro tornam explícito que música também é prática de fé e comunidade. A saudação a Zumbi inclui a resistência negra nessa continuidade sonora.",
+    "O azul da Vila, o sopro de esperança e a lua entre Luanda e Vila Isabel completam a imagem de pertencimento transatlântico. Carlos Fonseca observou que o samba cresceu muito em relação às eliminatórias, destacando a força percebida na gravação final."
+  ],
+  "bastidores": "Alex de Souza assina o enredo e aparece como carnavalesco na ficha da Galeria. Artur das Ferragens, Gustavinho Oliveira, Danilo Garcia, Braguinha e Rafael Zimmerman compõem o samba, interpretado por Igor Sorriso. Carlos Fonseca registrou que a obra cresceu em relação às eliminatórias; é comentário crítico, não dado oficial de concurso.",
+  "na_avenida": [
+    "A Unidos de Vila Isabel desfilou como quarta escola no domingo, 26 de fevereiro de 2017, segundo a ficha da Galeria.",
+    "A página de resultados registra a escola em décimo lugar, com 267,4 pontos."
+  ],
+  "analise_samba": "A letra articula gêneros numa dramaturgia de cor e som, reservando à segunda parte um núcleo afro-diaspórico mais explícito. Carlos Fonseca avaliou que a obra cresceu desde as eliminatórias. A imagem da cor que dá o tom une a seleção musical à identidade azul e branca da Vila Isabel.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-de-vila-isabel/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Som dos ancestrais",
+      "linhas": [
+        "A minha Vila chegou",
+        "ouça essa voz",
+        "a pele arrepia ao som da batida...",
+        "força dos meus ancestrais",
+        "herança que fez ressoar o rufar do tambor",
+        "pra gente dançar assim, feliz",
+        "maracas encontram tamborins",
+        "o reggae celebra mensagens de paz",
+        "oh minha flor, quero você em meus braços",
+        "bailando no mesmo compasso",
+        "um tango de drama e amor"
+      ]
+    },
+    {
+      "label": "Refrão — Azul e pertencimento",
+      "linhas": [
+        "Vila,",
+        "\"azul\" que dá o tom à minha vida",
+        "um \"sopro\" de esperança na avenida",
+        "eu faço um pedido em oração",
+        "ouvi-la pra sempre no meu coração"
+      ]
+    },
+    {
+      "label": "Guitarra e matrizes afro-brasileiras",
+      "linhas": [
+        "Um solo de guitarra a embalar",
+        "“soul” a mais perfeita forma de expressar",
+        "eu vou, eu vou... onde fez raiz a tradição Nagô",
+        "eu vou, eu vou, foi",
+        "o povo do samba quem me chamou",
+        "ginga no lundu, (morena)",
+        "negro é o rei (é o rei)",
+        "toque de ijexá, (afoxé)",
+        "pra “purificar” (minha fé)",
+        "gira baiana, deixa a lágrima rolar",
+        "quando no terreiro novamente ecoar"
+      ]
+    },
+    {
+      "label": "Fecho — Kizomba e Vila",
+      "linhas": [
+        "ÔÔ, kizomba é a Vila",
+        "firma o batuque no som da cor",
+        "valeu Zumbi, a lua no céu",
+        "é a mesma de Luanda e da Vila Isabel"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vil17-01",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "força dos meus ancestrais",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ancestralidade como escuta",
+      "texto": [
+        "O samba faz do ritmo uma herança ancestral e apresenta a voz da escola como continuação de uma memória coletiva."
+      ]
+    },
+    {
+      "id": "vil17-02",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "maracas encontram tamborins",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Instrumentos em diálogo",
+      "texto": [
+        "A maraca e o tamborim pertencem a contextos diferentes; o encontro encena a mistura que o título explora."
+      ]
+    },
+    {
+      "id": "vil17-03",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "reggae celebra mensagens de paz",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Reggae e paz",
+      "texto": [
+        "O reggae, surgido na Jamaica, é associado no verso à paz; a letra organiza gêneros por seus temas e afetos."
+      ]
+    },
+    {
+      "id": "vil17-04",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "tango de drama e amor",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Tango e expressão dramática",
+      "texto": [
+        "O tango aparece ligado a drama e amor; a imagem do casal dançando amplia o diálogo entre tradições."
+      ]
+    },
+    {
+      "id": "vil17-05",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "minha vida",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Azul e identidade de Vila Isabel",
+      "texto": [
+        "O azul do pavilhão vira som e tonalidade; a imagem faz da cor uma forma de pertencimento."
+      ]
+    },
+    {
+      "id": "vil17-06",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "solo de guitarra",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Guitarra na paisagem do samba",
+      "texto": [
+        "O solo representa a entrada de sonoridade elétrica, sem apagar as matrizes afro-brasileiras da sequência."
+      ]
+    },
+    {
+      "id": "vil17-07",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "tradição Nagô",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Nagô e memória iorubá",
+      "texto": [
+        "Nagô é designação histórica para povos e tradições de língua iorubá na diáspora africana."
+      ],
+      "glossario_id": "nago"
+    },
+    {
+      "id": "vil17-08",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "ginga no lundu",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Lundu, música e dança",
+      "texto": [
+        "Lundu é forma musical e de dança afro-brasileira que marcou a história da música popular."
+      ],
+      "glossario_id": "lundu"
+    },
+    {
+      "id": "vil17-09",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "toque de ijexá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Ijexá e toque afro-baiano",
+      "texto": [
+        "Ijexá é ritmo associado a tradições afro-brasileiras e presente em cortejos de afoxé."
+      ],
+      "glossario_id": "ijexa"
+    },
+    {
+      "id": "vil17-10",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "kizomba é a Vila",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Kizomba e festa de união",
+      "texto": [
+        "Kizomba é palavra de origem angolana ligada a festa e celebração; no Brasil, também nomeia forma musical e dança."
+      ],
+      "glossario_id": "kizomba"
+    },
+    {
+      "id": "vil17-11",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "valeu Zumbi",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Zumbi como resistência",
+      "texto": [
+        "Zumbi dos Palmares é lembrado como liderança do Quilombo dos Palmares e símbolo de resistência negra."
+      ],
+      "glossario_id": "zumbi-dos-palmares"
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "id": "academicos-do-grande-rio-2022",
+  "status": "anotado",
+  "compositores_full": "Gustavo Clarão, Arlindinho Cruz, Jr. Fragga, Claudio Mattos, Thiago Meiners e Igor Leal",
+  "subtitulo_editorial": "Sete caminhos de Exu convertem a encruzilhada em lugar de memória, presença e celebração",
+  "resumo_curto": "Campeã do Grupo Especial de 2022 com 269,9 pontos, a Acadêmicos do Grande Rio conquistou seu primeiro título na elite do carnaval carioca com um desfile sobre Exu. O enredo de Gabriel Haddad e Leonardo Bora aproximou fundamentos de matriz africana de expressões religiosas e culturais brasileiras, com Evandro Malandro à frente do samba.",
+  "narrador": "Uma voz que se aproxima de Exu não como figura distante, mas como presença plural que abre caminhos entre o sagrado, a rua e a comunidade. No percurso, a escola também se torna interlocutora dessa força e celebra a própria possibilidade de narrar suas muitas manifestações.",
+  "tese_ensaio": [
+    "Em “Fala, Majeté! Sete chaves de Exu”, Gabriel Haddad e Leonardo Bora propõem uma travessia por diferentes faces e tradições ligadas a Exu. O título anuncia uma estrutura de caminhos, enquanto o samba faz da saudação e da invocação o eixo de passagem entre fundamentos africanos e experiências brasileiras.",
+    "O percurso recusa reduzir Exu a uma imagem única. A composição aproxima referências de culto, personagens associados às ruas e manifestações comunitárias, revelando como a entidade aparece em contextos diversos. Essa pluralidade dá ao enredo sua tensão principal: apresentar a complexidade de Exu sem transformar o desfile em explicação abstrata ou catálogo fechado.",
+    "Ao final, a Grande Rio inclui sua própria comunidade nesse mapa de presenças. A encruzilhada deixa de ser apenas cenário e se torna ponto de encontro entre fé, memória e pertencimento. A conquista inédita do título em 2022 ampliou o alcance público dessa narrativa e marcou a escola de Duque de Caxias."
+  ],
+  "bastidores": "Gabriel Haddad e Leonardo Bora assinaram o desfile, e a parceria de Gustavo Clarão, Arlindinho Cruz, Jr. Fragga, Claudio Mattos, Thiago Meiners e Igor Leal venceu a disputa do samba. A obra foi conduzida por Evandro Malandro. Em 2022, a Grande Rio retornou à Sapucaí após o adiamento do carnaval e conquistou seu primeiro campeonato no Grupo Especial.",
+  "na_avenida": [
+    "Quinta escola a desfilar no sábado, 23 de abril de 2022, a Grande Rio apresentou o enredo sobre Exu na Marquês de Sapucaí com Evandro Malandro como intérprete. O desfile encerrou a segunda noite do Grupo Especial.",
+    "Na apuração, a escola de Duque de Caxias somou 269,9 pontos e ficou em primeiro lugar, tornando-se campeã pela primeira vez na elite carioca. A ficha de resultados registra também o Estandarte de Ouro de Melhor Escola."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura dos caminhos",
+      "resumo": "A saudação a Exu apresenta o princípio condutor do desfile: uma presença que comunica e estabelece ligações entre diferentes planos."
+    },
+    {
+      "numero": 2,
+      "titulo": "Fundamentos e matrizes africanas",
+      "resumo": "O cortejo aproxima referências africanas e fundamentos religiosos que ajudam a situar a amplitude da figura de Exu."
+    },
+    {
+      "numero": 3,
+      "titulo": "As muitas faces nas tradições brasileiras",
+      "resumo": "A narrativa percorre manifestações e personagens associados a Exu no Brasil, ressaltando a variedade de nomes, formas e contextos."
+    },
+    {
+      "numero": 4,
+      "titulo": "Encruzilhadas, ruas e comunidades",
+      "resumo": "A entidade aparece ligada a territórios populares e às práticas cotidianas de fé, ampliando a travessia para além do espaço ritual."
+    },
+    {
+      "numero": 5,
+      "titulo": "A escola como ponto de encontro",
+      "resumo": "A Grande Rio se insere no percurso e transforma a avenida em lugar de saudação coletiva e afirmação de pertencimento."
+    }
+  ],
+  "analise_samba": "A composição se organiza como uma sequência de invocações e mudanças de perspectiva, em vez de depender de um refrão intermediário convencional. A crítica do Sambario observa que a melodia sustenta o movimento sem perder intensidade; essa continuidade combina com a ideia de caminhos que se sucedem e desembocam numa saudação final. Na letra, as referências passam dos fundamentos religiosos a figuras e espaços populares, mantendo a diversidade do tema em primeiro plano. O efeito é de um samba afirmativo e ritualizado, que faz a comunidade participar da narrativa sem reduzir Exu a uma única definição.",
+  "fontes": [
+    {
+      "label": "Ficha e samba — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-grande-rio/2022/"
+    },
+    {
+      "label": "Crítica de sambas 2022 — Sambario (Bruno Malta)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022bruno"
+    },
+    {
+      "label": "Resultados do Carnaval do Rio de Janeiro em 2022 — Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2022"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "Abertura — As sete chaves e a encruzilhada",
+      "linhas": [
+        "Boa noite, moça; boa noite moço...",
+        "Aqui na Terra é o nosso templo de fé,",
+        "“Fala, Majeté!”",
+        "Faísca da cabaça de Igbá",
+        "Na gira... Bombogira, Aluvaiá!",
+        "Num mar de dendê... Caboclo, andarilho, mensageiro",
+        "Das mãos que riscam pemba no terreiro",
+        "Renasce Palmares, Zumbi Agbá!",
+        "Exu! O Ifá nas entrelinhas dos odus",
+        "Preceitos, fundamentos, Olobé",
+        "Prepara o padê pro meu axé"
+      ]
+    },
+    {
+      "label": "Primeiro cortejo — Guardiões e entidades",
+      "linhas": [
+        "Exu Caveira, Sete Saias, Catacumba",
+        "É no toque da macumba, saravá, alafiá!",
+        "Seu Zé, malandro da encruzilhada",
+        "Padilha da saia rodada... Ê mojubá!"
+      ]
+    },
+    {
+      "label": "Segundo cortejo — Malandros e guardiões",
+      "linhas": [
+        "Sou Capa Preta, Tiriri, sou Tranca-Rua",
+        "Amei o Sol, amei a Lua, Marabô, alafiá!",
+        "Eu sou do carteado e da quebrada",
+        "Sou do fogo e gargalhada... Ê mojuba!"
+      ]
+    },
+    {
+      "label": "Desenvolvimento — Lira, voz popular e caminhos",
+      "linhas": [
+        "Ô luar, ô luar... Catiço reinando na segunda-feira",
+        "Ô luar... Dobra o surdo de terceira",
+        "Pra saudar os guardiões da favela",
+        "Eu sou da Lira e meu bloco é Sentinela",
+        "Laroyê, laroyê, laroyê!",
+        "É poesia na escola e no sertão",
+        "A voz do povo, profeta das ruas",
+        "Tantas Estamiras desse chão",
+        "Laroyê, laroyê, laroyê!",
+        "As sete chaves vêm abrir meu caminhar",
+        "À meia-noite ou no sol do alvorecer... pra confirmar"
+      ]
+    },
+    {
+      "label": "Refrão — Saudação a Exu",
+      "linhas": [
+        "Adakê Exu, Exu, ê Odará!",
+        "Ê Bara ô, Elegbará!",
+        "Lá na encruza, a esperança acendeu",
+        "Firmei o ponto, Grande Rio sou eu!"
+      ]
+    },
+    {
+      "label": "Refrão (reprise) — Esperança na encruzilhada",
+      "linhas": [
+        "Adakê Exu, Exu, ê Odará!",
+        "Ê Bara ô, Elegbará!",
+        "Lá na encruza, onde a flor nasceu raiz",
+        "Eu levo fé nesse povo que diz:"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "gr22-igba",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Igbá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A cabaça como imagem de origem",
+      "texto": [
+        "Igbá designa, em contextos de culto afro-brasileiro, um recipiente ou conjunto ritual consagrado. No verso, a cabaça condensa a ideia de origem e força sagrada, sem funcionar como simples objeto decorativo."
+      ],
+      "glossario_id": "igba"
+    },
+    {
+      "id": "gr22-bombogira",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Bombogira, Aluvaiá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Nomes de caminhos em tradições distintas",
+      "texto": [
+        "O samba aproxima Bombogira e Aluvaiá na gira de Exu. São referências construídas em tradições afro-brasileiras diversas; a aproximação poética não deve apagar suas diferenças históricas e religiosas."
+      ],
+      "glossario_id": "bombogira-aluvaia"
+    },
+    {
+      "id": "gr22-dende",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "dendê",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Óleo, alimento e marca de matriz africana",
+      "texto": [
+        "O dendê é ingrediente central de cozinhas afro-brasileiras e aparece como imagem de presença e continuidade cultural."
+      ],
+      "glossario_id": "dende"
+    },
+    {
+      "id": "gr22-caboclo",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Caboclo, andarilho, mensageiro",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O caboclo como figura de passagem",
+      "texto": [
+        "Caboclo nomeia entidades e figuras espirituais presentes em diferentes tradições brasileiras. A sequência o aproxima de viajantes e mensageiros, reforçando o tema dos caminhos; não define uma única entidade."
+      ],
+      "glossario_id": "caboclo"
+    },
+    {
+      "id": "gr22-pemba",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "pemba",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A pemba risca sinais no terreiro",
+      "texto": [
+        "Pemba é um giz ritual usado em práticas de Umbanda para traçar pontos e marcar trabalhos. O verso situa a escrita ritual dentro do terreiro."
+      ],
+      "glossario_id": "pemba"
+    },
+    {
+      "id": "gr22-palmares",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Palmares, Zumbi Agbá!",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Palmares e a memória de Zumbi",
+      "texto": [
+        "Palmares evoca o território de resistência à escravidão associado a Zumbi. “Agbá” dá ao verso uma tonalidade de respeito ancestral; a letra celebra essa memória sem converter a história do quilombo em simples alegoria."
+      ],
+      "glossario_id": "palmares"
+    },
+    {
+      "id": "gr22-ifa",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Ifá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A tradição divinatória de Ifá",
+      "texto": [
+        "Ifá é um sistema religioso e divinatório iorubá ligado a Orunmilá. No samba, sua presença indica que a leitura dos caminhos também se faz por conhecimento ritual."
+      ],
+      "glossario_id": "ifa"
+    },
+    {
+      "id": "gr22-odus",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "odus",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Os sinais interpretados em Ifá",
+      "texto": [
+        "Odu (plural odus) designa signos ou configurações interpretadas no sistema divinatório de Ifá. “Entrelinhas dos odus” transforma a leitura ritual numa imagem de interpretação e escuta."
+      ],
+      "glossario_id": "odu"
+    },
+    {
+      "id": "gr22-olobe",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Olobé",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Fundamentos e ofício ritual",
+      "texto": [
+        "O termo aparece entre preceitos e fundamentos do terreiro. Seu uso e atribuições podem variar entre casas e tradições; aqui funciona como referência a um saber ritual, não como definição universal."
+      ],
+      "glossario_id": "olobe"
+    },
+    {
+      "id": "gr22-pade",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "padê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A oferenda que abre o caminho",
+      "texto": [
+        "Padê é uma oferenda ritual dirigida a Exu, tradicionalmente realizada no início de cerimônias para pedir licença e abrir a comunicação."
+      ],
+      "glossario_id": "pade"
+    },
+    {
+      "id": "gr22-axe",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "axé",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A força que sustenta o rito",
+      "texto": [
+        "Axé nomeia força vital e eficácia sagrada em tradições iorubás e afro-brasileiras. “Prepara o padê pro meu axé” liga a preparação ritual à energia que move a comunidade."
+      ],
+      "glossario_id": "axe"
+    },
+    {
+      "id": "gr22-guardioes",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Exu Caveira, Sete Saias, Catacumba",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Nomes de guardiões e entidades",
+      "texto": [
+        "A enumeração convoca nomes associados a linhas de trabalho de Exu e Pomba-Gira em imaginários de terreiro. As classificações variam entre tradições; o verso não os reduz a uma única doutrina."
+      ]
+    },
+    {
+      "id": "gr22-macumba",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "macumba",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Macumba no uso brasileiro",
+      "texto": [
+        "No verso, “macumba” nomeia o universo de práticas e sonoridades afro-brasileiras. O termo tem usos históricos variados e não deve ser tomado como sinônimo preciso de uma só religião."
+      ],
+      "glossario_id": "macumba"
+    },
+    {
+      "id": "gr22-sarava",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "saravá, alafiá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação e desejo de paz",
+      "texto": [
+        "Saravá é uma saudação de respeito, especialmente difundida na Umbanda; alafiá expressa paz e harmonia em usos ligados ao iorubá. Juntas, as palavras fecham a invocação com votos de equilíbrio."
+      ],
+      "glossario_id": "sarava"
+    },
+    {
+      "id": "gr22-seuzé",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Seu Zé, malandro da encruzilhada",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A malandragem como presença espiritual",
+      "texto": [
+        "A figura remete a Zé Pelintra, entidade associada à malandragem, à rua e à proteção em tradições de Umbanda e cultos afro-brasileiros. O samba o apresenta como guardião da encruzilhada."
+      ],
+      "glossario_id": "ze-pelintra"
+    },
+    {
+      "id": "gr22-padilha",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Padilha da saia rodada",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Maria Padilha e a rua",
+      "texto": [
+        "Padilha evoca Maria Padilha, nome de entidade feminina de encruzilhada em tradições de Umbanda e Quimbanda. A saia rodada reforça a imagem de movimento e autonomia criada pelo samba."
+      ],
+      "glossario_id": "maria-padilha"
+    },
+    {
+      "id": "gr22-exusrua",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Capa Preta, Tiriri, sou Tranca-Rua",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma linhagem plural de Exus de rua",
+      "texto": [
+        "Capa Preta, Tiriri e Tranca-Rua são nomes de entidades ou linhas presentes em diferentes casas. A enumeração afirma uma identidade espiritual plural, sem sugerir que os nomes sejam intercambiáveis."
+      ],
+      "glossario_id": "exus-de-rua"
+    },
+    {
+      "id": "gr22-marabo",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Marabô",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Mais um nome de guardião",
+      "texto": [
+        "Marabô é apresentado entre nomes de entidades de encruzilhada. As tradições variam em suas narrativas e atribuições, por isso o verso funciona como invocação, não como catálogo teológico."
+      ],
+      "glossario_id": "marabo"
+    },
+    {
+      "id": "gr22-catico",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Catiço",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A presença de catiço no terreiro",
+      "texto": [
+        "Catiço é termo empregado em algumas tradições afro-brasileiras para designar entidades espirituais, especialmente caboclos ou espíritos de trabalho. O contexto do verso o liga à celebração de rua."
+      ],
+      "glossario_id": "catico"
+    },
+    {
+      "id": "gr22-surdo",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "surdo de terceira",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O pulso da bateria na avenida",
+      "texto": [
+        "O surdo de terceira é um dos surdos de marcação usados pelas baterias de escola de samba, com desenho rítmico que dialoga com os demais surdos. A imagem une o culto dos guardiões ao som concreto do desfile."
+      ],
+      "glossario_id": "surdo-de-terceira"
+    },
+    {
+      "id": "gr22-lira",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Lira e meu bloco é Sentinela",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A voz dos blocos e do carnaval de rua",
+      "texto": [
+        "A linha amplia o cenário para além do terreiro e da Sapucaí, evocando blocos e coletivos de carnaval popular. Sem uma identificação segura nas fontes consultadas, a nota preserva os nomes tal como aparecem no samba."
+      ]
+    },
+    {
+      "id": "gr22-laroye",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "Laroyê, laroyê, laroyê!",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A saudação que abre caminhos",
+      "texto": [
+        "Laroyê é uma saudação dirigida a Exu, associada a pedir licença, reconhecer sua presença e iniciar a comunicação ritual. A repetição converte o refrão em chamado coletivo."
+      ],
+      "glossario_id": "laroye"
+    },
+    {
+      "id": "gr22-estamiras",
+      "secao_idx": 3,
+      "linha_idx": 7,
+      "match": "Tantas Estamiras desse chão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Estamira como imagem de vozes apagadas",
+      "texto": [
+        "A referência pode evocar Estamira Gomes de Sousa, personagem do documentário de Marcos Prado, cuja fala expõe exclusão e desigualdade. No verso pluralizado, seu nome se torna imagem de outras vozes que resistem."
+      ],
+      "glossario_id": "estamira"
+    },
+    {
+      "id": "gr22-setechaves",
+      "secao_idx": 3,
+      "linha_idx": 9,
+      "match": "As sete chaves vêm abrir meu caminhar",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "As sete chaves como estrutura do enredo",
+      "texto": [
+        "As sete chaves retomam o título e a organização do desfile: diferentes caminhos e faces de Exu conduzem a uma abertura de possibilidades. A chave funciona como imagem de passagem, não como objeto literal."
+      ]
+    },
+    {
+      "id": "gr22-adake",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "Adakê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A invocação no refrão",
+      "texto": [
+        "Adakê integra a saudação ritual do refrão a Exu. O verso encadeia fórmulas litúrgicas como canto de louvação e abertura de caminhos."
+      ],
+      "glossario_id": "adake"
+    },
+    {
+      "id": "gr22-odara",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "Odará",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Exu como força de movimento",
+      "texto": [
+        "Odará aparece como qualidade ou nome associado a Exu em cantigas e fórmulas de saudação. O refrão reúne diferentes nomes sem pretender fixar uma única interpretação."
+      ],
+      "glossario_id": "odara"
+    },
+    {
+      "id": "gr22-bara",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "Bara",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Bará, senhor dos caminhos",
+      "texto": [
+        "Bará é uma denominação de Exu em tradições afro-brasileiras, especialmente no Batuque do Sul. A saudação destaca sua função de comunicação e abertura."
+      ],
+      "glossario_id": "bara"
+    },
+    {
+      "id": "gr22-elegbara",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "Elegbará",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A força de Exu no nome Elegbará",
+      "texto": [
+        "Elegbará é um título de Exu ligado à ideia de poder e domínio dos caminhos. A repetição do nome intensifica o caráter de louvação do refrão."
+      ],
+      "glossario_id": "elegbara"
+    },
+    {
+      "id": "gr22-ponto",
+      "secao_idx": 4,
+      "linha_idx": 3,
+      "match": "Firmei o ponto",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Ponto cantado e assentamento de intenção",
+      "texto": [
+        "Na Umbanda, ponto pode ser um canto ritual e, em certos contextos, também um sinal riscado. “Firmar o ponto” indica estabelecer a intenção e sustentar o trabalho espiritual."
+      ],
+      "glossario_id": "ponto-cantado"
+    }
+  ]
+}

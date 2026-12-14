@@ -1,0 +1,292 @@
+{
+  "id": "paraiso-do-tuiuti-2018",
+  "status": "anotado",
+  "compositores_full": "Cláudio Russo, Moacyr Luz, Jurandir, Zezé e Aníbal",
+  "subtitulo_editorial": "A abolição incompleta denuncia o cativeiro social",
+  "resumo_curto": "O Tuiuti revisita a escravidão e pergunta se ela realmente terminou. A letra alterna a voz de quem foi mercantilizado e a memória de resistência negra, até declarar que a abolição legal não encerra as formas contemporâneas de cativeiro.",
+  "narrador": "A voz muda entre a pessoa escravizada que interpela o senhor, o narrador que recorda lutas negras e o coletivo que exige libertação no presente.",
+  "tese_ensaio": [
+    "A pergunta do título define o eixo: o fim jurídico da escravidão não garante o fim da opressão. A letra parte da comparação entre seres humanos e mercadoria e recusa essa lógica.",
+    "A enumeração de povos e identidades africanas devolve nome e história a pessoas reduzidas à condição de cativas. Memórias de sofrimento convivem com quilombos, lideranças e práticas de resistência.",
+    "A assinatura da lei aparece como episódio, não como encerramento. O cativeiro social desloca a crítica para o presente, e o Tuiuti se nomeia bastião e quilombo da favela."
+  ],
+  "bastidores": "Jack Vasconcelos assinou o desfile; o samba é de Cláudio Russo, Moacyr Luz, Jurandir, Zezé e Aníbal. A gravação tem Nino do Milênio, Celsinho Moddy e Grazi Brasil como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para domingo, na posição 4 da noite.",
+    "Na classificação do Grupo Especial, ficou em 2º lugar, com 269,5 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — O valor da vida",
+      "resumo": "A voz questiona a transformação de pessoas em mercadoria."
+    },
+    {
+      "numero": 2,
+      "titulo": "Passagem — Povos e identidades",
+      "resumo": "A enumeração devolve pluralidade à memória africana."
+    },
+    {
+      "numero": 3,
+      "titulo": "Refrão — A liberdade contada",
+      "resumo": "A figura do preto-velho transmite memória e esperança."
+    },
+    {
+      "numero": 4,
+      "titulo": "Desenvolvimento — A lei e a desigualdade",
+      "resumo": "A abolição legal não apaga as formas atuais de opressão."
+    },
+    {
+      "numero": 5,
+      "titulo": "Fecho — O quilombo da favela",
+      "resumo": "A escola se apresenta como território de resistência."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "O Sambario destacou a força emocional da letra e da gravação, embora alguns críticos considerassem o vocabulário denso. A composição alterna interpelação, memória histórica e refrões de caráter ritual; a pergunta insiste no que permanece depois da abolição.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/paraiso-do-tuiuti/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (claudio)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "A pergunta sobre a liberdade",
+      "linhas": [
+        "Irmão de olho claro ou da Guiné",
+        "Qual será o valor? Pobre artigo de mercado",
+        "Senhor eu não tenho a sua fé, e nem tenho a sua cor",
+        "Tenho sangue avermelhado",
+        "O mesmo que escorre da ferida",
+        "Mostra que a vida se lamenta por nós dois",
+        "Mas falta em seu peito um coração",
+        "Ao me dar escravidão e um prato de feijão com arroz",
+        "Eu fui mandinga, cambinda, haussá",
+        "Fui um rei Egbá preso na corrente",
+        "Sofri nos braços de um capataz",
+        "Morri nos canaviais onde se planta gente"
+      ]
+    },
+    {
+      "label": "Identidades africanas e cativeiro",
+      "linhas": [
+        "Ê calunga! Ê ê calunga!",
+        "Preto velho me contou, preto velho me contou",
+        "Onde mora a senhora liberdade",
+        "Não tem ferro, nem feitor"
+      ]
+    },
+    {
+      "label": "Memória de resistência",
+      "linhas": [
+        "Amparo do Rosário ao Negro Benedito",
+        "Um grito feito pele de tambor",
+        "Deu no noticiário, com lágrimas escrito",
+        "Um rito, uma luta, um homem de cor",
+        "E assim, quando a lei foi assinada",
+        "Uma lua atordoada assistiu fogos no céu",
+        "áurea feito o ouro da bandeira",
+        "Fui rezar na cachoeira contra bondade cruel"
+      ]
+    },
+    {
+      "label": "A lei e o cativeiro social",
+      "linhas": [
+        "Meu Deus! Meu Deus!",
+        "Se eu chorar não leve a mal",
+        "Pela luz do candeeiro",
+        "Liberte o cativeiro social"
+      ]
+    },
+    {
+      "label": "O Tuiuti como quilombo",
+      "linhas": [
+        "Não sou escravo de nenhum senhor",
+        "Meu Paraíso é meu bastião",
+        "Meu Tuiuti, o quilombo da favela",
+        "É sentinela da libertação"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "tui18-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "da Guiné",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma origem africana nomeada",
+      "texto": [
+        "A Guiné é evocada como origem africana diante de um interlocutor que reduz pessoas a mercadoria."
+      ]
+    },
+    {
+      "id": "tui18-02",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "artigo de mercado",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A desumanização pela mercadoria",
+      "texto": [
+        "A expressão resume a lógica escravista que atribuía preço a pessoas."
+      ]
+    },
+    {
+      "id": "tui18-03",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "a sua cor",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A desigualdade racializada",
+      "texto": [
+        "O contraste entre sangue e cor rejeita a ideia de valores humanos distintos."
+      ]
+    },
+    {
+      "id": "tui18-04",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "mandinga, cambinda, haussá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Povos e identidades africanas",
+      "texto": [
+        "A enumeração recupera nomes ligados a povos e identidades presentes na história da diáspora."
+      ]
+    },
+    {
+      "id": "tui18-05",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "rei Egbá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A realeza antes do cativeiro",
+      "texto": [
+        "O verso apresenta o eu lírico como rei Egbá antes de ser preso na corrente."
+      ],
+      "glossario_id": "egba"
+    },
+    {
+      "id": "tui18-06",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "canaviais onde se planta gente",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A lavoura como sistema de violência",
+      "texto": [
+        "A plantação é apresentada como lugar onde pessoas são tratadas como parte da produção."
+      ]
+    },
+    {
+      "id": "tui18-07",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "calunga",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Travessia e memória afro-brasileira",
+      "texto": [
+        "Calunga tem sentidos diversos; em contextos bantu pode remeter ao mar e à passagem entre mundos."
+      ],
+      "glossario_id": "calunga"
+    },
+    {
+      "id": "tui18-08",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "preto velho me contou",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma figura de ancestralidade",
+      "texto": [
+        "Pretos-velhos são entidades de Umbanda associadas à ancestralidade e ao aconselhamento."
+      ]
+    },
+    {
+      "id": "tui18-09",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Amparo do Rosário",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A proteção religiosa como memória",
+      "texto": [
+        "A referência invoca uma figura de devoção e proteção ligada à resistência comunitária."
+      ]
+    },
+    {
+      "id": "tui18-10",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Negro Benedito",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória individual",
+      "texto": [
+        "O nome próprio preserva a dimensão individual dentro de uma narrativa coletiva."
+      ]
+    },
+    {
+      "id": "tui18-11",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "quando a lei foi assinada",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A abolição legal",
+      "texto": [
+        "A referência é à Lei Áurea, assinada em 13 de maio de 1888."
+      ]
+    },
+    {
+      "id": "tui18-12",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "bondade cruel",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A crítica à abolição paternalista",
+      "texto": [
+        "O paradoxo aproxima a celebração oficial da persistência de violência e desigualdade."
+      ]
+    },
+    {
+      "id": "tui18-13",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "cativeiro social",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Formas de opressão que persistem",
+      "texto": [
+        "A expressão nomeia estruturas atuais de exclusão que sobrevivem ao fim legal da escravidão."
+      ]
+    },
+    {
+      "id": "tui18-14",
+      "secao_idx": 4,
+      "linha_idx": 2,
+      "match": "quilombo da favela",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A comunidade como resistência",
+      "texto": [
+        "O Tuiuti se compara a um quilombo para afirmar autonomia, proteção e luta coletiva."
+      ]
+    }
+  ]
+}

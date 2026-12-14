@@ -1,0 +1,343 @@
+{
+  "id": "unidos-de-vila-isabel-2022",
+  "status": "anotado",
+  "compositores_full": "Evandro Bocão, André Diniz, Professor Wladimir, Dudu Nobre, Leno Dias, Mauro Speranza e Marcelo Valência",
+  "subtitulo_editorial": "A Vila celebra Martinho da Vila entre a obra, a comunidade e os caminhos que o artista abriu",
+  "resumo_curto": "Quarta colocada do Grupo Especial de 2022 com 269,3 pontos, a Unidos de Vila Isabel homenageou Martinho da Vila em “Canta, canta, minha gente! A Vila é de Martinho!”. O samba percorre vínculos do artista com a escola, sua obra e referências à sua trajetória, numa celebração que aproxima biografia e identidade comunitária.",
+  "narrador": "Um folião da Vila que convida Martinho a celebrar com a comunidade. A voz se move entre a admiração pelo artista, a memória de sua trajetória e a afirmação de uma identidade compartilhada no bairro e na escola.",
+  "tese_ensaio": [
+    "A homenagem a Martinho da Vila parte de uma relação de pertencimento: o artista não é apresentado como figura distante, mas como alguém cuja história se entrelaça à Unidos de Vila Isabel. A narrativa associa sua produção artística à memória da escola e do bairro, fazendo da celebração uma conversa entre obra e comunidade.",
+    "O samba organiza esse retrato por meio de referências à criação musical, à escrita e aos compromissos sociais de Martinho. A passagem por suas raízes e por sua ligação com Angola amplia a homenagem para além do repertório artístico, sugerindo uma trajetória em que identidade, cultura e participação pública se cruzam.",
+    "No encerramento, a celebração retorna à Vila e ao canto coletivo. A escola reivindica a herança de Martinho não como propriedade exclusiva, mas como fonte de alegria e continuidade para seus componentes. O desfile terminou em quarto lugar, confirmando a força do vínculo entre homenageado e agremiação."
+  ],
+  "bastidores": "“Canta, canta, minha gente! A Vila é de Martinho!” foi o enredo da Unidos de Vila Isabel para 2022. O samba foi assinado por Evandro Bocão, André Diniz, Professor Wladimir, Dudu Nobre, Leno Dias, Mauro Speranza e Marcelo Valência. A homenagem foi apresentada na segunda noite do Grupo Especial, depois do adiamento do carnaval carioca para abril.",
+  "na_avenida": [
+    "Sexta e última escola a desfilar no sábado, 23 de abril de 2022, a Vila Isabel encerrou a segunda noite do Grupo Especial na Marquês de Sapucaí com a homenagem a Martinho da Vila.",
+    "Na classificação final, a escola ficou em quarto lugar com 269,3 pontos. A ficha de resultados registra nota 10 em Bateria e 9,96 no quesito Samba."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O convite a Martinho",
+      "resumo": "A abertura acolhe o homenageado na festa da escola e estabelece a relação próxima entre artista, Vila e comunidade."
+    },
+    {
+      "numero": 2,
+      "titulo": "Raízes e pertencimento",
+      "resumo": "A narrativa evoca origens e vínculos que ajudam a explicar a formação da identidade artística e comunitária de Martinho."
+    },
+    {
+      "numero": 3,
+      "titulo": "A obra do compositor e escritor",
+      "resumo": "A homenagem percorre diferentes dimensões de sua criação, reunindo música, poesia e escrita como partes de uma trajetória."
+    },
+    {
+      "numero": 4,
+      "titulo": "Compromisso e diálogo com a África",
+      "resumo": "Referências à atuação social e à ligação com Angola ampliam o retrato para além da carreira artística."
+    },
+    {
+      "numero": 5,
+      "titulo": "A celebração da Vila",
+      "resumo": "A escola encerra o desfile assumindo a herança de Martinho como motivo de orgulho, canto e continuidade coletiva."
+    }
+  ],
+  "analise_samba": "A composição assume o tom de uma festa de acolhida e combina esse gesto com passagens biográficas. A crítica do Sambario reconheceu a variedade de referências à vida e à produção de Martinho e apontou força especial no encerramento, quando a homenagem retorna ao abraço coletivo da Vila. A construção não se apoia apenas na enumeração de feitos: alterna lembrança, admiração e convite, mantendo a comunidade como interlocutora do homenageado.",
+  "fontes": [
+    {
+      "label": "Ficha e samba — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=vilaisabel#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Crítica de sambas 2022 — Sambario (Bruno Malta)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022bruno"
+    },
+    {
+      "label": "Resultados do Carnaval do Rio de Janeiro em 2022 — Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2022"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "O convite a Martinho",
+      "linhas": [
+        "Ferreira, chega aí",
+        "Abre logo uma gelada, vem curtir",
+        "A avenida engalanada",
+        "Nossa gente emocionada vai reluzir",
+        "Os sonhos de iaiá",
+        "Suas glorias e cirandas resgatar",
+        "Não acaba quarta-feira, a saideira",
+        "Nem o meu laiaraiá"
+      ]
+    },
+    {
+      "label": "Raízes, bairro e compromisso",
+      "linhas": [
+        "Raízes da roça para os pretos forros",
+        "Tanto talento não guarda segredo",
+        "O dono do palco, o Zumbi lá do morro",
+        "Pela 28, chinelo de dedo",
+        "Se a paz em Angola lhe pede socorro",
+        "Filho de Teresa, encara sem medo"
+      ]
+    },
+    {
+      "label": "Ousadia e criação",
+      "linhas": [
+        "Seguiu escola do Pai Arraia",
+        "Reforma agrária e festa no arraiá",
+        "Em cada verso, mais uma obra-prima ( bis )",
+        "Ousar, mudar e fazer sem rima",
+        "(Só você pra fazer sem rima)"
+      ]
+    },
+    {
+      "label": "O griô e sua família",
+      "linhas": [
+        "Profeta, poeta, mestre dos mestres",
+        "África em prece, o griô, a referência",
+        "O senhor da sapiência, escritor da consciência",
+        "E a cadência de andar, de viver e sambar",
+        "Tão bom cantarolar porque o mundo renasceu",
+        "Me abraçar com esse povo todo seu",
+        "Eu vou junto da família",
+        "Do Pinduca à alegria pra brindar",
+        "Modestia à parte, o Martinho é da Vila",
+        "Partideiro, partideiro, ó"
+      ]
+    },
+    {
+      "label": "A Vila canta com Martinho",
+      "linhas": [
+        "Nossa Vila Isabel brilha mais do que o sol",
+        "Canta, negro rei, deixa a tristeza pra lá ( bis )",
+        "Canta forte, minha Vila, a vida vai melhorar",
+        "(A vida vai melhorar)"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vila22-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Ferreira, chega aí",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O chamado a Martinho",
+      "texto": [
+        "O sobrenome é usado como vocativo familiar para Martinho Ferreira. A crítica do Sambario lê o verso como convite direto ao homenageado para chegar à festa da escola."
+      ],
+      "glossario_id": "martinho-da-vila"
+    },
+    {
+      "id": "vila22-02",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "sonhos de iaiá",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A lembrança de iaiá",
+      "texto": [
+        "Iaiá é forma de tratamento de origem histórica usada para mulheres. No verso, a palavra participa do vocabulário afetivo e musical que abre a homenagem."
+      ],
+      "glossario_id": "iaia"
+    },
+    {
+      "id": "vila22-03",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Raízes da roça",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Serra dos Pretos Forros e o samba “Raízes”",
+      "texto": [
+        "A crítica de Bruno Malta lê o verso em duas camadas: a Serra dos Pretos Forros, ligada à história de Martinho, e “Raízes”, enredo da Vila de 1987 assinado por ele."
+      ],
+      "glossario_id": "raizes-pretos-forros"
+    },
+    {
+      "id": "vila22-04",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "pretos forros",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Pessoas negras libertas",
+      "texto": [
+        "“Forro” era a pessoa escravizada que obteve alforria. A expressão situa a imagem da roça numa história de liberdade conquistada e de continuidade negra."
+      ],
+      "glossario_id": "pretos-forros"
+    },
+    {
+      "id": "vila22-05",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "o Zumbi lá do morro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Zumbi como imagem de liderança negra",
+      "texto": [
+        "A crítica do Sambario lê Zumbi como referência negra aplicada a Martinho e ao Morro dos Macacos, território próximo à Vila. O verso cria uma comparação simbólica, não afirma que o homenageado seja a figura histórica."
+      ],
+      "glossario_id": "zumbi-dos-palmares"
+    },
+    {
+      "id": "vila22-06",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Pela 28",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O Boulevard 28 de Setembro",
+      "texto": [
+        "A avenida 28 de Setembro é o eixo do bairro de Vila Isabel. A imagem do chinelo de dedo aproxima a celebração do cotidiano do bairro."
+      ],
+      "glossario_id": "boulevard-28-setembro"
+    },
+    {
+      "id": "vila22-07",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "em Angola",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A ligação de Martinho com Angola",
+      "texto": [
+        "Martinho da Vila mantém uma relação artística e cultural antiga com Angola. A Vila também o homenageou em 2012 com um enredo que celebrou o diálogo entre Angola e Brasil."
+      ],
+      "glossario_id": "martinho-angola"
+    },
+    {
+      "id": "vila22-08",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "Filho de Teresa",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A origem familiar do homenageado",
+      "texto": [
+        "Teresa é a mãe de Martinho da Vila. A filiação aparece como parte de uma biografia afetiva e liga a origem familiar ao talento reconhecido pela comunidade."
+      ],
+      "glossario_id": "teresa-martinho"
+    },
+    {
+      "id": "vila22-09",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Pai Arraia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Miguel Arraes no enredo de 2016",
+      "texto": [
+        "“Pai Arraia” é uma forma de referência a Miguel Arraes. A crítica identifica o verso como alusão ao desfile de 2016 da Vila, para o qual Martinho compôs um samba sobre o político pernambucano."
+      ],
+      "glossario_id": "miguel-arraes"
+    },
+    {
+      "id": "vila22-10",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Reforma agrária",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A política entra na festa",
+      "texto": [
+        "A justaposição reúne a pauta da reforma agrária e a festa junina. A crítica observa que o verso condensa o perfil político de Martinho e o modo como a escola transforma temas públicos em celebração."
+      ]
+    },
+    {
+      "id": "vila22-11",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "fazer sem rima",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A liberdade formal de “Raízes”",
+      "texto": [
+        "A referência é ao samba de Martinho para o enredo “Raízes” (Vila Isabel, 1987), lembrado pela escolha deliberada de versos sem rima. O jogo transforma a quebra de regra em assinatura de invenção."
+      ],
+      "glossario_id": "raizes-pretos-forros"
+    },
+    {
+      "id": "vila22-12",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "o griô, a referência",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Martinho como transmissor de histórias",
+      "texto": [
+        "Griô é contador ou guardião de histórias e saberes em tradições africanas e afro-diaspóricas. O verso reconhece Martinho como compositor, escritor e transmissor de memória."
+      ],
+      "glossario_id": "grio"
+    },
+    {
+      "id": "vila22-13",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "escritor da consciência",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A obra escrita de Martinho",
+      "texto": [
+        "Além de compositor e intérprete, Martinho da Vila é escritor. O verso amplia a homenagem para a produção literária e as reflexões sociais presentes em sua obra."
+      ],
+      "glossario_id": "martinho-da-vila"
+    },
+    {
+      "id": "vila22-14",
+      "secao_idx": 3,
+      "linha_idx": 7,
+      "match": "Do Pinduca à alegria",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Pinduca e Alegria, nomes de família",
+      "texto": [
+        "A crítica do Sambario explica que Pinduca e Alegria são codinomes familiares dos filhos mais velho e mais nova de Martinho. O verso transforma a reunião familiar em parte da festa da Vila."
+      ],
+      "glossario_id": "filhos-martinho"
+    },
+    {
+      "id": "vila22-15",
+      "secao_idx": 3,
+      "linha_idx": 9,
+      "match": "Partideiro, partideiro",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O partido-alto e a obra de Martinho",
+      "texto": [
+        "Partideiro é o sambista que participa do partido-alto, forma de samba marcada por refrões e improviso. A crítica liga o verso ao samba de Martinho “Onde o Brasil Aprendeu a Liberdade” (1972)."
+      ],
+      "glossario_id": "partideiro"
+    },
+    {
+      "id": "vila22-16",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "Canta, negro rei",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O “negro rei” de Angola",
+      "texto": [
+        "A crítica relaciona a imagem ao enredo da Vila sobre Angola em 2012, que celebrou Martinho como “negro rei”. O refrão transforma a lembrança em canto de esperança coletiva."
+      ],
+      "glossario_id": "martinho-angola"
+    },
+    {
+      "id": "vila22-17",
+      "secao_idx": 4,
+      "linha_idx": 2,
+      "match": "Canta forte, minha Vila",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A Vila assume o canto",
+      "texto": [
+        "O encerramento desloca o foco do homenageado para a comunidade: a Vila canta em primeira pessoa e transforma a homenagem em promessa coletiva de melhora."
+      ],
+      "glossario_id": "unidos-de-vila-isabel"
+    }
+  ]
+}

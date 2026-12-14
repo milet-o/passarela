@@ -1,0 +1,221 @@
+{
+  "id": "paraiso-do-tuiuti-2017",
+  "status": "anotado",
+  "compositores_full": "Rafael Bernini, Carlinhos Chirrinha, Luis Caxias, Wellington Onirê e Fernandão",
+  "subtitulo_editorial": "Tropicália e antropofagia transformam mistura cultural em retrato inquieto do Brasil",
+  "resumo_curto": "O Tuiuti encadeia Tropicália, Pindorama, Macunaíma e parangolé para propor um Brasil feito de encontros e devorações culturais. A escola terminou em décimo segundo lugar, com 264,6 pontos, conforme a apuração da Galeria.",
+  "narrador": "Uma voz brasileira que celebra liberdade e percorre movimentos, cidades e obras como quem experimenta linguagens.",
+  "tese_ensaio": [
+    "“Carnavaleidoscópio Tropifágico” anuncia uma composição por fragmentos. A letra passa da Tropicália a Pindorama, invoca Macunaíma e chega ao parangolé; essa montagem imita a mistura que descreve, em vez de oferecer uma história linear do país.",
+    "O verbo “devorar” aproxima a canção da antropofagia modernista: influências são recebidas e transformadas. O samba alterna orgulho da natureza e crítica à opressão, de modo que a liberdade tropicalista não é celebração sem conflito. A referência ao consumo também deixa aberta a tensão entre criação e mercantilização cultural.",
+    "O itinerário atravessa Bahia, São Paulo e a avenida, terminando com “aquele abraço”. A colagem faz do Brasil um lugar de circulação cultural, e o eu lírico assume a tarefa de reinterpretar influências."
+  ],
+  "bastidores": "Jack Vasconcelos assina o enredo e aparece como carnavalesco na ficha da Galeria. O samba é de Rafael Bernini, Carlinhos Chirrinha, Luis Caxias, Wellington Onirê e Fernandão; Wantuir interpreta. Carlos Fonseca considerou forçadas algumas formulações e destacou o refrão central do parangolé como ponto de maior efeito.",
+  "na_avenida": [
+    "O Paraíso do Tuiuti abriu os desfiles do domingo, 26 de fevereiro de 2017, conforme a ficha da Galeria.",
+    "A página de resultados registra o Tuiuti em décimo segundo lugar, com 264,6 pontos."
+  ],
+  "analise_samba": "A letra é colagem de referências que vai de Tropicália a Macunaíma e do parangolé à canção popular. Carlos Fonseca apontou trechos que lhe pareceram forçados, mas valorizou o refrão central. A alternância entre liberdade, opressão e consumo permite ler o samba também como reflexão sobre transformação cultural.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/paraiso-do-tuiuti/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Tropicália e Brasil",
+      "linhas": [
+        "É Tropicália, olha aí… é Tuiuti",
+        "meu paraíso não existe nada igual",
+        "ora pois, pois… sou tupiniquim",
+        "no Pindorama todo dia é carnaval",
+        "Brasil, riqueza da mãe natureza",
+        "meu chão morada da felicidade",
+        "se for pecado… tô condenado",
+        "eu sou amante dessa liberdade",
+        "daquela lei surgiu um laço de união",
+        "Macunaíma devorando a arte"
+      ]
+    },
+    {
+      "label": "Refrão — O parangolé",
+      "linhas": [
+        "Coração balançou muito samba no pé",
+        "lá no morro nasceu nosso parangolé",
+        "a revolta se fez, a semente brotou",
+        "quem vestiu coloriu… por aí se espalhou"
+      ]
+    },
+    {
+      "label": "Mistura e contestação",
+      "linhas": [
+        "Ê Bahia… é lindo o movimento musical",
+        "e segue a massa pra viver essa aventura",
+        "quanta mistura… intercâmbio cultural",
+        "e na terra da garoa… tropicalista",
+        "debochando numa boa… salve o artista",
+        "degustar e consumir foi a opção",
+        "tantas flores no jardim",
+        "encarando a opressão",
+        "mas raiou o sol",
+        "iluminando os versos da canção"
+      ]
+    },
+    {
+      "label": "Fecho — O abraço",
+      "linhas": [
+        "Alô, povo brasileiro… aquele abraço",
+        "caminhando deixo o sonho me levar",
+        "a esperança que brilha no meu olhar",
+        "é o segredo dessa vida"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "tui17-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "É Tropicália",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Tropicália e cultura brasileira",
+      "texto": [
+        "Tropicália (Tropicalismo) nomeia movimento cultural brasileiro do fim dos anos 1960, marcado pelo diálogo entre linguagens populares e experimentais."
+      ],
+      "glossario_id": "tropicalia"
+    },
+    {
+      "id": "tui17-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "sou tupiniquim",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Tupiniquim como autoimagem",
+      "texto": [
+        "Tupiniquim foi povo indígena do litoral brasileiro; hoje a palavra também funciona como autoidentificação brasileira."
+      ],
+      "glossario_id": "tupiniquim"
+    },
+    {
+      "id": "tui17-03",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "no Pindorama",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Pindorama, nome do Brasil",
+      "texto": [
+        "Pindorama é nome de origem tupi associado à terra das palmeiras e usado para o território brasileiro antes da colonização."
+      ],
+      "glossario_id": "pindorama"
+    },
+    {
+      "id": "tui17-04",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "mãe natureza",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O país como paisagem",
+      "texto": [
+        "A imagem naturaliza o Brasil como terra abundante, enquanto os versos seguintes falam de liberdade e opressão."
+      ]
+    },
+    {
+      "id": "tui17-05",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "amante dessa liberdade",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Liberdade tropicalista",
+      "texto": [
+        "A voz assume liberdade como valor central, em diálogo com rupturas estéticas e comportamentais associadas à Tropicália."
+      ]
+    },
+    {
+      "id": "tui17-06",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Macunaíma devorando a arte",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Macunaíma e antropofagia",
+      "texto": [
+        "Macunaíma é protagonista do romance de Mário de Andrade (1928). A imagem aproxima a obra da ideia de absorver e transformar influências."
+      ],
+      "glossario_id": "macunaima"
+    },
+    {
+      "id": "tui17-07",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "nasceu nosso parangolé",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Parangolé e participação",
+      "texto": [
+        "Parangolé é nome dado por Hélio Oiticica a obras vestíveis e participativas dos anos 1960; a letra o leva do morro à avenida."
+      ]
+    },
+    {
+      "id": "tui17-08",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Ê Bahia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Bahia como polo musical",
+      "texto": [
+        "A Bahia surge como foco de um movimento musical que se espalha pelo país; a letra privilegia circulação de sons e estilos."
+      ]
+    },
+    {
+      "id": "tui17-09",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "na terra da garoa",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A cidade de São Paulo",
+      "texto": [
+        "“Terra da garoa” é apelido tradicional de São Paulo. O verso desloca a narrativa para a cena urbana tropicalista."
+      ]
+    },
+    {
+      "id": "tui17-10",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "consumir foi a opção",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Antropofagia como operação cultural",
+      "texto": [
+        "“Consumir” retoma a ideia de absorver e transformar influências, em vez de simplesmente imitá-las."
+      ]
+    },
+    {
+      "id": "tui17-11",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "aquele abraço",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A despedida em forma de canção",
+      "texto": [
+        "“Aquele Abraço” é canção de Gilberto Gil lançada em 1969. A citação encerra o samba com saudação popular."
+      ]
+    }
+  ]
+}

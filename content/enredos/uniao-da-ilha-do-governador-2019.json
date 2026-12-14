@@ -1,0 +1,263 @@
+{
+  "id": "uniao-da-ilha-do-governador-2019",
+  "status": "anotado",
+  "compositores_full": "Myngal, Marcelão da Ilha, Roger Linhares, Marinho, Cap. Barreto, Eli Doutor, Fernando Nicola e Marco Morena",
+  "subtitulo_editorial": "Rachel e Alencar encontram o sertão na imaginação da Ilha",
+  "resumo_curto": "A União da Ilha constrói uma conversa poética com Rachel de Queiroz e José de Alencar, atravessando literatura, cordel e paisagens do Ceará. Na classificação da Galeria do Samba, a escola terminou em 10º lugar, com 267,6 pontos.",
+  "narrador": "Um eu lírico recebe o sol como inspiração, ouve duas referências literárias e transforma o sertão cearense em cordel, lembrança e desfile.",
+  "tese_ensaio": [
+    "O enredo aproxima Rachel e Alencar num avarandado imaginado, e a letra responde com um eu lírico que escreve, escuta e molda lembranças. A literatura não é citação escolar: é fonte de uma viagem sensorial pelo Ceará.",
+    "Sol, brisa, barro, viola e sanfona organizam a paisagem. A seca é reconhecida — o chão racha —, mas não elimina esperança nem amor. Padim Ciço acrescenta devoção, enquanto a rendeira e o gibão aproximam o texto de ofícios e vestimentas regionais.",
+    "O cordel amarra as imagens e as coloca em movimento. Ao final, a Ilha canta como comunidade, e céu e chão dividem a cena entre emoção e simpatia. A obra celebra uma identidade nordestina construída por memória, literatura e criação popular."
+  ],
+  "bastidores": "A ficha da Galeria do Samba credita a composição a Myngal, Marcelão da Ilha, Roger Linhares, Marinho, Cap. Barreto, Eli Doutor, Fernando Nicola e Marco Morena. O intérprete indicado é Acraílson Forde (Ito Melodia).",
+  "na_avenida": [
+    "Na tabela de resultados da Galeria do Samba, União da Ilha do Governador ficou em 10º lugar, com 267.6 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Rachel, Alencar e o cordel",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 2,
+      "titulo": "Viola, sanfona e devoção",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 3,
+      "titulo": "Secura, esperança e orgulho",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 4,
+      "titulo": "A Ilha borda a alegria",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A letra se organiza como paisagem sensorial: sol, brisa, barro, sanfona e mar. Rachel e Alencar são chaves para a viagem literária, mas a voz do samba não se subordina à biografia dos escritores; assume o lugar de quem desfolha um cordel próprio. O refrão final amplia o eu individual para uma Ilha que canta junto.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (União da Ilha do Governador, 2019)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/uniao-da-ilha-do-governador/2019/"
+    },
+    {
+      "label": "Resultado do Grupo Especial de 2019 — Galeria do Samba",
+      "url": "https://galeriadosamba.com.br/carnaval/2019/resultado/"
+    },
+    {
+      "label": "Críticas de sambas-enredo de 2019 — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2019claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Movimento 1 — Rachel, Alencar e o cordel",
+      "linhas": [
+        "O sol",
+        "Onde aquece a inspiração é luz",
+        "Meu sonho",
+        "É vida, vento, brisa à beira mar",
+        "Ouvindo poesias de Raquel",
+        "Suspiro nas histórias de Alencar",
+        "E hoje desfolhando meu cordel",
+        "Das lendas que ouvi no Ceará",
+        "É doce, é fogo, sabor e prazer",
+        "Aroma no ar, plantar e colher",
+        "Eu moldei no barro",
+        "As recordações que vivi com você"
+      ]
+    },
+    {
+      "label": "Movimento 2 — Viola, sanfona e devoção",
+      "linhas": [
+        "Violeiro toca moda à luz do luar",
+        "Sanfoneiro puxa o fole e",
+        "Convida a dançar",
+        "Vou pedir a Padim Ciço",
+        "Abençoe nosso povo",
+        "Essa fé a nos guiar"
+      ]
+    },
+    {
+      "label": "Movimento 3 — Secura, esperança e orgulho",
+      "linhas": [
+        "Chão rachado, meu sertão",
+        "Peço a deus pra alumiar",
+        "Terra seca que não seca a esperança",
+        "Arretada vocação de te amar",
+        "O sal da terra segue o meu destino",
+        "Sangue nordestino sempre a me orgulhar",
+        "A natureza cantada em meus versos",
+        "Traduz a beleza desse meu lugar",
+        "Linda morena vestiu-se de amor",
+        "Teceu a vida com fios dourados",
+        "Eu de chapéu de couro e gibão",
+        "Enfeitei o meu coração",
+        "E a moda desfilou ao seu lado"
+      ]
+    },
+    {
+      "label": "Movimento 4 — A Ilha borda a alegria",
+      "linhas": [
+        "Vixi Maria! A ilha a cantar",
+        "Traçando em meus versos a minha alegria",
+        "Menina rendeira me ensina a bordar",
+        "No céu emoção, no chão simpatia"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "O sol",
+      "categoria": "poetica",
+      "titulo": "A luz como ponto de partida",
+      "texto": [
+        "O sol aparece como fonte de inspiração, não apenas elemento climático. A primeira imagem ilumina a passagem entre paisagem e criação."
+      ]
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a02",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "poesias de Raquel",
+      "categoria": "historia",
+      "titulo": "Rachel de Queiroz como presença literária",
+      "texto": [
+        "“Raquel” é a forma cantada do nome de Rachel de Queiroz, escritora cearense cuja obra dialoga com o sertão. O verso a coloca como voz ouvida."
+      ],
+      "glossario_id": "rachel-de-queiroz"
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a03",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "histórias de Alencar",
+      "categoria": "historia",
+      "titulo": "José de Alencar e a imaginação do Ceará",
+      "texto": [
+        "José de Alencar nasceu no Ceará e escreveu Iracema, romance que associa a formação nacional à paisagem cearense. A letra o convoca por suas histórias."
+      ],
+      "glossario_id": "jose-de-alencar"
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a04",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "desfolhando meu cordel",
+      "categoria": "glossario",
+      "titulo": "O cordel como forma de contar",
+      "texto": [
+        "A literatura de cordel é tradição de poesia popular impressa em folhetos, ligada à oralidade, rima e circulação em feiras. “Desfolhar” faz do eu lírico alguém que abre seu próprio caderno."
+      ],
+      "glossario_id": "cordel"
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a05",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "lendas que ouvi no Ceará",
+      "categoria": "historia",
+      "titulo": "A tradição oral como arquivo",
+      "texto": [
+        "As lendas chegam pela escuta, não por um livro oficial. A tradição oral torna-se fonte de memória e aproxima a composição da cantoria."
+      ]
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a06",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "moldei no barro",
+      "categoria": "poetica",
+      "titulo": "A lembrança como objeto feito à mão",
+      "texto": [
+        "O barro sugere trabalho artesanal e materialidade. A memória é moldada como uma peça que conserva experiências."
+      ]
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a07",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Violeiro toca moda",
+      "categoria": "poetica",
+      "titulo": "A cantoria como cena noturna",
+      "texto": [
+        "“Moda” é composição ou canção popular; viola e luar montam a cena da cantoria, aproximando literatura e música ao vivo."
+      ],
+      "glossario_id": "repente"
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a08",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Padim Ciço",
+      "categoria": "religiosidade",
+      "titulo": "A devoção a Padre Cícero",
+      "texto": [
+        "“Padim Ciço” é a forma popular de se referir a Padre Cícero Romão Batista, sacerdote cearense venerado por muitos romeiros."
+      ],
+      "glossario_id": "padim-cico"
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a09",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Chão rachado, meu sertão",
+      "categoria": "historia",
+      "titulo": "A seca sem determinismo",
+      "texto": [
+        "O chão rachado é imagem da estiagem, mas a estrofe afirma que a terra seca não seca a esperança. O sertão não se reduz à falta."
+      ],
+      "glossario_id": "sertao"
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a10",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "não seca a esperança",
+      "categoria": "poetica",
+      "titulo": "Resistência como verbo",
+      "texto": [
+        "A repetição de “seca” muda de sentido: a condição ambiental não extingue a esperança. O jogo verbal resume a tensão entre adversidade e continuidade."
+      ]
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a11",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Sangue nordestino",
+      "categoria": "poetica",
+      "titulo": "Pertencimento sem simplificar a região",
+      "texto": [
+        "O orgulho nordestino é construído por literatura, ofícios, paisagem e fé, não por um estereótipo único."
+      ]
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a12",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Menina rendeira me ensina a bordar",
+      "categoria": "historia",
+      "titulo": "O bordado como aprendizado",
+      "texto": [
+        "A rendeira aparece como mestra de um saber manual transmitido por convivência. O bordado retoma os fios dourados e metaforiza a composição do samba."
+      ]
+    },
+    {
+      "id": "uniao-da-ilha-do-governador-2019-a13",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "No céu emoção, no chão simpatia",
+      "categoria": "poetica",
+      "titulo": "A festa entre dois planos",
+      "texto": [
+        "O verso divide a cena entre emoção no céu e simpatia no chão, criando comunhão entre quem desfila e quem assiste."
+      ]
+    }
+  ]
+}

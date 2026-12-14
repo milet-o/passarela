@@ -1,0 +1,277 @@
+{
+  "id": "estacao-primeira-de-mangueira-2019",
+  "status": "anotado",
+  "compositores_full": "Deivid Domênico, Tomaz Miranda, Mama, Marcio Bola, Ronie Oliveira e Danilo Firmino",
+  "subtitulo_editorial": "Recontar o Brasil a partir dos heróis apagados",
+  "resumo_curto": "A Mangueira enfrenta a narrativa nacional consagrada e põe em primeiro plano sujeitos indígenas, negros e populares deixados fora do retrato oficial. A Galeria do Samba registra a escola como campeã de 2019, com 270 pontos.",
+  "narrador": "Uma voz verde-e-rosa que se dirige ao Brasil para rever sua história, retirar a poeira dos arquivos e abrir espaço às comunidades apagadas do panteão oficial.",
+  "tese_ensaio": [
+    "“História pra ninar gente grande” começa com uma inversão: em vez de ensinar às crianças uma narrativa pronta, o samba embala adultos com uma história capaz de desarrumar certezas. O avesso não é outro país, mas o mesmo lugar visto por quem foi excluído da moldura.",
+    "A letra confronta a linguagem celebratória do “descobrimento” com invasão, sangue e apagamento. A enumeração de mulheres, tamoios e mulatos não oferece um catálogo fechado de heróis; exige que o país reconheça sujeitos e conflitos que a história oficial deixou às margens.",
+    "O refrão transforma o barracão — lugar de trabalho e criação carnavalesca — em arquivo vivo. “Tirar a poeira” e “abrir alas” unem preservação e passagem: a avenida torna-se espaço para outras referências comporem o retrato do Brasil."
+  ],
+  "bastidores": "A ficha da Galeria do Samba credita a composição a Deivid Domênico, Tomaz Miranda, Mama, Marcio Bola, Ronie Oliveira e Danilo Firmino. O intérprete indicado é Marquinho Art'Samba.",
+  "na_avenida": [
+    "Na tabela de resultados da Galeria do Samba, Estação Primeira de Mangueira ficou em 1º lugar, com 270 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A história não contada",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 2,
+      "titulo": "Invasão, apagamento e heróis",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 3,
+      "titulo": "Dandara e liberdade",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 4,
+      "titulo": "Resistências",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 5,
+      "titulo": "Heróis de barracão",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 6,
+      "titulo": "Os muitos Brasis",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A composição se sustenta no contraste entre moldura e avesso, livro e barracão, monumento e multidão. A escolha de manter um refrão principal, precedido pela nomeação de figuras históricas e políticas, faz da lista uma preparação para a convocação coletiva. Sambario destacou o refrão único e a homenagem a Marielle Franco; a estrutura confirma que a referência integra o gesto de rever quem pode ser lembrado como herói.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Estação Primeira de Mangueira, 2019)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/2019/"
+    },
+    {
+      "label": "Resultado do Grupo Especial de 2019 — Galeria do Samba",
+      "url": "https://galeriadosamba.com.br/carnaval/2019/resultado/"
+    },
+    {
+      "label": "Críticas de sambas-enredo de 2019 — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2019claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Movimento 1 — A história não contada",
+      "linhas": [
+        "Brasil, meu nego",
+        "Deixa eu te contar",
+        "A história que a história não conta",
+        "O avesso do mesmo lugar",
+        "Na luta é que a gente se encontra"
+      ]
+    },
+    {
+      "label": "Movimento 2 — Invasão, apagamento e heróis",
+      "linhas": [
+        "Brasil, meu dengo a Mangueira chegou",
+        "Com versos que o livro apagou",
+        "Desde 1500 tem mais invasão do que descobrimento",
+        "Tem sangue retinto pisado",
+        "Atrás do herói emoldurado",
+        "Mulheres, tamoios, mulatos",
+        "Eu quero um país que não está no retrato"
+      ]
+    },
+    {
+      "label": "Movimento 3 — Dandara e liberdade",
+      "linhas": [
+        "Brasil, o teu nome é Dandara",
+        "Tua cara é de cariri",
+        "Não veio do céu",
+        "Nem das mãos de Isabel",
+        "A liberdade é um dragão no mar de Aracati"
+      ]
+    },
+    {
+      "label": "Movimento 4 — Resistências",
+      "linhas": [
+        "Salve os caboclos de julho",
+        "Quem foi de aço nos anos de chumbo",
+        "Brasil, chegou a vez de ouvir as Marias, Mahins, Marielles, Malês"
+      ]
+    },
+    {
+      "label": "Movimento 5 — Heróis de barracão",
+      "linhas": [
+        "Mangueira, tira a poeira dos porões",
+        "Ô, abre alas pros teus heróis de barracões",
+        "Dos Brasis que se faz um país de Lecis, Jamelões",
+        "(São verde-e-rosas as multidões)"
+      ]
+    },
+    {
+      "label": "Movimento 6 — Os muitos Brasis",
+      "linhas": [
+        "Mangueira, tira a poeira dos porões",
+        "Ô, abre alas pros teus heróis de barracões",
+        "Dos Brasis que se faz um país de Lecis, Jamelões"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a01",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "A história que a história não conta",
+      "categoria": "sinopse",
+      "titulo": "A história como disputa de perspectiva",
+      "texto": [
+        "A repetição transforma “história” em pergunta: quem narra e quem fica de fora? O samba se apresenta como revisão crítica, não como simples acréscimo de curiosidades."
+      ]
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a02",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "O avesso do mesmo lugar",
+      "categoria": "poetica",
+      "titulo": "Uma mudança de ponto de vista",
+      "texto": [
+        "O avesso não descreve outro país; propõe olhar o mesmo território desde experiências ocultadas pela versão dominante."
+      ]
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a03",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Desde 1500 tem mais invasão",
+      "categoria": "historia",
+      "titulo": "O vocabulário que revisa a colonização",
+      "texto": [
+        "O verso contesta “descobrimento”, palavra que apresenta a chegada portuguesa como começo neutro. “Invasão” desloca o ponto de vista aos povos que já habitavam o território.",
+        "pindorama"
+      ]
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a04",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "sangue retinto pisado",
+      "categoria": "historia",
+      "titulo": "Corpo e violência histórica",
+      "texto": [
+        "“Retinto” nomeia uma tonalidade de pele escura; “pisado” dá à frase a imagem de violência. A combinação torna visível que o apagamento não foi apenas simbólico.",
+        "melanina"
+      ]
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a05",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "Atrás do herói emoldurado",
+      "categoria": "poetica",
+      "titulo": "A moldura do panteão oficial",
+      "texto": [
+        "O herói aparece enquadrado como retrato e monumento. A letra pergunta quem foi mantido atrás dessa moldura."
+      ]
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a06",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "Mulheres, tamoios, mulatos",
+      "categoria": "historia",
+      "titulo": "Uma enumeração que desarruma o cânone",
+      "texto": [
+        "A sequência põe em primeiro plano mulheres, povos indígenas e pessoas mestiças, grupos frequentemente marginalizados nas narrativas nacionais."
+      ]
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a07",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "o teu nome é Dandara",
+      "categoria": "historia",
+      "titulo": "Dandara como nome de resistência",
+      "texto": [
+        "Dandara dos Palmares é lembrada como liderança negra associada à resistência quilombola. A letra troca a identidade abstrata da pátria por uma referência negra e feminina."
+      ],
+      "glossario_id": "dandara"
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a08",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Tua cara é de cariri",
+      "categoria": "historia",
+      "titulo": "Uma identidade ligada aos povos originários",
+      "texto": [
+        "Cariri designa povos indígenas e uma região cultural nordestina. O verso reivindica uma presença indígena no retrato do Brasil."
+      ],
+      "glossario_id": "cariri"
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a09",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "dragão no mar de Aracati",
+      "categoria": "historia",
+      "titulo": "Dragão do Mar e abolição no Ceará",
+      "texto": [
+        "O verso remete a Francisco José do Nascimento, jangadeiro cearense associado à recusa de transportar pessoas escravizadas e à campanha abolicionista."
+      ],
+      "glossario_id": "dragao-do-mar"
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a10",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "caboclos de julho",
+      "categoria": "historia",
+      "titulo": "A memória da Independência na Bahia",
+      "texto": [
+        "A expressão evoca as celebrações baianas do Dois de Julho, data da consolidação da Independência na Bahia em 1823."
+      ],
+      "glossario_id": "dois-de-julho"
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a11",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "anos de chumbo",
+      "categoria": "historia",
+      "titulo": "Resistência durante a ditadura",
+      "texto": [
+        "“Anos de chumbo” é expressão corrente para os períodos repressivos da ditadura militar brasileira. A imagem do aço associa coragem à resistência política."
+      ]
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a12",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Marias, Mahins, Marielles, Malês",
+      "categoria": "historia",
+      "titulo": "Nomes e coletividades fora da moldura",
+      "texto": [
+        "A enumeração aproxima mulheres negras e figuras de resistência, entre elas Marielle Franco e Luiza Mahin, e convoca os Malês, participantes da revolta de 1835 na Bahia."
+      ],
+      "glossario_id": "male"
+    },
+    {
+      "id": "estacao-primeira-de-mangueira-2019-a13",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "heróis de barracões",
+      "categoria": "escola",
+      "titulo": "O barracão como espaço de criação",
+      "texto": [
+        "A imagem desloca o heroísmo do monumento para o barracão, onde se fazem fantasias, alegorias e narrativas carnavalescas."
+      ],
+      "glossario_id": "barracao"
+    }
+  ]
+}

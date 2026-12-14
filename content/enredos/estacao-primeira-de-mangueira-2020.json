@@ -1,0 +1,280 @@
+{
+  "id": "estacao-primeira-de-mangueira-2020",
+  "status": "anotado",
+  "compositores_full": "Manu da Cuíca e Luiz Carlos Máximo",
+  "subtitulo_editorial": "Um Jesus negro, indígena e mulher fala das feridas do Brasil presente",
+  "resumo_curto": "“A verdade vos fará livre” apresenta uma figura de Jesus reconstruída a partir de corpos e experiências marginalizados. A Mangueira usa essa voz para confrontar intolerância, desigualdade e a disputa sobre quem pode falar em nome da fé. No resultado do Grupo Especial de 2020, ficou em 6º lugar, com 268,9 pontos.",
+  "narrador": "Um Jesus brasileiro imaginado a partir da favela, da população negra e indígena, das mulheres e de quem enfrenta a opressão; sua voz se reconhece no povo e no samba.",
+  "tese_ensaio": [
+    "A Mangueira parte de uma operação poética deliberada: em vez de reproduzir uma imagem distante e universalizada de Jesus, apresenta uma figura situada no Brasil, com rosto negro, sangue indígena e corpo de mulher. “Jesus da gente” interroga quem costuma ser excluído das imagens de autoridade religiosa.",
+    "A voz percorre o trabalho, a favela e as fileiras contra a opressão. A crucificação é atualizada como violência dirigida a corpos vulneráveis, enquanto a pergunta sobre o recado de Jesus cobra da comunidade uma leitura ética do presente.",
+    "Nos refrões, o samba aparece como reza e instrumento de solidariedade. A Mangueira defende partilha, esperança e fé na própria gente; a liberdade do título é prática coletiva de reconhecimento e compromisso."
+  ],
+  "bastidores": "A ficha de 2020 registra Manu da Cuíca e Luiz Carlos Máximo como compositores e Marquinho Art'Samba como intérprete. Carlos Fonseca destaca a força da letra e os versos que questionam se o povo compreendeu o recado da figura de Jesus. Esta leitura a trata como construção poética e política, não doutrina religiosa.",
+  "na_avenida": [
+    "A classificação da Galeria do Samba coloca Estação Primeira de Mangueira em 6º lugar no Grupo Especial de 2020, com 268,9 pontos.",
+    "A ficha da obra identifica Marquinho Art'Samba como intérprete. Não se acrescentam detalhes de pista sem confirmação nos registros consultados."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Jesus da gente",
+      "resumo": "A figura sagrada é relida a partir de identidades e experiências brasileiras marginalizadas."
+    },
+    {
+      "numero": 2,
+      "titulo": "Violência e intolerância",
+      "resumo": "O corpo ferido torna visível a opressão e questiona os que usam a fé para excluir."
+    },
+    {
+      "numero": 3,
+      "titulo": "Favela, partilha e samba-reza",
+      "resumo": "A comunidade responde com esperança, solidariedade e a força do samba."
+    }
+  ],
+  "analise_samba": "Carlos Fonseca destaca a força da letra e os versos que questionam se o povo compreendeu o recado da figura de Jesus. Esta leitura a trata como construção poética e política, não doutrina religiosa. A segmentação editorial acompanha as mudanças da letra, sem pretender reproduzir uma setorização oficial.",
+  "fontes": [
+    {
+      "label": "Letra e ficha — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/2020/"
+    },
+    {
+      "label": "Resultado do Grupo Especial 2020 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Carlos Fonseca)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020carlos"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Marco Maciel)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "Jesus da gente",
+      "linhas": [
+        "Eu sou da Estação Primeira de Nazaré",
+        "Rosto negro, sangue índio, corpo de mulher",
+        "Moleque pelintra do buraco quente",
+        "Meu nome é Jesus da gente"
+      ]
+    },
+    {
+      "label": "Família e trabalho",
+      "linhas": [
+        "Nasci de peito aberto, de punho cerrado",
+        "Meu pai carpinteiro desempregado",
+        "Minha mãe é Maria das Dores Brasil",
+        "Enxugo o suor de quem desce e sobe ladeira",
+        "Me encontro no amor que não encontra fronteira",
+        "Procura por mim nas fileiras contra a opressão"
+      ]
+    },
+    {
+      "label": "O pavilhão e a opressão",
+      "linhas": [
+        "E no olhar da porta-bandeira pro seu pavilhão"
+      ]
+    },
+    {
+      "label": "Corpo ferido e esperança",
+      "linhas": [
+        "Eu tô que tô dependurado",
+        "Em cordéis e corcovados",
+        "Mas será que todo povo entendeu o meu recado?",
+        "Porque de novo cravejaram o meu corpo",
+        "Os profetas da intolerância",
+        "Sem saber que a esperança",
+        "Brilha mais que a escuridão"
+      ]
+    },
+    {
+      "label": "A favela responde",
+      "linhas": [
+        "Favela, pega a visão",
+        "Não tem futuro sem partilha",
+        "Nem messias de arma na mão"
+      ]
+    },
+    {
+      "label": "Fé na comunidade",
+      "linhas": [
+        "Favela, pega a visão",
+        "Eu faço fé na minha gente",
+        "Que é semente do seu chão"
+      ]
+    },
+    {
+      "label": "Tambor e liberdade",
+      "linhas": [
+        "Do céu deu pra ouvir",
+        "O desabafo sincopado da cidade",
+        "Quarei tambor, da cruz fiz esplendor",
+        "E ressurgi pro cordão da liberdade"
+      ]
+    },
+    {
+      "label": "A reza e o compromisso com a Mangueira",
+      "linhas": [
+        "Mangueira",
+        "Samba, teu samba é uma reza",
+        "Pela força que ele tem",
+        "Mangueira",
+        "Vão te inventar mil pecados",
+        "Mas eu estou do seu lado",
+        "E do lado do samba também"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "esta20-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Estação Primeira de Nazaré",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A escola encontra a narrativa bíblica",
+      "texto": [
+        "A expressão aproxima o nome da Mangueira da cidade de Nazaré, associada a Jesus. É uma licença poética que prepara o retrato brasileiro da estrofe."
+      ]
+    },
+    {
+      "id": "esta20-02",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Rosto negro, sangue índio, corpo de mulher",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Uma figura sagrada reimaginada",
+      "texto": [
+        "A tríade desmonta a imagem única e europeizada que dominou representações de Jesus e coloca corpos subalternizados no centro do sagrado."
+      ]
+    },
+    {
+      "id": "esta20-03",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Moleque pelintra",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A favela como lugar de fala",
+      "texto": [
+        "A expressão situa Jesus na experiência cotidiana da comunidade, em vez de mantê-lo num espaço distante da vida popular."
+      ]
+    },
+    {
+      "id": "esta20-04",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Jesus da gente",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma identificação, não um dogma",
+      "texto": [
+        "O nome sintetiza a releitura proposta: Jesus é aproximado de quem vive e luta no Brasil. É uma escolha artística, não definição obrigatória da fé cristã."
+      ],
+      "glossario_id": "jesus-da-gente"
+    },
+    {
+      "id": "esta20-05",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Maria das Dores Brasil",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Maria ganha um nome coletivo",
+      "texto": [
+        "A letra transforma Maria em “Maria das Dores Brasil”, unindo uma personagem religiosa a mulheres que carregam sofrimento social."
+      ]
+    },
+    {
+      "id": "esta20-06",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "fileiras contra a opressão",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Presença entre quem resiste",
+      "texto": [
+        "O narrador se encontra entre as fileiras. A imagem faz da solidariedade uma ação pública contra a opressão."
+      ]
+    },
+    {
+      "id": "esta20-07",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "porta-bandeira",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O pavilhão como gesto de fé",
+      "texto": [
+        "O olhar da porta-bandeira para o pavilhão apresenta a comunidade da escola dentro da narrativa."
+      ],
+      "glossario_id": "pavilhao"
+    },
+    {
+      "id": "esta20-08",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "cordéis e corcovados",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A crucificação entre cidade e literatura",
+      "texto": [
+        "A imagem mistura a crucificação a referências da cultura popular e da paisagem carioca, atualizando o sofrimento sem restringi-lo ao passado bíblico."
+      ]
+    },
+    {
+      "id": "esta20-09",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "profetas da intolerância",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A denúncia do uso intolerante da fé",
+      "texto": [
+        "A expressão inverte a autoridade do profeta: quem fala em nome de certezas produz feridas. A letra denuncia intolerância religiosa."
+      ]
+    },
+    {
+      "id": "esta20-10",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "Favela, pega a visão",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Um chamado à comunidade",
+      "texto": [
+        "A interpelação direta convida a favela a interpretar o presente e participar da resposta coletiva."
+      ]
+    },
+    {
+      "id": "esta20-11",
+      "secao_idx": 4,
+      "linha_idx": 2,
+      "match": "messias de arma na mão",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A recusa da salvação armada",
+      "texto": [
+        "O verso confronta a associação entre promessa de salvação e violência. O samba propõe partilha como futuro possível."
+      ]
+    },
+    {
+      "id": "esta20-12",
+      "secao_idx": 7,
+      "linha_idx": 1,
+      "match": "teu samba é uma reza",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O samba como prática devocional",
+      "texto": [
+        "O fechamento une canto carnavalesco e linguagem de oração; não declara que todo samba seja rito, mas faz deste samba uma forma de devoção."
+      ]
+    }
+  ]
+}

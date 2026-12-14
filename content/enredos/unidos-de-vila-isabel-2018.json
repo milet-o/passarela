@@ -1,0 +1,255 @@
+{
+  "id": "unidos-de-vila-isabel-2018",
+  "status": "anotado",
+  "compositores_full": "Evandro Bocão, André Diniz, Pinguim, JP, Marcelo Valência, Júlio Alves e Deco Augusto",
+  "subtitulo_editorial": "O futuro se alcança pela memória e pela imaginação popular",
+  "resumo_curto": "“Corra que o futuro vem aí” percorre formas de conhecimento e invenção, da história escrita às tecnologias e à exploração do espaço. A Vila Isabel apresenta o futuro como resultado de curiosidade, memória e pensamento, e aproxima inovação da tradição comunitária do samba.",
+  "narrador": "Uma voz coletiva convida a mergulhar no passado para imaginar o que virá; a escola se apresenta como lugar onde moderno e tradicional podem se encontrar.",
+  "tese_ensaio": [
+    "A abertura propõe o passado como fonte para conhecer o futuro. A memória não é obstáculo ao progresso: é a matéria que permite imaginar e proteger o que ainda virá.",
+    "A narrativa percorre livros, rádio, televisão, cinema, viagens e ciência. A enumeração transforma a história das descobertas em uma sequência de ferramentas que ampliam o horizonte humano.",
+    "O refrão final desloca a ideia de vanguarda para a cultura popular. Macacos e Boulevard são referências territoriais da Vila; o samba apresenta a comunidade como lugar em que moderno e tradicional coexistem."
+  ],
+  "bastidores": "Paulo Barros e Paulo Menezes assinou o desfile; o samba é de Evandro Bocão, André Diniz, Pinguim, JP, Marcelo Valência, Júlio Alves e Deco Augusto. A gravação tem Igor da Silva Moreira (Igor Sorriso) como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para domingo, na posição 3 da noite.",
+    "Na classificação do Grupo Especial, ficou em 9º lugar, com 268,1 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — A fonte no passado",
+      "resumo": "A memória é apresentada como condição para imaginar o futuro."
+    },
+    {
+      "numero": 2,
+      "titulo": "Refrão — As rodas da Vila",
+      "resumo": "A escola associa o movimento do mundo à sua própria comunidade."
+    },
+    {
+      "numero": 3,
+      "titulo": "Desenvolvimento — Livros, mídias e ciência",
+      "resumo": "A letra percorre mudanças no conhecimento e na tecnologia."
+    },
+    {
+      "numero": 4,
+      "titulo": "Fecho — Vanguarda popular",
+      "resumo": "A Vila reúne inovação e tradição em sua identidade."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "Uma crítica do Sambario valorizou a inteligência da letra e a variedade de passagens, embora tenha apontado uma melodia menos marcante. O samba enfrenta um enredo amplo por enumeração progressiva e deixa para o refrão a síntese: o futuro também nasce da tradição popular.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-de-vila-isabel/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (claudio)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Passado e futuro em diálogo",
+      "linhas": [
+        "Quem quer tocar o horizonte",
+        "E conhecer o que virá",
+        "Mergulhe fundo, o passado é a fonte",
+        "Quem nunca foi, jamais será",
+        "O fogo que arde na alma da gente",
+        "Aquece quem sente e faz proteger",
+        "Forja o sonho, ilumina a mente",
+        "Brilha no meu ser"
+      ]
+    },
+    {
+      "label": "A história como fonte de movimento",
+      "linhas": [
+        "O mundo gira nas voltas da Vila",
+        "Rodas da vida que movem moinhos",
+        "No sopro de um novo tempo, força do pensamento",
+        "Conduzindo novos caminhos"
+      ]
+    },
+    {
+      "label": "Meios de comunicação e invenção",
+      "linhas": [
+        "Destinos moldados na palma da mão",
+        "Lições da história pra se folhear",
+        "Os livros inspiram a evolução",
+        "Um click nos leva pra qualquer lugar",
+        "Nas ondas do rádio ou na televisão",
+        "Na sétima arte que mostra até mais",
+        "Ensinamentos, efeitos bem mais que especiais",
+        "Aventureiros cruzaram o oceano",
+        "Levaram o sonho pro fundo do mar",
+        "Riscaram o espaço e deram um passo",
+        "Maior que o homem podia imaginar",
+        "Hoje pensar em ciência",
+        "É ter consciência do que está por vir",
+        "Então pra que desistir?",
+        "Corra que o futuro vem aí"
+      ]
+    },
+    {
+      "label": "Ciência e novos horizontes",
+      "linhas": [
+        "O povo do samba é vanguarda popular",
+        "Mora nos Macacos e no Boulevard",
+        "Vem aqui aprender, “minha Vila tá legal”",
+        "“O moderno e o tradicional”"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vil18-01",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "o passado é a fonte",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Memória como condição de futuro",
+      "texto": [
+        "O passado é apresentado como recurso para pensar o que virá, não como destino fixo."
+      ]
+    },
+    {
+      "id": "vil18-02",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "O fogo que arde na alma",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A imagem da energia interior",
+      "texto": [
+        "O fogo representa impulso criativo e vontade de seguir adiante."
+      ]
+    },
+    {
+      "id": "vil18-03",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "O mundo gira nas voltas da Vila",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A escola como movimento",
+      "texto": [
+        "A imagem do giro associa o movimento histórico à roda da Vila."
+      ]
+    },
+    {
+      "id": "vil18-04",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Rodas da vida",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Ciclo e transformação",
+      "texto": [
+        "A roda é metáfora de ciclos, trabalho e transformação contínua."
+      ]
+    },
+    {
+      "id": "vil18-05",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "história pra se folhear",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Aprender com o passado",
+      "texto": [
+        "A história aparece como conhecimento que pode ser consultado e transmitido."
+      ]
+    },
+    {
+      "id": "vil18-06",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "Um click nos leva",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A tecnologia encurta distâncias",
+      "texto": [
+        "O clique representa o acesso digital a informação e lugares distantes."
+      ]
+    },
+    {
+      "id": "vil18-07",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "sétima arte",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O cinema",
+      "texto": [
+        "“Sétima arte” é uma denominação tradicional do cinema."
+      ]
+    },
+    {
+      "id": "vil18-08",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "cruzaram o oceano",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A exploração marítima",
+      "texto": [
+        "A referência resume viagens de exploração que alteraram o conhecimento geográfico e as relações entre povos."
+      ]
+    },
+    {
+      "id": "vil18-09",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "Riscaram o espaço",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A conquista do espaço",
+      "texto": [
+        "A imagem remete à exploração espacial e à ampliação dos limites imaginados."
+      ]
+    },
+    {
+      "id": "vil18-10",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "pensar em ciência",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Conhecimento e responsabilidade",
+      "texto": [
+        "A consciência sobre o futuro exige reflexão científica e responsabilidade coletiva."
+      ]
+    },
+    {
+      "id": "vil18-11",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "Macacos e no Boulevard",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O território da Vila",
+      "texto": [
+        "Macacos e Boulevard são referências territoriais associadas à comunidade da Vila Isabel."
+      ]
+    },
+    {
+      "id": "vil18-12",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "O moderno e o tradicional",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A síntese do enredo",
+      "texto": [
+        "O verso final recusa a oposição entre inovação e memória e resume a leitura da escola."
+      ]
+    }
+  ]
+}

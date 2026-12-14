@@ -1,0 +1,259 @@
+{
+  "id": "unidos-da-tijuca-2020",
+  "status": "anotado",
+  "compositores_full": "Dudu Nobre, Jorge Aragão, Fadico, André Diniz e Totonho",
+  "subtitulo_editorial": "A casa sonhada nasce no quintal, mas exige justiça e cuidado com a cidade",
+  "resumo_curto": "“Onde moram os sonhos” liga o desejo de uma casa à história do Borel, à arquitetura urbana e às condições de vida na favela. O sonho doméstico se amplia para uma cidade mais digna e ambientalmente cuidada. No resultado do Grupo Especial de 2020, ficou em 9º lugar, com 267,6 pontos.",
+  "narrador": "Uma pessoa sonha construir um lar e percorre a paisagem do Borel; ao ver o morro ferido, transforma o sonho privado numa reivindicação coletiva.",
+  "tese_ensaio": [
+    "A letra começa com o sonho como forma que nasce dentro da pessoa e ganha corpo no quintal. Bangalô, tapera e capela são etapas de uma arquitetura afetiva: a casa muda de material e escala, mas permanece ligada à memória, à vizinhança e ao desejo de pertencer à cidade.",
+    "A vista do Borel traz o contraste entre paisagem construída e vida que a sustenta. O concreto pode acolher inspiração, mas convive com desmatamento e sofrimento. O samba não idealiza a favela: explicita as condições que ameaçam o lugar e cobra outro futuro para o Rio.",
+    "No final, a felicidade mora num território compartilhado. O povo é alicerce, o samba é mutirão e dignidade não pode depender da benevolência de alguém. O sonho da casa se torna projeto de justiça urbana."
+  ],
+  "bastidores": "A ficha de 2020 registra Dudu Nobre, Jorge Aragão, Fadico, André Diniz e Totonho como compositores e Wantuir como intérprete. A crítica arquivada do Sambario relaciona o tema da Tijuca à arquitetura e ao urbanismo. A leitura acompanha esse eixo e enfatiza a passagem do sonho individual a uma reivindicação coletiva.",
+  "na_avenida": [
+    "A classificação da Galeria do Samba coloca Unidos da Tijuca em 9º lugar no Grupo Especial de 2020, com 267,6 pontos.",
+    "A ficha da obra identifica Wantuir como intérprete. Não se acrescentam detalhes de pista sem confirmação nos registros consultados."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O sonho vira moradia",
+      "resumo": "Bangalô, tapera e capela traduzem o desejo de um lar em imagens concretas."
+    },
+    {
+      "numero": 2,
+      "titulo": "A paisagem do Borel",
+      "resumo": "A vista urbana reúne arquitetura, natureza ferida e um pedido de socorro."
+    },
+    {
+      "numero": 3,
+      "titulo": "A cidade que o povo sustenta",
+      "resumo": "A esperança se apoia em trabalho coletivo, moradia digna e reconhecimento."
+    }
+  ],
+  "analise_samba": "A crítica arquivada do Sambario relaciona o tema da Tijuca à arquitetura e ao urbanismo. A leitura acompanha esse eixo e enfatiza a passagem do sonho individual a uma reivindicação coletiva. A segmentação editorial acompanha as mudanças da letra, sem pretender reproduzir uma setorização oficial.",
+  "fontes": [
+    {
+      "label": "Letra e ficha — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-da-tijuca/2020/"
+    },
+    {
+      "label": "Resultado do Grupo Especial 2020 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Carlos Fonseca)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020carlos"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Marco Maciel)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "O sonho vira casa",
+      "linhas": [
+        "O sol nasce em minha alma",
+        "Vai tomando o peito e ganhando jeito",
+        "Se eternizando, traduzido em forma",
+        "O mais imperfeito, perfeição se torna",
+        "Lá no meu quintal, eu vou fazer um bangalô",
+        "Já foi tapera feita em palha e sapê",
+        "E uma capela que a candeia aluminou",
+        "A lua cheia…",
+        "Vem, é lindo o anoitecer",
+        "Vai, eu morro de saudade",
+        "Tomo mundo um dia sonha ter",
+        "Seu cantinho na cidade"
+      ]
+    },
+    {
+      "label": "A vista do Borel",
+      "linhas": [
+        "Como é linda a vista lá do meu Borel",
+        "Luzes na colina, meu arranha-céu",
+        "Linhas do arquiteto, a vida é construção",
+        "Curva-se o concreto, brilha a inspiração"
+      ]
+    },
+    {
+      "label": "A cidade ferida e o amanhã",
+      "linhas": [
+        "Lágrima desce o morro",
+        "Serra que corta a mata",
+        "Mata, a pureza no olhar",
+        "O Rio pede socorro",
+        "É terra que o homem maltrata",
+        "E meu clamor abraço o Redentor",
+        "Pra construir um amanhã melhor",
+        "O povo é o alicerce da esperança",
+        "O verde beija o mar, a brisa vai soprar",
+        "O medo de amar a vida",
+        "Paz e alegria vão renascer",
+        "Tijuca, faz esse meu sonho acontecer"
+      ]
+    },
+    {
+      "label": "A favela e a dignidade",
+      "linhas": [
+        "A minha felicidade mora nesse lugar",
+        "Eu sou favela",
+        "O samba no compasso é mutirão de amor",
+        "Dignidade não é luxo, nem favor"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "unid20-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "sol nasce em minha alma",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O sonho como origem interior",
+      "texto": [
+        "A composição começa por uma criação interna: o sonho nasce e aos poucos toma forma. A casa será sua tradução material."
+      ]
+    },
+    {
+      "id": "unid20-02",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "fazer um bangalô",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O lar imaginado no quintal",
+      "texto": [
+        "Bangalô nomeia uma casa baixa, geralmente de um pavimento. O verso o apresenta como sonho doméstico que começa no quintal."
+      ]
+    },
+    {
+      "id": "unid20-03",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "tapera feita em palha e sapê",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória de uma moradia simples",
+      "texto": [
+        "Tapera e sapê evocam uma construção simples. A letra registra uma lembrança sem romantizar a precariedade habitacional."
+      ],
+      "glossario_id": "tapera"
+    },
+    {
+      "id": "unid20-04",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "candeia aluminou",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A luz pequena dentro da casa",
+      "texto": [
+        "A candeia ilumina a capela e aproxima abrigo e devoção, inscrevendo a religiosidade no lar cotidiano."
+      ],
+      "glossario_id": "candeia"
+    },
+    {
+      "id": "unid20-05",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "vista lá do meu Borel",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O território como ponto de vista",
+      "texto": [
+        "O Borel dá lugar concreto à paisagem e conecta a narrativa à comunidade da Tijuca."
+      ],
+      "glossario_id": "borel"
+    },
+    {
+      "id": "unid20-06",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Linhas do arquiteto",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Projeto e construção da vida",
+      "texto": [
+        "A arquitetura oferece uma linguagem para pensar a vida como projeto; a curva do concreto contrapõe-se à inspiração."
+      ]
+    },
+    {
+      "id": "unid20-07",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "Rio pede socorro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A paisagem urbana sob ameaça",
+      "texto": [
+        "A personificação do Rio transforma a crise ambiental em pedido audível."
+      ]
+    },
+    {
+      "id": "unid20-08",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "terra que o homem maltrata",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A denúncia ambiental",
+      "texto": [
+        "A letra nomeia a ação humana como causa de dano e desloca o sonho urbano para uma questão de responsabilidade."
+      ]
+    },
+    {
+      "id": "unid20-09",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "abraço o Redentor",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O Cristo como imagem de proteção",
+      "texto": [
+        "O Redentor é o Cristo Redentor, monumento e símbolo religioso do Rio. Abraçá-lo combina paisagem e pedido de amparo."
+      ]
+    },
+    {
+      "id": "unid20-10",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "povo é o alicerce da esperança",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A população como fundamento",
+      "texto": [
+        "O alicerce sustenta a construção; a letra transfere essa função ao povo, que mantém a cidade em funcionamento."
+      ]
+    },
+    {
+      "id": "unid20-11",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "mutirão de amor",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O trabalho coletivo do samba",
+      "texto": [
+        "Mutirão é trabalho coletivo em benefício comum. A metáfora transforma a roda de samba em esforço compartilhado."
+      ],
+      "glossario_id": "mutirao"
+    },
+    {
+      "id": "unid20-12",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Dignidade não é luxo",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Um direito, não uma concessão",
+      "texto": [
+        "A frase encerra a letra como reivindicação: dignidade não é prêmio nem caridade, mas condição a assegurar."
+      ]
+    }
+  ]
+}

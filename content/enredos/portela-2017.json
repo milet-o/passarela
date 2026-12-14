@@ -1,0 +1,231 @@
+{
+  "id": "portela-2017",
+  "status": "anotado",
+  "compositores_full": "Samir Trindade, Elson Ramires, Neyzinho do Cavaco, Paulo Lopita 77, Beto Rocha, Girão e J.Sales",
+  "subtitulo_editorial": "O rio da Portela carrega memória musical, trabalho, saudade e devoção",
+  "resumo_curto": "A Portela transforma a passagem de um rio em metáfora de sua história, reunindo Candeia, lavadeiras, bairros portelenses e águas de benzer. A página de resultados da Galeria lista a escola em primeiro lugar, com 269,9 pontos.",
+  "narrador": "Uma voz portelense conduz o visitante numa viagem fluvial pela memória e pelos lugares da comunidade.",
+  "tese_ensaio": [
+    "O rio organiza a letra como corrente de lembranças. Fonte e semente remetem à continuidade da Portela; a canoa atravessa aldeias, mitos e lendas, enquanto o manto azul e branco identifica o percurso como história de escola.",
+    "A correnteza conduz vozes e trabalhos. Pastoras e lavadeiras cantam para esquecer a dor, e a água aparece como elemento de cura. Oswaldo Cruz e Madureira ancoram a correnteza poética na geografia portelense; Candeia liga a travessia à memória musical.",
+    "No fechamento, o samba afirma que na Portela o samba é religião. A frase dá sentido às águas de benzer e à saudação a Oxum: a escola surge como comunidade de devoção e como lugar concreto de memória. Carlos Fonseca elogiou a melodia próxima ao samba de roda e observou que a letra acompanha de perto a sinopse, tendo o Rei Sol como imagem central."
+  ],
+  "bastidores": "Paulo Barros assina o enredo e aparece como carnavalesco na ficha da Galeria. O samba é de Samir Trindade, Elson Ramires, Neyzinho do Cavaco, Paulo Lopita 77, Beto Rocha, Girão e J.Sales, interpretado por Gilsinho. Carlos Fonseca destacou a melodia de traço próximo ao samba de roda e considerou que a letra segue a sinopse de modo direto.",
+  "na_avenida": [
+    "A Portela desfilou como quinta escola na segunda-feira, 27 de fevereiro de 2017, segundo sua ficha na Galeria.",
+    "A página de resultados lista a Portela em primeiro lugar, com 269,9 pontos. O mesmo quadro lista a Mocidade também em primeiro, com 269,8; a apuração consultada não explica a diferença, e o dossiê não infere o desempate."
+  ],
+  "analise_samba": "Carlos Fonseca aproximou a melodia do samba de roda e observou que a letra acompanha a sinopse com o rio como eixo. Canoa, correnteza e água de benzer costuram memória e religiosidade. Essa estrutura dá unidade à homenagem, embora a crítica registre que o texto segue o roteiro temático de maneira direta.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Fonte portelense e antepassados",
+      "linhas": [
+        "Vem conhecer esse amor",
+        "a levar corações através dos carnavais",
+        "vem beber dessa fonte",
+        "onde nascem poemas em mananciais",
+        "reluz o seu manto azul e branco",
+        "mais lindo que o céu e o mar",
+        "semente, de Paulo, Caetano e Rufino",
+        "segue seu destino e vai desaguar"
+      ]
+    },
+    {
+      "label": "Refrão — Canoa e Candeia",
+      "linhas": [
+        "A canoa vai chegar na aldeia",
+        "alumia meu caminho, Candeia",
+        "onde mora o mistério, tem sedução",
+        "mitos e lendas do ribeirão"
+      ]
+    },
+    {
+      "label": "Correnteza, saudade e canto",
+      "linhas": [
+        "Cantam pastoras e lavadeiras pra esquecer a dor",
+        "tristeza foi embora, a correnteza levou",
+        "já não dá mais pra voltar (ô iaiá )",
+        "deixa o pranto curar (ô iaiá)",
+        "vai inspiração, voa em liberdade",
+        "pelas curvas da saudade",
+        "óh mãmãe, ora ye ye o",
+        "vem me banhar de axé, ora ye ye o"
+      ]
+    },
+    {
+      "label": "Refrão — Água de benzer",
+      "linhas": [
+        "É água de benzer, água pra clarear",
+        "onde canta um sabiá"
+      ]
+    },
+    {
+      "label": "Velha Guarda e território",
+      "linhas": [
+        "Salve a velha guarda, os frutos da jaqueira",
+        "Oswaldo Cruz e Madureira",
+        "navega a barqueada,aos pés da santa em louvação",
+        "para mostrar que na Portela o samba é religião"
+      ]
+    },
+    {
+      "label": "Fecho — O rio que passa",
+      "linhas": [
+        "O perfume da flor é seu",
+        "um olhar marejou sou eu",
+        "quem nunca sentiu o corpo arrepiar",
+        "ao ver esse rio passar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "por17-01",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "beber dessa fonte",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A fonte como origem",
+      "texto": [
+        "A fonte reúne nascente, inspiração e continuidade; o rio é fio condutor da narrativa."
+      ]
+    },
+    {
+      "id": "por17-02",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "manto azul e branco",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O pavilhão portelense",
+      "texto": [
+        "Azul e branco são as cores da Portela; o manto identifica o percurso como história de escola."
+      ]
+    },
+    {
+      "id": "por17-03",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "semente, de Paulo, Caetano e Rufino",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Memória dos sambistas",
+      "texto": [
+        "A menção aos nomes convoca referências da história portelense como sementes de uma tradição em continuidade."
+      ]
+    },
+    {
+      "id": "por17-04",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "A canoa vai chegar na aldeia",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A canoa como passagem",
+      "texto": [
+        "A canoa transporta a narrativa entre territórios e memórias; sua chegada à aldeia dá forma visual à travessia."
+      ]
+    },
+    {
+      "id": "por17-05",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "alumia meu caminho, Candeia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Candeia, compositor portelense",
+      "texto": [
+        "Candeia (Antônio Candeia Filho) foi compositor e integrante da história da Portela; o verso associa sua memória à luz que guia a canoa."
+      ],
+      "glossario_id": "candeia"
+    },
+    {
+      "id": "por17-06",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "mitos e lendas do ribeirão",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O rio como território de narrativas",
+      "texto": [
+        "O ribeirão guarda histórias na imaginação do samba; a correnteza carrega memória coletiva, não apenas água."
+      ]
+    },
+    {
+      "id": "por17-07",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Cantam pastoras e lavadeiras",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Vozes de mulheres à beira d’água",
+      "texto": [
+        "Pastoras e lavadeiras aproximam música comunitária das experiências de trabalho, dor, saudade e cura."
+      ]
+    },
+    {
+      "id": "por17-08",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "vem me banhar",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação a Oxum",
+      "texto": [
+        "“Ora yê yê ô” é saudação a Oxum, orixá ligada às águas doces e à fertilidade em tradições iorubás e afro-brasileiras."
+      ],
+      "glossario_id": "ora-ye-ye-o"
+    },
+    {
+      "id": "por17-09",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "água de benzer",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Água como proteção",
+      "texto": [
+        "A água de benzer aproxima o rio de práticas de cura e proteção, articulando natureza e devoção."
+      ]
+    },
+    {
+      "id": "por17-10",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "Oswaldo Cruz e Madureira",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Territórios da Portela",
+      "texto": [
+        "Oswaldo Cruz e Madureira são bairros cariocas ligados à história da Portela; a referência ancora o rio poético na geografia comunitária."
+      ]
+    },
+    {
+      "id": "por17-11",
+      "secao_idx": 4,
+      "linha_idx": 3,
+      "match": "na Portela o samba é religião",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Samba como fundamento",
+      "texto": [
+        "O fecho afirma o samba como devoção e pertencimento, sintetizando o vínculo entre escola e comunidade."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "id": "beija-flor-de-nilopolis-2018",
+  "status": "anotado",
+  "compositores_full": "Di Menor BF, Kiraizinho, Diego Oliveira, Bakaninha Beija Flor, JJ Santos, Julio Assis e Diogo Rosa",
+  "subtitulo_editorial": "A voz dos abandonados devolve à pátria o espelho da exclusão",
+  "resumo_curto": "A Beija-Flor adota a perspectiva de uma criatura rejeitada para interrogar a intolerância, o abandono e a desigualdade no Brasil. O “monstro” funciona como espelho social: a violência atribuída ao outro revela a omissão de quem deveria acolhê-lo.",
+  "narrador": "A voz é de alguém marcado como estranho e abandonado, que interpela a fé, o país e a comunidade e transforma a dor em canto de resistência.",
+  "tese_ensaio": [
+    "A criatura lendária abre uma narrativa em primeira pessoa sobre exclusão. O samba não apresenta o monstro como ameaça: desloca a monstruosidade para o olhar que rejeita e abandona.",
+    "A interpelação religiosa expõe a distância entre professar amor e negar alimento, dignidade e pertencimento. Cruz, pão e céu confrontam a fé declarada com responsabilidades concretas.",
+    "No final, o abandono ganha escala nacional. O Brasil é chamado a responder pelos filhos que não cuidou, enquanto o samba aparece como gesto de resistência e a escola como lugar de acolhimento."
+  ],
+  "bastidores": "Laíla, Cid Carvalho, Bianca Behrends, Victor Santos, Rodrigo Pacheco e Léo Mídia assinou o desfile; o samba é de Di Menor BF, Kiraizinho, Diego Oliveira, Bakaninha Beija Flor, JJ Santos, Julio Assis e Diogo Rosa. A gravação tem Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor) como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para segunda, na posição 6 da noite.",
+    "Na classificação do Grupo Especial, ficou em 1º lugar, com 269,6 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — O espelho da criatura",
+      "resumo": "A primeira pessoa revela a vulnerabilidade por trás do rótulo de monstro."
+    },
+    {
+      "numero": 2,
+      "titulo": "Refrão — Fé, alimento e cuidado",
+      "resumo": "A letra confronta o discurso religioso com a necessidade material."
+    },
+    {
+      "numero": 3,
+      "titulo": "Desenvolvimento — O Brasil e o abandono",
+      "resumo": "A crítica se dirige às estruturas sociais e à negligência nacional."
+    },
+    {
+      "numero": 4,
+      "titulo": "Refrão final — Acolhimento na escola",
+      "resumo": "A Beija-Flor é convocada como espaço de aprendizagem e pertencimento."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "O Sambario leu o samba como obra de protesto e destacou a articulação entre letra em primeira pessoa e interpretação dramática. Perguntas e contrastes — fé e fome, pátria e negligência — conduzem ao convite final à aprendizagem coletiva.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/beija-flor-de-nilopolis/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (maciel)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018maciel"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "A criatura e a rejeição",
+      "linhas": [
+        "Sou eu…",
+        "Espelho da lendária criatura",
+        "Um monstro…",
+        "Carente de amor e de ternura",
+        "O alvo na mira do desprezo e da segregação",
+        "Do pai que renegou a criação",
+        "Refém da intolerância dessa gente",
+        "Retalhos do meu próprio criador",
+        "Julgado pela força da ambição",
+        "Sigo carregando a minha cruz",
+        "A procura de uma luz! A salvação"
+      ]
+    },
+    {
+      "label": "A fé interrogada pelo abandono",
+      "linhas": [
+        "Estenda a mão, meu senhor",
+        "Pois não entendo tua fé",
+        "Se ofereces com amor",
+        "Me alimento de axé",
+        "Me chamas tanto de irmão",
+        "E me abandonas ao léu",
+        "Troca um pedaço de pão",
+        "Por um pedaço de céu"
+      ]
+    },
+    {
+      "label": "Desigualdade e resistência",
+      "linhas": [
+        "Ganância veste terno e gravata",
+        "Onde a esperança sucumbiu",
+        "Vejo a liberade aprisionada",
+        "Teu livro eu não sei ler, Brasil!",
+        "Mas o samba faz essa dor dentro do peito ir embora",
+        "Feito um arrastão de alegria e emoção o pranto rola",
+        "Meu canto é resistência",
+        "No ecoar de um tambor",
+        "Vem ver brilhar",
+        "Mais um menino que você abandonou"
+      ]
+    },
+    {
+      "label": "A pátria e a escola como resposta",
+      "linhas": [
+        "Oh, pátria amada, por onde andarás",
+        "Seus filhos já não aguentam mais",
+        "Você que não soube cuidar",
+        "Você que negou o amor",
+        "Vem aprender na Beija-Flor"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "bf18-01",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "lendária criatura",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O espelho do monstro",
+      "texto": [
+        "A criatura lendária representa quem é tratado como estranho; a letra subverte o estereótipo e denuncia o olhar que o desumaniza."
+      ]
+    },
+    {
+      "id": "bf18-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Um monstro",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A palavra como rótulo",
+      "texto": [
+        "A pausa dá peso ao rótulo antes de revelar a vulnerabilidade de quem o recebe."
+      ]
+    },
+    {
+      "id": "bf18-03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "segregação",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O mecanismo de exclusão",
+      "texto": [
+        "A segregação amplia a dor individual para uma estrutura coletiva de exclusão."
+      ]
+    },
+    {
+      "id": "bf18-04",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "meu próprio criador",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A responsabilidade do criador",
+      "texto": [
+        "A imagem ecoa a criatura de Frankenstein, deslocada para uma sociedade que fabrica e rejeita seus excluídos."
+      ]
+    },
+    {
+      "id": "bf18-05",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "carregando a minha cruz",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma imagem de sofrimento",
+      "texto": [
+        "A cruz evoca sofrimento e provação; para o personagem, representa também uma carga social imposta."
+      ]
+    },
+    {
+      "id": "bf18-06",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "não entendo tua fé",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A contradição entre crença e prática",
+      "texto": [
+        "A pergunta confronta a fé professada com o abandono concreto."
+      ]
+    },
+    {
+      "id": "bf18-07",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Me alimento de axé",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Força vital e sustento",
+      "texto": [
+        "Axé é força vital em tradições afro-brasileiras; o verso não apaga a fome material mencionada depois."
+      ],
+      "glossario_id": "axe"
+    },
+    {
+      "id": "bf18-08",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "Teu livro eu não sei ler, Brasil!",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A cidadania que não chega a todos",
+      "texto": [
+        "O livro representa promessas nacionais inacessíveis a quem foi excluído da educação e da cidadania."
+      ]
+    },
+    {
+      "id": "bf18-09",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "arrastão de alegria",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O samba como deslocamento da dor",
+      "texto": [
+        "O termo é ressignificado como onda coletiva de alegria que retira a dor do peito."
+      ]
+    },
+    {
+      "id": "bf18-10",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "Mais um menino que você abandonou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A infância exposta à negligência",
+      "texto": [
+        "“Mais um” evidencia a repetição do abandono; o brilho final é oportunidade negada que a letra torna visível."
+      ]
+    },
+    {
+      "id": "bf18-11",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "Vem aprender na Beija-Flor",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A escola como espaço de resposta",
+      "texto": [
+        "A escola convida a pátria a aprender outra relação com seus filhos; a crítica abre possibilidade de mudança."
+      ]
+    }
+  ]
+}

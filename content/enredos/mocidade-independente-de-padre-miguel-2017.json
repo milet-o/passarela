@@ -1,0 +1,239 @@
+{
+  "id": "mocidade-independente-de-padre-miguel-2017",
+  "status": "anotado",
+  "compositores_full": "Altay Veloso, Paulo César Feital, Zé Glória, J. Giovanni, Dadinho, Zé Paulo Sierra, Gustavo, Fábio Borges, André Baiacú, Thiago Meiners",
+  "subtitulo_editorial": "Uma caravana imaginária costura o Saara, o sertão e a Zona Oeste em fantasia de encontro",
+  "resumo_curto": "A Mocidade mistura referências às Mil e Uma Noites, ao Marrocos e à música afro-brasileira, aproximando o Saara do sertão e trazendo a viagem de volta a Vila Vintém. A Galeria lista a escola em primeiro lugar, com 269,8 pontos.",
+  "narrador": "Um viajante carioca que se aventura por um Oriente imaginado e sempre retorna à comunidade de Padre Miguel.",
+  "tese_ensaio": [
+    "O samba abre com gesto de tradução: o tambor de Xangô ecoa no deserto e a voz aproxima tradições religiosas sem afirmar que sejam iguais. Marrakesh e El Jadida são paisagens imaginadas, enquanto Zona Oeste e sertão mantêm a viagem ancorada no Brasil.",
+    "Ali Babá, Aladim, Simbad e as Mil e Uma Noites transformam a narrativa em brincadeira musical. Alaúde, ganzá, agogô e tantan põem timbres em convivência. A mistura é carnavalesca, mas não deve confundir o Marrocos real com repertório literário de exotismo.",
+    "No fim, a caravana retorna a Padre Miguel e Vila Vintém. A travessia não abandona o endereço da escola: o sonho de Marrakesh é refeito pela Mocidade, espaço de intercâmbio e celebração."
+  ],
+  "bastidores": "A ficha da Galeria indica Alexandre Louzada como carnavalesco e Alexandre Louzada e André Luís Junior na autoria do enredo. O samba é de Altay Veloso, Paulo César Feital, Zé Glória, J. Giovanni, Dadinho, Zé Paulo Sierra, Gustavo, Fábio Borges, André Baiacú e Thiago Meiners, interpretado por Wander Pires. Carlos Fonseca avaliou que um tema recebido com reservas rendeu samba de destaque e elogiou o retorno do intérprete.",
+  "na_avenida": [
+    "A Mocidade foi a terceira escola na segunda-feira, 27 de fevereiro de 2017, segundo a ficha da Galeria.",
+    "A página de resultados lista a Mocidade em primeiro lugar, com 269,8 pontos. O mesmo quadro lista a Portela também em primeiro, com 269,9; as fontes consultadas não explicam a diferença e o dossiê não infere o critério de desempate."
+  ],
+  "analise_samba": "A composição faz da mistura de gêneros e geografias seu princípio. O refrão converte fórmulas conhecidas dos contos das Mil e Uma Noites em instrumentos de bateria, e a ponte final traz a caravana de volta a Padre Miguel. Carlos Fonseca destacou a surpresa positiva do samba e a interpretação de Wander Pires.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/mocidade-independente-de-padre-miguel/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Deserto, Xangô e viagem",
+      "linhas": [
+        "Fui ao deserto roncar meu tambor",
+        "pra Alah conhecer meu Xangô",
+        "de repente a miragem aparece",
+        "na praça, um senhor, contando histórias de amor",
+        "eu fui pra lá de Marrakesh",
+        "minha zona oeste comovida de paixão",
+        "és minha El Jadida, meu teatro de ilusão",
+        "tanto assim que o meu olhar",
+        "vê no mar de Gibraltar",
+        "sereia, dama das areias de Iemanjá",
+        "teu deserto, meu sertão",
+        "teu oásis, meu rincão… vadeia",
+        "mistura alaúde com ganzá"
+      ]
+    },
+    {
+      "label": "Refrão — As Mil e Uma Noites",
+      "linhas": [
+        "Abre-te sésamo que o samba ordenou",
+        "mil e uma noites de amor",
+        "põe Aladin no agogô, tantan na mão de Simbad",
+        "meu ouvido é de mercador"
+      ]
+    },
+    {
+      "label": "Refrão — Os dois Saara",
+      "linhas": [
+        "Abre-te sésamo que o samba ordenou",
+        "mil e uma noites de amor",
+        "é o Saara de lá com o Saara de cá",
+        "minha Mocidade chegou…"
+      ]
+    },
+    {
+      "label": "Caravana entre fronteiras",
+      "linhas": [
+        "Chegou, chegou, de Padre Miguel a Candeia",
+        "a caravana de além mar retorna a nossa aldeia",
+        "oh meu Brasil, abrace a humanidade",
+        "és a pátria mãe gentil da amizade"
+      ]
+    },
+    {
+      "label": "Fecho — Marrocos e Vila Vintém",
+      "linhas": [
+        "Brilha o Cruzeiro do ul no oriente de Alah",
+        "céu de Sherazade",
+        "vem pro Marrocos, meu bem",
+        "vem minha Vila Vintém",
+        "sonha Mocidade"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "moc17-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "deserto roncar meu tambor",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Travessia entre desertos",
+      "texto": [
+        "O deserto é cenário para diálogo poético entre referências marroquinas e brasileiras, não afirmação de que esses universos sejam idênticos."
+      ]
+    },
+    {
+      "id": "moc17-02",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Alah conhecer meu Xangô",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Aproximação de tradições",
+      "texto": [
+        "A letra aproxima o nome islâmico de Deus e Xangô como encontro poético, não como equivalência teológica."
+      ],
+      "glossario_id": "xango"
+    },
+    {
+      "id": "moc17-03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "pra lá de Marrakesh",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Marrakesh como destino",
+      "texto": [
+        "Marrakesh (Marrakech) é cidade marroquina. No enredo, o nome abre uma viagem pelo imaginário das Mil e Uma Noites."
+      ]
+    },
+    {
+      "id": "moc17-04",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "minha zona oeste",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A Zona Oeste de Padre Miguel",
+      "texto": [
+        "A Zona Oeste localiza a comunidade da Mocidade e dá endereço carioca à fantasia."
+      ]
+    },
+    {
+      "id": "moc17-05",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "mar de Gibraltar",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O estreito de Gibraltar",
+      "texto": [
+        "Gibraltar é estreito entre Europa e África, ligação geográfica entre Mediterrâneo e Atlântico; a imagem amplia a travessia."
+      ]
+    },
+    {
+      "id": "moc17-06",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "dama das areias de Iemanjá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Iemanjá na paisagem do deserto",
+      "texto": [
+        "Iemanjá, divindade das águas em tradições afro-brasileiras, é imaginada no mar próximo ao deserto. A mistura é poética, não teológica."
+      ],
+      "glossario_id": "iemanja"
+    },
+    {
+      "id": "moc17-07",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "teu deserto, meu sertão",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Do Saara ao sertão",
+      "texto": [
+        "O paralelismo une duas paisagens sem apagar diferenças; o samba encontra afinidade e tradução cultural."
+      ]
+    },
+    {
+      "id": "moc17-08",
+      "secao_idx": 0,
+      "linha_idx": 12,
+      "match": "mistura alaúde com ganzá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Alaúde e ganzá",
+      "texto": [
+        "Alaúde é instrumento de cordas de longa presença em tradições do Oriente Médio e Mediterrâneo; ganzá é chocalho de percussão brasileiro."
+      ],
+      "glossario_id": "ganza"
+    },
+    {
+      "id": "moc17-09",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Abre-te sésamo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A fórmula de Ali Babá",
+      "texto": [
+        "“Abre-te, Sésamo” é fórmula que abre a caverna no conto de Ali Babá, conhecido em versões das Mil e Uma Noites."
+      ]
+    },
+    {
+      "id": "moc17-10",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "põe Aladin no agogô",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Aladim no batuque",
+      "texto": [
+        "Aladim é personagem de conto associado ao repertório das Mil e Uma Noites. O verso o coloca no agogô e carnavaliza a aventura."
+      ]
+    },
+    {
+      "id": "moc17-11",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Saara de lá com o Saara de cá",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Os dois Saara",
+      "texto": [
+        "O refrão aproxima Marrocos e Brasil por licença poética, não por equivalência geográfica."
+      ]
+    },
+    {
+      "id": "moc17-12",
+      "secao_idx": 4,
+      "linha_idx": 3,
+      "match": "vem minha Vila Vintém",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Vila Vintém",
+      "texto": [
+        "Vila Vintém é território comunitário ligado à Mocidade de Padre Miguel. O convite final traz a fantasia de volta ao bairro."
+      ]
+    }
+  ]
+}

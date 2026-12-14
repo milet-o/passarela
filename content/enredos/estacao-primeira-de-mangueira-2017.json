@@ -1,0 +1,226 @@
+{
+  "id": "estacao-primeira-de-mangueira-2017",
+  "status": "anotado",
+  "compositores_full": "Lequinho, Júnior Fionda, Flavinho Horta, Gabriel Martins e Igor Leal",
+  "subtitulo_editorial": "Uma fé plural protege o pavilhão e converte a Mangueira em estação de devoção",
+  "resumo_curto": "Mangueira constrói uma ladainha carnavalesca em que amuletos, santos católicos, orixás e práticas populares protegem o caminho da escola. A apuração da Galeria registra o quarto lugar, com 269,6 pontos.",
+  "narrador": "Uma voz comunitária mangueirense que reúne promessas, oferendas e cantos de terreiro numa mesma caminhada.",
+  "tese_ensaio": [
+    "O samba abre com gestos de proteção cotidianos — benzer a bandeira, bater na madeira, carregar patuá — e os amplia em procissão. A fé aparece como repertório vivido, feito de objetos, promessas e pequenos atos de cuidado.",
+    "A sequência aproxima referências católicas e afro-brasileiras: Nossa Senhora e Padre Cícero convivem com Iemanjá, Erê e orixás; altar, gongá e terreiro pertencem ao mesmo mapa devocional. A letra apresenta convivência popular, não equivalência teológica.",
+    "Ao dizer que o verde e rosa virou religião e que o tambor tem axé, a composição transforma a escola em lugar de culto e comunidade. A Mangueira desfila como primeira estação de uma fé coletiva, e o “rogai por nós” leva a oração ao pavilhão."
+  ],
+  "bastidores": "Leandro Vieira assina o enredo e aparece como carnavalesco na ficha da Galeria. O samba é de Lequinho, Júnior Fionda, Flavinho Horta, Gabriel Martins e Igor Leal, interpretado por Ciganerey. Carlos Fonseca identifica na obra uma composição emotiva e adequada ao tema da fé popular.",
+  "na_avenida": [
+    "Mangueira foi a sexta escola na segunda-feira, 27 de fevereiro de 2017, segundo a ficha da Galeria.",
+    "A página de resultados registra Mangueira em quarto lugar, com 269,6 pontos."
+  ],
+  "analise_samba": "A composição funciona como ladainha em crescendo: começa em amuletos, amplia a proteção para santos e orixás e termina na comunidade em oração. Carlos Fonseca destaca seu efeito emotivo. A enumeração concreta dos gestos faz o sincretismo aparecer como prática cotidiana.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Amuletos e devoção verde e rosa",
+      "linhas": [
+        "Mangueira… eu já benzi minha bandeira",
+        "bati três vezes na madeira",
+        "para a vitória alcançar",
+        "no peito patuá, arruda e guiné",
+        "para provar que o meu povo nunca perde a fé",
+        "a vela acesa pro caminho iluminar",
+        "um desejo no altar, ou no gongá",
+        "vou festejar com a divina proteção",
+        "num céu de estrelas enfeitado de balão",
+        "é verde e rosa o tom da minha devoção",
+        "já virou religião"
+      ]
+    },
+    {
+      "label": "Refrão — Manto, mãe e águas",
+      "linhas": [
+        "O manto a proteger, mãezinha a me guiar",
+        "valei-me meu Padim onde quer que eu vá",
+        "levo oferendas a rainha mar",
+        "Inaê, Marabô, Janaína"
+      ]
+    },
+    {
+      "label": "Proteção dos santos e orixás",
+      "linhas": [
+        "Abriram-se as portas céu choveu no roçado",
+        "num laço de fita a menina pediu comunhão",
+        "bala, cocada e guaraná pro Erê",
+        "meu padroeiro irá sempre interceder",
+        "clareia… tenho um guerreiro a me defender",
+        "firmo o ponto pro meu orixá (no terreiro)",
+        "pelas matas eu vou me cercar (mandingueiro)",
+        "mel, marafo e abô…",
+        "só com a ajuda do santo eu vou (confirmar meu valor)",
+        "o morro em oração, clamando em uma só voz",
+        "sou a primeira estação, rogai por nós!"
+      ]
+    },
+    {
+      "label": "Fecho — O samba como fé",
+      "linhas": [
+        "O meu tambor tem axé Mangueira",
+        "sou filho de fé do povo de aruanda",
+        "nascido e criado pra vencer demanda",
+        "batizado no altar do samba"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "man17-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "benzi minha bandeira",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A bandeira benzida",
+      "texto": [
+        "O gesto de benzer o pavilhão transforma o símbolo da escola em objeto de proteção e abre o samba em registro doméstico e coletivo."
+      ]
+    },
+    {
+      "id": "man17-02",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "bati três vezes na madeira",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "O gesto contra o azar",
+      "texto": [
+        "Bater na madeira é prática popular de afastar mau agouro. Ao lado de patuá e arruda, mostra a convivência de crenças cotidianas."
+      ],
+      "glossario_id": "patua"
+    },
+    {
+      "id": "man17-03",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "no peito patuá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Patuá como amuleto",
+      "texto": [
+        "Patuá é pequeno amuleto ou bolsa de proteção, associado a diferentes práticas religiosas populares."
+      ],
+      "glossario_id": "patua"
+    },
+    {
+      "id": "man17-04",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "altar, ou no gongá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Do altar ao gongá",
+      "texto": [
+        "Gongá (ou congá) é altar de terreiro de Umbanda. A alternativa explicita o diálogo entre referências católicas e afro-brasileiras."
+      ],
+      "glossario_id": "conga"
+    },
+    {
+      "id": "man17-05",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "verde e rosa o tom",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Cores da Mangueira",
+      "texto": [
+        "Verde e rosa são as cores do pavilhão mangueirense. O verso converte a identidade visual em declaração de fé."
+      ]
+    },
+    {
+      "id": "man17-06",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "valei-me meu Padim",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Padim Ciço",
+      "texto": [
+        "“Padim” é forma popular para Padre Cícero, figura de devoção forte no Nordeste; o samba o invoca como guia."
+      ],
+      "glossario_id": "padim-cico"
+    },
+    {
+      "id": "man17-07",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Inaê, Marabô, Janaína",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Nomes associados a Iemanjá",
+      "texto": [
+        "Inaê, Marabô e Janaína são designações populares associadas a Iemanjá em repertórios afro-brasileiros."
+      ],
+      "glossario_id": "iemanja"
+    },
+    {
+      "id": "man17-08",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "pro Erê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O Erê e a festa",
+      "texto": [
+        "Erê designa, em contextos do Candomblé, manifestação infantil ligada ao orixá. Doces no verso evocam festa e cuidado ritual."
+      ],
+      "glossario_id": "ere"
+    },
+    {
+      "id": "man17-09",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "firmo o ponto pro meu orixá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Firmar ponto no terreiro",
+      "texto": [
+        "“Firmar o ponto” é estabelecer canto ou fundamento ritual, especialmente em contextos de Umbanda; o terreiro surge como espaço de proteção."
+      ]
+    },
+    {
+      "id": "man17-10",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "mel, marafo e abô",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Elementos de uma prática ritual",
+      "texto": [
+        "A enumeração reúne substâncias e oferendas citadas pelo samba. Como usos variam entre casas e tradições, a nota limita-se à imagem ritual."
+      ]
+    },
+    {
+      "id": "man17-11",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "povo de aruanda",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Aruanda, morada espiritual",
+      "texto": [
+        "Aruanda é nome de dimensão espiritual em tradições de Umbanda. “Povo de aruanda” reforça a voz coletiva de fé."
+      ],
+      "glossario_id": "aruanda"
+    }
+  ]
+}

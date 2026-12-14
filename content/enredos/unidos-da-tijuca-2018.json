@@ -1,0 +1,230 @@
+{
+  "id": "unidos-da-tijuca-2018",
+  "status": "anotado",
+  "compositores_full": "Totonho, Mart’nalia, Dudu, Marcelinho Moreira e Fadico",
+  "subtitulo_editorial": "Miguel Falabella ocupa o coração urbano e pede passagem",
+  "resumo_curto": "A Unidos da Tijuca homenageia Miguel Falabella, artista ligado ao teatro e à televisão. A letra reúne a trajetória do homenageado, referências a criações e personagens e a memória afetiva da escola do Borel, transformando a avenida em palco de celebração.",
+  "narrador": "Uma voz de fã conduz um espetáculo biográfico e convoca o povo do Borel a celebrar o artista e a própria relação com a escola.",
+  "tese_ensaio": [
+    "A abertura constrói uma cena teatral em que o coração urbano recebe Miguel como artista e sonhador. A ilha encantada e o reino dos mares instauram uma moldura imaginativa para a homenagem.",
+    "O segundo movimento enfatiza a potência de criar: roteiros, personagens e cenas de humor fazem a trajetória artística caber num desfile. O samba usa títulos reconhecíveis para convocar memória televisiva.",
+    "O final desloca o foco para a comunidade tijucana. A homenagem é apresentada como poema de amor, e o Borel transforma a admiração pelo artista em pertencimento coletivo."
+  ],
+  "bastidores": "Annik Salmon, Hélcio Paim e Marcus Paulo assinou o desfile; o samba é de Totonho, Mart’nalia, Dudu, Marcelinho Moreira e Fadico. A gravação tem Tinga como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para segunda, na posição 1 da noite.",
+    "Na classificação do Grupo Especial, ficou em 7º lugar, com 269,1 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — O espetáculo começa",
+      "resumo": "A cena apresenta Miguel como artista e sonhador."
+    },
+    {
+      "numero": 2,
+      "titulo": "Refrão — A chegada do povo",
+      "resumo": "A comunidade do Borel é chamada para assistir e participar."
+    },
+    {
+      "numero": 3,
+      "titulo": "Desenvolvimento — Teatro e televisão",
+      "resumo": "A letra percorre criações e títulos associados ao homenageado."
+    },
+    {
+      "numero": 4,
+      "titulo": "Fecho — Miguel na bandeira",
+      "resumo": "A homenagem passa a integrar a identidade da escola."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "As avaliações de Sambario divergiram: houve quem visse uma homenagem de melodia pouco marcante, enquanto outros destacaram o registro e a interpretação. A letra depende de referências reconhecíveis à carreira e de uma passagem afetiva do palco para a comunidade do Borel.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-da-tijuca/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (maciel)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018maciel"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "A abertura do espetáculo",
+      "linhas": [
+        "O grande espetáculo vai começar",
+        "Prepare o seu coração",
+        "Na Ilha encantada a lembrança",
+        "No reino dos mares, a inspiração",
+        "Um príncipe, um sonhador",
+        "Gênio das artes, seu grande amor",
+        "Espelho de “clara” sabedoria",
+        "A escrita lhe fascinou",
+        "Fez do tablado a sua vida",
+        "Arcanjo do riso, poeta do humor"
+      ]
+    },
+    {
+      "label": "O artista e suas criações",
+      "linhas": [
+        "Quando a luz acender, o céu clarear",
+        "O morro descer pra vê-lo brilhar",
+        "Quantas emoções a proporcionar",
+        "Oh mestre da arte de contracenar"
+      ]
+    },
+    {
+      "label": "A memória televisiva e o Borel",
+      "linhas": [
+        "É lindo ver seu brilhantismo em tantas criações",
+        "Roteiros, personagens, portal de grandes tentações",
+        "O carnaval, um “toma ĺá da cá” de gente bamba",
+        "Que tira o “pé da cova” quando samba",
+        "Partilha essa alegria na Sapucaí",
+        "“Sai de baixo”, chegou a hora, é a vez do povo do Borel",
+        "Em forma de samba, a nossa homenagem a você, Miguel",
+        "Tijuca, escola de vida, és minha paixão",
+        "As lágrimas de outrora já não rolam mais",
+        "Se rolarem é de emoção!"
+      ]
+    },
+    {
+      "label": "O poema de amor da escola",
+      "linhas": [
+        "O povo do samba chamou",
+        "E fez de você um poema de amor",
+        "Na minha bandeira azul e amarela",
+        "Mais uma estrela Miguel Falabella"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "tij18-01",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Gênio das artes",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O artista como protagonista",
+      "texto": [
+        "Miguel Falabella é o artista homenageado, conhecido por trabalhos como ator, autor e diretor."
+      ]
+    },
+    {
+      "id": "tij18-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Ilha encantada",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Uma moldura imaginativa",
+      "texto": [
+        "A imagem da ilha instala o espetáculo num espaço de fantasia, sem nomear um lugar geográfico."
+      ]
+    },
+    {
+      "id": "tij18-03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Um príncipe",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O artista como protagonista",
+      "texto": [
+        "A dupla de imagens apresenta o homenageado como figura de criação e imaginação."
+      ]
+    },
+    {
+      "id": "tij18-04",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Arcanjo do riso",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A assinatura do humor",
+      "texto": [
+        "O arcanjo transforma o humor em atributo quase protetor da trajetória artística."
+      ]
+    },
+    {
+      "id": "tij18-05",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "O carnaval",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma referência televisiva",
+      "texto": [
+        "A expressão corrompida na grafia da fonte remete a “Toma Lá, Dá Cá”, série de comédia associada à carreira de Miguel Falabella."
+      ],
+      "glossario_id": "toma-la-da-ca"
+    },
+    {
+      "id": "tij18-06",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "pé da cova",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Outra criação televisiva",
+      "texto": [
+        "A expressão remete a “Pé na Cova”, série de comédia criada e protagonizada por Miguel Falabella."
+      ],
+      "glossario_id": "pe-da-cova"
+    },
+    {
+      "id": "tij18-07",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Sai de baixo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória do humor na TV",
+      "texto": [
+        "“Sai de Baixo” foi uma série de comédia televisiva de grande reconhecimento popular."
+      ]
+    },
+    {
+      "id": "tij18-08",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "povo do Borel",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A comunidade da escola",
+      "texto": [
+        "Borel é o território comunitário ligado à Unidos da Tijuca; a chamada põe seus moradores no centro."
+      ]
+    },
+    {
+      "id": "tij18-09",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "lágrimas de outrora",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A emoção como desfecho",
+      "texto": [
+        "O verso transforma a tristeza passada em emoção compartilhada no presente."
+      ]
+    },
+    {
+      "id": "tij18-10",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "bandeira azul e amarela",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "As cores da escola",
+      "texto": [
+        "As cores da bandeira identificam a Unidos da Tijuca e fazem da homenagem parte de sua identidade."
+      ]
+    }
+  ]
+}

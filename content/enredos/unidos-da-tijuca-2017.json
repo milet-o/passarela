@@ -1,0 +1,194 @@
+{
+  "id": "unidos-da-tijuca-2017",
+  "status": "anotado",
+  "compositores_full": "Totonho, Fadico, Josemar Manfredini, Dudu e Sergio Alan",
+  "subtitulo_editorial": "De jazz a pop, uma viagem musical reivindica a mistura como linguagem tijucana",
+  "resumo_curto": "A Unidos da Tijuca percorre gêneros associados às músicas negra, norte-americana e brasileira, fazendo da mistura sonora narrativa de liberdade. A escola ficou em décimo primeiro lugar, com 266,8 pontos.",
+  "narrador": "Um apresentador de viagem musical conduz o público por gêneros, instrumentos e memórias de rádio e cinema.",
+  "tese_ensaio": [
+    "A letra coloca a música negra como legado ancestral e força de liberdade. A viagem começa com jazz e country, passa por guitarra e pandeiro e situa no Borel uma recepção local de referências norte-americanas. O bairro não é cenário passivo: a Tijuca afirma que dá o tom.",
+    "A segunda parte enumera rock, rádio, cinema, baladas e pop. A sucessão funciona como catálogo e reproduz a circulação de sons por meios de comunicação. “O pop é samba” condensa a operação: absorver estilos e recriá-los em linguagem brasileira, sem pretender que a mistura seja neutra.",
+    "Carlos Fonseca considerou difícil o desafio de fundir referências musicais e apontou limitações no samba. Essa reserva convive com a leitura de um painel amplo de influências. O pavão chega à avenida como regente de uma nação musical."
+  ],
+  "bastidores": "A ficha da Galeria lista Mauro Quintaes, Annik Salmon, Hélcio Paim e Marcus Paulo na concepção do enredo. O samba é de Totonho, Fadico, Josemar Manfredini, Dudu e Sergio Alan; Tinga interpreta. Carlos Fonseca avaliou a composição como simpática, mas limitada, e considerou ingrato o desafio de misturar música brasileira e norte-americana.",
+  "na_avenida": [
+    "A Unidos da Tijuca desfilou como quarta escola na segunda-feira, 27 de fevereiro de 2017, segundo a ficha da Galeria.",
+    "A página de resultados registra a Tijuca em décimo primeiro lugar, com 266,8 pontos."
+  ],
+  "analise_samba": "A composição adota a forma de viagem por estilos, com imagens de rádio, cinema e instrumentos. Carlos Fonseca apontou limitações e considerou difícil o desafio de fundir referências. A letra evidencia seu eixo na apropriação local, sintetizada pelo Borel e pela ideia de que o pop pode ser cantado como samba.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-da-tijuca/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Música como herança",
+      "linhas": [
+        "Sinta o som...",
+        "é melodia, música",
+        "negro dom que acalentava os nossos ancestrais",
+        "é muito mais, é liberdade a luz da inspiração",
+        "hoje a Tijuca é quem dá o tom em notas e acordes musicais",
+        "viaje na barca das canções",
+        "um jazz embalando os corações",
+        "num sopro a saudade, a moda country se eternizou",
+        "e o meu Borel americanizou"
+      ]
+    },
+    {
+      "label": "Refrão — Guitarra e pandeiro",
+      "linhas": [
+        "Chega my brother... vem ver",
+        "a batucada é de enlouquecer",
+        "pura cadência de bambas juntou guitarra e pandeiro",
+        "tá aí um soul de jeito brasileiro"
+      ]
+    },
+    {
+      "label": "Rádio, cinema e pop",
+      "linhas": [
+        "Ô Ô Ô... o som do rock ecoou",
+        "nas ondas do rádio embalou gerações",
+        "as baladas do cinema despertam",
+        "tamanhas emoções",
+        "mudando de hábito o pop é samba",
+        "deixa chover que hoje eu vou cantar",
+        "sou eu da nação tijucana",
+        "mais um pop star \"vem com a gente sambar\"",
+        "a musicalidade desse seu país",
+        "virou paixão universal",
+        "nessa avenida rege o enredo do meu carnaval"
+      ]
+    },
+    {
+      "label": "Fecho — Nação tijucana",
+      "linhas": [
+        "Invade minh'alma a linda canção",
+        "no tom da vitória chegou meu pavão",
+        "com samba no pé nós vamos à luta",
+        "tô na boca do povo meu nome é Tijuca"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "tij17-01",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "negro dom que acalentava",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Música negra como herança",
+      "texto": [
+        "O samba apresenta a música negra como legado que atravessa gerações e oferece consolo."
+      ]
+    },
+    {
+      "id": "tij17-02",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "liberdade a luz da inspiração",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Som e liberdade",
+      "texto": [
+        "A música é força de libertação e criação; a metáfora prepara a passagem de heranças ancestrais a sonoridades contemporâneas."
+      ]
+    },
+    {
+      "id": "tij17-03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "a Tijuca é quem dá o tom",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A escola como regente",
+      "texto": [
+        "A Unidos da Tijuca conduz a mistura de gêneros; “dar o tom” é gesto musical e declaração de protagonismo."
+      ]
+    },
+    {
+      "id": "tij17-04",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "barca das canções",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Viagem entre gêneros",
+      "texto": [
+        "A barca transforma a sequência de ritmos em travessia, aproximando jazz, country, soul, rock e pop."
+      ]
+    },
+    {
+      "id": "tij17-05",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "moda country se eternizou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Country no imaginário musical",
+      "texto": [
+        "Country é tradição musical estadunidense, incorporada pelo samba como influência no repertório popular."
+      ]
+    },
+    {
+      "id": "tij17-06",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "meu Borel americanizou",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Borel, território tijucano",
+      "texto": [
+        "Borel é referência territorial da Unidos da Tijuca. “Americanizou” resume, com humor, a chegada de referências dos EUA ao bairro."
+      ],
+      "glossario_id": "borel"
+    },
+    {
+      "id": "tij17-07",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "guitarra e pandeiro",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Encontro de instrumentos",
+      "texto": [
+        "A guitarra associada ao pandeiro condensa a mistura de referências globais atravessadas pelo balanço do samba."
+      ]
+    },
+    {
+      "id": "tij17-08",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "o som do rock ecoou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Rock, rádio e gerações",
+      "texto": [
+        "O rock, popularizado por gravações e pelo rádio, entra na memória de diferentes gerações de ouvintes."
+      ]
+    },
+    {
+      "id": "tij17-09",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "o pop é samba",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Apropriação brasileira do pop",
+      "texto": [
+        "A inversão afirma que o pop também pode ser recriado em linguagem de samba, síntese da apropriação musical proposta."
+      ]
+    }
+  ]
+}

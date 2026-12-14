@@ -1,0 +1,263 @@
+{
+  "id": "academicos-do-salgueiro-2019",
+  "status": "anotado",
+  "compositores_full": "Demá Chagas, Marcelo Motta, Renato Galante, Fred Camacho, Leonnardo Gallo, Getúlio Coelho, Vanderlei Sena e Francisco Aquino Participação Especial: Guinga e Ricardo Neves",
+  "subtitulo_editorial": "Xangô entre justiça, tambor e comunidade",
+  "resumo_curto": "O Salgueiro organiza o samba como invocação a Xangô: vento, pedreira, justiça e o machado do orixá conduzem a narrativa até uma saudação coletiva. A escola ficou em 5º lugar no Grupo Especial de 2019, com 269,3 pontos.",
+  "narrador": "Uma comunidade que saúda Xangô como força de justiça e proteção, aproximando o terreiro, a memória da Bahia e o canto do Salgueiro.",
+  "tese_ensaio": [
+    "O enredo se anuncia em forma de chamado: trovão, caminhos abertos e a invocação do “grande Obá” colocam Xangô no centro. A letra reúne títulos e símbolos associados ao orixá — realeza de Oyó, pedreira, machado e justiça — sem reduzir sua presença a um só atributo.",
+    "A composição também constrói uma travessia entre espaços de fé. Igreja e candomblé aparecem lado a lado, enquanto Aruanda, terreiro e gongá dão à narrativa um vocabulário afro-brasileiro. Saudade da Bahia e alegria coletiva ampliam o território emocional de quem canta.",
+    "No refrão final, a repetição da saudação faz a comunidade participar do rito poético. A obra não apenas descreve um protetor: pede sua bênção e associa a vitória da escola à justiça e ao axé que atravessam o samba."
+  ],
+  "bastidores": "A ficha da Galeria do Samba credita a composição a Demá Chagas, Marcelo Motta, Renato Galante, Fred Camacho, Leonnardo Gallo, Getúlio Coelho, Vanderlei Sena e Francisco Aquino Participação Especial: Guinga e Ricardo Neves. O intérprete indicado é Emerson Dias e Quinho.",
+  "na_avenida": [
+    "Na tabela de resultados da Galeria do Samba, Acadêmicos do Salgueiro ficou em 5º lugar, com 269.3 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Trovão e realeza",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 2,
+      "titulo": "A lei da pedreira",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 3,
+      "titulo": "Rito, saudade e proteção",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 4,
+      "titulo": "O pedido de vitória",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "Sambario considerou a obra simples, mas eficaz na transmissão do tema, e destacou como destoante o trecho “Olori Xangô”. A observação encontra uma questão no próprio desenho do samba: a repetição devocional produz força coletiva, enquanto certas fórmulas podem soar menos integradas à narrativa. A alternância entre pedreira, machado e fogo, de um lado, e bênção, saudade e felicidade, de outro, impede que Xangô apareça apenas como juiz severo.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Acadêmicos do Salgueiro, 2019)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-salgueiro/2019/"
+    },
+    {
+      "label": "Resultado do Grupo Especial de 2019 — Galeria do Samba",
+      "url": "https://galeriadosamba.com.br/carnaval/2019/resultado/"
+    },
+    {
+      "label": "Críticas de sambas-enredo de 2019 — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2019claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Movimento 1 — Trovão e realeza",
+      "linhas": [
+        "Vai trovejar!!!",
+        "Abram caminhos pro grande Obá",
+        "É força, é poder, o Aláàfin de Oyó",
+        "“Oba Ko so!” ao Rei Maior",
+        "É pedra quando a justiça pesa",
+        "O Alujá carrega a fúria do tambor",
+        "No vento a sedução (Oyá)",
+        "O verdadeiro amor (Oraiêiêô)",
+        "E no sacrifício de Obà (Oba xi Obà)",
+        "Lá vem Salgueiro!"
+      ]
+    },
+    {
+      "label": "Movimento 2 — A lei da pedreira",
+      "linhas": [
+        "Mora na pedreira, é a lei na terra",
+        "Vem de Aruanda pra vencer a guerra",
+        "Eis o justiceiro da Nação Nagô",
+        "Samba corre gira, gira pra Xangô"
+      ]
+    },
+    {
+      "label": "Movimento 3 — Rito, saudade e proteção",
+      "linhas": [
+        "Rito sagrado, ariaxé",
+        "Na igreja ou no candomblé",
+        "A benção, meu Orixá!",
+        "É água pra benzer, fogueira pra queimar",
+        "Com seu oxê, “chama” pra purificar",
+        "Bahia, meus olhos ainda estão brilhando",
+        "Hoje marejados de saudade",
+        "Incorporados de felicidade",
+        "Fogo no gongá, salve o meu protetor",
+        "Canta pra saudar, Obanixé kaô",
+        "Machado desce e o terreiro treme",
+        "Ojuobá! Quem não deve não teme"
+      ]
+    },
+    {
+      "label": "Movimento 4 — O pedido de vitória",
+      "linhas": [
+        "Olori XANGÔ eieô",
+        "Olori XANGÔ eieô",
+        "Kabecilê, meu padroeiro",
+        "Traz a vitória pro meu Salgueiro!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "academicos-do-salgueiro-2019-a01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Vai trovejar",
+      "categoria": "poetica",
+      "titulo": "A tempestade como anúncio",
+      "texto": [
+        "O trovão abre a narrativa e anuncia a força de Xangô. Antes de nomear o orixá, a letra constrói uma atmosfera de chegada."
+      ]
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a02",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Abram caminhos pro grande Obá",
+      "categoria": "religiosidade",
+      "titulo": "Realeza e passagem",
+      "texto": [
+        "“Obá” é título de autoridade e também se associa a Xangô. A chamada abre passagem para uma presença régia e sagrada."
+      ]
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a03",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Aláàfin de Oyó",
+      "categoria": "historia",
+      "titulo": "Oyó como referência de realeza",
+      "texto": [
+        "Oyó foi um importante reino iorubá; Aláàfin designa seu soberano. O verso aproxima autoridade histórica e dimensão régia de Xangô."
+      ],
+      "glossario_id": "alafin"
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a04",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Oba Ko so!",
+      "categoria": "religiosidade",
+      "titulo": "Saudação a Xangô",
+      "texto": [
+        "A expressão iorubá é tradicionalmente associada ao culto de Xangô e pode ser entendida como “o rei não se enforcou”. O samba a apresenta como saudação, não como relato literal."
+      ],
+      "glossario_id": "xango"
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a05",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "É pedra quando a justiça pesa",
+      "categoria": "poetica",
+      "titulo": "A justiça em imagem mineral",
+      "texto": [
+        "A pedreira, domínio simbólico ligado a Xangô, converte-se em imagem para a justiça. A pedra materializa o peso do julgamento."
+      ],
+      "glossario_id": "xango"
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a06",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "O Alujá carrega a fúria do tambor",
+      "categoria": "religiosidade",
+      "titulo": "Ritmo e dança de Xangô",
+      "texto": [
+        "Alujá é ritmo e dança ritual associados a Xangô. O tambor carrega a energia do orixá e transforma a invocação em movimento."
+      ],
+      "glossario_id": "aluja"
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a07",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "No vento a sedução",
+      "categoria": "religiosidade",
+      "titulo": "Oyá e o vento",
+      "texto": [
+        "O verso relaciona o vento a Oyá, também conhecida como Iansã, e prepara o diálogo entre os orixás sem apagar a centralidade de Xangô."
+      ],
+      "glossario_id": "oya"
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a08",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Mora na pedreira",
+      "categoria": "religiosidade",
+      "titulo": "O território simbólico do orixá",
+      "texto": [
+        "A pedreira é um domínio reconhecido de Xangô nas religiões afro-brasileiras. O verso condensa esse vínculo numa frase direta."
+      ],
+      "glossario_id": "xango"
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a09",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Vem de Aruanda",
+      "categoria": "religiosidade",
+      "titulo": "Aruanda como plano espiritual",
+      "texto": [
+        "Aruanda é concebida em tradições afro-brasileiras como lugar ou plano espiritual. Sua menção dá sentido sagrado à luta."
+      ],
+      "glossario_id": "aruanda"
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a10",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Na igreja ou no candomblé",
+      "categoria": "religiosidade",
+      "titulo": "A travessia entre espaços de fé",
+      "texto": [
+        "A justaposição não diz que as religiões são idênticas; mostra práticas diversas na experiência de devoção da voz do samba."
+      ],
+      "glossario_id": "candomble"
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a11",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Com seu oxê",
+      "categoria": "religiosidade",
+      "titulo": "O machado de Xangô",
+      "texto": [
+        "Oxê é o machado de duas lâminas associado a Xangô, sinal de poder e justiça. A letra o transforma em instrumento de purificação."
+      ],
+      "glossario_id": "oxe"
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a12",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Fogo no gongá",
+      "categoria": "religiosidade",
+      "titulo": "O altar como centro da saudação",
+      "texto": [
+        "Gongá designa, em muitos terreiros de Umbanda, o altar ou espaço consagrado. Fogo e canto convertem esse centro em lugar de agradecimento."
+      ],
+      "glossario_id": "gonga"
+    },
+    {
+      "id": "academicos-do-salgueiro-2019-a13",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "Ojuobá!",
+      "categoria": "religiosidade",
+      "titulo": "A visão que julga com justiça",
+      "texto": [
+        "Ojú Ọba é interpretado como “olhos do rei” e associado a Xangô. A continuação aproxima justiça sagrada e provérbio cotidiano."
+      ],
+      "glossario_id": "xango"
+    }
+  ]
+}

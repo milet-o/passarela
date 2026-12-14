@@ -1,0 +1,204 @@
+{
+  "id": "sao-clemente-2017",
+  "status": "anotado",
+  "compositores_full": "Toninho Nascimento, Luis Carlos Máximo, Anderson Paz, Gustavo Albuquerque, Marelão da Ilha e Camilo Jorge",
+  "subtitulo_editorial": "Uma fábula de corte transforma luxo e cobiça em coroação popular na avenida",
+  "resumo_curto": "A São Clemente conta a história de um soberano mascarado, um palácio custoso e a descoberta da cobiça; no encerramento, a coroa passa ao folião. A escola obteve o nono lugar, com 267,4 pontos.",
+  "narrador": "Um contador de histórias descreve uma corte e, ao fim, entrega a coroa ao sambista.",
+  "tese_ensaio": [
+    "A letra se apresenta como conto: um governante festeja mascarado e é aclamado. Depois, o soberano observa o palácio, o tesouro e a desigualdade de sua pátria. Como o texto não identifica país nem personagem, é mais sólido lê-lo como alegoria do que atribuir-lhe identidade histórica não declarada.",
+    "O sol vira símbolo de poder e ilumina a virada moral. Palácio, chafariz e baile de Versalhes compõem cenário de opulência; diante dele, a justiça surge como reação à cobiça. Os refrões dividem a narrativa em quadros teatrais.",
+    "No último movimento, a coroa deixa a corte e passa ao eu lírico, que brilha com a ginga do samba. A avenida converte hierarquia em brincadeira: o rei final é o folião e a autoridade do espetáculo passa à comunidade."
+  ],
+  "bastidores": "Rosa Magalhães assina o enredo e aparece como carnavalesca na ficha da Galeria. O samba é de Toninho Nascimento, Luis Carlos Máximo, Anderson Paz, Gustavo Albuquerque, Marelão da Ilha e Camilo Jorge; Léozinho Nunes interpreta. O texto não nomeia soberano nem país, por isso evita-se identificar o personagem com uma figura histórica específica.",
+  "na_avenida": [
+    "A São Clemente desfilou como segunda escola na segunda-feira, 27 de fevereiro de 2017, de acordo com sua ficha na Galeria.",
+    "A página de resultados registra a escola em nono lugar, com 267,4 pontos."
+  ],
+  "analise_samba": "A letra se desenvolve em quadros e retorna a refrões que anunciam cada mudança: festa, justiça e coroação. O contraste entre luxo palaciano e coroa do sambista permite ler a obra como fábula de inversão social. Sem referência explícita a um soberano real, o texto sustenta interpretação alegórica.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/sao-clemente/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Soberano e festa mascarada",
+      "linhas": [
+        "Contam… que o governante de um país",
+        "dançava as noites tão feliz",
+        "e brincava mascarado",
+        "do zum zum do carnaval",
+        "bailou… como o astro-rei de um poema",
+        "ao final da cena",
+        "houve aclamação geral"
+      ]
+    },
+    {
+      "label": "Refrão — O sol como emblema",
+      "linhas": [
+        "O sol… a partir desse tal dia",
+        "ganhou a honraria de símbolo real"
+      ]
+    },
+    {
+      "label": "Corte, tesouro e injustiça",
+      "linhas": [
+        "Daí então o ministro do tesouro",
+        "ergueu a peso de ouro",
+        "um palacete e convidou",
+        "o soberano que encantou-se nos jardins",
+        "com a beleza se mirando nas águas do chafariz",
+        "foi assim que descobriu nessa festança",
+        "que havia comilança em sua pátria mãe gentil"
+      ]
+    },
+    {
+      "label": "Refrão — Justiça",
+      "linhas": [
+        "Chega ao fim tanta cobiça",
+        "quem levou não leva mais",
+        "majestade da justiça",
+        "palavra de rei não volta atrás"
+      ]
+    },
+    {
+      "label": "Palácio e Versalhes",
+      "linhas": [
+        "Usando a mesma régua e o mesmo traço",
+        "construiu-se outro palácio",
+        "de imponência sem igual",
+        "ecoam pelos ares de Versalhes",
+        "os acordes de um baile suntuoso e triunfal"
+      ]
+    },
+    {
+      "label": "Fecho — O folião coroado",
+      "linhas": [
+        "A coroa do sol vem me coroar",
+        "alumiou, deixa alumiar",
+        "que hoje o rei sou eu",
+        "brilhando com a ginga que o samba me deu"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sc17-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "governante de um país",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Um soberano sem nome",
+      "texto": [
+        "A letra não identifica o país nem o governante. É mais seguro ler o episódio como alegoria de poder, festa e justiça que atribuir identidade histórica."
+      ]
+    },
+    {
+      "id": "sc17-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "brincava mascarado",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Máscara e inversão carnavalesca",
+      "texto": [
+        "A máscara permite ao governante participar da festa em outra condição; o enredo explora a inversão de papéis própria do carnaval."
+      ]
+    },
+    {
+      "id": "sc17-03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "astro-rei",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O sol como emblema de poder",
+      "texto": [
+        "O sol recebe honra real e torna-se símbolo de soberania, preparando o retorno da coroa no encerramento."
+      ]
+    },
+    {
+      "id": "sc17-04",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "ministro do tesouro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A administração do reino",
+      "texto": [
+        "A figura introduz a gestão das riquezas e a possibilidade de abuso. O trecho narra descoberta moral sem nomear pessoa real."
+      ]
+    },
+    {
+      "id": "sc17-05",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "ergueu a peso de ouro",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O palácio e a opulência",
+      "texto": [
+        "A expressão enfatiza custo e luxo; a sequência converte a riqueza material em indício de desigualdade."
+      ]
+    },
+    {
+      "id": "sc17-06",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "beleza se mirando nas águas",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O espelho d’água da corte",
+      "texto": [
+        "O chafariz e o reflexo compõem cena de ostentação. O olhar do soberano é a virada que revela o reino."
+      ]
+    },
+    {
+      "id": "sc17-07",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "palavra de rei não volta atrás",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A promessa de justiça",
+      "texto": [
+        "O refrão apresenta a palavra real como compromisso público; a justiça é narrada como correção da cobiça."
+      ]
+    },
+    {
+      "id": "sc17-08",
+      "secao_idx": 4,
+      "linha_idx": 4,
+      "match": "baile suntuoso e triunfal",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Versalhes e a corte",
+      "texto": [
+        "Versalhes remete ao palácio e à corte francesa, associados a cerimônias de aparato. O baile funciona como quadro de luxo e poder."
+      ]
+    },
+    {
+      "id": "sc17-09",
+      "secao_idx": 5,
+      "linha_idx": 2,
+      "match": "hoje o rei sou eu",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O folião coroado",
+      "texto": [
+        "A coroa passa ao eu lírico, que brilha com a ginga do samba; a autoridade do espetáculo se transfere à comunidade."
+      ]
+    }
+  ]
+}

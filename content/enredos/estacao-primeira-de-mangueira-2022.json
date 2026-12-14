@@ -1,0 +1,267 @@
+{
+  "id": "estacao-primeira-de-mangueira-2022",
+  "status": "anotado",
+  "compositores_full": "Moacyr Luz, Pedro Terra, Bruno Souza e Leandro Almeida",
+  "subtitulo_editorial": "Três mangueirenses fundamentais reunidos numa homenagem à memória da escola",
+  "resumo_curto": "“Angenor, José e Laurindo” homenageia três figuras centrais da Mangueira: Cartola, Jamelão e Delegado. A escola desfilou na sexta-feira de abertura do Grupo Especial de 2022 e terminou em sétimo lugar, com 268,2 pontos.",
+  "narrador": "A voz narrativa pode ser entendida como a memória coletiva da Mangueira, que evoca seus artistas e transforma a homenagem a três personalidades em autorretrato da escola.",
+  "tese_ensaio": [
+    "O enredo aproxima três trajetórias decisivas para a imagem pública e para a vida cultural da Mangueira: Angenor de Oliveira, Cartola; José Bispo Clementino dos Santos, Jamelão; e Laurindo, o mestre-sala Delegado. Os nomes do título dão à homenagem um tom de intimidade, como se a comunidade chamasse seus próprios símbolos pelo nome.",
+    "A reunião dessas figuras permite apresentar a escola por diferentes expressões do samba: criação, canto e dança. Em vez de seguir uma biografia única, o tema compõe uma memória partilhada, na qual o legado individual adquire sentido por sua ligação com a comunidade e com a cultura brasileira.",
+    "Essa ambição também estabelece uma medida exigente para a obra musical. Críticos do Sambario observam que o samba escolhido não alcança, em sua avaliação, a dimensão dos homenageados; ao mesmo tempo, destacam o refrão central como seu ponto melódico mais expressivo. A tensão entre a grandeza do tributo e a recepção da composição acompanha a leitura do desfile."
+  ],
+  "bastidores": "O carnavalesco Leandro Vieira assinou o desfile, e a parceria de Moacyr Luz, Pedro Terra, Bruno Souza e Leandro Almeida venceu a disputa do samba-enredo. Marquinho Art'Samba foi o intérprete. As críticas consultadas comentam que outro samba da disputa teria sido visto como favorito por parte do público especializado, sem que isso altere o registro da parceria vencedora; Marco Maciel e Cláudio Carvalho também questionaram a relação entre a dimensão da homenagem e a composição escolhida.",
+  "na_avenida": [
+    "A Mangueira foi a segunda escola a desfilar na sexta-feira, 22 de abril de 2022, na retomada do Grupo Especial após o adiamento das datas de fevereiro por causa da pandemia. O desfile foi assinado por Leandro Vieira e teve Marquinho Art'Samba como intérprete.",
+    "Na classificação final, a escola ficou em sétimo lugar, com 268,2 pontos. O resultado e a ordem são confirmados pelos registros locais; não há, nas fontes consultadas, base para acrescentar episódios específicos da apresentação."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "1 — Angenor e a criação mangueirense (eixo de leitura)",
+      "resumo": "Evoca Cartola como compositor ligado à identidade da escola e à construção de seu repertório cultural."
+    },
+    {
+      "numero": 2,
+      "titulo": "2 — José e a voz do samba (eixo de leitura)",
+      "resumo": "Traz Jamelão como intérprete emblemático, ampliando a homenagem para a presença vocal e a memória musical da Mangueira."
+    },
+    {
+      "numero": 3,
+      "titulo": "3 — Laurindo e o corpo na dança (eixo de leitura)",
+      "resumo": "Inclui Delegado e a arte do mestre-sala, completando o retrato com a dimensão coreográfica e ritual do pavilhão."
+    }
+  ],
+  "analise_samba": "As críticas do Sambario tendem a considerar o samba menos forte que o tema. Marco Maciel contrapõe a dimensão de Cartola, Jamelão e Delegado à composição escolhida e aponta repetição de rimas como uma solução cansativa; Cláudio Carvalho também diz que esperava uma obra mais ambiciosa para o enredo. Em avaliação mais específica da forma, o refrão central aparece como o trecho melódico mais bem resolvido, enquanto o conjunto é descrito como carente de maior crescimento emocional. Marquinho Art'Samba, por sua vez, recebe elogios pela interpretação na gravação.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/2022/"
+    },
+    {
+      "label": "Resultado do Carnaval 2022 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2022/resultado/"
+    },
+    {
+      "label": "Notas e classificação de 2022 — Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2022"
+    },
+    {
+      "label": "Crítica dos sambas de 2022 — Sambario, Cláudio Carvalho",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022claudio"
+    },
+    {
+      "label": "Crítica dos sambas de 2022 — Sambario, João Marcos",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022joao"
+    },
+    {
+      "label": "Crítica dos sambas de 2022 — Sambario, Marco Maciel",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "Abertura — Angenor, memória e criação",
+      "linhas": [
+        "Mangueira... teu cenário é poesia",
+        "Liberdade e autonomia",
+        "Que o negro conquistou ôôôô",
+        "Mangueira... a Alvorada anuncia",
+        "O legado, a dinastia",
+        "A sabedoria se chama Angenor",
+        "Nesse solo sagrado o samba ecoou",
+        "Tem cantor, mestre-sala e compositor",
+        "Lustrando sapato, vendendo jornal",
+        "Chapéu de pedreiro no mesmo quintal",
+        "Três iluminados reis do Carnaval"
+      ]
+    },
+    {
+      "label": "Refrão — As rosas e Laurindo",
+      "linhas": [
+        "As rosas não falam, mas são de Mangueira",
+        "Eu vi seu Laurindo beijando a bandeira",
+        "José Clementino na flor da idade",
+        "O sol colorindo a minha saudade"
+      ]
+    },
+    {
+      "label": "Terreiro, pavilhão e pertencimento",
+      "linhas": [
+        "É verde e rosa a inspiração",
+        "A devoração por toda nossa raiz",
+        "Quem traz a cor dessa nação",
+        "Sabe que o morro é um país",
+        "A voz do meu terreiro imortaliza o samba",
+        "E quem guardou com amor o nosso pavilhão",
+        "Tem aos seus pés a nossa gratidão"
+      ]
+    },
+    {
+      "label": "Refrão final — Os três reis da Mangueira",
+      "linhas": [
+        "Só sei que Mangueira é um céu estrelado",
+        "Não é brincadeira sou apaixonado",
+        "A Estação Primeira relembra o passado",
+        "Valei-me Cartola, Jamelão e Delegado"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "man22-ang-enor",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Angenor",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Angenor, o nome civil de Cartola",
+      "texto": [
+        "Angenor de Oliveira, conhecido como Cartola, foi compositor e uma das figuras centrais da Mangueira. O samba troca o nome artístico pelo de batismo para tratar o homenageado com intimidade."
+      ],
+      "glossario_id": "cartola"
+    },
+    {
+      "id": "man22-alvorada",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Alvorada",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A manhã que virou samba",
+      "texto": [
+        "“Alvorada” é um samba de Cartola, Carlos Cachaça e Hermínio Bello de Carvalho. A canção transforma o nascer do dia no Morro da Mangueira em imagem de esperança e renovação."
+      ],
+      "glossario_id": "alvorada"
+    },
+    {
+      "id": "man22-mestresala",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "mestre-sala",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A dança diante do pavilhão",
+      "texto": [
+        "O mestre-sala corteja e protege simbolicamente o pavilhão durante o desfile, em diálogo coreográfico com a porta-bandeira. O verso reúne criação, canto e dança como dimensões da memória mangueirense."
+      ],
+      "glossario_id": "mestre-sala"
+    },
+    {
+      "id": "man22-jornal",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Lustrando sapato, vendendo jornal",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Trabalho e infância na memória dos homenageados",
+      "texto": [
+        "A imagem remete a trajetórias de trabalho precoce atribuídas a figuras do samba, especialmente Jamelão, que foi engraxate e vendedor de jornais. O verso reconhece a dignidade dessas experiências sem romantizar a pobreza."
+      ],
+      "glossario_id": "jamelao"
+    },
+    {
+      "id": "man22-tresreis",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "Três iluminados reis do Carnaval",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Cartola, Jamelão e Delegado",
+      "texto": [
+        "Os três “reis” são os homenageados evocados pelo título: Angenor/Cartola, José Clementino/Jamelão e Laurindo/Delegado. A realeza é metáfora de reconhecimento comunitário."
+      ]
+    },
+    {
+      "id": "man22-rosas",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "As rosas não falam",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A canção de Cartola em uma frase",
+      "texto": [
+        "“As rosas não falam” é uma das composições mais conhecidas de Cartola. O verso transforma o título da canção em imagem para a poesia que a Mangueira associa ao compositor."
+      ],
+      "glossario_id": "as-rosas-nao-falam"
+    },
+    {
+      "id": "man22-laurindo",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "seu Laurindo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Laurindo, o mestre-sala Delegado",
+      "texto": [
+        "Laurindo é o nome de infância de Delegado, mestre-sala histórico da Mangueira. O beijo na bandeira associa a homenagem à defesa do pavilhão e à memória do desfile."
+      ],
+      "glossario_id": "delegado-mestre-sala"
+    },
+    {
+      "id": "man22-jose",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "José Clementino",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Jamelão, a voz da Mangueira",
+      "texto": [
+        "José Bispo Clementino dos Santos, o Jamelão, foi intérprete emblemático da escola. A sinopse o apresenta como a voz que atravessa o cotidiano e o repertório da comunidade."
+      ],
+      "glossario_id": "jamelao"
+    },
+    {
+      "id": "man22-devoracao",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "A devoração por toda nossa raiz",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A cultura como alimento e continuidade",
+      "texto": [
+        "“Devorar” funciona como metáfora de incorporar e transformar heranças. O verso apresenta a raiz cultural como algo vivido e recriado, e não como passado imóvel."
+      ]
+    },
+    {
+      "id": "man22-terreiro",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "A voz do meu terreiro",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O terreiro como comunidade de memória",
+      "texto": [
+        "Terreiro pode nomear o espaço ritual afro-brasileiro e, no verso, também o chão comunitário em que samba e memória são transmitidos."
+      ],
+      "glossario_id": "terreiro"
+    },
+    {
+      "id": "man22-pavilhao",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "nosso pavilhão",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A bandeira como identidade da escola",
+      "texto": [
+        "Pavilhão é a bandeira oficial da agremiação, conduzida pela porta-bandeira e cortejada pelo mestre-sala. Guardá-lo é preservar um símbolo compartilhado de identidade e pertencimento."
+      ],
+      "glossario_id": "pavilhao"
+    },
+    {
+      "id": "man22-trio",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Cartola, Jamelão e Delegado",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A criação, a voz e a dança",
+      "texto": [
+        "O refrão reúne os três eixos da homenagem: a composição de Cartola, a voz de Jamelão e a dança de Delegado. A lista retoma o título e encerra o retrato coletivo."
+      ],
+      "glossario_id": "delegado-mestre-sala"
+    }
+  ]
+}

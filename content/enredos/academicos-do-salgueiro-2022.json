@@ -1,0 +1,354 @@
+{
+  "id": "academicos-do-salgueiro-2022",
+  "status": "anotado",
+  "compositores_full": "Demá Chagas, Pedrinho da Flor, Leonardo Gallo, Zeca do Cavaco, Gladiador e Renato Galante",
+  "subtitulo_editorial": "A resistência negra como memória histórica e prática de continuidade",
+  "resumo_curto": "Com “Resistência”, o Salgueiro voltou a uma temática negra ligada à história do Rio e à preservação de cultura, fé e voz. A escola foi a sexta colocada do Grupo Especial em 2022, com 268,3 pontos.",
+  "narrador": "Uma voz coletiva de resistência, que parte da memória negra e da comunidade salgueirense para narrar a preservação cultural e a reivindicação de lugar na história.",
+  "tese_ensaio": [
+    "“Resistência” articula memória negra e história do Rio de Janeiro. A crítica local descreve o enredo como um percurso que reconhece os modos pelos quais a população negra preservou cultura, fé, voz e sobrevivência. O foco desloca a narrativa de uma história oficial para as experiências de quem sustentou essas práticas.",
+    "A força do tema está em fazer da resistência algo mais amplo que um episódio de enfrentamento: ela também se manifesta na transmissão de saberes, na religiosidade e na permanência de expressões comunitárias. O título conciso condensa uma matéria histórica extensa e dá ao samba uma função de afirmação.",
+    "Para o Salgueiro, essa abordagem se relaciona a uma tradição de enredos de temática negra, apontada pelos críticos como parte da trajetória da escola. O desfile de 2022 atualiza esse repertório ao situar a preservação cultural como ação continuada, sem reduzir seus sujeitos a uma lembrança do passado."
+  ],
+  "bastidores": "O enredo foi desenvolvido pelo carnavalesco Alex de Souza. A parceria vencedora do samba reuniu Demá Chagas, Pedrinho da Flor, Leonardo Gallo, Zeca do Cavaco, Gladiador e Renato Galante, com Emerson Dias e Quinho na interpretação. As críticas do Sambario variaram no julgamento da composição: reconheceram a valentia associada ao estilo da escola, mas também registraram ressalvas sobre letra, desenho melódico e execução.",
+  "na_avenida": [
+    "O Salgueiro desfilou como terceira escola da sexta-feira, 22 de abril de 2022, na temporada excepcionalmente realizada em abril após o adiamento ligado à pandemia. Alex de Souza assinou o trabalho carnavalesco, conforme os dados do samba.",
+    "A escola terminou em sexto lugar entre as doze agremiações do Grupo Especial, somando 268,3 pontos. As fontes consultadas não sustentam uma descrição de ocorrências específicas na pista, por isso o relato se limita à ordem e ao resultado."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "1 — Memória negra e história do Rio (eixo de leitura)",
+      "resumo": "Situa a resistência no contexto da presença negra na cidade e das histórias que ficaram à margem das narrativas dominantes."
+    },
+    {
+      "numero": 2,
+      "titulo": "2 — Preservação de cultura, fé e voz (eixo de leitura)",
+      "resumo": "Reúne práticas culturais e religiosas como formas de continuidade, expressão e afirmação comunitária."
+    },
+    {
+      "numero": 3,
+      "titulo": "3 — Sobrevivência como ação presente (eixo de leitura)",
+      "resumo": "Conduz a ideia histórica de resistência ao presente, fazendo da comunidade e de sua transmissão cultural agentes da narrativa."
+    }
+  ],
+  "analise_samba": "Os comentários do Sambario reconhecem na obra uma melodia valente e próxima do repertório salgueirense, mas as avaliações são críticas quanto à realização. Carlos Fonseca aponta uma letra direta, sem grande elaboração, e ressalta a força melódica como principal qualidade; Cláudio Carvalho considera o percurso melódico irregular e nota falta de entrosamento entre os intérpretes. Marco Maciel observa que a escolha por um refrão principal curto levanta uma questão de prosódia, e descreve uma mudança de tom que exige atenção na gravação. Em conjunto, as leituras mostram um samba que sustenta o tema pela energia, mas divide opiniões sobre clareza e acabamento.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-salgueiro/2022/"
+    },
+    {
+      "label": "Resultado do Carnaval 2022 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2022/resultado/"
+    },
+    {
+      "label": "Notas e classificação de 2022 — Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2022"
+    },
+    {
+      "label": "Crítica dos sambas de 2022 — Sambario, Carlos Fonseca",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022carlos"
+    },
+    {
+      "label": "Crítica dos sambas de 2022 — Sambario, Cláudio Carvalho",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022claudio"
+    },
+    {
+      "label": "Crítica dos sambas de 2022 — Sambario, Marco Maciel",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "Primeira parte — Memória, Xangô e resistência",
+      "linhas": [
+        "Um dia meu irmão de cor",
+        "Chorou por uma falsa liberdade",
+        "Kao Cabecilê sou de Xangô",
+        "Punho erguido pela igualdade",
+        "Hoje, cativeiro é favela",
+        "De herdeiros sentinelas",
+        "Da bala que marca, feito chibata",
+        "Vermelho na pele dos meus heróis",
+        "Lutaram por nós, contra a mordaça",
+        "Ê Mãe Preta, Mãe Baiana",
+        "Desce o morro pra fazer história",
+        "Me formei na Academia",
+        "Bacharel em harmonia",
+        "Eis aqui o meu Quilombo, escola"
+      ]
+    },
+    {
+      "label": "Refrão central — Zumbi e Xica",
+      "linhas": [
+        "Ê galanga ê... Rei Zumbi obá",
+        "Preta aqui virou Rainha Xica",
+        "Sou a voz que vem do gueto",
+        "Resistência no Tambor",
+        "Pilão de Preto Velho eu sou"
+      ]
+    },
+    {
+      "label": "Segunda parte — Batuques e heranças",
+      "linhas": [
+        "No Rio batuqueiro",
+        "Macumba o ano inteiro",
+        "Não nega meu valor, axé",
+        "Gingado de malandro",
+        "Kizomba e capoeira",
+        "Caxambu e jongo, fé na rezadeira",
+        "Tempero de iaiá, não tenho mais sinhô",
+        "E nunca mais sinhá",
+        "Sambo pra resistir",
+        "Samba meus ancestrais",
+        "Samba pelos carnavais",
+        "Torrão amado o lugar onde eu nasci",
+        "O povo me chama assim"
+      ]
+    },
+    {
+      "label": "Refrão final — O povo e o Salgueiro",
+      "linhas": [
+        "Salgueiro... Salgueiro...",
+        "O amor que bate no peito da gente",
+        "Sabiá me ensinou: sou diferente"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sal22-liberdade",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "falsa liberdade",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A abolição formal e a liberdade incompleta",
+      "texto": [
+        "A expressão distingue o fim legal da escravidão das desigualdades e violências que continuaram a limitar a vida negra depois de 1888. É a chave histórica do enredo “Resistência”."
+      ],
+      "glossario_id": "falsa-abolicao"
+    },
+    {
+      "id": "sal22-cabecile",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Kao Cabecilê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A saudação a Xangô",
+      "texto": [
+        "“Kaô Kabecilê” é uma saudação a Xangô, orixá associado à justiça, ao trovão e à realeza. O verso une devoção e reivindicação de igualdade."
+      ],
+      "glossario_id": "kao-kabecile"
+    },
+    {
+      "id": "sal22-xango",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Xangô",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Justiça e força ancestral",
+      "texto": [
+        "Xangô é orixá ligado à justiça e ao trovão em tradições iorubás e afro-brasileiras. Sua invocação dá fundamento religioso ao punho erguido do verso."
+      ],
+      "glossario_id": "xango"
+    },
+    {
+      "id": "sal22-favela",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "cativeiro é favela",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A permanência da desigualdade após a abolição",
+      "texto": [
+        "A comparação não iguala juridicamente favela e escravidão; denuncia como a exclusão, a precariedade e a violência racial prolongam estruturas de desigualdade no presente."
+      ]
+    },
+    {
+      "id": "sal22-chibata",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "feito chibata",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A marca que atravessa os séculos",
+      "texto": [
+        "A chibata foi instrumento de castigo físico e tornou-se símbolo da violência escravista. Ao aproximá-la da bala, o samba conecta formas históricas distintas de violência racial."
+      ],
+      "glossario_id": "chibata"
+    },
+    {
+      "id": "sal22-maes",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Mãe Preta, Mãe Baiana",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Mães e guardiãs da memória negra",
+      "texto": [
+        "As figuras de Mãe Preta e Mãe Baiana condensam cuidado, transmissão cultural e presença negra na história do país. O verso as convoca como agentes da própria narrativa, não como imagens passivas."
+      ],
+      "glossario_id": "mae-preta"
+    },
+    {
+      "id": "sal22-academia",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "Academia",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A Academia do Samba",
+      "texto": [
+        "“Academia” é o apelido tradicional do Salgueiro, reconhecido como Academia do Samba. A imagem transforma a formação carnavalesca em título de saber e pertencimento."
+      ],
+      "glossario_id": "academia-do-samba"
+    },
+    {
+      "id": "sal22-quilombo",
+      "secao_idx": 0,
+      "linha_idx": 13,
+      "match": "Quilombo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Quilombo como refúgio e continuidade",
+      "texto": [
+        "A palavra remete a comunidades de resistência à escravidão e, no samba, à própria escola como espaço coletivo de cultura, memória e proteção."
+      ],
+      "glossario_id": "quilombo"
+    },
+    {
+      "id": "sal22-zumbi",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Rei Zumbi obá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Zumbi como liderança e símbolo de resistência",
+      "texto": [
+        "Zumbi dos Palmares é lembrado como liderança do maior quilombo da história brasileira e símbolo de resistência negra. “Obá” acrescenta ao verso uma imagem de realeza e autoridade."
+      ],
+      "glossario_id": "zumbi-dos-palmares"
+    },
+    {
+      "id": "sal22-xica",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Rainha Xica",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória de Xica da Silva",
+      "texto": [
+        "Xica da Silva, figura histórica do século XVIII em Minas Gerais, foi transformada em personagem de um enredo pioneiro do Salgueiro em 1963. O samba a coloca ao lado de Zumbi como imagem de protagonismo negro."
+      ],
+      "glossario_id": "xica-da-silva"
+    },
+    {
+      "id": "sal22-tambor",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Resistência no Tambor",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O tambor como arquivo coletivo",
+      "texto": [
+        "O tambor conduz a ideia de que ritmo, canto e dança preservam memória. O verso aproxima resistência histórica da linguagem musical da escola."
+      ],
+      "glossario_id": "tambor"
+    },
+    {
+      "id": "sal22-pilao",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "Pilão de Preto Velho",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O pilão e a ancestralidade dos Pretos-Velhos",
+      "texto": [
+        "A imagem combina o pilão, utensílio ligado ao trabalho e à preparação de alimentos, com o Preto-Velho, entidade de ancestralidade e aconselhamento na Umbanda. O eu lírico se oferece como memória viva dessa herança."
+      ],
+      "glossario_id": "preto-velho"
+    },
+    {
+      "id": "sal22-macumba",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Macumba o ano inteiro",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A presença afro-religiosa no cotidiano",
+      "texto": [
+        "Macumba aparece como nome amplo de práticas e expressões religiosas afro-brasileiras. A formulação afirma continuidade durante todo o ano, para além do calendário do desfile."
+      ],
+      "glossario_id": "macumba"
+    },
+    {
+      "id": "sal22-kizomba",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Kizomba e capoeira",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Festa, encontro e luta cultural",
+      "texto": [
+        "Kizomba é palavra de origem bantu associada a festa e encontro; capoeira reúne jogo, luta, música e sociabilidade negra. O verso apresenta práticas culturais como formas de resistência."
+      ],
+      "glossario_id": "kizomba"
+    },
+    {
+      "id": "sal22-caxambu",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Caxambu e jongo",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Dois patrimônios de canto e dança",
+      "texto": [
+        "Caxambu e jongo são manifestações afro-brasileiras de música, dança e percussão, com raízes em comunidades negras do Sudeste. O verso aproxima diferentes tradições sem tratá-las como idênticas."
+      ],
+      "glossario_id": "caxambu"
+    },
+    {
+      "id": "sal22-iaiá",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "Tempero de iaiá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Iaiá como forma de tratamento",
+      "texto": [
+        "Iaiá é uma forma histórica de tratamento, especialmente dirigida a mulheres, cuja carga varia conforme a região e o período. No verso, o termo participa de uma cena de ruptura com as hierarquias de sinhô e sinhá."
+      ],
+      "glossario_id": "iaia"
+    },
+    {
+      "id": "sal22-sinha",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "não tenho mais sinhô",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A recusa da relação senhorial",
+      "texto": [
+        "Sinhô e sinhá eram formas de tratamento ligadas a senhor e senhora. A recusa do verso transforma a memória da escravidão em afirmação de liberdade e autonomia."
+      ],
+      "glossario_id": "sinho-sinha"
+    },
+    {
+      "id": "sal22-sabia",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Sabiá me ensinou: sou diferente",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A natureza como voz de identidade",
+      "texto": [
+        "O sabiá surge como figura de ensinamento e diferença. O fechamento troca a denúncia por uma afirmação afetiva de singularidade e pertencimento salgueirense."
+      ]
+    }
+  ]
+}

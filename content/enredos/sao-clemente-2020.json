@@ -1,0 +1,283 @@
+{
+  "id": "sao-clemente-2020",
+  "status": "anotado",
+  "compositores_full": "Marcelo Adnet, André Carvalho, Pedro Machado, Gustavo Albuquerque, Camilo Jorge, Luiz Carlos França, Gabriel Machado e Raphael Candela",
+  "subtitulo_editorial": "Do burro que escolhe uma imagem às notícias falsas, o golpe muda de figurino",
+  "resumo_curto": "“O conto do vigário” usa humor e sátira para aproximar trapaças antigas de expedientes contemporâneos. A São Clemente percorre falsos negócios, vantagens e desinformação, questionando como a esperteza se torna regra pública. No resultado do Grupo Especial de 2020, ficou em 10º lugar, com 267,0 pontos.",
+  "narrador": "Um narrador malandro e irônico expõe golpes de diferentes épocas, reconhece a encenação política e aposta que a comunidade pode virar o jogo.",
+  "tese_ensaio": [
+    "A São Clemente monta “O conto do vigário” como galeria de golpes. A abertura transforma uma disputa religiosa em truque, e a menção a Dom João e Napoleão dá à malandragem escala histórica. Em seguida, a letra salta para bilhetes premiados e negócios impossíveis.",
+    "O humor não é neutro: o samba chama atenção para a passagem do vigarista individual ao “vigário de gravata”, figura que se beneficia de privilégios e mecanismos de desinformação. O vocabulário publicitário, esportivo e digital aproxima o tema do cotidiano de quem recebe notícias sem verificar sua origem.",
+    "A sátira termina com mudança de tom. A maré pode virar quando o povo chega e se recusa a acreditar sem pensar. A esperança não apaga a crítica; a confiança precisa ser reconstruída contra a manipulação."
+  ],
+  "bastidores": "A ficha de 2020 registra Marcelo Adnet, André Carvalho, Pedro Machado, Gustavo Albuquerque, Camilo Jorge, Luiz Carlos França, Gabriel Machado e Raphael Candela como compositores e Léozinho Nunes, Bruno Ribas e Grazzi Brasil como intérprete. Marco Maciel caracteriza a obra como crítica e bem-humorada e observa que o enredo aproxima golpes antigos de falcatruas atuais. A análise preserva a sátira sem atribuir versos a pessoas ou casos específicos.",
+  "na_avenida": [
+    "A classificação da Galeria do Samba coloca São Clemente em 10º lugar no Grupo Especial de 2020, com 267,0 pontos.",
+    "A ficha da obra identifica Léozinho Nunes, Bruno Ribas e Grazzi Brasil como intérprete. Não se acrescentam detalhes de pista sem confirmação nos registros consultados."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O conto e o truque",
+      "resumo": "Uma disputa montada apresenta a lógica da fraude e o humor da letra."
+    },
+    {
+      "numero": 2,
+      "titulo": "Golpe de rua",
+      "resumo": "Bilhetes e negócios impossíveis atualizam a figura do vigarista."
+    },
+    {
+      "numero": 3,
+      "titulo": "Política como encenação",
+      "resumo": "O vigário de gravata e a roleta virtual conectam privilégio, mídia e desinformação."
+    },
+    {
+      "numero": 4,
+      "titulo": "A virada possível",
+      "resumo": "O povo chega e o samba aposta na comunidade como resposta."
+    }
+  ],
+  "analise_samba": "Marco Maciel caracteriza a obra como crítica e bem-humorada e observa que o enredo aproxima golpes antigos de falcatruas atuais. A análise preserva a sátira sem atribuir versos a pessoas ou casos específicos. A segmentação editorial acompanha as mudanças da letra, sem pretender reproduzir uma setorização oficial.",
+  "fontes": [
+    {
+      "label": "Letra e ficha — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/sao-clemente/2020/"
+    },
+    {
+      "label": "Resultado do Grupo Especial 2020 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Carlos Fonseca)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020carlos"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Marco Maciel)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "A imagem e o primeiro golpe",
+      "linhas": [
+        "O sino toca na capela e anuncia",
+        "Nossa senhora começou a confusão!",
+        "Quem vai ficar com a imagem de Maria?",
+        "O burro vai tomar a decisão",
+        "Mas o jogo estava armado",
+        "Era o Conto do Vigário",
+        "Nessa terra fértil de enredo",
+        "Se aprende desde cedo",
+        "Todo papo que se planta, dá",
+        "Dom João deu uma volta em Napoleão,",
+        "Fez da colônia dos malandros capital",
+        "Trambique - patrimônio nacional"
+      ]
+    },
+    {
+      "label": "Truques de rua",
+      "linhas": [
+        "Tem laranja!",
+        "\"Na minha mão, uma é três e três é dez!\"",
+        "É o bilhete premiado, vendido na rua",
+        "Malandro passando terreno na lua!"
+      ]
+    },
+    {
+      "label": "O vigário de gravata",
+      "linhas": [
+        "Hoje, o vigário de gravata",
+        "Abençoa a mamata,",
+        "Lobo em pele de cordeiro...",
+        "\"Eu trago em três dias seu amor\"",
+        "\"La garantia soy yo!\"",
+        "\"Só trabalho com dinheiro\"",
+        "Chamou o VAR, tá grampeado,",
+        "Vazou, deu sururu,",
+        "Tem marajá puxando férias em bangu!",
+        "Balança na rede",
+        "Abre a janela, aperta o coração",
+        "O filtro é a fantasia da beleza",
+        "Na virtual roleta da desilusão"
+      ]
+    },
+    {
+      "label": "A notícia que viraliza",
+      "linhas": [
+        "Brasil, compartilhou, viralizou, nem viu!",
+        "E o país inteiro assim sambou",
+        "\"Caiu na fake news!\""
+      ]
+    },
+    {
+      "label": "A comunidade vira a maré",
+      "linhas": [
+        "Meu povo chegou ôô!",
+        "A maré vai virar, laiá!",
+        "Na ginga, pra frente, lá vem São Clemente",
+        "sem medo de acreditar!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sao-20-01",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Nossa senhora começou",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma disputa montada como conto",
+      "texto": [
+        "A imagem religiosa dá início a um suposto impasse, mas a letra revela que o jogo já estava armado."
+      ]
+    },
+    {
+      "id": "sao-20-02",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "burro vai tomar a decisão",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O juiz improvável do truque",
+      "texto": [
+        "A escolha de um animal como árbitro introduz o absurdo cômico e prepara a revelação do golpe."
+      ]
+    },
+    {
+      "id": "sao-20-03",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Conto do Vigário",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "A expressão do golpe",
+      "texto": [
+        "É expressão popular para fraude apoiada em história convincente e na confiança da vítima. A letra a usa para percorrer golpes variados."
+      ],
+      "glossario_id": "conto-do-vigario"
+    },
+    {
+      "id": "sao-20-04",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Dom João deu uma volta",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A Corte portuguesa e a Europa",
+      "texto": [
+        "O verso alude à transferência da corte portuguesa para o Brasil em 1808, durante as guerras napoleônicas, em tom deliberadamente satírico."
+      ]
+    },
+    {
+      "id": "sao-20-05",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "uma é três e três é dez",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A aritmética impossível do golpe",
+      "texto": [
+        "A conta absurda resume o truque que promete vantagem irreal; o humor também alerta para a persuasão do inverossímil."
+      ]
+    },
+    {
+      "id": "sao-20-06",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "bilhete premiado",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A promessa de prêmio fácil",
+      "texto": [
+        "O bilhete integra golpes baseados em prêmio ou oportunidade excepcional, atualizando a malandragem para a rua."
+      ]
+    },
+    {
+      "id": "sao-20-07",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "laranja",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A pessoa usada como fachada",
+      "texto": [
+        "No uso político e financeiro, “laranja” é alguém que empresta o nome para ocultar o verdadeiro beneficiário de uma operação."
+      ]
+    },
+    {
+      "id": "sao-20-08",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Lobo em pele de cordeiro",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A aparência enganosa",
+      "texto": [
+        "A imagem proverbial descreve quem se apresenta como inofensivo enquanto oculta intenções."
+      ]
+    },
+    {
+      "id": "sao-20-09",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "La garantia soy yo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O bordão como promessa",
+      "texto": [
+        "A frase em espanhol caricatura o vendedor que oferece a si próprio como garantia, sem apontar para uma pessoa específica."
+      ]
+    },
+    {
+      "id": "sao-20-10",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "Chamou o VAR",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O futebol invade a sátira",
+      "texto": [
+        "VAR é o recurso de revisão de lances no futebol; a letra o usa como metáfora de checagem que revela a trama."
+      ]
+    },
+    {
+      "id": "sao-20-11",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "marajá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Privilégio e punição",
+      "texto": [
+        "“Marajá” é usado coloquialmente para alguém associado a privilégios; a menção a Bangu cria contraste satírico sem identificar indivíduo."
+      ]
+    },
+    {
+      "id": "sao-20-12",
+      "secao_idx": 2,
+      "linha_idx": 12,
+      "match": "virtual roleta",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A confiança no ambiente digital",
+      "texto": [
+        "A roleta sugere um fluxo imprevisível de imagens e promessas, preparando o tema do compartilhamento sem verificação."
+      ]
+    },
+    {
+      "id": "sao-20-13",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "fake news",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A desinformação como golpe",
+      "texto": [
+        "A expressão nomeia informação falsa apresentada como notícia. O refrão mostra a rapidez do compartilhamento e o risco de não perceber a manipulação."
+      ],
+      "glossario_id": "fake-news"
+    }
+  ]
+}

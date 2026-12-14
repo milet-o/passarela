@@ -1,0 +1,263 @@
+{
+  "id": "imperatriz-leopoldinense-2018",
+  "status": "anotado",
+  "compositores_full": "Jorge Arthur, Maninho do Ponto, Julinho Maestro, Marcio Pessi e Piu das Casinhas",
+  "subtitulo_editorial": "Uma noite imaginária no Museu Nacional reúne natureza e culturas",
+  "resumo_curto": "No bicentenário do Museu Nacional, a Imperatriz imagina uma visita noturna em que salas, coleções e jardins se enchem de vida. A letra reúne paisagens brasileiras, referências a civilizações antigas e imagens da natureza.",
+  "narrador": "Uma visitante percorre, entre a noite e o amanhecer, um museu encantado em que objetos, seres da natureza e memórias parecem ganhar movimento.",
+  "tese_ensaio": [
+    "O museu é apresentado como palácio e espaço de encontro entre conhecimento, imaginação e beleza. A noite suspende a rotina da visita e faz coleções e paisagens contarem histórias.",
+    "A travessia aproxima referências brasileiras e de outras regiões do mundo. A enumeração cria um mapa poético de culturas e seres reunidos sob o teto do museu.",
+    "O amanhecer devolve o jardim ao uso popular: portões abertos, pipas e encontros transformam patrimônio em convivência. O bicentenário torna-se motivo para celebrar a cultura e a memória compartilhada."
+  ],
+  "bastidores": "Cahê Rodrigues assinou o desfile; o samba é de Jorge Arthur, Maninho do Ponto, Julinho Maestro, Marcio Pessi e Piu das Casinhas. A gravação tem Arthur Franco como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para segunda, na posição 5 da noite.",
+    "Na classificação do Grupo Especial, ficou em 8º lugar, com 268,8 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — A noite no museu",
+      "resumo": "O passeio noturno transforma coleções e paisagens em imagens vivas."
+    },
+    {
+      "numero": 2,
+      "titulo": "Refrão — Natureza e ritual",
+      "resumo": "Animais e referências culturais compõem o museu imaginado."
+    },
+    {
+      "numero": 3,
+      "titulo": "Desenvolvimento — Viagem entre culturas",
+      "resumo": "A letra reúne povos, territórios, saberes e o jardim popular."
+    },
+    {
+      "numero": 4,
+      "titulo": "Fecho — O relicário da escola",
+      "resumo": "A Imperatriz associa sua identidade à preservação cultural."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A crítica do Sambario observou o impulso da melodia e a variedade de referências que a letra precisava atravessar. O samba faz essa travessia por imagens encadeadas e passa da contemplação para a festa; o refrão resume o museu como guardião de memória compartilhada.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (carlos)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "A noite de encantamento",
+      "linhas": [
+        "Onde a musa inspira a poesia",
+        "A cultura irradia o cantar da Imperatriz",
+        "É um palácio, emoldura a beleza",
+        "Abrigou a realeza, patrimônio é raiz",
+        "Que germinou e floresceu lá na colina",
+        "A obra-prima viu o meu Brasil nascer",
+        "No anoitecer dizem que tudo ganha vida",
+        "Paisagem colorida deslumbrante de viver",
+        "Bailam meteoros e planetas",
+        "Dinossauros, borboletas",
+        "Brilham os cristais",
+        "O canto da cigarra em sintonia",
+        "Relembrou aqueles dias que não voltarão jamais"
+      ]
+    },
+    {
+      "label": "A natureza brasileira",
+      "linhas": [
+        "Voa tiê, tucano e arara",
+        "Quero-quero ver onça pintada",
+        "Os tambores ressoaram, era um ritual de fé",
+        "Para o rei de Daomé, para o rei de Daomé"
+      ]
+    },
+    {
+      "label": "Viagem entre culturas e jardim popular",
+      "linhas": [
+        "A brisa me levou para o Egito",
+        "Onde um solfejo lindo da cantora de Amon",
+        "Ecoa sob a lua e o sereno",
+        "Perfumando a deusa Vênus sem jamais sair do tom",
+        "Marajó, carajá, bororó",
+        "Em cada canto um herdeiro de Luzia",
+        "Flautas de Chimus e Incas",
+        "Sopram pelas grimpas linda melodia",
+        "A luz dourada do amanhecer",
+        "As princesas deixam o jardim",
+        "Os portões se abrem pro lazer",
+        "Pipas ganham ares",
+        "Encontros populares",
+        "Decretam que a Quinta é pra você"
+      ]
+    },
+    {
+      "label": "O relicário cultural",
+      "linhas": [
+        "Gira coroa da majestade",
+        "Samba de verdade, identidade cultural",
+        "Imperatriz é o relicário",
+        "No bicentenário do Museu Naciona l"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "imp18-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "musa inspira a poesia",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A inspiração como entrada",
+      "texto": [
+        "A musa é figura clássica da inspiração artística; a visita ao museu torna-se convite à criação."
+      ]
+    },
+    {
+      "id": "imp18-02",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "patrimônio é raiz",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O patrimônio como herança",
+      "texto": [
+        "A raiz relaciona o patrimônio cultural a uma história que alimenta o presente."
+      ]
+    },
+    {
+      "id": "imp18-03",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "meteor",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O céu dentro do museu",
+      "texto": [
+        "A referência amplia a visita para a astronomia e para escalas de tempo e espaço maiores que o cotidiano."
+      ]
+    },
+    {
+      "id": "imp18-04",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "rei de Daomé",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória do reino africano",
+      "texto": [
+        "Daomé foi um reino da África Ocidental, na região do atual Benim."
+      ],
+      "glossario_id": "daome"
+    },
+    {
+      "id": "imp18-05",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Amon",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A divindade egípcia",
+      "texto": [
+        "Amon é uma divindade importante da religião do antigo Egito."
+      ],
+      "glossario_id": "amon"
+    },
+    {
+      "id": "imp18-06",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Marajó, carajá, bororó",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Povos e territórios indígenas",
+      "texto": [
+        "A enumeração convoca nomes associados a povos e territórios indígenas do Brasil."
+      ]
+    },
+    {
+      "id": "imp18-07",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Luzia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma referência à arqueologia brasileira",
+      "texto": [
+        "Luzia é o nome dado a um antigo esqueleto humano encontrado no Brasil, associado ao sítio arqueológico de Lagoa Santa."
+      ],
+      "glossario_id": "luzia"
+    },
+    {
+      "id": "imp18-08",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "Flautas de Chimus e Incas",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A música de civilizações andinas",
+      "texto": [
+        "Chimu e Inca remetem a civilizações pré-colombianas dos Andes; as flautas dão forma sonora à travessia."
+      ],
+      "glossario_id": "chimu"
+    },
+    {
+      "id": "imp18-09",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "princesas deixam o jardim",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O despertar do espaço museal",
+      "texto": [
+        "A imagem marca o fim do encantamento noturno e a passagem à visita do dia."
+      ]
+    },
+    {
+      "id": "imp18-10",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "Pipas ganham ares",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A infância no espaço público",
+      "texto": [
+        "As pipas introduzem brincadeira cotidiana e convivência no jardim."
+      ]
+    },
+    {
+      "id": "imp18-11",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "bicentenário do Museu Naciona l",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Duzentos anos de instituição",
+      "texto": [
+        "O Museu Nacional foi fundado em 1818; o bicentenário celebrado pelo samba corresponde a 200 anos."
+      ]
+    },
+    {
+      "id": "imp18-12",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "relicário",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A escola como guardiã de memória",
+      "texto": [
+        "Relicário é recipiente que guarda algo precioso; a Imperatriz se apresenta como lugar de preservação."
+      ]
+    }
+  ]
+}

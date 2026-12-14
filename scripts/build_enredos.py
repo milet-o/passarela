@@ -59,6 +59,7 @@ def load_known_records() -> dict[str, dict]:
                     "school_slug": item.get("school_slug", ""),
                     "year": item.get("year"),
                     "enredo": item.get("enredo", ""),
+                    "has_lyrics": bool(item.get("letra")),
                 }
     if FORECAST_JSON.exists():
         fc = json.loads(FORECAST_JSON.read_text(encoding="utf-8"))
@@ -71,6 +72,7 @@ def load_known_records() -> dict[str, dict]:
                     "school_slug": item.get("school_slug", ""),
                     "year": item.get("year", 2027),
                     "enredo": item.get("enredo", ""),
+                    "has_lyrics": bool(item.get("letra")),
                 }
     return records
 
@@ -129,7 +131,14 @@ def validate_enredo(
             errors.append(f"{path.name}: 'na_avenida' deve ser string ou lista de strings.")
 
     secoes = doc.get("secoes_letra")
-    if not isinstance(secoes, list) or not secoes:
+    uses_record_lyrics = doc.get("letra_no_acervo") is True
+    if uses_record_lyrics:
+        if secoes:
+            errors.append(f"{path.name}: não combine 'letra_no_acervo' com 'secoes_letra'.")
+        if not known_records.get(eid, {}).get("has_lyrics"):
+            errors.append(f"{path.name}: 'letra_no_acervo' requer letra no registro do samba.")
+        secoes = []
+    elif not isinstance(secoes, list) or not secoes:
         errors.append(f"{path.name}: 'secoes_letra' deve ser lista não-vazia.")
         return None, errors
 
@@ -144,6 +153,8 @@ def validate_enredo(
     if not isinstance(anotacoes, list):
         errors.append(f"{path.name}: 'anotacoes' deve ser lista.")
         return None, errors
+    if uses_record_lyrics and anotacoes:
+        errors.append(f"{path.name}: 'anotacoes' exige 'secoes_letra' no próprio dossiê.")
 
     seen_ids: set[str] = set()
     line_spans: dict[tuple[int, int], list[tuple[int, int, str]]] = defaultdict(list)

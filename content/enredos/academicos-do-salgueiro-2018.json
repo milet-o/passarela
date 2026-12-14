@@ -1,0 +1,271 @@
+{
+  "id": "academicos-do-salgueiro-2018",
+  "status": "anotado",
+  "compositores_full": "Xande de Pilares, Demá Chagas, Dudu Botelho, Renato Galante, Jassa, Leonardo Gallo, Betinho de Pilares, Vanderley Sena, Ralfe Ribeiro e W Corrêa",
+  "subtitulo_editorial": "Mulheres negras, memória ancestral e resistência no ventre do mundo",
+  "resumo_curto": "“Senhoras do ventre do mundo” celebra mulheres negras por imagens de maternidade, espiritualidade, liderança e resistência. A letra atravessa referências africanas e afro-brasileiras até chegar às mulheres que cuidam, ensinam e sustentam a vida cotidiana.",
+  "narrador": "Uma voz coletiva saúda figuras femininas em várias escalas: matriarcas e lideranças, mulheres que enfrentaram a opressão e cuidadoras que transmitem saber e afeto.",
+  "tese_ensaio": [
+    "O ventre é imagem de origem e continuidade, mas a homenagem ultrapassa a maternidade biológica: as senhoras são guardiãs, líderes, guerreiras, rezadeiras e transmissoras de conhecimento.",
+    "A narrativa aproxima referências africanas, da diáspora e da experiência afro-brasileira sem apagar suas diferenças. Mulheres que criam, protegem e resistem dão unidade ao percurso.",
+    "O final desloca a homenagem para a vida próxima: a mãe baiana, a mulher que ensina e a figura que oferece cafuné. A liberdade surge como legado presente, e a negritude salgueirense como lugar de continuidade."
+  ],
+  "bastidores": "Alex de Souza assinou o desfile; o samba é de Xande de Pilares, Demá Chagas, Dudu Botelho, Renato Galante, Jassa, Leonardo Gallo, Betinho de Pilares, Vanderley Sena, Ralfe Ribeiro e W Corrêa. A gravação tem Leonardo Bessa, Hudson Luiz e Tuninho Junior como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para segunda, na posição 4 da noite.",
+    "Na classificação do Grupo Especial, ficou em 3º lugar, com 269,5 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — A ancestralidade feminina",
+      "resumo": "O samba apresenta as senhoras como origem e guia."
+    },
+    {
+      "numero": 2,
+      "titulo": "Refrão — A mulher como guardiã",
+      "resumo": "Maternidade, poder e proteção aparecem lado a lado."
+    },
+    {
+      "numero": 3,
+      "titulo": "Desenvolvimento — Resistência e memória",
+      "resumo": "A letra reúne lideranças históricas e figuras de cuidado cotidiano."
+    },
+    {
+      "numero": 4,
+      "titulo": "Refrão final — Negritude e herança",
+      "resumo": "O Salgueiro afirma a continuidade da memória no presente."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "O Sambario apontou o contraste entre melodia afirmativa e letra de vocabulário elaborado. Imagens familiares — cafuné, colher, bênção e tambor — mantêm a homenagem próxima da experiência cotidiana.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-salgueiro/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (claudio)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "A saudação às senhoras",
+      "linhas": [
+        "Senhoras do ventre do mundo inteiro",
+        "A luz no caminho do meu Salgueiro",
+        "A me guiar… Vermelha inspiração",
+        "Faz misturar ao branco nesse chão",
+        "Na força do seu ritual sagrado",
+        "Riqueza ancestral",
+        "Deusa raiz africana",
+        "Bendita ela é… E traz no axé um canto de amor",
+        "Magia pra quem tem fé",
+        "Na gira que me criou"
+      ]
+    },
+    {
+      "label": "A mulher guardiã e a espiritualidade",
+      "linhas": [
+        "É mãe é mulher a mão guardiã",
+        "Calor que afaga poder que assola",
+        "No vale do Nilo a luz da manhã",
+        "A filha de Zambi nas terras de Angola"
+      ]
+    },
+    {
+      "label": "Lideranças e resistência",
+      "linhas": [
+        "Guerreira feiticeira general contra o invasor",
+        "A dona dos saberes confirmando seu valor",
+        "Ecoou no Quariterê",
+        "O sangue é malê em São Salvador",
+        "Oh matriarca desse cafundó",
+        "A preta que me faz um cafuné",
+        "Ama de leite do senhor",
+        "A tia que me ensinou a comer doce na colher",
+        "A benção mãe baiana rezadeira",
+        "Em minha vida seu legado de amor",
+        "Liberdade é resistência",
+        "E à luz da consciência",
+        "A alma não tem cor"
+      ]
+    },
+    {
+      "label": "Afeto e legado salgueirense",
+      "linhas": [
+        "Firma o tambor pra rainha do terreiro",
+        "É negritude… Salgueiro",
+        "Herança que vem de lá",
+        "Na ginga que faz esse povo sambar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sal18-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Senhoras do ventre do mundo",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O título como imagem de origem",
+      "texto": [
+        "“Ventre do mundo” transforma a origem da vida em metáfora de criação cultural e continuidade."
+      ]
+    },
+    {
+      "id": "sal18-02",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "ancestral",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Memória transmitida",
+      "texto": [
+        "A ancestralidade é herança que orienta o presente e se expressa nos rituais, ensinamentos e vínculos."
+      ]
+    },
+    {
+      "id": "sal18-03",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "axé",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Força e princípio de realização",
+      "texto": [
+        "Axé nomeia força vital e potência de realização em tradições afro-brasileiras."
+      ],
+      "glossario_id": "axe"
+    },
+    {
+      "id": "sal18-04",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Na gira que me criou",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A roda ritual e a formação",
+      "texto": [
+        "“Gira” remete à roda ritual de tradições afro-brasileiras; o culto aparece como espaço formador."
+      ]
+    },
+    {
+      "id": "sal18-05",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "filha de Zambi",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma referência à divindade criadora",
+      "texto": [
+        "Zambi é um nome para a divindade suprema em tradições religiosas afro-brasileiras de matriz bantu."
+      ],
+      "glossario_id": "zambi"
+    },
+    {
+      "id": "sal18-06",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "No vale do Nilo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma geografia africana",
+      "texto": [
+        "O vale do Nilo situa o verso numa referência geográfica africana; a manhã sugere luz e continuidade."
+      ]
+    },
+    {
+      "id": "sal18-07",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "terras de Angola",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Angola como território de memória",
+      "texto": [
+        "A menção a Angola evoca território central nas histórias de diáspora no Brasil."
+      ]
+    },
+    {
+      "id": "sal18-08",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Quariterê",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Resistência negra em Mato Grosso",
+      "texto": [
+        "Quariterê é associado ao quilombo liderado por Tereza de Benguela, no século XVIII."
+      ],
+      "glossario_id": "quaritere"
+    },
+    {
+      "id": "sal18-09",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "sangue é malê",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória de revoltas negras",
+      "texto": [
+        "“Malê” remete a africanos muçulmanos e à Revolta dos Malês, ocorrida em Salvador em 1835."
+      ],
+      "glossario_id": "male"
+    },
+    {
+      "id": "sal18-10",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "Ama de leite do senhor",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A violência do trabalho escravizado",
+      "texto": [
+        "A ama de leite podia ser obrigada a alimentar os filhos da família senhorial enquanto os seus eram afastados."
+      ]
+    },
+    {
+      "id": "sal18-11",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "cafuné",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Afeto no cotidiano",
+      "texto": [
+        "O cafuné desloca a homenagem heroica para um gesto próximo de cuidado entre gerações."
+      ]
+    },
+    {
+      "id": "sal18-12",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "A benção mãe baiana rezadeira",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Autoridade espiritual feminina",
+      "texto": [
+        "A mãe baiana rezadeira reúne cuidado, fé e transmissão de saber; a bênção reconhece sua autoridade."
+      ]
+    },
+    {
+      "id": "sal18-13",
+      "secao_idx": 2,
+      "linha_idx": 12,
+      "match": "A alma não tem cor",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Uma afirmação de dignidade",
+      "texto": [
+        "O verso afirma humanidade comum sem apagar as experiências históricas específicas nomeadas antes."
+      ]
+    }
+  ]
+}

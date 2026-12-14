@@ -1,0 +1,208 @@
+{
+  "id": "academicos-do-salgueiro-2017",
+  "status": "anotado",
+  "compositores_full": "Marcelo Motta, Fred Camacho, Guinga do Salgueiro, Getúlio Coelho, Ricardo Neves, Francisco Aquino",
+  "subtitulo_editorial": "A festa dionisíaca atravessa o inferno, encontra o paraíso e termina em identidade salgueirense",
+  "resumo_curto": "Em “A divina comédia do carnaval”, o Salgueiro apresenta a folia como entrega aos prazeres, passagem por imagens infernais e reencontro com o sagrado. A escola ficou em terceiro lugar, com 269,7 pontos, conforme a apuração da Galeria.",
+  "narrador": "Um folião-poeta que se entrega ao desejo e depois reencontra uma forma de purificação no terreiro e no samba.",
+  "tese_ensaio": [
+    "O título aproxima a Divina Comédia do carnaval, mas a letra não reconta Dante em sequência. Sua dramaturgia é livre: desejo e embriaguez conduzem do inferno imaginado ao paraíso e à avenida como espaço de transformação.",
+    "A linguagem alterna profano e devocional. Beijos, pecado e liberdade convivem com Orum, tambores, baianas e terreiro; a contradição move o samba, que não separa celebração popular de experiência espiritual.",
+    "No fecho, a aventura individual cede lugar à comunidade: carnavalizar a vida é missão coletiva, e o refrão salgueirense converte a narrativa em pertencimento. A composição concisa deixa o contraste entre os planos sustentar o enredo."
+  ],
+  "bastidores": "A Galeria registra Renato Lage e Márcia Lage como carnavalescos. O samba é de Marcelo Motta, Fred Camacho, Guinga do Salgueiro, Getúlio Coelho, Ricardo Neves e Francisco Aquino; interpretam Serginho do Porto e Leonardo Bessa. Carlos Fonseca descreve a opção como curta e funcional, satisfatória, mas sente falta de algo a mais.",
+  "na_avenida": [
+    "A ficha da Galeria registra o Salgueiro como quinta escola do domingo, 26 de fevereiro de 2017.",
+    "Na página de resultados de 2017, o Salgueiro aparece em terceiro lugar, com 269,7 pontos."
+  ],
+  "analise_samba": "A obra alterna entrega ao desejo e imagens de purificação, retornando à celebração coletiva. Carlos Fonseca valorizou sua concisão e funcionalidade, embora tenha sentido falta de surpresa. A letra ganha unidade ao deslocar o folião da noite ao terreiro e à comunidade salgueirense.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-salgueiro/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Entrega ao delírio carnavalesco",
+      "linhas": [
+        "Vou embarcar em ilusões",
+        "à loucura me entregar",
+        "prazer...",
+        "sou poeta delirante, o amante",
+        "na profana liberdade",
+        "devoto da infernal felicidade",
+        "quero o gostoso veneno do beijo",
+        "saciar o meu desejo",
+        "me embriagar",
+        "nos braços da folia me jogar"
+      ]
+    },
+    {
+      "label": "Refrão — Amar sem juízo",
+      "linhas": [
+        "Vou me perder pra te encontrar",
+        "enlouquecer, morrer de amar!",
+        "pra que juízo, amor? A noite é nossa...",
+        "do jeito que o pecado gosta!"
+      ]
+    },
+    {
+      "label": "Do inferno ao terreiro",
+      "linhas": [
+        "Sinto minh´alma se purificar",
+        "vislumbrar...",
+        "o paraíso, no firmamento",
+        "três \"com sagrados\" talentos",
+        "\"vê, estão voltando as flores...\"",
+        "lá, onde ressoam tambores",
+        "toca batuqueiro, dobre o rum",
+        "aos presentes de Orum...",
+        "gira baiana e faz do céu um terreiro",
+        "tinge essa avenida de vermelho",
+        "é nossa missão, carnavalizar a vida...",
+        "vida é feita pra sambar!",
+        "dessa paixão que encanta o mundo inteiro"
+      ]
+    },
+    {
+      "label": "Fecho — Identidade salgueirense",
+      "linhas": [
+        "Só entende quem é Salgueiro...",
+        "Só entende quem é Salgueiro..."
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sal17-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "embarcar em ilusões",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O carnaval como suspensão",
+      "texto": [
+        "O eu lírico anuncia a entrada voluntária num mundo de imaginação e excesso; a fantasia funciona como licença temporária."
+      ]
+    },
+    {
+      "id": "sal17-02",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "profana liberdade",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A inversão carnavalesca",
+      "texto": [
+        "O contraste entre profano e devoto constrói uma voz que brinca com a transgressão das normas."
+      ]
+    },
+    {
+      "id": "sal17-03",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "infernal felicidade",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Prazer e imaginário infernal",
+      "texto": [
+        "“Infernal” aproxima o prazer da festa de um imaginário de pecado, preparando a passagem do inferno ao paraíso."
+      ]
+    },
+    {
+      "id": "sal17-04",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "pra que juízo, amor?",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A noite como licença",
+      "texto": [
+        "O refrão transforma a perda de juízo em convite amoroso e festivo; a pergunta retórica dá leveza à persona delirante."
+      ]
+    },
+    {
+      "id": "sal17-05",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "o paraíso, no firmamento",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A passagem ao paraíso",
+      "texto": [
+        "Depois da folia profana, o texto imagina um paraíso celeste, dando forma à ideia de purificação."
+      ]
+    },
+    {
+      "id": "sal17-06",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "três \"com sagrados\" talentos",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Jogo com o sagrado",
+      "texto": [
+        "A expressão é formulação poética, sem tradução consensual nas fontes consultadas. Lê-se como jogo sonoro e devocional, não termo litúrgico estabelecido."
+      ]
+    },
+    {
+      "id": "sal17-07",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "dobre o rum",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "O rum nos atabaques",
+      "texto": [
+        "Rum é o atabaque de maior porte e som mais grave em muitos conjuntos rituais afro-brasileiros. O chamado desloca o cenário para o terreiro."
+      ],
+      "glossario_id": "rum"
+    },
+    {
+      "id": "sal17-08",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "aos presentes de Orum",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Orum, dimensão espiritual",
+      "texto": [
+        "Orum é a dimensão espiritual em cosmologias iorubás; os tambores ecoam no espaço dos ancestrais e orixás."
+      ],
+      "glossario_id": "orun"
+    },
+    {
+      "id": "sal17-09",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "carnavalizar a vida",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A vida transformada em festa",
+      "texto": [
+        "A formulação resume o gesto do enredo: converter o cotidiano em experiência carnavalesca e fazer da celebração uma ética de liberdade."
+      ]
+    },
+    {
+      "id": "sal17-10",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Só entende quem é Salgueiro",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Pertencimento salgueirense",
+      "texto": [
+        "O fecho desloca o foco do delírio individual para uma identidade compartilhada pela comunidade."
+      ]
+    }
+  ]
+}

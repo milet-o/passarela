@@ -1,0 +1,266 @@
+{
+  "id": "portela-2018",
+  "status": "anotado",
+  "compositores_full": "Samir Trindade, Elson Ramires, Neyzinho do Cavaco, Paulo Lopita 77, Beto Rocha, J. Salles e Girão",
+  "subtitulo_editorial": "Migrações, encontros e memória fazem da Portela uma terra de chegada",
+  "resumo_curto": "A Portela constrói uma narrativa de deslocamentos que cruza Pernambuco, mar e cidade. A voz do imigrante e do nordestino encontra histórias de chegada e pertença, até transformar Madureira em lugar de acolhimento e a águia em emblema de liberdade compartilhada.",
+  "narrador": "Um viajante coletivo conta histórias de ida e volta e convida quem chega a se irmanar na comunidade portelense.",
+  "tese_ensaio": [
+    "O título anuncia movimentos em sentidos opostos. A letra põe em circulação vozes, sotaques e lembranças, sugerindo que identidade se forma pela origem e pelos encontros.",
+    "A travessia passa por referências nordestinas, religiosas e marítimas. A saudade e a dor convivem com a promessa de paz e com a possibilidade de reconstruir a vida em outro território.",
+    "No desfecho, a Portela oferece uma casa simbólica. O convite de coração aberto converte a escola e Madureira em destino de fraternidade; o deslocamento vira pertencimento."
+  ],
+  "bastidores": "Rosa Magalhães assinou o desfile; o samba é de Samir Trindade, Elson Ramires, Neyzinho do Cavaco, Paulo Lopita 77, Beto Rocha, J. Salles e Girão. A gravação tem Gilsinho como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para segunda, na posição 2 da noite.",
+    "Na classificação do Grupo Especial, ficou em 4º lugar, com 269,4 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — A história de quem chega",
+      "resumo": "A comunidade assume a narração da travessia."
+    },
+    {
+      "numero": 2,
+      "titulo": "Passagem — A saudade de Pernambuco",
+      "resumo": "O deslocamento reúne origem, trabalho e memória."
+    },
+    {
+      "numero": 3,
+      "titulo": "Refrão — A travessia ameaçada",
+      "resumo": "A imagem do navio introduz riscos e encontro."
+    },
+    {
+      "numero": 4,
+      "titulo": "Estrofe — A terra que recebe",
+      "resumo": "O convite a chegar transforma a chegada em pertencimento."
+    },
+    {
+      "numero": 5,
+      "titulo": "Fecho — Madureira como destino",
+      "resumo": "A Portela oferece fraternidade e acolhida."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A crítica de Sambario valorizou a letra e registrou o crescimento da obra na gravação de Gilsinho após ajustes melódicos. Longas passagens narrativas conduzem a convites e refrões de celebração, convertendo a voz do viajante em canto comunitário.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (claudio)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "A história contada por quem chega",
+      "linhas": [
+        "Vamos simbora povo vencedor",
+        "Contar a mesma história",
+        "Sou nordestino, estrangeiro, versador",
+        "Eh eh eh viola…",
+        "Vem do arrecife oio azul cabra da peste",
+        "No doce do meu agreste, querendo se lambuzar",
+        "Oi o mar maré de saudade, oi o mar",
+        "Pedindo paz a Javé, perseguido na fé",
+        "O imigrante veio trabaiá",
+        "Oh saudade que vai na maré",
+        "Passa o tempo e não passa a dor",
+        "E um dia Pernambuco o português reconquistou",
+        "Luar do sertão, ilumina…",
+        "Pra quem deixou esse chão, triste sina",
+        "Ô cumpadi em seu peito leva um dó",
+        "Cada um em seu destino e a tristeza dá um nó"
+      ]
+    },
+    {
+      "label": "Pernambuco, saudade e deslocamento",
+      "linhas": [
+        "Vixi Maria lá no meio do caminho",
+        "Tem pirata no navio",
+        "O pagamento não foi ouro nem foi prata",
+        "Essa gente aperriada foi, seguindo",
+        "Ô gira ciranda, vai a chuva vem o sol, deixa cirandar"
+      ]
+    },
+    {
+      "label": "A travessia e os encontros",
+      "linhas": [
+        "Chega criança, homi, muié",
+        "No abraço dessa terra só não fica quem não qu er"
+      ]
+    },
+    {
+      "label": "Igualdade como legado",
+      "linhas": [
+        "É legado, é união, é presente, igualdade",
+        "É “Noviórque” pedestal da liberdade",
+        "A minha águia em poesia de cordel",
+        "22 vezes minha estrela lá no céu"
+      ]
+    },
+    {
+      "label": "A Portela como acolhimento",
+      "linhas": [
+        "Lá vem Portela é melhor se segurar",
+        "Coração aberto quem quiser pode chegar",
+        "Vem irmanar a vida inteira",
+        "Na campeã das campeãs em Madureira"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "por18-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "povo vencedor",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A comunidade como protagonista",
+      "texto": [
+        "A abertura chama o público para contar uma história coletiva de resistência."
+      ]
+    },
+    {
+      "id": "por18-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "nordestino, estrangeiro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Identidades em movimento",
+      "texto": [
+        "O verso combina pertencimento regional e sensação de estrangeiridade; migrar não apaga a origem."
+      ]
+    },
+    {
+      "id": "por18-03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "arrecife",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O litoral pernambucano",
+      "texto": [
+        "A grafia preservada aproxima o Recife da imagem do recife marítimo."
+      ]
+    },
+    {
+      "id": "por18-04",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "cabra da peste",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma expressão nordestina",
+      "texto": [
+        "“Cabra da peste” é expressão popular associada a alguém valente ou resistente."
+      ]
+    },
+    {
+      "id": "por18-05",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Javé",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A invocação religiosa",
+      "texto": [
+        "Javé é uma forma portuguesa do nome divino usado na tradição judaico-cristã."
+      ],
+      "glossario_id": "jave"
+    },
+    {
+      "id": "por18-06",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "O imigrante veio trabaiá",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A migração como trabalho",
+      "texto": [
+        "A grafia coloquial preserva a oralidade; o verso descreve a chegada pela necessidade de trabalho."
+      ]
+    },
+    {
+      "id": "por18-07",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "Pernambuco o português reconquistou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória da ocupação colonial",
+      "texto": [
+        "A linha remete à expulsão holandesa e à retomada portuguesa de Pernambuco no século XVII."
+      ]
+    },
+    {
+      "id": "por18-08",
+      "secao_idx": 0,
+      "linha_idx": 12,
+      "match": "Luar do sertão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A canção e a saudade",
+      "texto": [
+        "“Luar do Sertão” é uma conhecida canção brasileira que associa o sertão à saudade."
+      ]
+    },
+    {
+      "id": "por18-09",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "pirata no navio",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O perigo da travessia",
+      "texto": [
+        "O pirata introduz ameaça na travessia; a letra mantém a imagem no campo da aventura."
+      ]
+    },
+    {
+      "id": "por18-10",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "ciranda",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Dança coletiva de roda",
+      "texto": [
+        "A ciranda é dança de roda associada a tradições populares do Nordeste, especialmente Pernambuco."
+      ]
+    },
+    {
+      "id": "por18-11",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "Novi",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A liberdade como legado",
+      "texto": [
+        "A palavra preservada na letra aproxima Nova York da imagem de um pedestal da liberdade."
+      ]
+    },
+    {
+      "id": "por18-12",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "22 vezes minha estrela",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A memória portelense",
+      "texto": [
+        "O número celebra a história de títulos da Portela no momento em que o samba foi composto."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "id": "unidos-da-tijuca-2022",
+  "status": "anotado",
+  "compositores_full": "Anderson Benson, Eduardo Medrado e Kleber Rodrigues",
+  "subtitulo_editorial": "A lenda do guaraná como memória viva da resistência Sateré-Mawé",
+  "resumo_curto": "Em 2022, a Unidos da Tijuca levou à Sapucaí uma narrativa sobre a origem lendária do guaraná e a continuidade do povo Sateré-Mawé. Quarta escola de sábado, terminou em 9º lugar no Grupo Especial, com 267,9 pontos, num carnaval retomado após os adiamentos da pandemia.",
+  "narrador": "Uma voz mítica conduz a narrativa da criação do mundo e da lenda do guaraná, aproximando a cosmogonia de Tupana e Yurupari da memória coletiva Sateré-Mawé. A leitura é de uma narração que transforma o fruto em sinal de continuidade, não apenas em curiosidade lendária.",
+  "tese_ensaio": [
+    "O enredo de Jack Vasconcelos parte da lenda indígena do guaraná para falar de um povo, e não apenas da origem de uma fruta. A crítica de Bruno Malta destaca justamente a escolha de narrar a formação e a resistência Sateré-Mawé, trazendo ao desfile uma história indígena cujo centro é a permanência cultural.",
+    "A oposição cosmogônica entre Tupana e Yurupari fornece à narrativa uma escala mítica: a origem do guaraná surge de uma disputa entre forças e de uma história de perda. O vermelho do fruto ganha, assim, sentido de memória e resistência, como sugere o subtítulo do enredo, sem que a lenda seja reduzida a uma explicação naturalista.",
+    "O samba, composto por Anderson Benson, Eduardo Medrado e Kleber Rodrigues, foi recebido pela crítica como uma proposta musical de personalidade. As avaliações destacam as viradas melódicas e o refrão de abertura, embora também observem que a gravação oficial nem sempre deixou a melodia respirar. A combinação de invenção musical e narrativa ancestral sustentou um desfile que terminou em nono lugar."
+  ],
+  "bastidores": "Jack Vasconcelos estreou como carnavalesco da Unidos da Tijuca neste projeto, que retomou os desfiles após o cancelamento de 2021 e os adiamentos provocados pela pandemia de COVID-19. O samba vencedor foi assinado por Anderson Benson, Eduardo Medrado e Kleber Rodrigues e teve Wantuir como intérprete. A ficha local registra Sérgio Lobato na comissão de frente, Casagrande na bateria e Denadir Garcia e Phelipe Lemos como primeiro casal.",
+  "na_avenida": [
+    "A Tijuca foi a quarta escola a desfilar no sábado, 23 de abril de 2022. No resultado oficial do Grupo Especial, ficou em 9º lugar, com 267,9 pontos. O enredo foi descrito nas notas de resultado como um desfile sobre a lenda do guaraná; as fontes disponíveis não detalham aqui a recepção visual de cada setor."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — A origem mítica",
+      "resumo": "A narrativa estabelece um universo de criação indígena e apresenta a oposição entre Tupana e Yurupari, conforme a leitura da lenda destacada na crítica de Bruno Malta."
+    },
+    {
+      "numero": 2,
+      "titulo": "A lenda do guaraná",
+      "resumo": "O fruto vermelho emerge como desfecho de uma história mítica marcada por conflito e perda; a síntese acompanha o tema do enredo sem reproduzir versos."
+    },
+    {
+      "numero": 3,
+      "titulo": "Povo Sateré-Mawé — Reexistência",
+      "resumo": "A lenda é ligada à formação e à continuidade do povo Sateré-Mawé, deslocando o foco da fruta para a memória e a resistência indígena."
+    }
+  ],
+  "analise_samba": "As avaliações de 2022 identificaram no samba de Benson, Medrado e Rodrigues uma melodia de desenho pouco previsível e com mudanças de direção que lhe dão identidade. João Marcos ressaltou o refrão de abertura e os pontos de explosão, mas ponderou que a primeira parte não sustentava sempre a emoção sugerida pela narrativa. Cláudio Carvalho também observou que a simplicidade da letra encontrava uma melodia diferenciada, embora as extensões silábicas do início fossem prejudicadas na gravação. Em conjunto, as críticas reconhecem uma obra de destaque na safra, sem confundir a qualidade do samba com o resultado do desfile.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e resultado — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-da-tijuca/2022/"
+    },
+    {
+      "label": "Resultado do Carnaval 2022 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2022/resultado/"
+    },
+    {
+      "label": "Resultados do Carnaval do Rio de Janeiro em 2022 — Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2022"
+    },
+    {
+      "label": "Crítica da safra 2022 — João Marcos, Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022joao"
+    },
+    {
+      "label": "Crítica da safra 2022 — Cláudio Carvalho, Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022claudio"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "Prólogo — As forças da criação",
+      "linhas": [
+        "Alto céu de tupana e yrupary",
+        "Duas forças que vão fluir a energia de monã",
+        "Que equilibra o bem e o mal",
+        "Um lugar onde as pedras podiam falar",
+        "Onde irmãos desfrutavam a beleza singular",
+        "Anhiã, bela e habilidosa",
+        "Mas a cobra ardilosa usa a flor pra lhe tocar"
+      ]
+    },
+    {
+      "label": "A lenda de Kahu’ê",
+      "linhas": [
+        "E nasce Kahu’ê, o curumim",
+        "De olhos alegres... sempre assim",
+        "Presença tão breve",
+        "A ingenuidade sucumbe à maldade"
+      ]
+    },
+    {
+      "label": "Ressurgimento e memória Sateré-Mawé",
+      "linhas": [
+        "Renasce Kahu’ê, o curumim",
+        "Seus olhos alegres não têm fim",
+        "Pois o bem é maior, vai reexistir"
+      ]
+    },
+    {
+      "label": "A mata, o guaraná e o Borel",
+      "linhas": [
+        "Vida ligeira, passageira",
+        "Plantada no solo da pura emoção",
+        "De pele vermelha, os frutos de uma nação",
+        "Vida inocente, vira semente",
+        "E ao sol de uma ave a cantar",
+        "Floresce imponente o povo do guaraná",
+        "E se a cobiça e o fogo chegarem na aldeia",
+        "Deixa a força Mawé ressurgir",
+        "E sorrir quando o sol reluzir",
+        "Nesse dia eles vão temer",
+        "E o amor vai vencer"
+      ]
+    },
+    {
+      "label": "Refrão — O Waranã da Tijuca",
+      "linhas": [
+        "Erê, essa mata é sua... É sua",
+        "Erê, vem provar doce mel... Doce mel",
+        "Waranã da Tijuca vem brincar no Borel"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "tij22-tupana",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "tupana e yrupary",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Duas forças na cosmogonia do enredo",
+      "texto": [
+        "A sinopse e a crítica apresentam Tupana e Yurupary como forças opostas que organizam a lenda escolhida pela escola. O samba as situa dentro de uma narrativa específica, não como crenças idênticas de todos os povos indígenas."
+      ],
+      "glossario_id": "tupana-yurupary"
+    },
+    {
+      "id": "tij22-mona",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "monã",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A energia que equilibra a criação",
+      "texto": [
+        "Na letra, Monã é a força que equilibra bem e mal. A anotação acompanha a cosmologia narrada pelo enredo, sem atribuir a palavra a uma tradição indígena universal."
+      ],
+      "glossario_id": "mona"
+    },
+    {
+      "id": "tij22-anhia",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Anhiã",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A personagem da lenda do guaraná",
+      "texto": [
+        "Anhiã é nomeada no samba como figura bela e habilidosa da narrativa de origem do guaraná. A sinopse do desfile deve ser a referência para esse papel, sem confundir a personagem com histórias de outros povos."
+      ],
+      "glossario_id": "anhia"
+    },
+    {
+      "id": "tij22-cobra",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "cobra ardilosa",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A serpente como agente do conflito",
+      "texto": [
+        "A cobra desencadeia o conflito da narrativa ao tocar Anhiã por meio da flor. O símbolo funciona dentro da lenda apresentada pela escola e não como explicação geral da mitologia indígena."
+      ]
+    },
+    {
+      "id": "tij22-kahue",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Kahu’ê",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O menino no centro da lenda",
+      "texto": [
+        "Kahu’ê é o curumim cuja morte e renascimento estruturam a narrativa do samba. A figura liga perda, memória e a origem do fruto vermelho."
+      ],
+      "glossario_id": "kahue"
+    },
+    {
+      "id": "tij22-curumim",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "o curumim",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "A criança na narrativa indígena",
+      "texto": [
+        "Curumim é palavra de origem tupi usada no português brasileiro para menino ou criança. No samba, nomeia Kahu’ê e reforça a centralidade da infância na lenda."
+      ],
+      "glossario_id": "curumim"
+    },
+    {
+      "id": "tij22-maldade",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "A ingenuidade sucumbe à maldade",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A perda que transforma a lenda",
+      "texto": [
+        "O verso apresenta a ruptura que leva ao desaparecimento de Kahu’ê. A narrativa converte a perda em semente de memória, não em simples explicação botânica."
+      ]
+    },
+    {
+      "id": "tij22-renasce",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Renasce Kahu’ê",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O renascimento como resistência",
+      "texto": [
+        "O retorno do menino faz da lenda uma imagem de continuidade: o bem “vai reexistir”. A palavra reexistência do título aproxima a história mítica da permanência Sateré-Mawé."
+      ]
+    },
+    {
+      "id": "tij22-mawe",
+      "secao_idx": 3,
+      "linha_idx": 7,
+      "match": "força Mawé",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O povo Sateré-Mawé",
+      "texto": [
+        "Sateré-Mawé é um povo indígena da região do médio Amazonas, historicamente ligado à origem e ao cultivo do guaraná. A letra celebra sua força sem tratar a lenda como curiosidade exótica."
+      ],
+      "glossario_id": "satere-mawe"
+    },
+    {
+      "id": "tij22-guarana",
+      "secao_idx": 3,
+      "linha_idx": 5,
+      "match": "povo do guaraná",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Waranã e a origem do guaraná",
+      "texto": [
+        "Waranã é a forma Sateré-Mawé associada ao guaraná. O fruto vermelho aparece como memória da lenda e sinal de continuidade do povo."
+      ],
+      "glossario_id": "warana"
+    },
+    {
+      "id": "tij22-fogo",
+      "secao_idx": 3,
+      "linha_idx": 6,
+      "match": "cobiça e o fogo",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A ameaça externa à aldeia",
+      "texto": [
+        "A chegada da cobiça e do fogo amplia a lenda para uma experiência histórica de invasão e violência. O samba apresenta a resistência como defesa da comunidade e de seu território."
+      ]
+    },
+    {
+      "id": "tij22-ere",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "Erê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Infância e alegria na linguagem ritual",
+      "texto": [
+        "Erê é termo usado em tradições afro-brasileiras para uma manifestação espiritual ligada à infância. No refrão, o chamado também conversa poeticamente com o curumim da narrativa."
+      ],
+      "glossario_id": "ere"
+    },
+    {
+      "id": "tij22-doce-mel",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "doce mel",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O fruto como partilha e prazer",
+      "texto": [
+        "O mel funciona como imagem de alimento e prazer, aproximando a lenda do guaraná da brincadeira e da convivência com a mata."
+      ]
+    },
+    {
+      "id": "tij22-waranaa",
+      "secao_idx": 4,
+      "linha_idx": 2,
+      "match": "Waranã da Tijuca",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A lenda indígena encontra o bairro",
+      "texto": [
+        "O refrão liga o Waranã à Unidos da Tijuca e ao Borel. A escola assume a narrativa indígena como tema de desfile e a reinscreve em sua própria comunidade."
+      ],
+      "glossario_id": "warana"
+    },
+    {
+      "id": "tij22-borel",
+      "secao_idx": 4,
+      "linha_idx": 2,
+      "match": "no Borel",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O território da Unidos da Tijuca",
+      "texto": [
+        "Borel é o morro e território comunitário ligado à história da Unidos da Tijuca. O verso aproxima a mata da lenda e o chão onde a escola constrói seu carnaval."
+      ],
+      "glossario_id": "borel"
+    }
+  ]
+}

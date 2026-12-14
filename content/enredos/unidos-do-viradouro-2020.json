@@ -1,0 +1,298 @@
+{
+  "id": "unidos-do-viradouro-2020",
+  "status": "anotado",
+  "compositores_full": "Dadinho, Lair Machado, Rildo Seixas, Manolo, Anderson Lemos Carlinhos Fionda e Alves",
+  "subtitulo_editorial": "As ganhadeiras lavam a alma da Bahia e fazem do trabalho feminino uma festa",
+  "resumo_curto": "A Viradouro homenageia as ganhadeiras de Itapuã e as mulheres negras que transformaram trabalho, fé e solidariedade em sustento e liberdade. Oxum, o Abaeté e a cantiga de lavar roupa conduzem o cortejo de “Viradouro de alma lavada”. No resultado do Grupo Especial de 2020, ficou em 1º lugar, com 269,6 pontos.",
+  "narrador": "Uma voz coletiva se dirige às mulheres negras de Itapuã; celebra seu trabalho e sua fé, acompanha a caminhada até a praia e o terreiro e culmina numa cantiga de lavar roupa.",
+  "tese_ensaio": [
+    "“Viradouro de alma lavada” põe as ganhadeiras no centro. Gamela, balaio e ganho lembram atividades de trabalho e circulação realizadas por mulheres negras na Bahia; a letra não transforma esse esforço em folclore sem custo, mas o associa à conquista de autonomia.",
+    "A geografia de Itapuã e do Abaeté convive com linguagem religiosa de Oxum, erê e Xangô. O dourado e as águas organizam relações entre trabalho, ancestralidade, proteção e comunidade. As mulheres aparecem em roda, canto e batuque, formando um coro que fala por si.",
+    "A cantiga de ensaboar e quarar fecha o samba com uma imagem doméstica transformada em rito público. A lavagem vira metáfora de dignidade e celebração, sem sugerir que a opressão desapareça por magia."
+  ],
+  "bastidores": "A ficha de 2020 registra Dadinho, Lair Machado, Rildo Seixas, Manolo, Anderson Lemos Carlinhos Fionda e Alves como compositores e José Paulo Ferreira Sierra como intérprete. Carlos Fonseca destaca a força do refrão central e da cantiga final, embora critique rimas do refrão principal. Esta leitura põe em primeiro plano as ganhadeiras e o trabalho feminino.",
+  "na_avenida": [
+    "A classificação da Galeria do Samba coloca Unidos do Viradouro em 1º lugar no Grupo Especial de 2020, com 269,6 pontos.",
+    "A ficha da obra identifica José Paulo Ferreira Sierra como intérprete. Não se acrescentam detalhes de pista sem confirmação nos registros consultados."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Oxum e a paisagem baiana",
+      "resumo": "A saudação religiosa prepara a cena de trabalho e água em Itapuã."
+    },
+    {
+      "numero": 2,
+      "titulo": "Ganho e autonomia",
+      "resumo": "Gamela, balaio e alforria colocam o trabalho das mulheres negras no centro."
+    },
+    {
+      "numero": 3,
+      "titulo": "As mulheres em cortejo",
+      "resumo": "Ganhadeiras, aguadeiras e cantoras aparecem como protagonistas da festa."
+    },
+    {
+      "numero": 4,
+      "titulo": "A cantiga de lavar",
+      "resumo": "Ensaboar e quarar transformam uma tarefa cotidiana em refrão e celebração."
+    }
+  ],
+  "analise_samba": "Carlos Fonseca destaca a força do refrão central e da cantiga final, embora critique rimas do refrão principal. Esta leitura põe em primeiro plano as ganhadeiras e o trabalho feminino. A segmentação editorial acompanha as mudanças da letra, sem pretender reproduzir uma setorização oficial.",
+  "fontes": [
+    {
+      "label": "Letra e ficha — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-do-viradouro/2020/"
+    },
+    {
+      "label": "Resultado do Grupo Especial 2020 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Carlos Fonseca)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020carlos"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Marco Maciel)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "Oxum e o quilombo",
+      "linhas": [
+        "Ora yê yê o oxum! Seu dourado tem axé",
+        "Faz o seu quilombo no Abaeté",
+        "Quem lava a alma desta gente veste ouro",
+        "É Viradouro! É Viradouro!"
+      ]
+    },
+    {
+      "label": "O trabalho e a paisagem de Itapuã",
+      "linhas": [
+        "Levanta preta que o Sol tá na janela",
+        "Leva a gamela pro xaréu do pescador",
+        "A alforria se conquista com o ganho",
+        "E o balaio é do tamanho do suor do seu amor",
+        "Mainha, esses velhos areais",
+        "Onde nossos ancestrais",
+        "Sempre acordam a manhã",
+        "Pra luta",
+        "Sentem cheiro de angelim",
+        "E a doçura de quindim",
+        "Na bica de Itapuã"
+      ]
+    },
+    {
+      "label": "A cidade e o batuque",
+      "linhas": [
+        "Camará ganhou a cidade",
+        "O erê herdou liberdade",
+        "Canto das Marias, baixa do dendê",
+        "Chama a freguesia pro batuquejê"
+      ]
+    },
+    {
+      "label": "As ganhadeiras e sua cantoria",
+      "linhas": [
+        "São elas dos anjos e das marés",
+        "Criolas do balangandã, ô iaiá",
+        "Ciranda de roda na beira do mar",
+        "Aguadeira que benze e vai pro terreiro sambar",
+        "Ganhadeira de fé!",
+        "É a voz da mulher",
+        "Xangô ilumina a caminhada",
+        "A falange está formada",
+        "Um coral cheio de amor",
+        "Kaô! O axé vem da Bahia",
+        "Esta negra cantoria",
+        "Que Maria ensinou"
+      ]
+    },
+    {
+      "label": "A cantiga de lavar",
+      "linhas": [
+        "Oh mãe ensaboa",
+        "Mãe ensaboa pra depois quarar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "unid20-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Ora yê yê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação a Oxum",
+      "texto": [
+        "A saudação a Oxum, orixá associada às águas doces em tradições afro-brasileiras, vincula o dourado da escola à devoção e não só à cor."
+      ],
+      "glossario_id": "ora-ye-ye-o"
+    },
+    {
+      "id": "unid20-02",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "quilombo no Abaeté",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Um território de memória em Itapuã",
+      "texto": [
+        "Abaeté é lagoa e área de dunas em Itapuã, Salvador. “Quilombo no Abaeté” constrói uma imagem de comunidade e resistência, não uma classificação histórica formal do local."
+      ],
+      "glossario_id": "abaete"
+    },
+    {
+      "id": "unid20-03",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Levanta preta",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A convocação às mulheres negras",
+      "texto": [
+        "A letra se dirige diretamente a uma mulher negra e a convoca a levantar-se, transformando a abertura em gesto de agência."
+      ]
+    },
+    {
+      "id": "unid20-04",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "gamela pro xaréu",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O trabalho e a pesca no litoral",
+      "texto": [
+        "A gamela é recipiente de madeira usado em diferentes tarefas; o xaréu é peixe associado à pesca no litoral baiano. A imagem reúne trabalho feminino e cotidiano dos pescadores."
+      ]
+    },
+    {
+      "id": "unid20-05",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "alforria se conquista",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Renda, trabalho e liberdade",
+      "texto": [
+        "“Ganho” remete ao trabalho remunerado que podia permitir a pessoas escravizadas reunir recursos para comprar alforria; a frase destaca agência sem sugerir igualdade de condições."
+      ],
+      "glossario_id": "ganhadeira"
+    },
+    {
+      "id": "unid20-06",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "balaio é do tamanho",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A carga do trabalho cotidiano",
+      "texto": [
+        "O balaio é cesto usado para transportar produtos. A letra mede seu tamanho pelo suor e torna visível o esforço das ganhadeiras."
+      ]
+    },
+    {
+      "id": "unid20-07",
+      "secao_idx": 1,
+      "linha_idx": 10,
+      "match": "bica de Itapuã",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A paisagem cotidiana de Salvador",
+      "texto": [
+        "A bica situa a cena em Itapuã e liga as mulheres à água e à rotina local."
+      ]
+    },
+    {
+      "id": "unid20-08",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "ganhou a cidade",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma figura no cortejo",
+      "texto": [
+        "A expressão atribui movimento a uma figura nomeada na canção; as fontes consultadas não esclarecem com segurança sua identidade ou o sentido do nome."
+      ]
+    },
+    {
+      "id": "unid20-09",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "erê herdou liberdade",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Erê e a continuidade da infância",
+      "texto": [
+        "Erê designa, em contextos de candomblé, condição ou entidade ligada à infância e à iniciação. O verso apresenta liberdade como herança e continuidade."
+      ],
+      "glossario_id": "ere"
+    },
+    {
+      "id": "unid20-10",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "balangandã",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Adornos e identidade feminina negra",
+      "texto": [
+        "Balangandãs são conjuntos de pequenos adornos metálicos usados como joias e amuletos, historicamente associados à cultura afro-baiana."
+      ],
+      "glossario_id": "balanganda"
+    },
+    {
+      "id": "unid20-11",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Aguadeira que benze",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Água, cuidado e bênção",
+      "texto": [
+        "A aguadeira aparece como trabalhadora e agente de cuidado espiritual. Água, bênção e festa convivem sem apagar o trabalho cotidiano."
+      ]
+    },
+    {
+      "id": "unid20-12",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "Ganhadeira de fé",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A protagonista do enredo",
+      "texto": [
+        "Ganhadeiras eram mulheres negras que vendiam produtos ou serviços para obter renda em contextos históricos diversos da Bahia. O samba destaca trabalho, agência e voz."
+      ],
+      "glossario_id": "ganhadeira"
+    },
+    {
+      "id": "unid20-13",
+      "secao_idx": 3,
+      "linha_idx": 9,
+      "match": "Kaô",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação a Xangô",
+      "texto": [
+        "“Kaô” é saudação associada a Xangô. O verso une a invocação à caminhada coletiva das mulheres."
+      ],
+      "glossario_id": "kao-kabecile"
+    },
+    {
+      "id": "unid20-14",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "quarar",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A roupa estendida ao sol",
+      "texto": [
+        "Quarar é deixar roupa ensaboada exposta ao sol para clarear ou alvejar. A cantiga transforma a tarefa cotidiana em celebração coletiva."
+      ],
+      "glossario_id": "quarar"
+    }
+  ]
+}

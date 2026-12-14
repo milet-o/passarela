@@ -1,0 +1,241 @@
+{
+  "id": "uniao-da-ilha-do-governador-2017",
+  "status": "anotado",
+  "compositores_full": "Marinho, Lobo Junior, Felipe Mussili, Beto Mascarenhas, Dr. Robson, Rony Sena, Marcelão da Ilha, M.M. e Gusttavo Clarão",
+  "subtitulo_editorial": "O tempo sagrado dos inquices organiza uma cosmogonia que termina no tambor da Ilha",
+  "resumo_curto": "A União da Ilha apresenta Nzambi, Kitembo e outras forças nomeadas em tradições bantu, conduzindo o tempo por água, fogo, vento e criação. A escola ficou em oitavo lugar, com 267,8 pontos.",
+  "narrador": "Uma voz ritual saúda as forças sagradas e narra a criação em imagens de água, trovão, vento e árvore.",
+  "tese_ensaio": [
+    "“Nzara Ndembu — Glória ao Senhor Tempo” oferece a chave da letra: tempo é força sagrada, não apenas medida cronológica. Nzambi e Kitembo situam a narrativa em repertórios religiosos de matriz bantu, enquanto ampulhetas e raízes ligam duração e criação.",
+    "Os versos passam por águas, maré, fogo, trovão e vento. Ndandalunda banha, Nzazi faz justiça e Matamba sopra; a sequência transforma elementos naturais em agentes divinos. Como nomes e sentidos variam entre tradições e casas, não cabe reduzi-los a equivalências simples.",
+    "A árvore da vida fecha o ciclo com uma afirmação de fecundidade e continuidade. O refrão leva a cosmogonia à União da Ilha: fé, união e tambor fazem do desfile o lugar em que o tempo sagrado se torna som comunitário."
+  ],
+  "bastidores": "A ficha da Galeria registra Severo Luzardo Filho como carnavalesco e Severo Luzardo Filho e André Rodrigues como autores do enredo. O samba é de Marinho, Lobo Junior, Felipe Mussili, Beto Mascarenhas, Dr. Robson, Rony Sena, Marcelão da Ilha, M.M. e Gusttavo Clarão, interpretado por Ito Melodia. O dossiê evita impor traduções únicas a termos cuja explicação varia entre tradições.",
+  "na_avenida": [
+    "A União da Ilha abriu os desfiles da segunda-feira, 27 de fevereiro de 2017, segundo sua ficha na Galeria.",
+    "A apuração publicada pela Galeria registra a escola em oitavo lugar, com 267,8 pontos."
+  ],
+  "analise_samba": "A letra tem forma de invocação e cosmogonia: nomes sagrados e fenômenos naturais se sucedem até que o tambor da Ilha encerre a narrativa. A enumeração é central, mas pede atenção à diversidade das tradições bantu. A leitura privilegia as relações que a própria letra faz entre tempo, água, fogo, vento e vida.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/uniao-da-ilha-do-governador/2017/"
+    },
+    {
+      "label": "Apuração do Carnaval 2017 — Galeria do Samba (cache local)",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2017 — Sambario, Carlos Fonseca (cache local)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2017carlos"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Cosmologia bantu e tempo",
+      "linhas": [
+        "Dos bantos Nzambi, o criador...",
+        "giram ampulhetas da magia,",
+        "salve rei Kitembo!",
+        "Nzara Ndembu em poesia",
+        "pra dar sentido à vida, transformar...",
+        "numa odisséia rasga o céu, alcança a terra",
+        "sagrada é a raiz Nzumbarandá,",
+        "Katendê, segredos preserva",
+        "avermelhou, Kiamboté nos fez caminhar,",
+        "na luta entre o bem e o mal, forjou Kiuá!",
+        "senhores sagrados irão celebrar",
+        "Kukuana é fartura, natureza a festejar."
+      ]
+    },
+    {
+      "label": "Águas e purificação",
+      "linhas": [
+        "Ndandalunda a me banhar (me banhar)",
+        "seiva que brota do chão",
+        "em rituais de purificação,",
+        "e no balanço da maré (da maré)",
+        "samba kalunga nos traz",
+        "rara beleza e peixes abissais."
+      ]
+    },
+    {
+      "label": "Fogo, trovão, vento e criação",
+      "linhas": [
+        "A chama ardente é fogo,",
+        "o fogo que queima é paixão;",
+        "é Nzazi fazendo justiça",
+        "na força de um trovão,",
+        "que dita as leis do universo",
+        "e nos ensina a lição:",
+        "quando o sol beijou a lua,",
+        "viu no céu inspiração!",
+        "matamba soprou...",
+        "o vento levou pra angola reinar,",
+        "plantou o amor...",
+        "a árvore da vida é a vida que dá!!!"
+      ]
+    },
+    {
+      "label": "Refrão — O tempo da Ilha",
+      "linhas": [
+        "Êh, é no girê, é no girê",
+        "macurá dilê no girá;",
+        "é tempo de fé, união",
+        "o tambor da Ilha a ecoar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "ilha17-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Dos bantos Nzambi",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Nzambi, princípio criador",
+      "texto": [
+        "Nzambi é nome do criador em tradições centro-africanas e religiões afro-brasileiras de matriz bantu."
+      ],
+      "glossario_id": "zambi"
+    },
+    {
+      "id": "ilha17-02",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "salve rei Kitembo",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Kitembo e o tempo",
+      "texto": [
+        "Kitembo é inquice relacionado ao tempo e aos ciclos em tradições de matriz bantu. A saudação liga a narrativa ao título do enredo."
+      ],
+      "glossario_id": "kitembo"
+    },
+    {
+      "id": "ilha17-03",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "raiz Nzumbarandá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma raiz sagrada nomeada",
+      "texto": [
+        "Nzumbarandá é citada como raiz sagrada na letra. Como as fontes não fixam explicação uniforme, preserva-se o nome sem significado fechado."
+      ]
+    },
+    {
+      "id": "ilha17-04",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Katendê, segredos preserva",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Katendê e os saberes das folhas",
+      "texto": [
+        "Katendê é inquice associado às folhas e aos saberes vegetais em tradições bantu-brasileiras."
+      ],
+      "glossario_id": "katende"
+    },
+    {
+      "id": "ilha17-05",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "Kukuana é fartura",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Fartura como celebração",
+      "texto": [
+        "O samba associa Kukuana à fartura e à natureza em festa; a nota acompanha a definição interna da letra."
+      ]
+    },
+    {
+      "id": "ilha17-06",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Ndandalunda a me banhar",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Ndandalunda e as águas",
+      "texto": [
+        "Ndandalunda é entidade/inquice associada às águas em tradições de matriz bantu; o verso combina natureza e purificação."
+      ],
+      "glossario_id": "ndandalunda"
+    },
+    {
+      "id": "ilha17-07",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "samba kalunga",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Kalunga, travessia e profundidade",
+      "texto": [
+        "Kalunga tem sentidos diversos em cosmologias bantu, incluindo água profunda e passagem entre mundos; o verso a liga ao mar e aos peixes abissais."
+      ]
+    },
+    {
+      "id": "ilha17-08",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "é Nzazi fazendo justiça",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Nzazi e o trovão",
+      "texto": [
+        "Nzazi é inquice associado ao trovão e à força do raio; sua imagem dá ao fogo dimensão de justiça cósmica."
+      ],
+      "glossario_id": "nzazi"
+    },
+    {
+      "id": "ilha17-09",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "quando o sol beijou a lua",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "União de opostos",
+      "texto": [
+        "Sol e lua se encontram numa imagem de equilíbrio cósmico; o verso conduz a criação para a inspiração."
+      ]
+    },
+    {
+      "id": "ilha17-10",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "matamba soprou",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Matamba e o vento",
+      "texto": [
+        "Matamba é nome relacionado a forças de vento e tempestade em tradições bantu-brasileiras, frequentemente associado a Iansã/Oyá."
+      ],
+      "glossario_id": "kaiango-matamba"
+    },
+    {
+      "id": "ilha17-11",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "a árvore da vida",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Árvore como continuidade",
+      "texto": [
+        "A árvore sintetiza a continuidade da criação: do amor nasce uma vida que se renova."
+      ]
+    },
+    {
+      "id": "ilha17-12",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "o tambor da Ilha a ecoar",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A comunidade insulana",
+      "texto": [
+        "O encerramento recoloca a cosmologia na identidade da União da Ilha: o tambor faz o tempo sagrado chegar à avenida."
+      ]
+    }
+  ]
+}

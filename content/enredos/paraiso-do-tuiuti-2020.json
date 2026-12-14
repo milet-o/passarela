@@ -1,0 +1,300 @@
+{
+  "id": "paraiso-do-tuiuti-2020",
+  "status": "anotado",
+  "compositores_full": "Moacyr Luz, Cláudio Russo, Aníbal, Júlio Alves, Pier e Tricolor",
+  "subtitulo_editorial": "Dom Sebastião reaparece entre o santo católico, o rei e o boi encantado",
+  "resumo_curto": "“O Santo e o Rei: Encantarias de Sebastião” sobrepõe a devoção a São Sebastião, o mito do rei português desaparecido e narrativas populares de encantaria. O cortejo reúne Rio de Janeiro e Lençóis numa geografia de fé e retorno. No resultado do Grupo Especial de 2020, ficou em 11º lugar, com 266,2 pontos.",
+  "narrador": "Um devoto acompanha Sebastião por diferentes tempos e lugares: santo, rei esperado e caboclo encantado que retorna na forma de boi.",
+  "tese_ensaio": [
+    "O samba trabalha a duplicidade do título. Sebastião é santo celebrado no Rio de Janeiro e também nome de um rei cuja volta alimentou o imaginário sebastianista. A letra deixa as camadas se encontrarem numa narrativa de ausência, promessa e retorno.",
+    "A travessia passa pelo deserto, pela praia dos Lençóis e pelo universo do bumba-meu-boi. O rei que vagueia reaparece como caboclo encantado e touro coroado; a transformação permite que memórias religiosas e festas populares compartilhem o enredo sem perder suas origens distintas.",
+    "Quando o cortejo sobe o Tuiuti para saudar Sebastião, a narrativa mítica chega à comunidade e à cidade. Devoção, imagem de Oxóssi e presença de Orfeu compõem um Rio plural que pede proteção diante de suas mazelas."
+  ],
+  "bastidores": "A ficha de 2020 registra Moacyr Luz, Cláudio Russo, Aníbal, Júlio Alves, Pier e Tricolor como compositores e Celsinho Moddy e Nino do Milênio como intérprete. Carlos Fonseca nota a raridade do refrão duplo e comenta o desenho musical da obra. A leitura destaca como os refrões sustentam a passagem entre mito e cortejo comunitário.",
+  "na_avenida": [
+    "A classificação da Galeria do Samba coloca Paraíso do Tuiuti em 11º lugar no Grupo Especial de 2020, com 266,2 pontos.",
+    "A ficha da obra identifica Celsinho Moddy e Nino do Milênio como intérprete. Não se acrescentam detalhes de pista sem confirmação nos registros consultados."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O santo e o rei",
+      "resumo": "A devoção a Sebastião cruza a memória católica e o imaginário de retorno do monarca."
+    },
+    {
+      "numero": 2,
+      "titulo": "A encantaria e o boi",
+      "resumo": "O percurso transforma o rei em caboclo e touro coroado no universo do bumba-meu-boi."
+    },
+    {
+      "numero": 3,
+      "titulo": "O Rio e seu padroeiro",
+      "resumo": "A cidade pede proteção e recebe o cortejo que sobe o morro do Tuiuti."
+    }
+  ],
+  "analise_samba": "Carlos Fonseca nota a raridade do refrão duplo e comenta o desenho musical da obra. A leitura destaca como os refrões sustentam a passagem entre mito e cortejo comunitário. A segmentação editorial acompanha as mudanças da letra, sem pretender reproduzir uma setorização oficial.",
+  "fontes": [
+    {
+      "label": "Letra e ficha — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/paraiso-do-tuiuti/2020/"
+    },
+    {
+      "label": "Resultado do Grupo Especial 2020 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Carlos Fonseca)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020carlos"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Marco Maciel)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "A devoção de janeiro",
+      "linhas": [
+        "Todo 20 de janeiro",
+        "Nos altares e terreiros",
+        "Pelos campos de batalha",
+        "Uma vela pro divino",
+        "O imperador menino",
+        "Um Sebastião não falha"
+      ]
+    },
+    {
+      "label": "O rei desejado",
+      "linhas": [
+        "Nas marés, o desejado",
+        "Infiéis pra todo lado",
+        "Enfrentou a lua cheia"
+      ]
+    },
+    {
+      "label": "A travessia e o deserto",
+      "linhas": [
+        "No deserto, um grão de areia",
+        "Dom Sebastião vagueia",
+        "Sem futuro, nem passado… (laiá laiá)"
+      ]
+    },
+    {
+      "label": "O caboclo encantado",
+      "linhas": [
+        "Renasce sob nós, um caboclo encantado",
+        "Na praia dos lençóis, é o touro coroado",
+        "Vestiu bumba-meu-boi",
+        "Até mudou o fado",
+        "No couro do tambor foi batizado"
+      ]
+    },
+    {
+      "label": "Pedra e promessa",
+      "linhas": [
+        "Poeira, ê! Poeira!",
+        "Pedra bonita pôs o santo no altar",
+        "Sangrou a terra, onde a paz chorou a guerra",
+        "Mas ele vai voltar!"
+      ]
+    },
+    {
+      "label": "O Rio de Janeiro",
+      "linhas": [
+        "Rio, do peito flechado",
+        "Dos apaixonados",
+        "Rio-batuqueiro"
+      ]
+    },
+    {
+      "label": "Oxóssi e a cidade",
+      "linhas": [
+        "Oxossi, orixá das coisas belas",
+        "Guardião dessa aquarela",
+        "Salve o rio de janeiro!",
+        "Orfeus tocam liras na favela",
+        "A cidade das mazelas",
+        "Pede ao santo proteção",
+        "Grito o teu nome no cruzeiro",
+        "Ó padroeiro! Toda minha devoção!"
+      ]
+    },
+    {
+      "label": "O cortejo no Tuiuti",
+      "linhas": [
+        "No morro do Tuiuti",
+        "No alto do Terreirão",
+        "O cortejo vai subir",
+        "Pra saudar Sebastião"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "para20-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "20 de janeiro",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O dia de São Sebastião",
+      "texto": [
+        "A data é celebrada como dia de São Sebastião, padroeiro do Rio de Janeiro. A abertura situa o samba numa devoção que atravessa espaços públicos e religiosos."
+      ],
+      "glossario_id": "sao-sebastiao"
+    },
+    {
+      "id": "para20-02",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "imperador menino",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O rei português na memória do enredo",
+      "texto": [
+        "A expressão remete a Dom Sebastião, rei de Portugal que desapareceu na batalha de Alcácer Quibir em 1578."
+      ],
+      "glossario_id": "sebastianismo"
+    },
+    {
+      "id": "para20-03",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "o desejado",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A esperança do retorno",
+      "texto": [
+        "“O Desejado” é epíteto ligado a Dom Sebastião e à crença de que ele voltaria. A composição usa essa expectativa como ponte para as aparições encantadas."
+      ],
+      "glossario_id": "sebastianismo"
+    },
+    {
+      "id": "para20-04",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Dom Sebastião vagueia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O rei que continua a vagar",
+      "texto": [
+        "A ausência histórica do monarca converte-se em movimento sem tempo definido, coerente com o caráter mítico do enredo."
+      ],
+      "glossario_id": "sebastianismo"
+    },
+    {
+      "id": "para20-05",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "caboclo encantado",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A metamorfose em entidade popular",
+      "texto": [
+        "O rei reaparece como caboclo encantado, figura do universo de encantarias apresentado pelo enredo."
+      ],
+      "glossario_id": "encantaria"
+    },
+    {
+      "id": "para20-06",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "praia dos len",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma geografia de encantaria",
+      "texto": [
+        "A praia dos Lençóis, no Maranhão, é evocada como lugar onde a tradição popular associa Dom Sebastião a aparições encantadas."
+      ]
+    },
+    {
+      "id": "para20-07",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "touro coroado",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O boi no imaginário do retorno",
+      "texto": [
+        "O touro coroado aproxima o rei encantado do universo do boi e do bumba-meu-boi."
+      ],
+      "glossario_id": "boi-bumba"
+    },
+    {
+      "id": "para20-08",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "bumba-meu-boi",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Festa e narrativa popular",
+      "texto": [
+        "Manifestação festiva que combina música, dança, personagens e encenação em torno do boi. Sua presença liga o rei a uma tradição popular viva."
+      ],
+      "glossario_id": "boi-bumba"
+    },
+    {
+      "id": "para20-09",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "Pedra bonita",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Pedra, promessa e conflito",
+      "texto": [
+        "A letra associa a pedra ao sangue e à guerra. A expressão também dialoga com imaginários sebastianistas, mas não permite fixar um único episódio como referente."
+      ],
+      "glossario_id": "pedra-bonita"
+    },
+    {
+      "id": "para20-10",
+      "secao_idx": 5,
+      "linha_idx": 2,
+      "match": "Rio-batuqueiro",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A cidade ganha corpo musical",
+      "texto": [
+        "O Rio é personificado como batuqueiro, unindo paisagem urbana e ritmo antes da passagem do santo e do rei ao cortejo carnavalesco."
+      ]
+    },
+    {
+      "id": "para20-11",
+      "secao_idx": 6,
+      "linha_idx": 0,
+      "match": "Oxossi",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Oxóssi e a proteção da mata",
+      "texto": [
+        "Oxóssi é orixá associado à caça e à mata em tradições afro-brasileiras. O verso o apresenta como guardião da beleza e da cidade."
+      ],
+      "glossario_id": "oxossi"
+    },
+    {
+      "id": "para20-12",
+      "secao_idx": 6,
+      "linha_idx": 3,
+      "match": "Orfeus",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O mito clássico encontra a favela",
+      "texto": [
+        "Orfeu é personagem da mitologia grega associado à música e à lira. Colocá-lo na favela aproxima repertório clássico e vida urbana sem hierarquia."
+      ]
+    },
+    {
+      "id": "para20-13",
+      "secao_idx": 7,
+      "linha_idx": 0,
+      "match": "No morro do Tuiuti",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A comunidade encerra o cortejo",
+      "texto": [
+        "O morro e o Terreirão situam o desfile na casa da agremiação; a devoção chega ao presente junto à comunidade."
+      ]
+    }
+  ]
+}

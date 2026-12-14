@@ -1,0 +1,319 @@
+{
+  "id": "unidos-de-vila-isabel-2020",
+  "status": "anotado",
+  "compositores_full": "Claudio Russo, Chico Alves e Julio Alves",
+  "subtitulo_editorial": "Um Brasil mítico atravessa rios, quilombos e Brasília antes de voltar ao Boulevard",
+  "resumo_curto": "“Gigante pela própria natureza: Jaçanã e um índio chamado Brasil” cria uma figura simbólica que reúne paisagens e identidades do país. A narrativa passa por rios, memórias negras, migração e construção de Brasília antes de se afirmar como samba de Vila Isabel. No resultado do Grupo Especial de 2020, ficou em 8º lugar, com 268,6 pontos.",
+  "narrador": "Um personagem chamado Brasil, apresentado como filho da mata e caminhante de muitas regiões; sua voz reúne experiências numa alegoria nacional, não na descrição literal de um povo indígena.",
+  "tese_ensaio": [
+    "A Vila Isabel transforma o território brasileiro em personagem. O eu lírico se apresenta como indígena, migrante, barro marajoara e morador de diferentes regiões; a enumeração cria um Brasil alegórico que atravessa paisagens e experiências sociais.",
+    "Essa síntese tem força poética, mas pede cuidado: “índio chamado Brasil” não é retrato de uma identidade indígena única. A letra combina referências a povos, regiões e tempos diversos — Jaçanã, Cunhatã, quilombolas e candangos. É construção carnavalesca, não genealogia factual ou cosmologia universal.",
+    "A travessia desemboca em Brasília e no Boulevard de Vila Isabel. A cidade planejada surge como promessa; o final devolve o personagem ao chão da escola. A composição celebra pluralidade, mas deixa visível o trabalho de montagem que a torna possível."
+  ],
+  "bastidores": "A ficha de 2020 registra Claudio Russo, Chico Alves e Julio Alves como compositores e Anderson dos Santos (Tinga) como intérprete. Carlos Fonseca e Marco Maciel observam que o tema converte a história de Brasília numa narrativa mítica indígena; Maciel também nota a extensão do samba. A leitura distingue alegoria artística da história dos povos indígenas.",
+  "na_avenida": [
+    "A classificação da Galeria do Samba coloca Unidos de Vila Isabel em 8º lugar no Grupo Especial de 2020, com 268,6 pontos.",
+    "A ficha da obra identifica Anderson dos Santos (Tinga) como intérprete. Não se acrescentam detalhes de pista sem confirmação nos registros consultados."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O Brasil como personagem",
+      "resumo": "A voz assume uma identidade alegórica que reúne paisagens e experiências diversas."
+    },
+    {
+      "numero": 2,
+      "titulo": "Rios, quilombos e migração",
+      "resumo": "A travessia conecta territórios, memória negra e trabalhadores que constroem cidades."
+    },
+    {
+      "numero": 3,
+      "titulo": "Brasília e a promessa",
+      "resumo": "A seca, a fé e a capital planejada formam o horizonte de um futuro coletivo."
+    },
+    {
+      "numero": 4,
+      "titulo": "O retorno à Vila",
+      "resumo": "O Boulevard devolve a narrativa nacional ao chão da escola."
+    }
+  ],
+  "analise_samba": "Carlos Fonseca e Marco Maciel observam que o tema converte a história de Brasília numa narrativa mítica indígena; Maciel também nota a extensão do samba. A leitura distingue alegoria artística da história dos povos indígenas. A segmentação editorial acompanha as mudanças da letra, sem pretender reproduzir uma setorização oficial.",
+  "fontes": [
+    {
+      "label": "Letra e ficha — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-de-vila-isabel/2020/"
+    },
+    {
+      "label": "Resultado do Grupo Especial 2020 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Carlos Fonseca)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020carlos"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Marco Maciel)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "O Brasil personificado",
+      "linhas": [
+        "Sou eu!",
+        "Índio, filho da mata",
+        "Dono do ouro e da prata",
+        "Que a Terra Mãe produziu",
+        "Sou eu!",
+        "Mais um Silva pau-de-arara",
+        "Sou barro marajoara",
+        "Me chamo Brasil",
+        "Aquele que desperta a Cunhatã",
+        "Pra ouvir Jaçanã sussurrar ao destino"
+      ]
+    },
+    {
+      "label": "Jaçanã e a infância",
+      "linhas": [
+        "O curumim, o piá e o mano",
+        "Que o vento minuano também chama de menino"
+      ]
+    },
+    {
+      "label": "Rios e caminhos",
+      "linhas": [
+        "Do Tapajós desemboquei no Velho Chico",
+        "Da Negra Xica, solo rico das Gerais",
+        "E desaguei em fevereiro",
+        "No meu Rio de Janeiro, terra de mil Carnavais"
+      ]
+    },
+    {
+      "label": "Quilombo e migração",
+      "linhas": [
+        "Ô viola! A sina de preto velho",
+        "É luta de quilombola, é pranto, é caridade",
+        "Ô fandango! Candango não perde a fé",
+        "Carrega filho e mulher pra erguer nova cidade"
+      ]
+    },
+    {
+      "label": "A seca e a promessa",
+      "linhas": [
+        "Quando a cacimba esvazia",
+        "Seca a água da moringa",
+        "Sertanejo em romaria",
+        "É mais forte que mandinga",
+        "Assim nasceu a Flor do Cerrado",
+        "Quando um cacique inspirado",
+        "Olhou pro futuro e mandou construir",
+        "Brasília, joia rara prometida",
+        "Que Nossa Senhora de Aparecida",
+        "Estenda seu manto pro povo seguir"
+      ]
+    },
+    {
+      "label": "Vila Isabel e o Boulevard",
+      "linhas": [
+        "Sou da Vila não tem jeito",
+        "Fazer samba é meu papel",
+        "Fiz do chão do Boulevard meu céu",
+        "“Paira no ar” o azul da beleza",
+        "Gigante pela própria natureza"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "unid20-01",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Índio, filho da mata",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A alegoria nacional da abertura",
+      "texto": [
+        "O eu lírico assume uma identidade indígena para personificar o Brasil. É construção poética, não descrição de um povo específico."
+      ]
+    },
+    {
+      "id": "unid20-02",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "pau-de-arara",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Migração e nome comum",
+      "texto": [
+        "“Pau-de-arara” remete ao transporte precário associado à migração nordestina; “Silva” reforça a anonimidade de uma pessoa comum."
+      ],
+      "glossario_id": "pau-de-arara"
+    },
+    {
+      "id": "unid20-03",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "barro marajoara",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A cerâmica como memória de território",
+      "texto": [
+        "A referência evoca a tradição cerâmica da Ilha de Marajó. O barro vira matéria de identidade, sem afirmar uma origem cultural única para o país."
+      ],
+      "glossario_id": "barro-marajoara"
+    },
+    {
+      "id": "unid20-04",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Cunhatã",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma personagem da narrativa",
+      "texto": [
+        "Cunhatã é nomeada como figura que Jaçanã desperta. O samba não identifica uma tradição oral específica para essa dupla."
+      ],
+      "glossario_id": "cunhata"
+    },
+    {
+      "id": "unid20-05",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Jaçanã sussurrar",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O destino contado em voz baixa",
+      "texto": [
+        "Jaçanã integra a moldura mítica criada pela escola. O verso não esclarece uma tradição externa precisa que permita identificá-la além do enredo."
+      ],
+      "glossario_id": "jacana-enredo"
+    },
+    {
+      "id": "unid20-06",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "curumim, o piá e o mano",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Vocabulários para menino",
+      "texto": [
+        "Curumim, piá e mano nomeiam o menino em repertórios linguísticos e regionais diferentes; a sequência aponta diversidade sem afirmar equivalência perfeita."
+      ],
+      "glossario_id": "curumim"
+    },
+    {
+      "id": "unid20-07",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "minuano",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Uma paisagem do Sul",
+      "texto": [
+        "Minuano é nome de vento frio associado ao Sul do Brasil. No verso, amplia a travessia regional do personagem."
+      ],
+      "glossario_id": "minuano"
+    },
+    {
+      "id": "unid20-08",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Tapajós",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Rios que costuram o território",
+      "texto": [
+        "Tapajós e São Francisco são rios de regiões diferentes. O desembocar de um no outro é cartografia poética, não descrição hidrográfica literal."
+      ]
+    },
+    {
+      "id": "unid20-09",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Negra Xica",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória de Xica da Silva",
+      "texto": [
+        "A passagem evoca Xica da Silva, figura histórica do século XVIII associada ao Arraial do Tijuco, atual Diamantina."
+      ],
+      "glossario_id": "xica-da-silva"
+    },
+    {
+      "id": "unid20-10",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "quilombola",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Resistência e continuidade negra",
+      "texto": [
+        "O verso reconhece a luta quilombola como parte da experiência brasileira; comunidades quilombolas têm histórias diversas."
+      ],
+      "glossario_id": "quilombo"
+    },
+    {
+      "id": "unid20-11",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Candango",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Quem construiu Brasília",
+      "texto": [
+        "“Candango” passou a designar trabalhadores que migraram para construir Brasília. A letra reconhece seu esforço, não apenas os arquitetos e governantes."
+      ],
+      "glossario_id": "candango"
+    },
+    {
+      "id": "unid20-12",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "cacimba esvazia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A seca no cotidiano sertanejo",
+      "texto": [
+        "Cacimba é poço ou escavação de onde se retira água, especialmente em regiões secas. O esvaziamento torna concreta a falta d’água."
+      ]
+    },
+    {
+      "id": "unid20-13",
+      "secao_idx": 4,
+      "linha_idx": 4,
+      "match": "Flor do Cerrado",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Brasília como flor e cidade",
+      "texto": [
+        "A expressão condensa a imagem da capital como flor que nasce no Cerrado, enquanto a letra mantém a memória da seca."
+      ]
+    },
+    {
+      "id": "unid20-14",
+      "secao_idx": 4,
+      "linha_idx": 8,
+      "match": "Nossa Senhora de Aparecida",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Proteção para o povo em caminho",
+      "texto": [
+        "Aparecida é devoção mariana central no catolicismo brasileiro. O pedido do manto leva esperança e proteção à construção da cidade."
+      ]
+    },
+    {
+      "id": "unid20-15",
+      "secao_idx": 5,
+      "linha_idx": 2,
+      "match": "chão do Boulevard",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O retorno à casa de Vila Isabel",
+      "texto": [
+        "O Boulevard 28 de Setembro está associado ao território da Vila Isabel. A alegoria nacional volta ao chão da escola."
+      ],
+      "glossario_id": "boulevard-28-setembro"
+    }
+  ]
+}

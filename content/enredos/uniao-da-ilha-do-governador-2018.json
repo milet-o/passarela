@@ -1,0 +1,257 @@
+{
+  "id": "uniao-da-ilha-do-governador-2018",
+  "status": "anotado",
+  "compositores_full": "Ginho, Marcelão da Ilha, Flavinho Queiroga, Júnior, Thiago Caldas, John Bahiense, André de Souza e Prof. Hugo",
+  "subtitulo_editorial": "Uma receita de encontros transforma o Brasil em banquete",
+  "resumo_curto": "“Brasil bom de boca” percorre ingredientes, técnicas e tradições alimentares para narrar encontros entre povos e territórios. A União da Ilha transforma a cozinha em metáfora de mistura cultural e convida o público a provar o carnaval como banquete coletivo.",
+  "narrador": "Uma cozinheira e anfitriã conduz o público por aromas, ingredientes e lembranças, transformando o samba em convite para sentar à mesa.",
+  "tese_ensaio": [
+    "A abertura mistura fogão, poesia e caravelas: a cozinha surge como lugar onde diferentes histórias se encontram. A chegada de ingredientes e práticas é narrada em tom de festa.",
+    "O terreiro e as Yabás aproximam a culinária de tradições religiosas e ancestrais. A panela, o feijão e o tambor ligam alimento e ritmo numa mesma experiência comunitária.",
+    "O tabuleiro e a quituteira aproximam a narrativa da vida cotidiana. A mesa da Ilha encerra a receita como banquete de fantasia, feito de amor, encontro e vontade de vencer."
+  ],
+  "bastidores": "Severo Luzardo assinou o desfile; o samba é de Ginho, Marcelão da Ilha, Flavinho Queiroga, Júnior, Thiago Caldas, John Bahiense, André de Souza e Prof. Hugo. A gravação tem Acraílson Forde (Ito Melodia) como intérprete.",
+  "na_avenida": [
+    "O registro do acervo lista a escola para segunda, na posição 3 da noite.",
+    "Na classificação do Grupo Especial, ficou em 10º lugar, com 267,3 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura — Fogo e caravelas",
+      "resumo": "A cozinha é apresentada como espaço de mistura."
+    },
+    {
+      "numero": 2,
+      "titulo": "Refrão — O terreiro e o tambor",
+      "resumo": "A culinária dialoga com ancestralidade e samba."
+    },
+    {
+      "numero": 3,
+      "titulo": "Desenvolvimento — O tabuleiro da quituteira",
+      "resumo": "A comida cotidiana dá corpo à memória."
+    },
+    {
+      "numero": 4,
+      "titulo": "Fecho — A mesa da Ilha",
+      "resumo": "A escola convida a provar o carnaval como banquete."
+    }
+  ],
+  "setores_nota": "Divisão editorial dos movimentos do samba-enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A crítica de Sambario apontou que o enredo oferecia muitas possibilidades de sabor e que a obra não explorava todas com a mesma força. A letra, porém, encontra unidade na metáfora da receita: aromas, utensílios e convite à mesa fazem da mistura cultural uma experiência compartilhada.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e letra — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/uniao-da-ilha-do-governador/2018/"
+    },
+    {
+      "label": "Resultado do Carnaval 2018 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/"
+    },
+    {
+      "label": "Crítica dos sambas de 2018 — Sambario (victor)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2018victor"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Abertura — Fogo e caravelas",
+      "linhas": [
+        "Põe lenha no fogão",
+        "O aroma esta no ar",
+        "Exala a nossa poesia!",
+        "Caravelas a bailar no mar",
+        "Chegam pra miscigenar essa folia",
+        "Eita tempero bom, eu quero provar",
+        "Derrama o caldo de lá, nos frutos de cá",
+        "Eita tempero bom, eu quero provar",
+        "Nas terras tupiniquins, o que se planta dá",
+        "E Tupã abençoou esse sabor da aldeia",
+        "Que incendeia, aguça o paladar",
+        "Mergulhei no gosto que mareia",
+        "Riqueza milenar"
+      ]
+    },
+    {
+      "label": "O terreiro e o tambor",
+      "linhas": [
+        "Fogo aceso no terreiro das Yabas ô ô",
+        "Na mistura a herança dos meus ancestrais",
+        "Bota água no feijão que o samba esquentou",
+        "Ôôôô na batida do tambor"
+      ]
+    },
+    {
+      "label": "O tabuleiro da quituteira",
+      "linhas": [
+        "E na fartura do meu tabuleiro",
+        "O grão é vida e mostra o seu valor",
+        "Sinto o cheiro de cravo e canela",
+        "Vó quituteira mexendo a panela",
+        "Da nossa terra, um gostinho sem igual",
+        "Pro seu prazer doce cacau",
+        "Ilha, prepara a mesa que é dia de festa",
+        "Servimos um banquete à fantasia",
+        "Uma receita impossível de esquecer",
+        "Duas pitadas de amor, eu e você",
+        "Juntando a fome com a vontade de vencer"
+      ]
+    },
+    {
+      "label": "A mesa da Ilha",
+      "linhas": [
+        "Vem provar o sabor desse meu carnaval",
+        "Eu sou a Ilha, sou o prato principal",
+        "Vou deixar água na boca",
+        "Provocar uma vontade louca"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "udilha18-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Põe lenha no fogão",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A cozinha como começo da narrativa",
+      "texto": [
+        "A lenha acende a cena doméstica e anuncia que o enredo será contado por imagens de cozinha."
+      ]
+    },
+    {
+      "id": "udilha18-02",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Caravelas a bailar no mar",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A chegada marítima",
+      "texto": [
+        "As caravelas evocam a travessia atlântica que levou ingredientes e pessoas a novos territórios."
+      ]
+    },
+    {
+      "id": "udilha18-03",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "miscigenar essa folia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A mistura como tema",
+      "texto": [
+        "O verbo associa a mistura de populações e culturas à festa, sem ocultar as histórias desiguais que a formaram."
+      ]
+    },
+    {
+      "id": "udilha18-04",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Tupã",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma referência indígena",
+      "texto": [
+        "Tupã aparece em tradições e narrativas indígenas brasileiras como entidade ligada ao trovão; a letra o associa à bênção do sabor."
+      ]
+    },
+    {
+      "id": "udilha18-05",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "terreiro das Yabas",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "As mães e divindades femininas",
+      "texto": [
+        "Yabás designa orixás femininas em tradições afro-brasileiras; o verso liga o terreiro à ancestralidade."
+      ],
+      "glossario_id": "yabas"
+    },
+    {
+      "id": "udilha18-06",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "herança dos meus ancestrais",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória na comida",
+      "texto": [
+        "A comida é tratada como prática transmitida, capaz de carregar memória familiar e cultural."
+      ]
+    },
+    {
+      "id": "udilha18-07",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "grão é vida",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O alimento como sustento",
+      "texto": [
+        "O grão representa sustento e valor material, princípio de qualquer receita e também metáfora de vida."
+      ]
+    },
+    {
+      "id": "udilha18-08",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "cravo e canela",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Especiarias e aroma",
+      "texto": [
+        "As especiarias aparecem como sinais sensoriais de circulação de ingredientes e de memória culinária."
+      ]
+    },
+    {
+      "id": "udilha18-09",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "Vó quituteira",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A transmissão familiar",
+      "texto": [
+        "A avó quituteira representa a transmissão de receitas e técnicas entre gerações."
+      ]
+    },
+    {
+      "id": "udilha18-10",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "doce cacau",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O ingrediente brasileiro",
+      "texto": [
+        "O cacau conecta o prazer do doce à riqueza agrícola e às tradições culinárias do país."
+      ]
+    },
+    {
+      "id": "udilha18-11",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "mesa que é dia de festa",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A comida como encontro",
+      "texto": [
+        "A mesa transforma a receita em ocasião coletiva de celebração."
+      ]
+    },
+    {
+      "id": "udilha18-12",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "Duas pitadas de amor",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A receita como metáfora",
+      "texto": [
+        "As pitadas são figuradas: o afeto é apresentado como ingrediente indispensável da convivência."
+      ]
+    }
+  ]
+}

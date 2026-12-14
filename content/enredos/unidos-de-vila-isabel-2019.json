@@ -1,0 +1,274 @@
+{
+  "id": "unidos-de-vila-isabel-2019",
+  "status": "anotado",
+  "compositores_full": "André Diniz, Evandro Bocão, Professor Wladimir, Júlio Alves, Marcelo Valência, Dedé Augusto e Ivan Ribeiro",
+  "subtitulo_editorial": "Petrópolis encontra a Vila numa cidade feita de memória imperial",
+  "resumo_curto": "A Vila Isabel apresenta Petrópolis como cidade de montanha, memória imperial e encontros entre imigração, liberdade e comunidade. A Galeria do Samba registra a escola em 3º lugar em 2019, com 269,4 pontos.",
+  "narrador": "Uma cidade personificada que empresta seu nome à Vila, recorda seus fundadores e transforma a paisagem serrana em memória de gratidão e encontro popular.",
+  "tese_ensaio": [
+    "O enredo se constrói como conversa entre a cidade de Pedro e a escola de Vila Isabel. A cidade empresta nome e grandeza, mas a voz não é só monumental: fala de pai, névoa, pedras, guardiões e águas, como se a memória imperial pudesse ser percebida no corpo da paisagem.",
+    "Petrópolis surge com “ar de Versalhes”, imagem que aproxima arquitetura e imaginário europeu, mas o percurso inclui imigração, trilhos e o Baile de Cristal. Liberdade aparece numa narrativa marcada por sangue azul e pelo morro que desce em prova de amor, fazendo a história atravessar relações sociais distintas.",
+    "Na coda, princesa, tambor e povo fiel compartilham a passarela. A escola não encerra o enredo no passado monárquico: transforma a memória em canto presente e em encontro entre a cidade serrana e a comunidade."
+  ],
+  "bastidores": "A ficha da Galeria do Samba credita a composição a André Diniz, Evandro Bocão, Professor Wladimir, Júlio Alves, Marcelo Valência, Dedé Augusto e Ivan Ribeiro. O intérprete indicado é Anderson dos Santos (Tinga).",
+  "na_avenida": [
+    "Na tabela de resultados da Galeria do Samba, Unidos de Vila Isabel ficou em 3º lugar, com 269.4 pontos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Vila e cidade de Pedro",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 2,
+      "titulo": "Águas e joia imperial",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 3,
+      "titulo": "Versalhes, trilhos e liberdade",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    },
+    {
+      "numero": 4,
+      "titulo": "A princesa, o tambor e o povo",
+      "resumo": "Movimento editorial identificado pela leitura da estrofe; não é uma transcrição de setores oficiais."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial da sinopse.",
+  "analise_samba": "A letra costura paisagem e história por meio de uma voz personificada. “Pedros”, “sangue azul” e “princesa” acionam o imaginário imperial; imigração, morro e povo deslocam a narrativa para experiências coletivas e desiguais. A descida do morro é central: a cidade deixa de ser vista apenas de cima e encontra a escola na avenida.",
+  "fontes": [
+    {
+      "label": "Ficha e letra — Galeria do Samba (Unidos de Vila Isabel, 2019)",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-de-vila-isabel/2019/"
+    },
+    {
+      "label": "Resultado do Grupo Especial de 2019 — Galeria do Samba",
+      "url": "https://galeriadosamba.com.br/carnaval/2019/resultado/"
+    },
+    {
+      "label": "Críticas de sambas-enredo de 2019 — Sambario",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2019claudio"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Movimento 1 — Vila e cidade de Pedro",
+      "linhas": [
+        "Vila",
+        "Te empresto meu nome",
+        "Fonte de tanta nobreza",
+        "Por Deus e todos os santos",
+        "Honre a tua grandeza",
+        "E subindo pertinho do céu",
+        "A névoa formava um véu",
+        "Lembrei de meu pai, minha fortaleza",
+        "Esculpida em pedras, Pedros",
+        "Terra dos Coroados",
+        "Os seus guardiões",
+        "Protetores de raro esplendor",
+        "Nas flores e estrelas",
+        "Nas cores e sons",
+        "Luar do imperador"
+      ]
+    },
+    {
+      "label": "Movimento 2 — Águas e joia imperial",
+      "linhas": [
+        "Meu olhar lacrimejou",
+        "Em águas tão cristalinas",
+        "Uma cidade divina",
+        "Bordada em nobre metal",
+        "A jóia imperial"
+      ]
+    },
+    {
+      "label": "Movimento 3 — Versalhes, trilhos e liberdade",
+      "linhas": [
+        "Petrópolis nasce com ar de Versalhes",
+        "Adorna a imensidão",
+        "A luz assentou o dormente",
+        "Fez incandescente a imigração",
+        "No Baile de Cristal o tom foi redentor",
+        "Em noite imortal",
+        "Fiz nascer um novo dia",
+        "Liberdade enfim raiou",
+        "Não vi a sorte voar ao sabor do cassino",
+        "\"Segundo o dom\" que teceu o destino",
+        "Meu sangue azul no branco desse pavilhão",
+        "O morro desce em prova de amor",
+        "Encontro da gratidão"
+      ]
+    },
+    {
+      "label": "Movimento 4 — A princesa, o tambor e o povo",
+      "linhas": [
+        "Viva a princesa,",
+        "O tambor que se não cala",
+        "E o canto do povo mais fiel",
+        "Ecoa meu samba no alto da serra",
+        "Na passarela com os herdeiros de Isabel"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "unidos-de-vila-isabel-2019-a01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Vila",
+      "categoria": "escola",
+      "titulo": "A cidade e a escola em diálogo",
+      "texto": [
+        "O verso personifica a cidade que dá nome ao enredo e a faz falar diretamente com a agremiação. O empréstimo sugere encontro de identidades."
+      ]
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a02",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Por Deus e todos os santos",
+      "categoria": "religiosidade",
+      "titulo": "Uma invocação de proteção",
+      "texto": [
+        "A frase abre a narrativa como bênção e reforça o tom de promessa. A linguagem devocional se mistura à memória cívica e familiar."
+      ]
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a03",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "pertinho do céu",
+      "categoria": "poetica",
+      "titulo": "A serra como imagem elevada",
+      "texto": [
+        "A altitude serrana é convertida em proximidade com o céu. A imagem prepara a névoa como véu entre memória e presente."
+      ]
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a04",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Lembrei de meu pai",
+      "categoria": "poetica",
+      "titulo": "A memória familiar dentro da história",
+      "texto": [
+        "A cidade recorda uma figura paterna. A letra não identifica o pai neste verso; a anotação preserva a personificação sem impor um nome."
+      ]
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a05",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Esculpida em pedras, Pedros",
+      "categoria": "historia",
+      "titulo": "O nome inscrito na cidade",
+      "texto": [
+        "O jogo entre pedras e Pedros conecta paisagem, nome da cidade e memória imperial. O plural faz o nome próprio ecoar como marca histórica."
+      ]
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a06",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Terra dos Coroados",
+      "categoria": "historia",
+      "titulo": "Uma memória indígena regional",
+      "texto": [
+        "“Coroados” foi nome atribuído historicamente a diferentes povos indígenas do Vale do Paraíba. É uma designação colonial ampla, não uma identidade homogênea."
+      ]
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a07",
+      "secao_idx": 0,
+      "linha_idx": 14,
+      "match": "Luar do imperador",
+      "categoria": "historia",
+      "titulo": "O imaginário imperial na paisagem",
+      "texto": [
+        "A imagem liga a noite serrana à memória da monarquia. O imperador integra o imaginário da cidade, mas não é seu único sujeito."
+      ]
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a08",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Uma cidade divina",
+      "categoria": "poetica",
+      "titulo": "A cidade idealizada pela memória",
+      "texto": [
+        "“Divina” expressa admiração e idealização. O verso é afetivo, não uma descrição urbana neutra."
+      ]
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a09",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "ar de Versalhes",
+      "categoria": "historia",
+      "titulo": "A comparação europeia",
+      "texto": [
+        "Versalhes evoca o palácio francês associado à monarquia. A comparação ressalta o imaginário aristocrático de Petrópolis, antes de a letra voltar a trilhos e vida coletiva."
+      ],
+      "glossario_id": "versailhes"
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a10",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "A luz assentou o dormente",
+      "categoria": "historia",
+      "titulo": "O trilho como transformação",
+      "texto": [
+        "“Dormente” é peça transversal que sustenta trilhos ferroviários. A imagem aponta a ferrovia como parte da mobilidade e transformação associadas à cidade."
+      ]
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a11",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "No Baile de Cristal",
+      "categoria": "historia",
+      "titulo": "Uma festa na memória da liberdade",
+      "texto": [
+        "A letra nomeia o Baile de Cristal e o associa a uma noite redentora. Como as fontes consultadas não esclarecem o episódio específico, a nota se limita à função da imagem na narrativa."
+      ]
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a12",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "Meu sangue azul",
+      "categoria": "escola",
+      "titulo": "A heráldica convertida em escola",
+      "texto": [
+        "“Sangue azul” evoca a nobreza; o pavilhão transforma esse imaginário numa bandeira carnavalesca. A herança imperial vira pertencimento."
+      ],
+      "glossario_id": "pavilhao"
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a13",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "O morro desce em prova de amor",
+      "categoria": "historia",
+      "titulo": "O encontro entre cidade e comunidade",
+      "texto": [
+        "A descida do morro é aproximação: a comunidade vai ao encontro da cidade. O desfile faz da avenida lugar de participação, não apenas memória palaciana."
+      ]
+    },
+    {
+      "id": "unidos-de-vila-isabel-2019-a14",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "herdeiros de Isabel",
+      "categoria": "historia",
+      "titulo": "A princesa como memória e nome",
+      "texto": [
+        "Isabel remete à princesa associada à assinatura da Lei Áurea e à identidade de Vila Isabel. “Herdeiros” desloca a herança do sangue para o povo que mantém a escola viva."
+      ],
+      "glossario_id": "princesa-isabel"
+    }
+  ]
+}

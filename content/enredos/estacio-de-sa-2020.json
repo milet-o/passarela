@@ -1,0 +1,246 @@
+{
+  "id": "estacio-de-sa-2020",
+  "status": "anotado",
+  "compositores_full": "Edson Marinho, Jorge Xavier, Júlio Alves, Jailton Russo, Ivan Ribeiro e Dudu Miller",
+  "subtitulo_editorial": "Pedra, mineração e memória fundam uma escola feita de matéria e história",
+  "resumo_curto": "Com o enredo “Pedra”, a Estácio de Sá costura matéria, ancestralidade e trabalho: da pedreira e da história do samba a diamantes, ferrovias, garimpo e devastação ambiental. No resultado do Grupo Especial de 2020, ficou em 12º lugar, com 264,7 pontos.",
+  "narrador": "Uma voz percorre a pedra em suas formas de fundamento, minério, memória e obstáculo e pede que a Estácio siga seu caminho sem ignorar o custo da riqueza.",
+  "tese_ensaio": [
+    "“Pedra” serve à Estácio como eixo material e metafórico. A letra começa na pedreira e converte a pedra em fundamento, parede, minério e obstáculo; associa a matéria à memória dos ancestrais e à tradição de samba em São Carlos.",
+    "A travessia passa por diamantes e ferrovias, pela extração mineral e pela “tinta” de um grande escritor. O samba não apresenta riqueza como progresso neutro: a lembrança da cobiça e da degradação da natureza, especialmente em Carajás, introduz um contraponto.",
+    "O espelho no verso final desloca a acusação para quem aponta o dedo. A pedra se torna pergunta moral: quem pode julgar sem reconhecer a própria participação? O rubi vermelho devolve a matéria à identidade da Estácio."
+  ],
+  "bastidores": "A ficha de 2020 registra Edson Marinho, Jorge Xavier, Júlio Alves, Jailton Russo, Ivan Ribeiro e Dudu Miller como compositores e Serginho do Porto como intérprete. A análise se apoia na letra e no tema registrado pela Galeria do Samba; a crítica arquivada do Sambario é incluída como leitura contemporânea da safra, sem atribuir fatos de desfile não confirmados.",
+  "na_avenida": [
+    "A classificação da Galeria do Samba coloca Estácio de Sá em 12º lugar no Grupo Especial de 2020, com 264,7 pontos.",
+    "A ficha da obra identifica Serginho do Porto como intérprete. Não se acrescentam detalhes de pista sem confirmação nos registros consultados."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A pedra como fundamento",
+      "resumo": "A pedreira e São Carlos conectam matéria, ancestralidade e memória da escola."
+    },
+    {
+      "numero": 2,
+      "titulo": "A riqueza em circulação",
+      "resumo": "Diamantes, ferrovias e garimpo compõem a história da extração e da cobiça."
+    },
+    {
+      "numero": 3,
+      "titulo": "O custo da exploração",
+      "resumo": "Carajás e o espelho deslocam a narrativa para a devastação e a responsabilidade."
+    },
+    {
+      "numero": 4,
+      "titulo": "O rubi da Estácio",
+      "resumo": "A pedra retorna como símbolo afetivo do pavilhão."
+    }
+  ],
+  "analise_samba": "A análise se apoia na letra e no tema registrado pela Galeria do Samba; a crítica arquivada do Sambario é incluída como leitura contemporânea da safra, sem atribuir fatos de desfile não confirmados. A segmentação editorial acompanha as mudanças da letra, sem pretender reproduzir uma setorização oficial.",
+  "fontes": [
+    {
+      "label": "Letra e ficha — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacio-de-sa/2020/"
+    },
+    {
+      "label": "Resultado do Grupo Especial 2020 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Carlos Fonseca)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020carlos"
+    },
+    {
+      "label": "Críticas dos sambas 2020 — Sambario (Marco Maciel)",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2020maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "A pedreira e os ancestrais",
+      "linhas": [
+        "O poder que emana do alto da pedreira",
+        "Tem alma justiceira e garra de leão",
+        "Senhor não deixa um filho seu sozinho",
+        "Tirando pedras do meu caminho"
+      ]
+    },
+    {
+      "label": "Pedra, mar e riqueza",
+      "linhas": [
+        "Vai São Carlos",
+        "À força dos ancestrais",
+        "Pedra fundamental do samba",
+        "Batalhas e rituais",
+        "Paredes que contam histórias",
+        "Na sede pela vitória",
+        "Sagrada, talhada, encravada no chão",
+        "Conduz meu pavilhão"
+      ]
+    },
+    {
+      "label": "Mineração e ferida ambiental",
+      "linhas": [
+        "Ê roda pra lá, ê roda pra cá",
+        "Brilha na estrada seguindo o caminho do mar",
+        "Diamantes e amores, sedução e fantasia",
+        "A riqueza dos senhores dos escravos alforria"
+      ]
+    },
+    {
+      "label": "Espelho e pavilhão",
+      "linhas": [
+        "No verso duro a inspiração",
+        "Da serra do meu pai e meu avô",
+        "O trem que leva a produção",
+        "Das minas a tinta do grande escritor",
+        "Vem peneirar, peneirar",
+        "O garimpo traz o ouro a cobiça dos mortais",
+        "Peneirar, peneirar",
+        "Devastando a natureza no pará dos carajás",
+        "Da lua, de jorge, eu vejo o planeta azul chorar",
+        "Atire a pedra quem não tem espelho",
+        "Quero meu rubi vermelho",
+        "Pra minha Estácio de Sá"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "esta20-01",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "alto da pedreira",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A pedra como matéria inicial",
+      "texto": [
+        "A pedreira é lugar de extração e imagem de uma força anterior à cidade. A composição abre o tema como pergunta sobre aquilo que sustenta e pesa."
+      ]
+    },
+    {
+      "id": "esta20-02",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "São Carlos",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A memória territorial da Estácio",
+      "texto": [
+        "São Carlos é o território histórico associado à Estácio de Sá. A letra conecta pedra fundamental e memória local da escola."
+      ],
+      "glossario_id": "estacio"
+    },
+    {
+      "id": "esta20-03",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Pedra fundamental do samba",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Fundação e permanência",
+      "texto": [
+        "A expressão associa a tradição da Estácio à construção coletiva do samba, sem alegar que uma única escola tenha criado o gênero."
+      ]
+    },
+    {
+      "id": "esta20-04",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "contam histórias",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A cidade como arquivo",
+      "texto": [
+        "As paredes guardam marcas de batalhas, rituais e convivência; a história está inscrita no espaço cotidiano."
+      ]
+    },
+    {
+      "id": "esta20-05",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "caminho do mar",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A viagem entre interior e costa",
+      "texto": [
+        "A estrada em direção ao mar funciona como elo entre paisagem, circulação de pessoas e imaginário de riqueza."
+      ]
+    },
+    {
+      "id": "esta20-06",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Diamantes e amores",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A sedução da riqueza",
+      "texto": [
+        "A enumeração junta pedra preciosa e afeto, mostrando como o brilho mineral seduz e preparando a crítica à cobiça."
+      ]
+    },
+    {
+      "id": "esta20-07",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "trem que leva a produção",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A ferrovia e a circulação da riqueza",
+      "texto": [
+        "O trem transporta o que é extraído. A letra pergunta quem produz, quem se beneficia e o que fica para trás."
+      ]
+    },
+    {
+      "id": "esta20-08",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "tinta do grande escritor",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A pedra convertida em literatura",
+      "texto": [
+        "A imagem liga matéria mineral à escrita. Como o verso não nomeia o escritor, a anotação preserva a referência aberta."
+      ]
+    },
+    {
+      "id": "esta20-09",
+      "secao_idx": 3,
+      "linha_idx": 7,
+      "match": "carajás",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Extração mineral e território",
+      "texto": [
+        "Carajás nomeia uma região mineral no Pará. A passagem a associa à cobiça e à devastação, lembrando que a exploração tem consequências ambientais e sociais."
+      ],
+      "glossario_id": "carajas"
+    },
+    {
+      "id": "esta20-10",
+      "secao_idx": 3,
+      "linha_idx": 9,
+      "match": "Atire a pedra",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A acusação volta para quem acusa",
+      "texto": [
+        "O verso reformula a imagem de atirar pedras e acrescenta um espelho: antes de condenar, é preciso reconhecer a própria posição."
+      ]
+    },
+    {
+      "id": "esta20-11",
+      "secao_idx": 3,
+      "linha_idx": 10,
+      "match": "rubi vermelho",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A pedra como cor da escola",
+      "texto": [
+        "O rubi converte o tema mineral em emblema afetivo e aproxima a pedra preciosa da identidade da Estácio."
+      ]
+    }
+  ]
+}

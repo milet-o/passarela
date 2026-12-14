@@ -1,0 +1,381 @@
+{
+  "id": "mocidade-independente-de-padre-miguel-2022",
+  "status": "anotado",
+  "compositores_full": "Carlinhos Brown, Diego Nicolau, Richard Valença, Orlando Ambrosio, Gigi da Estiva, Nattan Lopes, J.J. Santos e Cabeça do Ajax",
+  "subtitulo_editorial": "Oxóssi, ancestralidade e o tambor como elo entre culto e comunidade",
+  "resumo_curto": "Em “Batuque ao caçador”, a Mocidade apresenta Oxóssi por meio de referências à mitologia, à religiosidade afro-brasileira e à bateria da escola. A agremiação ficou em oitavo lugar no Grupo Especial de 2022, com 268,2 pontos.",
+  "narrador": "Uma voz coletiva de celebração dirigida a Oxóssi, que articula referências religiosas e a comunidade da Mocidade, com o batuque como elo entre ancestralidade e desfile.",
+  "tese_ensaio": [
+    "“Batuque ao caçador” coloca Oxóssi no centro de uma narrativa sobre mito e religiosidade afro-brasileira. A crítica local observa que o enredo aborda a formação do mito e diferentes vínculos religiosos, conectando referências do Candomblé da Bahia à presença do orixá no Rio de Janeiro.",
+    "O batuque funciona como eixo de passagem entre essa dimensão religiosa e a vida da escola. A narrativa associa o universo de Oxóssi à bateria e à memória musical da Mocidade, de modo que o som coletivo não aparece como simples acompanhamento, mas como parte da própria homenagem.",
+    "A retomada de uma temática afro pela escola, destacada pelos críticos como incomum em sua trajetória recente, confere ao desfile um caráter de reencontro com esse campo de referências. A comunidade de Padre Miguel surge como lugar onde a devoção, a música e a identidade coletiva se cruzam."
+  ],
+  "bastidores": "Fábio Ricardo assinou o trabalho carnavalesco; a parceria vencedora do samba reuniu Carlinhos Brown, Diego Nicolau, Richard Valença, Orlando Ambrosio, Gigi da Estiva, Nattan Lopes, J.J. Santos e Cabeça do Ajax. Wander Pires interpretou a obra. As críticas do Sambario foram especialmente favoráveis à melodia e à interpretação, embora uma delas tenha assinalado a densidade de expressões religiosas como possível desafio de compreensão.",
+  "na_avenida": [
+    "A Mocidade foi a terceira escola de sábado, 23 de abril de 2022, no desfile do Grupo Especial realizado em abril após o adiamento decorrente da pandemia. A ficha local registra Fábio Ricardo como carnavalesco e Wander Pires como intérprete.",
+    "A escola terminou em oitavo lugar entre as doze concorrentes, com 268,2 pontos. O relato se limita à ordem e ao resultado confirmados pelos registros, sem atribuir ocorrências de pista não documentadas."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "1 — Oxóssi e a formação do mito (eixo de leitura)",
+      "resumo": "Abre o percurso pela figura do caçador e pelas referências mitológicas e religiosas que estruturam o enredo."
+    },
+    {
+      "numero": 2,
+      "titulo": "2 — Percursos da religiosidade afro-brasileira (eixo de leitura)",
+      "resumo": "Aproxima referências do Candomblé na Bahia e no Rio, conforme a leitura crítica do tema, sem tratar as tradições como intercambiáveis."
+    },
+    {
+      "numero": 3,
+      "titulo": "3 — Batuque, bateria e comunidade (eixo de leitura)",
+      "resumo": "Conduz a homenagem ao universo musical da Mocidade e ao vínculo entre o orixá, a bateria e a comunidade de Padre Miguel."
+    }
+  ],
+  "analise_samba": "Entre as críticas consultadas, a Mocidade aparece como um dos destaques da safra. Cláudio Carvalho elogia a intensidade da melodia e sua compatibilidade com a batida da caixa; João Marcos destaca o clima, os pontos de explosão e a interpretação de Wander Pires, embora identifique uma quebra na tentativa de mudança modal. Marco Maciel valoriza a melodia envolvente e a energia da obra, mas pondera que a concentração de expressões religiosas pode dificultar a compreensão de algumas passagens. Carlos Fonseca também reconhece a força da gravação e o crescimento do samba, com o trecho final como ponto de chegada. A recepção crítica, portanto, é majoritariamente positiva, sem deixar de notar a densidade do vocabulário temático.",
+  "fontes": [
+    {
+      "label": "Ficha do samba e dados do desfile — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/mocidade-independente-de-padre-miguel/2022/"
+    },
+    {
+      "label": "Resultado do Carnaval 2022 — Galeria do Samba",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2022/resultado/"
+    },
+    {
+      "label": "Notas e classificação de 2022 — Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2022"
+    },
+    {
+      "label": "Crítica dos sambas de 2022 — Sambario, Carlos Fonseca",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022carlos"
+    },
+    {
+      "label": "Crítica dos sambas de 2022 — Sambario, Cláudio Carvalho",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022claudio"
+    },
+    {
+      "label": "Crítica dos sambas de 2022 — Sambario, João Marcos",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022joao"
+    },
+    {
+      "label": "Crítica dos sambas de 2022 — Sambario, Marco Maciel",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=2022maciel"
+    }
+  ],
+  "setores_nota": "Divisão editorial dos principais movimentos do enredo; não reproduz necessariamente a setorização oficial da sinopse.",
+  "secoes_letra": [
+    {
+      "label": "Primeira parte — A invocação do caçador",
+      "linhas": [
+        "Okê arô ofá da mira certeira",
+        "Dono da mata, okê okê, mutalambô",
+        "Seu ajeum já preparei na quinta feira",
+        "No fundamento, a batida incorporou",
+        "Samborê, pemba, folha de Jurema",
+        "Há proteção de Ogboju Odé",
+        "Pai Oxalá lhe deu seu diadema",
+        "Quem rege meu ori governa minha fé",
+        "Nos idilês a ancestralidade",
+        "O alaketu no egbé da Mocidade"
+      ]
+    },
+    {
+      "label": "Refrão — Oxóssi e seus parentes",
+      "linhas": [
+        "Oxossi é caçador de uma flecha só",
+        "Herdeiro de Iemanjá, irmão de Ogum (Exu)",
+        "Aquele que na cobra dá um nó",
+        "Aquele apaixonado por Oxum"
+      ]
+    },
+    {
+      "label": "Segunda parte — Orixá, Jurema e bateria",
+      "linhas": [
+        "Ibualama o mar atravessou",
+        "No Gantois, virou São Jorge guardião",
+        "Um rio inteiro em teu nome meu Senhor",
+        "Quem é de Oxossi é de São Sebastião",
+        "Ô juremê, ô juremá",
+        "Caboclo lá da Jurema é cacique nesse congá",
+        "Ô juremê, ô juremá",
+        "Mandinga de tia Chica fez a caixa guerrear.",
+        "Inverteu meu tambor",
+        "De Dudu e de Coé, foi Quirino, foi Miquimba",
+        "De Jorjão, o Agueré",
+        "Fez do Aguidavi, baqueta da nossa gente",
+        "Pra evocar nesse terreiro toda alma independente"
+      ]
+    },
+    {
+      "label": "Refrão final — A linhagem dos ritmistas",
+      "linhas": [
+        "Arerê arerê comorode",
+        "Comorode arole comorode",
+        "Arerê arerê comorode",
+        "Todo Ogã da Mocidade é cria de Mestre André"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "moc22-oke",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Okê arô",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação a Oxóssi",
+      "texto": [
+        "“Okê arô” é uma saudação associada a Oxóssi em cantigas e tradições afro-brasileiras. O samba abre como louvação ao orixá caçador."
+      ],
+      "glossario_id": "oke-aro"
+    },
+    {
+      "id": "moc22-ofa",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "ofá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O arco e a flecha do caçador",
+      "texto": [
+        "Ofá é o arco ritual associado a Oxóssi e à imagem do caçador. A “mira certeira” articula o símbolo religioso à narrativa do enredo."
+      ],
+      "glossario_id": "ofa"
+    },
+    {
+      "id": "moc22-mutalambo",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "mutalambô",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma referência banto ao caçador",
+      "texto": [
+        "Mutalambô é uma divindade de tradição banto ligada à caça e às matas, aproximada de Oxóssi em algumas leituras afro-brasileiras. A aproximação não torna as tradições idênticas."
+      ],
+      "glossario_id": "mutalambo"
+    },
+    {
+      "id": "moc22-ajeum",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "ajeum",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A comida compartilhada no terreiro",
+      "texto": [
+        "Ajeum é palavra de origem iorubá associada ao ato de comer e à refeição. No contexto do verso, preparar o ajeum participa do cuidado e da hospitalidade ritual."
+      ],
+      "glossario_id": "ajeum"
+    },
+    {
+      "id": "moc22-jurema",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "folha de Jurema",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Jurema, planta e tradição espiritual",
+      "texto": [
+        "Jurema nomeia uma planta e também tradições religiosas e culturais do Nordeste e de outras regiões brasileiras. O samba evoca sua folha como proteção e fundamento, sem reduzir essa diversidade a uma única prática."
+      ],
+      "glossario_id": "jurema"
+    },
+    {
+      "id": "moc22-ogboju",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Ogboju Odé",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O caçador como guardião do ori",
+      "texto": [
+        "A expressão aparece como nome de força protetora no verso. A leitura da letra a relaciona ao campo simbólico de Odé/Oxóssi e do ori; não se impõe uma tradução única sem apoio da sinopse."
+      ],
+      "glossario_id": "ogboju-ode"
+    },
+    {
+      "id": "moc22-ori",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "meu ori",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Cabeça, destino e identidade",
+      "texto": [
+        "Ori, em iorubá, significa cabeça e, em contextos religiosos, também se relaciona à individualidade e ao destino. A frase liga fé e governo de si."
+      ],
+      "glossario_id": "ori"
+    },
+    {
+      "id": "moc22-idile",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "idilês",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Família e pertencimento no egbé",
+      "texto": [
+        "O verso reúne “idilês” e egbé para falar de ancestralidade e comunidade. Egbé é grupo ou comunidade; idilé remete a família ou casa em usos iorubás, com variações de grafia e contexto."
+      ],
+      "glossario_id": "egbe"
+    },
+    {
+      "id": "moc22-alaketu",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "alaketu",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma referência a Ketu e à tradição nagô",
+      "texto": [
+        "Alaketu remete a Ketu, região e tradição associada à formação de casas de Candomblé no Brasil. No verso, a palavra integra a memória religiosa da Mocidade."
+      ],
+      "glossario_id": "alaketu"
+    },
+    {
+      "id": "moc22-oxossi",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Oxossi é caçador",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Oxóssi, senhor da caça e das matas",
+      "texto": [
+        "Oxóssi é orixá associado à caça, às matas e à fartura. A imagem da flecha única reaparece em narrativas e cantigas ligadas ao caçador."
+      ],
+      "glossario_id": "oxossi"
+    },
+    {
+      "id": "moc22-ibualama",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Ibualama",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Uma qualidade de Oxóssi",
+      "texto": [
+        "Ibualama é nome de uma qualidade de Oxóssi em tradições de Candomblé. A referência conduz o samba do mito do caçador para a memória de casas e comunidades religiosas."
+      ],
+      "glossario_id": "ibualama"
+    },
+    {
+      "id": "moc22-gantois",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "No Gantois",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O Gantois, terreiro de Salvador",
+      "texto": [
+        "Gantois é o nome pelo qual ficou conhecido o Ilê Iyá Omi Axé Iyamassê, importante terreiro de Candomblé em Salvador. O verso situa a memória de Ibualama em uma tradição religiosa concreta."
+      ],
+      "glossario_id": "gantois"
+    },
+    {
+      "id": "moc22-caboclo",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Caboclo lá da Jurema",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O caboclo no universo da Jurema",
+      "texto": [
+        "O caboclo é uma figura espiritual presente em tradições de Jurema e Umbanda. Aqui, a mata e o congá compõem uma cena de proteção e pertencimento religioso."
+      ],
+      "glossario_id": "caboclo"
+    },
+    {
+      "id": "moc22-conga",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "nesse congá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "O altar e o espaço ritual da Umbanda",
+      "texto": [
+        "Congá é o altar ou espaço consagrado de um terreiro de Umbanda, onde se organizam imagens e objetos de culto. O verso chama a Jurema de presença protetora desse espaço."
+      ],
+      "glossario_id": "conga"
+    },
+    {
+      "id": "moc22-chica",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "Mandinga de tia Chica",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A memória de uma personagem da comunidade",
+      "texto": [
+        "“Tia Chica” aparece como nome de uma figura ligada à memória da bateria. Sem identificação segura nas fontes consultadas, a anotação respeita o modo como o samba a invoca, sem lhe atribuir biografia."
+      ],
+      "glossario_id": "mandinga"
+    },
+    {
+      "id": "moc22-bateria",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "De Dudu e de Coé, foi Quirino, foi Miquimba",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A linhagem de ritmistas da Mocidade",
+      "texto": [
+        "A enumeração homenageia ritmistas e mestres ligados à história sonora da escola. O próprio samba conduz a memória até Jorjão, ao toque de agueré e à feitura dos aguidavis."
+      ]
+    },
+    {
+      "id": "moc22-aguere",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "o Agueré",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Um toque ligado a Oxóssi",
+      "texto": [
+        "Agueré é toque de atabaque associado a Oxóssi em tradições de Candomblé. A menção a Jorjão ancora o ritmo ritual na prática da bateria da Mocidade."
+      ],
+      "glossario_id": "aguere"
+    },
+    {
+      "id": "moc22-aguidavi",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "Aguidavi",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A baqueta que faz falar o tambor",
+      "texto": [
+        "Aguidavi é a vareta usada para tocar atabaques em tradições de Candomblé. O verso transforma o instrumento em elo entre os terreiros e a bateria da escola."
+      ],
+      "glossario_id": "aguidavi"
+    },
+    {
+      "id": "moc22-oga",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Todo Ogã da Mocidade",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Ogã, função de serviço e cuidado ritual",
+      "texto": [
+        "Ogã é uma função masculina de serviço e responsabilidade em casas de Candomblé, com atribuições que variam entre terreiros. O samba une essa referência à formação de ritmistas da escola."
+      ],
+      "glossario_id": "oga"
+    },
+    {
+      "id": "moc22-mestre-andre",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Mestre André",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O mestre de bateria lembrado no refrão",
+      "texto": [
+        "Mestre André foi mestre de bateria histórico da Mocidade Independente de Padre Miguel. O refrão transforma a memória de sua batuta em linhagem: os ogãs e ritmistas da escola são “crias” desse legado."
+      ],
+      "glossario_id": "mestre-andre"
+    }
+  ]
+}
