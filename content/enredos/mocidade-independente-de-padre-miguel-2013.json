@@ -1,0 +1,203 @@
+{
+  "id": "mocidade-independente-de-padre-miguel-2013",
+  "status": "anotado",
+  "compositores_full": "Jefinho Rodrigues, Jorginho Medeiros, Marquinho Indio, Domingos PS, Moleque Silveira e Gustavo Henrique",
+  "subtitulo_editorial": "Pandeiro e guitarra no mesmo swing: a Mocidade leva a história e o espírito do Rock in Rio à Apoteose",
+  "resumo_curto": "Décima primeira colocada do Grupo Especial em 2013 com 293,5 pontos, a Mocidade Independente uniu o samba de Padre Miguel ao festival Rock in Rio em uma celebração musical internacional.",
+  "narrador": "Um sambista de Padre Miguel que abraça o encontro entre samba e rock, percorre as edições do festival no exterior e retorna à Sapucaí.",
+  "tese_ensaio": [
+    "Em \"Eu vou de Mocidade com samba e Rock in Rio - Por um mundo melhor\", a Mocidade Independente de Padre Miguel apostou no cruzamento entre dois grandes fenômenos musicais do Rio de Janeiro. A abertura recorda a origem simbólica da Cidade do Rock em 1985 — \"Da lama então, a flor se abriu\" — e os ideais de paz, igualdade e amor que acompanharam a imagem do festival.",
+    "O refrão intermediário sintetiza a proposta sonora da escola: aproximar pandeiro e guitarra no mesmo balanço, sem preconceito. A partir daí, a letra transforma a história do festival em roteiro de viagem, passando pelas edições de Lisboa e Madri antes de voltar ao Rio de Janeiro para transformar a Apoteose em nova edição do evento.",
+    "Embora o enredo tenha forte caráter temático e promocional, os compositores preservam elementos afetivos da identidade verde e branca — Padre Miguel, o \"baticumbum\" e a estrela-guia da escola — encerrando o canto em tom direto e empolgante."
+  ],
+  "bastidores": "Carnaval assinado por Alexandre Louzada, sob presidência de Paulo Vianna. O samba-enredo foi composto por Jefinho Rodrigues, Jorginho Medeiros, Marquinho Indio, Domingos PS, Moleque Silveira e Gustavo Henrique, e interpretado por Luizinho Andanças (Luís Fernando Guaglianone dos Santos). A bateria foi dirigida por Beréco, Andrezinho e Dudu, com o casal de mestre-sala e porta-bandeira Squel e Feliciano.",
+  "na_avenida": [
+    "A Mocidade Independente de Padre Miguel terminou o Grupo Especial de 2013 em 11º lugar entre 12 escolas, com 293,5 pontos e sem Estandarte de Ouro contabilizado. A melhor média da apuração veio em Bateria (9,83), seguida por Conjunto e Mestre-Sala e Porta-Bandeira (9,80) e Fantasias (9,78).",
+    "Harmonia, Comissão de Frente, Alegorias e Adereços e Evolução registraram 9,72; Samba-Enredo marcou 9,67; e Enredo fechou em 9,65, deixando a escola na parte de baixo da tabela, mas à frente do rebaixamento."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Origem do festival e big bang musical",
+      "resumo": "A flor que se abre na lama evoca a primeira edição do Rock in Rio e a fusão entre samba e rock."
+    },
+    {
+      "numero": 2,
+      "titulo": "Pandeiro e guitarra",
+      "resumo": "O refrão intermediário celebra o encontro sem preconceitos entre os dois ritmos e o swing da bateria."
+    },
+    {
+      "numero": 3,
+      "titulo": "De Lisboa e Madri de volta à Apoteose",
+      "resumo": "A narrativa acompanha a internacionalização do festival e celebra seu retorno à Sapucaí."
+    },
+    {
+      "numero": 4,
+      "titulo": "Por um mundo melhor",
+      "resumo": "O refrão final junta o lema do festival ao orgulho de desfilar pela Mocidade."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba aposta em andamento vibrante e versos curtos de fácil memorização, buscando traduzir o clima de festival de arena para o desfile de escola de samba. Expressões como \"overdose de emoção\", \"popstar\" e \"swing perfeito\" reforçam o vocabulário pop da proposta sem abrir mão do apelo comunitário de Padre Miguel.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Mocidade Independente de Padre Miguel 2013",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/mocidade-independente-de-padre-miguel/2013/"
+    },
+    {
+      "label": "SAMBARIO — Mocidade Independente de Padre Miguel",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mocidade#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 2013",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2013/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Em verde e branco reluziu",
+        "Um sonho de amor e liberdade",
+        "Da lama então, a flor se abriu",
+        "Cantei a paz a igualdade",
+        "Estrelas mudam de lugar",
+        "A minha popstar chegou rasgando o céu",
+        "Num big bang musical",
+        "Faço meu carnaval, eu sou Padre Miguel",
+        "A vida é um show, Maraca é vibração",
+        "''É o samba/rock meu irmão''"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Pandeiro, guitarra, swing perfeito",
+        "Não tem preconceito, a nossa união",
+        "Meu baticumbum é diferente",
+        "Não... Não existe mais quente"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Música me leva...",
+        "O meu destino é a alegria desse mar",
+        "Vou pra Lisboa, eu vou na boa",
+        "E numa só voz ecoar",
+        "Muito mais que um som pra curtir",
+        "Conquistei a arena de Madrid",
+        "Meu Rio... Voltei morrendo de saudade",
+        "Na Apoteose é nova edição, overdose de emoção"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Uma onda me embala, invade a alma",
+        "No peito explode a minha paixão",
+        "Um mundo melhor... Que felicidade",
+        "No Rock in Rio eu vou de Mocidade"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "moc13-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Da lama então, a flor se abriu",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A lama da primeira edição (1985)",
+      "texto": [
+        "O verso alude às chuvas intensas que marcaram o Rock in Rio de 1985 em Jacarepaguá, quando a lama da Cidade do Rock entrou para a memória afetiva do festival."
+      ]
+    },
+    {
+      "id": "moc13-2",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "A minha popstar",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A estrela da Mocidade",
+      "texto": [
+        "A estrela verde e branco, símbolo máximo da Mocidade Independente, ganha roupa contemporânea ao ser chamada de \"popstar\"."
+      ]
+    },
+    {
+      "id": "moc13-3",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "Maraca",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Maracá",
+      "texto": [
+        "Na letra, \"Maraca\" evoca o Maracanã e sua vibração de multidão (local associado à edição de 1991 do festival); o glossário também registra o sentido de chocalho ritual indígena."
+      ],
+      "glossario_id": "maraca"
+    },
+    {
+      "id": "moc13-4",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Pandeiro, guitarra",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Encontro de universos sonoros",
+      "texto": [
+        "A justaposição dos dois instrumentos sintetiza em poucas sílabas a proposta do enredo: unir a cadência do samba à energia do rock."
+      ]
+    },
+    {
+      "id": "moc13-5",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "baticumbum",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Marca da bateria de Padre Miguel",
+      "texto": [
+        "Expressão consagrada para o som forte e inconfundível da bateria Não Existe Mais Quente, reforçada logo no verso seguinte."
+      ]
+    },
+    {
+      "id": "moc13-6",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Lisboa",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Internacionalização do festival",
+      "texto": [
+        "As menções a Lisboa e a Madri (no verso seguinte da narrativa) relembram a expansão do Rock in Rio para a Europa antes do retorno ao Brasil em 2011."
+      ]
+    },
+    {
+      "id": "moc13-7",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "Na Apoteose é nova edição",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A Sapucaí como Cidade do Rock",
+      "texto": [
+        "A letra transforma o desfile da Mocidade na Praça da Apoteose em uma edição simbólica e carnavalesca do festival."
+      ]
+    },
+    {
+      "id": "moc13-8",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Um mundo melhor",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Lema socioambiental do Rock in Rio",
+      "texto": [
+        "Citação direta ao slogan \"Por um mundo melhor\", incorporado ao próprio título do enredo da Mocidade em 2013."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "paraiso-do-tuiuti-2011",
+  "status": "anotado",
+  "compositores_full": "Eric Souza, Elton Divino, Rodrigo Monteiro, Zezé e Gê Tuiuti",
+  "subtitulo_editorial": "O Paraíso do Tuiuti celebra Caetano Veloso, a Tropicália e a Bahia em samba solar e afetivo.",
+  "resumo_curto": "Com o enredo 'O mais doce bárbaro - Caetano Veloso', o Paraíso do Tuiuti conquistou o 1º lugar com 299,4 pontos no Carnaval de 2011.",
+  "narrador": "Um admirador-folião do Paraíso do Tuiuti que canta diretamente ao homenageado e convoca a avenida para celebrar sua trajetória.",
+  "tese_ensaio": [
+    "O samba de 2011 do Paraíso do Tuiuti constrói um retrato afetuoso de Caetano Veloso sem recorrer a cronologias rígidas. Em vez de listar datas e discos de forma enciclopédica, a letra prefere entrelaçar expressões emblemáticas da obra do artista — como 'joia rara', 'sem lenço e sem documento', 'abelha rainha' e 'oh, neguinha' — ao vocabulário afetivo da folia carioca e da religiosidade baiana.",
+    "A homenagem articula dois polos fundamentais da identidade de Caetano: o enraizamento em Santo Amaro da Purificação e Salvador, representado por Dona Canô, pelos Filhos de Gandhi e pela Lavagem do Bonfim, e o gesto vanguardista do movimento tropicalista, capaz de aproximar pop, samba, bossa nova e poesia. Essa dupla pertença permite que o samba apresente o cantor simultaneamente como herdeiro da tradição e inventor de uma nova era.",
+    "Na passagem da memória baiana para o presente do desfile, o enredo transforma a homenagem biográfica em festa comunitária. Quando o refrão de fechamento pede aplausos para o 'poeta de raro valor' dentro do Paraíso do Tuiuti, a escola assume o papel de anfitriã da cultura brasileira, fundindo a voz singular do doce bárbaro ao pulso coletivo da bateria."
+  ],
+  "bastidores": "Carnavalesco: Eduardo Gonçalves. Compositores: Eric Souza, Elton Divino, Rodrigo Monteiro, Zezé e Gê Tuiuti. Intérprete: Daniel Silva. Casal de mestre-sala e porta-bandeira: Thaís e Zé Roberto. Presidente: Renato Marins Ribeiro (Thor).",
+  "na_avenida": [
+    "No Carnaval de 2011, o Paraíso do Tuiuti alcançou a 1ª colocação com 299,4 pontos, sagrando-se campeão no registro oficial consultado, sem conquistas no Estandarte de Ouro naquele ano."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Da infância à Tropicália",
+      "resumo": "Apresenta o percurso musical de Caetano Veloso do pop ao samba, evocando sua origem baiana, os Filhos de Gandhi e o pensamento tropicalista."
+    },
+    {
+      "numero": 2,
+      "titulo": "Raízes e fé na Bahia",
+      "resumo": "Destaca Dona Canô, a liberdade errante de 'Alegria, Alegria' e a devoção popular na Lavagem do Bonfim."
+    },
+    {
+      "numero": 3,
+      "titulo": "Referências musicais na passarela",
+      "resumo": "Reúne citações a canções e parcerias do compositor enquanto traz sua poética para o ritmo da bateria."
+    },
+    {
+      "numero": 4,
+      "titulo": "Aplausos do Tuiuti",
+      "resumo": "Encerra o samba em tom de reverência direta, celebrando Caetano Veloso como rei da folia e homenageado da escola."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A letra adota um tom leve, melódico e direto, construído sobre rimas simples e refrões de fácil adesão ('Vem, vem', 'Vai, vai'). O recurso central é a colagem de aspas retiradas do cancioneiro de Caetano e da MPB, que funciona como reconhecimento imediato para o público sem quebrar a fluidez rítmica do samba-enredo.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Paraíso do Tuiuti 2011",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/paraiso-do-tuiuti/2011/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo do Paraíso do Tuiuti",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=tuiuti#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 2011",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2011/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Vem, vem no bailar da melodia",
+        "Do pop ao samba, a poesia",
+        "Fruto de uma \"joia rara\"",
+        "Vai, vai seguindo o seu destino",
+        "Foi assim desde menino",
+        "Canções e poemas de amor",
+        "Doce bárbaro, hoje canto pra você",
+        "Filho de Gandhi, és tesouro da Bahia",
+        "Sua música irradia alegria",
+        "Tropicalista na sua filosofia"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "O artista consagrado, filho de dona Canô",
+        "Que ao mundo encantou",
+        "\"Sem lenço e sem documento\", eu vou",
+        "Vou à lavagem do Bonfim, nosso senhor"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Deixou a sua marca na história",
+        "Bradou o grito de uma nova era",
+        "Brilhou a sua estrela em aquarela",
+        "E hoje ao desfilar na passarela",
+        "Adoça a bossa no mel da \"abelha rainha\"",
+        "Tem samba no pé, \"oh, baby\", \"oh, neguinha\"",
+        "Afina o coro com a nossa bateria",
+        "Caetano é o rei dessa folia"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Homenagem sincera, uma prova de amor",
+        "Ao nosso poeta de raro valor",
+        "É Caetano Veloso, pode aplaudir",
+        "No Paraíso do Tuiuti"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt11-1",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "Doce bárbaro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Doces Bárbaros",
+      "texto": [
+        "Referência ao grupo formado em 1976 por Caetano Veloso, Gilberto Gil, Gal Costa e Maria Bethânia. A expressão dá título ao enredo e sintetiza a mistura de delicadeza lírica e força estética associada à obra do homenageado."
+      ]
+    },
+    {
+      "id": "pt11-2",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Filho de Gandhi",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Afoxé Filhos de Gandhi",
+      "texto": [
+        "Tradicional afoxé soteropolitano fundado em 1949 por estivadores da Bahia, símbolo de paz e herança afro-baiana. Caetano Veloso desfilou diversas vezes no bloco e ajudou a projetá-lo nacionalmente."
+      ]
+    },
+    {
+      "id": "pt11-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Tropicalista",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Movimento Tropicalista",
+      "texto": [
+        "Movimento cultural brasileiro surgido no fim da década de 1960, liderado por Caetano Veloso e Gilberto Gil, que propunha a mistura antropofágica entre música popular brasileira, rock, pop, vanguarda e crítica política."
+      ]
+    },
+    {
+      "id": "pt11-4",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "dona Canô",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Dona Canô",
+      "texto": [
+        "Claudionor Vianna Teles Velloso (1907–2012), mãe de Caetano Veloso e Maria Bethânia. Figura central da vida familiar e cultural de Santo Amaro da Purificação, na Bahia, frequentemente celebrada nas canções dos filhos."
+      ]
+    },
+    {
+      "id": "pt11-5",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "\"Sem lenço e sem documento\"",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Citação de \"Alegria, Alegria\"",
+      "texto": [
+        "Verso icônico de 'Alegria, Alegria' (1967), canção-manifesto da Tropicália que marcou a apresentação de Caetano no Festival de Música Popular Brasileira da TV Record e simbolizou a liberdade do caminhante moderno."
+      ]
+    },
+    {
+      "id": "pt11-6",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "lavagem do Bonfim",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Lavagem do Bonfim",
+      "texto": [
+        "Celebração sincrética tradicional de Salvador, realizada em janeiro na escadaria da Igreja de Nosso Senhor do Bonfim. Reúne católicos e adeptos do candomblé, integrando a devoção ao Senhor do Bonfim e a Oxalá."
+      ]
+    },
+    {
+      "id": "pt11-7",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "\"abelha rainha\"",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "A Abelha Rainha da MPB",
+      "texto": [
+        "Alusão ao apelido consagrado de Maria Bethânia, irmã de Caetano Veloso e parceira fundamental de sua trajetória musical, também evocada pela imagem do 'mel' que 'adoça a bossa'."
+      ]
+    },
+    {
+      "id": "pt11-8",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "\"oh, baby\", \"oh, neguinha\"",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Colagem de canções",
+      "texto": [
+        "O verso reúne duas interjeições recorrentes da MPB e do repertório ligado a Caetano, transformando expressões de intimidade musical em gancho rítmico para o samba na avenida."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "estacao-primeira-de-mangueira-2010",
+  "status": "anotado",
+  "compositores_full": "Renan Brandão, Machado, Paulinho Bandolim e Rodrigo Carioca",
+  "subtitulo_editorial": "Um mosaico de clássicos da MPB costurado no verde e rosa",
+  "resumo_curto": "6ª colocada do Grupo Especial de 2010 com 297,6 pontos e 1 Estandarte de Ouro, a Mangueira levou para a Avenida \"Mangueira é música do Brasil\". A escola gabaritou Samba-Enredo e Harmonia.",
+  "narrador": "O sambista mangueirense que desce o morro guiado pelas ondas do rádio e pela memória afetiva da canção brasileira.",
+  "tese_ensaio": [
+    "Em \"Mangueira é música do Brasil\", a Estação Primeira transformou o desfile em uma grande antologia afetiva da música popular brasileira. Em vez de seguir uma cronologia rígida, o samba funciona como um medley poético, entrelaçando títulos e versos célebres da nossa discografia diretamente no tecido da letra.",
+    "Da abertura com \"Vai passar\" (Chico Buarque) ao \"doce balanço a caminho do mar\" (Garota de Ipanema), passando pela Jovem Guarda, \"Pra não dizer que não falei das flores\", a Tropicália e os trios elétricos, a narrativa costura movimentos estéticos muito distintos sob o mesmo sentimento de brasilidade. A escolha do vocabulário aciona imediatamente o repertório sentimental do público na arquibancada.",
+    "O fecho traz a música de volta às raízes da própria escola com referências a \"As Rosas Não Falam\" (\"bate outra vez\"), \"O Sol Nascerá\" e \"Folhas Secas\". Assim, a Verde e Rosa não se apresenta apenas como homenageante da música brasileira, mas como uma de suas fontes originárias."
+  ],
+  "bastidores": "Carnavalescos: Jorge Caribé e Jaime Cesário. Compositores: Renan Brandão, Machado, Paulinho Bandolim e Rodrigo Carioca. Intérpretes: Luizito, Richahs, Zé Paulo Sierra e Ciganerey. Direção de bateria: Jaguara Filho. Casal de mestre-sala e porta-bandeira: Marcella Alves e Raphael. Presidente: Ivo Meirelles.",
+  "na_avenida": [
+    "A Estação Primeira de Mangueira terminou o Grupo Especial de 2010 na 6ª colocação entre as 12 escolas, com 297,6 pontos, conquistando também 1 Estandarte de Ouro na temporada.",
+    "Na apuração oficial, a escola gabaritou Samba-Enredo (10,0) e Harmonia (10,0), além de obter excelentes notas em Bateria (9,98) e Comissão de Frente (9,96). Os descontos mais significativos vieram em Alegorias e Adereços (9,76) e Fantasias (9,82)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Ondas do rádio e Bossa Nova",
+      "resumo": "A abertura evoca o samba popular, o apogeu do rádio e o lirismo praiano da Bossa Nova."
+    },
+    {
+      "numero": 2,
+      "titulo": "A saudade dos antigos festivais",
+      "resumo": "O refrão central reverencia as estrelas imortais da escola e a era de ouro dos festivais da canção."
+    },
+    {
+      "numero": 3,
+      "titulo": "Do rock à Tropicália e ao trio elétrico",
+      "resumo": "Atravessa a Jovem Guarda, os cantos de resistência, a Tropicália e a festa baiana antes de retornar aos clássicos mangueirenses."
+    },
+    {
+      "numero": 4,
+      "titulo": "Descendo o morro",
+      "resumo": "O refrão final reafirma a Mangueira como expressão viva da alegria musical do povo brasileiro."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A força deste samba-enredo reside na inteligência de sua intertextualidade. Os compositores encaixam citações literais de clássicos da MPB sem produzir costuras forçadas, mantendo fluidez melódica e um balanço que se encaixa naturalmente na cadência mangueirense. O resultado é um samba nostálgico, solar e de comunicação imediata, o que justificou a nota máxima oficial no quesito.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Estação Primeira de Mangueira 2010",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/2010/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Carnaval 2010",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2010/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Mangueira",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Vai passar",
+        "Nessa avenida mais um samba popular",
+        "Mangueira até parece um céu no chão",
+        "É música vestida de emoção",
+        "Com notas e acordes refletiu",
+        "Em suas cores o orgulho do Brasil",
+        "Nas ondas do rádio, de norte a sul viajei",
+        "No sonho dourado embarquei...",
+        "Parece magia!",
+        "Vai, minha inspiração",
+        "Num doce balanço a caminho do mar",
+        "Vem me trazer a canção",
+        "Pro mundo se encantar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Tantas emoções na Verde-e-Rosa",
+        "Brilham as estrelas imortais",
+        "Bate outra vez uma saudade",
+        "Lembro dos antigos festivais"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Um verso me levou",
+        "Do rock à Jovem Guarda",
+        "Fui caminhando e cantando ao luar",
+        "Com a Tropicália no olhar",
+        "Atrás do trio eu quero ver",
+        "O baile começar e a noite adormecer",
+        "O sol nascerá, as cortinas irão se fechar",
+        "Folhas secas virão e o show vai continuar"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Meu coração é verde e rosa",
+        "Descendo o morro, eu vou",
+        "A música, alegria do povo",
+        "Chegou, a Mangueira chegou"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "man10-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Vai passar",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Citação a Chico Buarque",
+      "texto": [
+        "Abertura intertextual que evoca \"Vai Passar\", clássico de Chico Buarque e Francis Hime, imediatamente conectando a Avenida à história da canção popular brasileira."
+      ]
+    },
+    {
+      "id": "man10-2",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "ondas do rádio",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A era do rádio",
+      "texto": [
+        "Lembra o período em que o rádio foi o principal veículo de integração cultural do Brasil, difundindo sambas, marchinhas e grandes intérpretes de norte a sul."
+      ]
+    },
+    {
+      "id": "man10-3",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "doce balanço a caminho do mar",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Ecos de Garota de Ipanema",
+      "texto": [
+        "Verso literal retirado de \"Garota de Ipanema\" (Tom Jobim e Vinícius de Moraes), representando a consagração internacional da Bossa Nova."
+      ]
+    },
+    {
+      "id": "man10-4",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Bate outra vez",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Alusão a Cartola",
+      "texto": [
+        "Citação direta à abertura de \"As Rosas Não Falam\", um dos maiores clássicos compostos por Cartola, baluarte da Estação Primeira."
+      ]
+    },
+    {
+      "id": "man10-5",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Jovem Guarda",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O movimento Jovem Guarda",
+      "texto": [
+        "Marca a incorporação do rock e da cultura pop juvenil na música brasileira dos anos 1960, aludindo também ao verso \"tantas emoções\" no refrão anterior."
+      ]
+    },
+    {
+      "id": "man10-6",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "Tropicália",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "tropicalia",
+      "titulo": "Tropicália na Avenida",
+      "texto": [
+        "Movimento cultural da segunda metade dos anos 1960 que misturou rock, música regional, vanguarda e crítica social, redefinindo os rumos da MPB."
+      ]
+    },
+    {
+      "id": "man10-7",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "O sol nascerá",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Clássicos da Verde e Rosa",
+      "texto": [
+        "Reúne no mesmo dístico referências a \"O Sol Nascerá\" (Cartola e Elton Medeiros) e \"Folhas Secas\" (Nelson Cavaquinho e Guilherme de Brito), selando a herança mangueirense."
+      ]
+    }
+  ]
+}

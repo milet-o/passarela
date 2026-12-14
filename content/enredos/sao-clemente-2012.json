@@ -1,0 +1,204 @@
+{
+  "id": "sao-clemente-2012",
+  "status": "anotado",
+  "compositores_full": "Ricardo Góes, Serginho Machado, Marcos Antunes, FM, Guguinha, Vânia e Flavinho Segal",
+  "subtitulo_editorial": "O teatro musical, o cabaré e a reverência irreverente de Botafogo na Sapucaí",
+  "resumo_curto": "Décima primeira colocada do Grupo Especial de 2012 com 294,7 pontos, a São Clemente transformou a Sapucaí em palco de grandes musicais com muito humor e teatralidade.",
+  "narrador": "Um mestre de cerimônias irreverente que convida o público a vestir a máscara e entrar na orquestra do cabaré e dos musicais.",
+  "tese_ensaio": [
+    "Em 2012, a São Clemente apostou em sua marca histórica de humor e teatralidade para levar os grandes musicais à Sapucaí. Sob a assinatura de Fábio Ricardo, o desfile percorreu o universo do cabaré, da Broadway, da Paris boêmia e do teatro de revista brasileiro.",
+    "A letra funciona como um pequeno roteiro cênico cheio de piscadelas ao espectador: sirene, orquestra, máscaras, referências a clássicos como 'O Fantasma da Ópera' e 'A Noviça Rebelde', além do vocabulário malandro e faceiro do samba carioca.",
+    "Na apuração oficial do Grupo Especial, a escola de Botafogo terminou em 11º lugar com 294,7 pontos, garantindo sua permanência na elite com um espetáculo leve e comunicativo."
+  ],
+  "bastidores": "Carnavalesco: Fábio Ricardo. Compositores: Ricardo Góes, Serginho Machado, Marcos Antunes, FM, Guguinha, Vânia e Flavinho Segal. Intérprete: Igor da Silva Moreira (Igor Sorriso). Direção de bateria: Gilberto e Caliquinho. Casal de mestre-sala e porta-bandeira: Denadir e Bira. Presidente: Renato Almeida Gomes.",
+  "na_avenida": [
+    "A São Clemente terminou o Grupo Especial de 2012 na 11ª colocação, com 294,7 pontos.",
+    "A escola consolidou uma passagem divertida e teatral sob o comando de Igor Sorriso no carro de som e da dupla de mestres Gilberto e Caliquinho à frente da bateria."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Abertura das cortinas e cabaré",
+      "resumo": "A sirene toca, a orquestra entra e o público é convidado a entrar na magia do cabaré."
+    },
+    {
+      "numero": 2,
+      "titulo": "O artista e a máscara",
+      "resumo": "O refrão central convoca o folião a vestir a fantasia e assumir o papel principal da festa."
+    },
+    {
+      "numero": 3,
+      "titulo": "Fantasma, malandro e noviça",
+      "resumo": "A segunda parte brinca com referências a Paris, musicais célebres e à irreverência carioca."
+    },
+    {
+      "numero": 4,
+      "titulo": "Sassarico e aplauso final",
+      "resumo": "O refrão final fecha a cena com gírias clássicas, humor brejeiro e o brado de 'Bravo!'."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Onomatopeias e interjeições teatrais ('u-lá-lá', 'Puxa!', 'búuu', 'Bravo!!!') dão ao samba o ritmo de uma comédia musical em marcha-batida. A escolha vocabular reforça o humor despretensioso que sempre aproximou a São Clemente da arquibancada.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — São Clemente 2012",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/sao-clemente/2012/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da São Clemente",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=saoclemente#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial 2012",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2012/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Prepare o seu coração",
+        "É pura emoção",
+        "A sirene acabou de tocar (u-lá-lá)",
+        "A orquestra começou",
+        "E entoou o meu cantar",
+        "Vem viajar na magia",
+        "Do meu cabaré, com samba no pé",
+        "Vem exibir, pode aplaudir",
+        "Será que é sonho meu?",
+        "“Sucesso aqui vou eu”"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Põe a máscara pra mim",
+        "Vem comigo a hora é esta",
+        "Não sei viver sem você",
+        "És o artista, faz a nossa festa"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "De tudo aconteceu",
+        "Puxa! Aqui Paris é avenida",
+        "Hoje o malandro sou eu",
+        "VI a tristeza feliz da vida",
+        "Dei um susto o fantasma sumiu (búuu)",
+        "Sou irreverente",
+        "Se o samba empolgou, virou carnaval",
+        "Nossa aventura musical",
+        "Noviça dançou, ao som da canção",
+        "E conquistou meu coração..."
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Tem bububu no bobobó",
+        "Sem sassarico é o “ó”",
+        "Bumbum de fora, pernas pro ar",
+        "Bravo!!! A São Clemente vai passar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sc12-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "A sirene acabou de tocar",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Sinal de início do desfile",
+      "texto": [
+        "A sirene remete tanto ao sinal de entrada na Marquês de Sapucaí quanto ao terceiro sinal que anuncia o começo do espetáculo no teatro."
+      ]
+    },
+    {
+      "id": "sc12-2",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "meu cabaré",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O universo do cabaré",
+      "texto": [
+        "Alusão ao imaginário dos musicais de cabaré e casas noturnas francesas, que inspiraram a estética glamourosa e irreverente do enredo."
+      ]
+    },
+    {
+      "id": "sc12-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Sucesso aqui vou eu",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Citação cômica ao teatro de revista",
+      "texto": [
+        "A frase entre aspas mimetiza o entusiasmo exagerado do aspirante a astro de musicais em busca dos aplausos da plateia."
+      ]
+    },
+    {
+      "id": "sc12-4",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Põe a máscara",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Máscara teatral e carnaval",
+      "texto": [
+        "O verso aproxima o símbolo clássico do teatro e dos bailes de máscaras à fantasia carnavalesca."
+      ]
+    },
+    {
+      "id": "sc12-5",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "o fantasma sumiu",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O Fantasma da Ópera",
+      "texto": [
+        "Piscadela bem-humorada a 'O Fantasma da Ópera', um dos musicais mais célebres da história da Broadway e de Londres."
+      ]
+    },
+    {
+      "id": "sc12-6",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Noviça dançou",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A Noviça Rebelde",
+      "texto": [
+        "Referência lúdica ao musical 'A Noviça Rebelde' ('The Sound of Music'), transportado aqui para o compasso do samba."
+      ]
+    },
+    {
+      "id": "sc12-7",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "bububu no bobobó",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Gíria popular carioca",
+      "texto": [
+        "Expressão humorística do vocabulário urbano do Rio para designar agitação, burburinho e festa sem cerimônia."
+      ]
+    },
+    {
+      "id": "sc12-8",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "Sem sassarico",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Alegria e malemolência",
+      "texto": [
+        "'Sassarico' evoca o flerte, a irreverência e o espírito das marchinhas clássicas de carnaval."
+      ]
+    }
+  ]
+}

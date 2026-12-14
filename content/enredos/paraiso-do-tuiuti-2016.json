@@ -1,0 +1,215 @@
+{
+  "id": "paraiso-do-tuiuti-2016",
+  "status": "anotado",
+  "compositores_full": "Rafael Júnior, Jorge Maia, W. Correia, Dilson Marimba e Claudio Russo",
+  "subtitulo_editorial": "O boi zebu do Ceará, a fé popular e o humor sertanejo na conquista do título de 2016",
+  "resumo_curto": "Com \"A farra do boi\", o Paraíso do Tuiuti conquistou o 1º lugar (269,9 pontos em 14 escolas) no Carnaval de 2016, gabaritando sete quesitos.",
+  "narrador": "Um cronista-folião do Tuiuti que percorre o sertão cearense entre causos populares, fé em Padre Cícero e festa nordestina.",
+  "tese_ensaio": [
+    "\"A farra do boi\" aposta na narrativa popular e no humor sertanejo para contar a célebre história do boi Mansinho, presenteado a Padre Cícero no Ceará e cercado de devoção, polêmica e crendices. Em vez de tratar o sertão apenas pelo prisma da seca e do drama, o samba equilibra escassez e inventividade logo na abertura, fazendo da fé um motor criativo capaz de transformar a adversidade em mito coletivo.",
+    "A letra acompanha a trajetória do boi do Juazeiro ao Crato, articulando elementos de religiosidade popular, profecia e festa comunitária. O beato José Lourenço aparece como figura central desse episódio histórico-lendário, em que um animal comum ganha aura sagrada e depois é ressignificado pela arte popular, evocada na referência a Mestre Vitalino e às quermesses.",
+    "No fecho, o enredo faz a ponte direta entre o sertão cearense e o morro do Tuiuti, convertendo a devoção nordestina em forró e carnaval. Essa costura entre identidade regional e escola de samba sustenta um desfile leve, comunicativo e altamente eficaz na avenida, coroado com o título de 2016."
+  ],
+  "bastidores": "Carnavalesco: Jack Vasconcelos. Compositores: Rafael Júnior, Jorge Maia, W. Correia, Dilson Marimba e Claudio Russo. Intérpretes: Daniel Silva e Leandro Santos. Direção de bateria: Ricardinho. Casal de mestre-sala e porta-bandeira: Jakelyne Pessanha e Vinicius Pessanha. Presidente: Jorge Honorato.",
+  "na_avenida": [
+    "No Carnaval de 2016, o Paraíso do Tuiuti sagrou-se campeão com o 1º lugar entre 14 escolas e 269,9 pontos, sem conquistas no Estandarte de Ouro registradas no levantamento.",
+    "A escola gabaritou sete dos nove quesitos (bateria, harmonia, samba-enredo, mestre-sala e porta-bandeira, fantasias, enredo e evolução), cedendo décimos apenas em comissão de frente (9,95) e alegorias e adereços (9,97)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Sertão, seca e imaginação",
+      "resumo": "Apresenta o cenário árido do Ceará, onde a falta d'água aguça a fé e a criatividade popular."
+    },
+    {
+      "numero": 2,
+      "titulo": "O boi de Padre Cícero",
+      "resumo": "Narra a chegada do boi mansinho como presente ao Padinho e sua rápida transformação em causo popular."
+    },
+    {
+      "numero": 3,
+      "titulo": "Romaria, chuva e o beato Lourenço",
+      "resumo": "Conecta o trajeto do Juazeiro ao Crato à chegada das chuvas e à atuação do beato José Lourenço."
+    },
+    {
+      "numero": 4,
+      "titulo": "Legado popular e farra do Tuiuti",
+      "resumo": "Leva a memória do boi à arte de Vitalino, às feiras e ao forró da escola ao descer o morro."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba explora com habilidade a oralidade nordestina por meio de expressões como \"vixe Maria\", \"oxente\", \"causo\", \"sururu\", \"quiprocó\" e \"arretada\", além do jogo sonoro de abertura entre \"Ser tão\" e \"sertões\". A métrica ágil e os refrões curtos favorecem o canto em coro e preparam a transição climática do sertão devocional para o forró carnavalesco na última estrofe.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Paraíso do Tuiuti 2016",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/paraiso-do-tuiuti/2016/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2016",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/"
+    },
+    {
+      "label": "Sambario — Paraíso do Tuiuti",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=tuiuti#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Ser tão criativo nos sertões da fé",
+        "pra não ser mais um ao Deus dará",
+        "seja omí ou muié no Ceará",
+        "contam que a água rareia",
+        "e a fé aperreia a imaginação"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Na terra das crendices, disse me disse, vixe Maria",
+        "oxente um presente ao Padinho",
+        "um danado de um boi mansinho",
+        "fez causo popular, laiá, laiá..."
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Arrasta a sandália beato lá vai o boi",
+        "do Juazeiro ao Crato me diz quem foi",
+        "quem foi que mandou o chuvaréu",
+        "é água meu Deus! tá caindo o céu"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Lourenço armou um sururu",
+        "profetizou e o boi zebu",
+        "virou xodó, floresceu a plantação",
+        "do portento ao quiprocó",
+        "ê boi ápis do sertão"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Parte mas deixa a saga",
+        "que o tempo afaga pelas mãos de Vitalino",
+        "cadê o boi? Tá bumbando na quermesse",
+        "lá na feira faço a prece",
+        "ao milagreiro nordestino"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Desce o morro, faz a farra",
+        "arretada Tuiuti",
+        "requebra cintura de mola",
+        "no forró da minha escola",
+        "a poeira vai subir"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt16-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Ser tão",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Trocadilho com sertão",
+      "texto": [
+        "O verso abre o samba com um jogo sonoro entre \"Ser tão\" e \"sertões\", aproximando a inventividade humana da paisagem cultural nordestina."
+      ]
+    },
+    {
+      "id": "pt16-2",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "sertões",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Sertão",
+      "texto": [
+        "O termo remete ao interior semiárido do Nordeste, espaço histórico de religiosidade popular, seca e forte tradição oral."
+      ],
+      "glossario_id": "sertao"
+    },
+    {
+      "id": "pt16-3",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Padinho",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Padre Cícero Romão Batista",
+      "texto": [
+        "\"Padinho\" é a forma afetiva como devotos se referem a Padre Cícero, líder religioso de Juazeiro do Norte (CE) venerado no Nordeste."
+      ]
+    },
+    {
+      "id": "pt16-4",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Juazeiro ao Crato",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Eixo religioso do Cariri cearense",
+      "texto": [
+        "Juazeiro do Norte e Crato são cidades vizinhas no Cariri cearense, historicamente ligadas às romarias e à trajetória do boi Mansinho."
+      ]
+    },
+    {
+      "id": "pt16-5",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Lourenço",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Beato José Lourenço",
+      "texto": [
+        "José Lourenço Gomes da Silva foi o beato encarregado de cuidar do boi zebu presenteado a Padre Cícero; a devoção popular ao animal gerou controvérsia e perseguição política."
+      ]
+    },
+    {
+      "id": "pt16-6",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "boi ápis",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Paralelo mitológico com o boi Ápis",
+      "texto": [
+        "Ao chamar o animal de \"boi ápis do sertão\", a letra compara a veneração cearense ao culto antigo ao touro sagrado Ápis, do Egito."
+      ]
+    },
+    {
+      "id": "pt16-7",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "Vitalino",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Mestre Vitalino",
+      "texto": [
+        "Ceramista pernambucano que imortalizou cenas do cotidiano e do imaginário nordestino em bonecos de barro."
+      ]
+    },
+    {
+      "id": "pt16-8",
+      "secao_idx": 5,
+      "linha_idx": 1,
+      "match": "arretada Tuiuti",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Encontro entre o sertão e o morro",
+      "texto": [
+        "O fecho traz o léxico nordestino para a identidade da escola de São Cristóvão, transformando a saga do boi em festa de avenida."
+      ]
+    }
+  ]
+}

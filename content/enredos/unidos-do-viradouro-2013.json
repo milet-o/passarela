@@ -1,0 +1,198 @@
+{
+  "id": "unidos-do-viradouro-2013",
+  "status": "anotado",
+  "compositores_full": "Gilberto Gomes, Floriano do Carangueijo, Sacadura Cabral, Dadinho, J. Lambreta, Zé Gloria e Manolo",
+  "subtitulo_editorial": "A Viradouro celebra os 60 anos do Salgueiro em um samba de devoção, memória e reverência entre escolas",
+  "resumo_curto": "Vice-campeã com 299,6 pontos em sua disputa de 2013 (2º lugar entre 19 escolas), a Unidos do Viradouro homenageou o Salgueiro unindo a devoção a Xangô, a africanidade do morro e a memória dos grandes carnavais.",
+  "narrador": "Um sambista da Viradouro que saúda o Salgueiro como inspiração permanente, transitando entre o respeito de coirmã e o orgulho da própria comunidade.",
+  "tese_ensaio": [
+    "Em \"Nem melhor nem pior, que não sai da minha mente. Inspiração para o meu samba, eu também sou diferente!\", a Unidos do Viradouro transformou o enredo de homenagem em declaração explícita de afinidade estética. O título dialoga diretamente com a célebre frase do universo salgueirense sobre ser \"nem melhor nem pior, apenas uma escola diferente\", reafirmando o poder criativo e a ousadia das duas agremiações.",
+    "A letra concentra sua força em imagens de pertencimento afro-brasileiro e carioca: abre com a saudação a Xangô, padroeiro do Salgueiro, evoca o terreiro dos artistas imortais, o quilombo em festa e o toque do ganzá. Ao mesmo tempo, resgata a memória urbana do Rio de Janeiro, do bonde e do mês de fevereiro como sinônimo de saudade e renovação.",
+    "Mesmo sendo uma homenagem a outra escola, o samba preserva a identidade da Viradouro. O verso final — \"Sou Viradouro / No mar de Iemanjá / O sol brilhará / Salgueiro\" — realiza o encontro simbólico entre Niterói e a Tijuca, colocando a devoção e a luz do amanhã como elo comum entre dois pavilhões históricos."
+  ],
+  "bastidores": "Carnaval assinado por Max Lopes, sob presidência de Carlos Gustavo Coutinho (Clarão). O samba-enredo foi composto por Gilberto Gomes, Floriano do Carangueijo, Sacadura Cabral, Dadinho, J. Lambreta, Zé Gloria e Manolo, e interpretado por David do Pandeiro, Diego Nicolau, Gilberto Gomes e Niu Souza. A bateria esteve sob direção de mestre Pablo, com o casal de mestre-sala e porta-bandeira Alessandra Chagas e Marlon Flores.",
+  "na_avenida": [
+    "A Unidos do Viradouro alcançou o 2º lugar em sua disputa de 2013 (entre 19 agremiações registradas no resultado), somando 299,6 pontos e sem Estandarte de Ouro contabilizado. O quesito Enredo obteve nota máxima (10,0), confirmando o bom rendimento conceitual da homenagem ao Salgueiro.",
+    "Nos demais quesitos, a escola manteve desempenho alto e equilibrado: Bateria, Evolução e Mestre-Sala e Porta-Bandeira registraram 9,97; Comissão de Frente, Samba-Enredo, Harmonia e Conjunto marcaram 9,95; e Alegorias e Adereços e Fantasias fecharam em 9,93."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Saudação a Xangô e homenagem ao Salgueiro",
+      "resumo": "A escola abre o canto pedindo luz ao padroeiro salgueirense e celebra a diferença criativa que inspirou grandes carnavais."
+    },
+    {
+      "numero": 2,
+      "titulo": "Invenção e superação",
+      "resumo": "O verso-ponte sintetiza o espírito popular do samba: transformar a escassez material em invenção estética."
+    },
+    {
+      "numero": 3,
+      "titulo": "Quilombo, Rio de Janeiro e encontro das duas escolas",
+      "resumo": "A celebração da africanidade, do ganzá e do bonde carioca desemboca na afirmação da Viradouro sob o mar de Iemanjá em louvor ao Salgueiro."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A letra é enxuta, direta e muito musical, estruturada para crescer no canto coletivo da avenida. O contraste entre a invocação inicial (\"Caô Xangô\") e o verso sintético da segunda estrofe prepara a explosão melódica do trecho final, onde os vocais abertos (\"Ôôôôôôô\") e a menção direta a Salgueiro e Viradouro criam forte identificação imediata com o público.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Unidos do Viradouro 2013",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-do-viradouro/2013/"
+    },
+    {
+      "label": "SAMBARIO — Unidos do Viradouro",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=viradouro#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 2013",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2013/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Caô Xango",
+        "Salve o nosso padroeiro",
+        "Ilumina o terreiro",
+        "Dos artistas imortais",
+        "Morro de felicidade",
+        "Na homenagem",
+        "Aos seus grandes carnavais",
+        "Mais que uma revolução",
+        "Isso é coisa da gente",
+        "Ser diferente querer mudar",
+        "Buscar a vitória acreditar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Tirar da cabeça o que do bolso não dá"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Ôôôôôôô",
+        "O negro canta o amor e a liberdade",
+        "É meu quilombo em festa eu vou dançar",
+        "Africanidade",
+        "Pega no ganze pega no ganzá",
+        "E a cidade bem mais que maravilhosa",
+        "Toda prosa",
+        "Rio de Janeiro",
+        "É fevereiro saudade que dá",
+        "Ver o bonde passar",
+        "Salgueiro",
+        "Sou Viradouro",
+        "No mar de Iemanjá",
+        "O sol brilhará",
+        "Salgueiro"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vir13-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Xango",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Xangô",
+      "texto": [
+        "Orixá da justiça, dos raios e do trovão, historicamente ligado ao Salgueiro como padroeiro espiritual. A saudação \"Caô\" (Kaô Kabiecilê) abre o samba em tom de respeito religioso."
+      ],
+      "glossario_id": "xango"
+    },
+    {
+      "id": "vir13-2",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "terreiro",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Terreiro",
+      "texto": [
+        "Espaço sagrado e comunitário das religiões de matriz africana e, por extensão poética no samba, o próprio chão de encontro, criação e memória dos bambas."
+      ],
+      "glossario_id": "terreiro"
+    },
+    {
+      "id": "vir13-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Ser diferente",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O lema salgueirense",
+      "texto": [
+        "A expressão dialoga diretamente com o título do enredo e com a identidade histórica do Salgueiro, consagrado pelo famoso slogan de não ser melhor nem pior, apenas uma escola diferente."
+      ]
+    },
+    {
+      "id": "vir13-4",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Tirar da cabeça o que do bolso não dá",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Engenhosidade popular",
+      "texto": [
+        "Verso sintético que resume a inventividade do carnaval de morro: quando faltam recursos financeiros, sobram criatividade, trabalho coletivo e imaginação artística."
+      ]
+    },
+    {
+      "id": "vir13-5",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "quilombo",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Quilombo",
+      "texto": [
+        "Símbolo histórico de resistência negra e liberdade no Brasil, evocado na letra como metáfora de comunidade em festa e preservação da ancestralidade."
+      ],
+      "glossario_id": "quilombo"
+    },
+    {
+      "id": "vir13-6",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "ganzá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Ganzá",
+      "texto": [
+        "Instrumento de percussão metálico de sonoridade contínua, aqui associado à batucada tradicional e à herança africana que embala o desfile."
+      ],
+      "glossario_id": "ganza"
+    },
+    {
+      "id": "vir13-7",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "Sou Viradouro",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Identidade da homenageante",
+      "texto": [
+        "Em meio à louvação do Salgueiro, a escola de Niterói reafirma seu próprio nome e lugar na Sapucaí, selando uma ponte de respeito entre dois pavilhões."
+      ]
+    },
+    {
+      "id": "vir13-8",
+      "secao_idx": 2,
+      "linha_idx": 12,
+      "match": "Iemanjá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Iemanjá",
+      "texto": [
+        "Orixá das águas salgadas, cuja referência ancora o lado marítimo e fluminense da Viradouro (Niterói) em diálogo com o morro salgueirense."
+      ],
+      "glossario_id": "iemanja"
+    }
+  ]
+}

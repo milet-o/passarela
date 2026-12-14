@@ -1,0 +1,206 @@
+{
+  "id": "unidos-do-porto-da-pedra-2011",
+  "status": "anotado",
+  "compositores_full": "Bira, Diego Ferreiro, Robinho e Porkinho",
+  "subtitulo_editorial": "O Porto da Pedra celebra Maria Clara Machado e o universo mágico do Tablado.",
+  "resumo_curto": "Com 'O sonho sempre vem pra quem sonhar...', a Unidos do Porto da Pedra ficou em 8º lugar em 2011 com 293,4 pontos.",
+  "narrador": "Um sonhador encantado pela obra de Maria Clara Machado que transforma a Sapucaí em palco teatral para celebrar suas personagens.",
+  "tese_ensaio": [
+    "Em 2011, a Unidos do Porto da Pedra rendeu homenagem à dramaturga Maria Clara Machado, fundadora do Teatro O Tablado e referência maior do teatro infantil brasileiro. O samba trata o universo cênico com delicadeza artesanal: 'Um pedaço de papel / Pano, cores, ilusão', lembrando que a magia nasce da imaginação simples.",
+    "Ao longo das estrofes, desfilam referências diretas a peças e personagens célebres da autora, como 'A Bruxinha que Era Boa', 'A Menina e o Vento', 'O Cavalinho Azul' e 'Pluft, o Fantasminha', além da alusão ao 'aprendiz de feiticeiro' e a 'Noé'. Tudo é costurado pela certeza de que sonhar é ato de coragem e liberdade.",
+    "No encerramento, o encontro entre teatro e escola de samba se resolve em uma única imagem: o Tablado recebe aplausos na avenida e o tigre de São Gonçalo assume o papel de guardião dessa memória afetiva, celebrando 'Clara que me faz sonhar'."
+  ],
+  "bastidores": "Carnavalesco: Paulo Menezes. Compositores: Bira, Diego Ferreiro, Robinho e Porkinho. Intérprete: Luizinho Andanças. Direção de bateria: Thiago Diogo. Casal de mestre-sala e porta-bandeira: Denadir e Diego Falcão. Presidente: Francisco José Marins Ferreira.",
+  "na_avenida": [
+    "A Unidos do Porto da Pedra terminou o Carnaval de 2011 em 8º lugar entre as 12 escolas do Grupo Especial, somando 293,4 pontos, sem prêmios do Estandarte de Ouro.",
+    "Entre os quesitos, os melhores resultados foram Bateria (9,88), Comissão de Frente (9,84), Enredo (9,84) e Samba-enredo (9,84)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A criadora de mundos",
+      "resumo": "Apresenta Maria Clara Machado e evoca os materiais artesanais do teatro e seus contos de transformação."
+    },
+    {
+      "numero": 2,
+      "titulo": "A bruxa boa na avenida",
+      "resumo": "Refrão lúdico que traz o elixir da imaginação e o vendaval da liberdade."
+    },
+    {
+      "numero": 3,
+      "titulo": "Sonhar é se libertar",
+      "resumo": "Reúne o corcel azul, a magia infantil e o convite para vencer o medo."
+    },
+    {
+      "numero": 4,
+      "titulo": "O tigre no Tablado",
+      "resumo": "Consagra a obra de Maria Clara sob os aplausos da escola de São Gonçalo."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um samba doce e cadenciado, que evita o tom épico pesado em favor de uma atmosfera fabular coerente com o tema. O verso-título 'O sonho sempre vem pra quem sonhar!' funciona como eixo emocional e refrão de memória imediata.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Unidos do Porto da Pedra 2011",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-do-porto-da-pedra/2011/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da Porto da Pedra",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portodapedra#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 2011",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2011/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Um pedaço de papel",
+        "Pano, cores, ilusão",
+        "Vai girando o carrossel",
+        "Nas asas da imaginação",
+        "Clara, \"a menina dos meus olhos\"",
+        "Criadora do impossível, sonhadora feito eu",
+        "Em tudo que ela escreveu",
+        "Um aprendiz de feiticeiro a formular o amor",
+        "E a princesa recebeu a flor",
+        "A fera foi pra outra dimensão",
+        "Amigo de Deus, Noé entendeu",
+        "O mundo em transformação"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "A bruxa boa vem aí, eu quero ver!",
+        "Osaboroso elixir, eu vou provar!",
+        "No vento vendaval da liberdade,",
+        "Um samba de verdade vai passar"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Quem não sonhou jamais amou",
+        "Não sabe o que é se libertar",
+        "Não viu o trem, nem o colar.",
+        "O sonho sempre vem pra quem sonhar!",
+        "Vai, vai, vai, vai, vence logo esse medo",
+        "\"Prega uma peça\" à esperança.",
+        "Vem no galopé o corcel, feito azul do céu",
+        "E a magia da criança",
+        "Em busca da alegria, seu poder de encantar",
+        "Criando sonhos, recriando a fantasia a brincar"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "No tablado consagrando a criação",
+        "É a arte, vida em transformação",
+        "Meu tigre chegou, aplausos no ar",
+        "É Clara que me faz sonhar!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pp11-1",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Clara",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Maria Clara Machado",
+      "texto": [
+        "Dramaturga, escritora e diretora teatral brasileira (1921–2001), homenageada no enredo pelos seus 90 anos de nascimento e por sua obra dedicada ao público infantil e juvenil."
+      ]
+    },
+    {
+      "id": "pp11-2",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "aprendiz de feiticeiro",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Fábulas e feitiços no palco",
+      "texto": [
+        "Referência à peça 'O Aprendiz de Feiticeiro' e ao repertório de peças encantadas que marcaram a escrita cênica de Maria Clara Machado."
+      ]
+    },
+    {
+      "id": "pp11-3",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "Noé",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A Arca de Noé no teatro",
+      "texto": [
+        "Alusão ao episódio bíblico da arca de Noé, também recriado na tradição teatral brasileira como fábula sobre renascimento e cuidado com a vida."
+      ]
+    },
+    {
+      "id": "pp11-4",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "A bruxa boa",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A Bruxinha que Era Boa",
+      "texto": [
+        "Uma das peças mais conhecidas de Maria Clara Machado (1955), que inverte o estereótipo da bruxa malvada ao narrar a história de Ângela, uma aprendiz que não conseguia fazer maldades."
+      ]
+    },
+    {
+      "id": "pp11-5",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "O sonho sempre vem pra quem sonhar!",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Verso-título do enredo",
+      "texto": [
+        "Repete literalmente o título do enredo de 2011, sintetizando a crença na fantasia como motor de liberdade e afeto."
+      ]
+    },
+    {
+      "id": "pp11-6",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "corcel, feito azul do céu",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O Cavalinho Azul",
+      "texto": [
+        "Alusão ao clássico infantil 'O Cavalinho Azul' (1960), de Maria Clara Machado, sobre a busca poética de um menino por seu cavalo encantado."
+      ]
+    },
+    {
+      "id": "pp11-7",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "tablado",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Teatro O Tablado",
+      "texto": [
+        "Célebre escola e companhia teatral fundada por Maria Clara Machado em 1951, no Rio de Janeiro, berço de gerações de atores e diretores brasileiros."
+      ]
+    },
+    {
+      "id": "pp11-8",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Meu tigre",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Símbolo da Porto da Pedra",
+      "texto": [
+        "O tigre é o animal-símbolo da Unidos do Porto da Pedra, agremiação de São Gonçalo."
+      ]
+    }
+  ]
+}

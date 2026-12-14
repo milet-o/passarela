@@ -1,0 +1,194 @@
+{
+  "id": "academicos-do-grande-rio-2016",
+  "status": "anotado",
+  "compositores_full": "Márcio das Camisas, Mariano Araújo, Competência, Kaká e Dinho",
+  "subtitulo_editorial": "Do Itororó à história portuária, cafeeira e futebolística da cidade de Santos",
+  "resumo_curto": "Com \"Fui no Itororó beber água, não achei. Mas achei a bela Santos, e por ela me apaixonei...\", a Grande Rio terminou em 7º lugar no Grupo Especial de 2016 com 268,7 pontos.",
+  "narrador": "Um folião apaixonado da Grande Rio que parte da cantiga do Itororó e desembarca em Santos para celebrar sua história, seu porto e seus ídolos.",
+  "tese_ensaio": [
+    "A Grande Rio abre seu samba com a cantiga popular do Itororó como portal lúdico para homenagear Santos, litoral de São Paulo. A travessia narrativa segue uma cronologia afetiva: começa pela chegada do colonizador e pelo comércio portuário, passa pela devoção a Nossa Senhora e destaca a efervescência do ciclo do café e o apito do bonde como sinais de progresso.",
+    "No segundo eixo do samba, a cidade-porto cede espaço à cidade do lazer e do esporte. A Vila Belmiro aparece como \"celeiro do eterno campeão\", celebrando o Santos Futebol Clube e duas gerações de craques: o Rei Pelé e Neymar, evocado pelo lema \"ousadia e alegria\".",
+    "O encerramento retorna à vibração de escola de samba, convidando a comunidade de Duque de Caxias a pisar forte na avenida e desembarcar no \"porto da felicidade\"."
+  ],
+  "bastidores": "Carnavalesco: Fábio Ricardo. Compositores: Márcio das Camisas, Mariano Araújo, Competência, Kaká e Dinho. Intérprete: Emerson Dias. Direção de bateria: Thiago Diogo. Casal de mestre-sala e porta-bandeira: Verônica e Daniel. Presidente: Milton Abreu do Nascimento Perácio.",
+  "na_avenida": [
+    "A Acadêmicos do Grande Rio ficou em 7º lugar no Grupo Especial de 2016, somando 268,7 pontos entre 12 escolas, sem conquistas no Estandarte de Ouro registradas no levantamento.",
+    "A escola gabaritou três quesitos: comissão de frente, mestre-sala e porta-bandeira e bateria (todos 10,0). As demais notas foram evolução (9,97), harmonia (9,95), samba-enredo (9,90), alegorias e adereços (9,90), enredo (9,82) e fantasias (9,80)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Itororó e origens coloniais",
+      "resumo": "Une a ciranda popular à chegada do colonizador, ao comércio e à proteção de Nossa Senhora."
+    },
+    {
+      "numero": 2,
+      "titulo": "Café, liberdade e bondes",
+      "resumo": "Retrata a imigração, os gritos de liberdade e a modernização urbana trazida pelo café."
+    },
+    {
+      "numero": 3,
+      "titulo": "Praia e magia da Vila",
+      "resumo": "Celebra o litoral santista e o legado futebolístico de Pelé e Neymar."
+    },
+    {
+      "numero": 4,
+      "titulo": "Porto da felicidade",
+      "resumo": "Encerra o samba exaltando a paixão da Grande Rio pela cidade homenageada."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "De andamento alegre e comunicação direta, o samba costura referências históricas e esportivas com frases curtas e cantáveis. O uso de ecos (\"vai e vem\", \"olé... olé\") e a citação da cantiga folclórica logo nos primeiros versos reforçam o clima solar e festivo do desfile.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Acadêmicos do Grande Rio 2016",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-grande-rio/2016/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2016",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/"
+    },
+    {
+      "label": "Sambario — Grande Rio",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=granderio#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Nesse mar de alegria, quero vê me segurar",
+        "a Grande Rio mandou chamar",
+        "vem pra ciranda ioiô... no Itororó vem Iaiá",
+        "beber na fonte que me faz apaixonar",
+        "lindo cenário de amor... histórias pra se cantar",
+        "Santos... maravilha de lugar (vou contar)",
+        "de além-mar chega o colonizador",
+        "o mercado prosperou no vai e vem (vai e vem)",
+        "o cheiro doce que o vento trouxe... encanta a família real",
+        "Nossa Senhora... mãe poderosa... livrai essa terra do mal"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Veio gente de todo lugar pra somar",
+        "liberdade, um grito ecoou ôôô",
+        "nessa labuta tem aroma de café",
+        "é saboroso, todo mundo botou fé",
+        "pode embarcar que o apito do bonde tocou",
+        "pode embarcar que o progresso não pode parar"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Vem mergulhar nessas ondas, sentir o prazer",
+        "esporte é vida, lazer",
+        "tá no gramado a paixão",
+        "peixe o orgulho da 'Vila'",
+        "celeiro do eterno campeão",
+        "ê, menino bom de bola",
+        "no destino deu olé (olé... olé)",
+        "o atleta consagrado... majestade é nosso Rei Pelé",
+        "cavalheiro da paz... magia",
+        "na corte tem Neymar... ousadia e alegria"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Pisa forte Grande Rio, é pura emoção",
+        "Santos conquistou meu coração",
+        "desembarquei no porto da felicidade",
+        "quanta beleza pra curtir nessa cidade"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "gr16-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Itororó",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Cantiga popular como mote",
+      "texto": [
+        "O samba retoma a famosa cantiga de roda do Itororó para abrir a narrativa de descoberta da cidade de Santos."
+      ]
+    },
+    {
+      "id": "gr16-2",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Nossa Senhora",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Devoção santista",
+      "texto": [
+        "A invocação remete a Nossa Senhora do Monte Serrat, padroeira tradicionalmente cultuada em Santos."
+      ]
+    },
+    {
+      "id": "gr16-3",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "aroma de café",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ciclo do café",
+      "texto": [
+        "Santos consolidou-se historicamente como grande porto exportador do café produzido em São Paulo."
+      ]
+    },
+    {
+      "id": "gr16-4",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "apito do bonde",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Urbanização e modernidade",
+      "texto": [
+        "Os bondes são ícones da paisagem histórica e do progresso urbano santista."
+      ]
+    },
+    {
+      "id": "gr16-5",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "peixe o orgulho da 'Vila'",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Santos FC e Vila Belmiro",
+      "texto": [
+        "\"Peixe\" é o apelido popular do Santos Futebol Clube, cuja casa histórica é o estádio da Vila Belmiro."
+      ]
+    },
+    {
+      "id": "gr16-6",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "Rei Pelé",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Pelé no Santos",
+      "texto": [
+        "Edson Arantes do Nascimento, o Pelé, consagrou-se mundialmente vestindo a camisa do Santos."
+      ]
+    },
+    {
+      "id": "gr16-7",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "Neymar... ousadia e alegria",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Nova geração de ídolos",
+      "texto": [
+        "O verso lembra Neymar Jr., revelado pelo clube, incorporando o bordão que marcou sua passagem pelo futebol santista."
+      ]
+    }
+  ]
+}

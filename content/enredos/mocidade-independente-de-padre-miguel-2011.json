@@ -1,0 +1,192 @@
+{
+  "id": "mocidade-independente-de-padre-miguel-2011",
+  "status": "anotado",
+  "compositores_full": "J. Giovanni, Zé Glória e Hugo Reis",
+  "subtitulo_editorial": "Da agricultura ancestral ao festival da fartura, a Mocidade semeia liberdade e ziriguidum.",
+  "resumo_curto": "Com 'Parábola dos Divinos Semeadores', a Mocidade Independente ficou em 7º lugar em 2011 com 295,5 pontos e 1 Estandarte de Ouro.",
+  "narrador": "Um semeador errante e filho de Padre Miguel que acompanha a semente da vida e da festa desde os rituais antigos até a multidão na avenida.",
+  "tese_ensaio": [
+    "Em 2011, a Mocidade Independente de Padre Miguel conectou duas grandes tradições humanas: o ato de plantar a terra e o ato de celebrar a colheita. No samba, a semente é ao mesmo tempo alimento, esperança e cultura, germinando em rituais de gratidão que dão origem aos festivais populares.",
+    "A narrativa atravessa diferentes tempos e espaços festivos: a 'Festa de Ísis' no Egito, a celebração dionisíaca do vinho, Roma e o 'baile da máscara negra' europeu. Ao chegar ao Brasil, essa herança popular vence a censura e se torna manifestação de norte a sul, arrastando multidões.",
+    "No fecho da terceira estrofe, o samba reencontra uma das marcas mais queridas da história da escola: a viagem ao espaço sideral. Ao prometer 'voltar um dia ao espaço sideral / e reviver o meu ziriguidum', a Mocidade une o mito dos semeadores à sua memória afetiva de Padre Miguel."
+  ],
+  "bastidores": "Carnavalesco: Cid Carvalho. Compositores: J. Giovanni, Zé Glória e Hugo Reis. Intérpretes: Nêgo e Richahs. Direção de bateria: Luiz Carlos (Beréco). Casal de mestre-sala e porta-bandeira: Cristiane Caldas e Fabrício Pirez. Presidente: Paulo Vianna.",
+  "na_avenida": [
+    "A Mocidade Independente de Padre Miguel terminou na 7ª colocação entre as 12 escolas do Grupo Especial em 2011, com 295,5 pontos e 1 Estandarte de Ouro.",
+    "As notas mais altas da escola vieram em Evolução (9,96), Fantasias (9,94), Harmonia (9,92) e Conjunto (9,92)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Luz, semente e rituais",
+      "resumo": "Anuncia a liberdade e segue a estrela-guia por entre os mistérios e magias da natureza."
+    },
+    {
+      "numero": 2,
+      "titulo": "O milagre da colheita",
+      "resumo": "Refrão curto que transforma a fartura agrária em festival."
+    },
+    {
+      "numero": 3,
+      "titulo": "Do Egito ao espaço sideral",
+      "resumo": "Percorre festas antigas, bailes de máscaras, o Brasil popular e a memória espacial da escola."
+    },
+    {
+      "numero": 4,
+      "titulo": "Festa de Padre Miguel",
+      "resumo": "Interage diretamente com o público da arquibancada e celebra a volta da emoção verde e branca."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um samba vibrante e comunicativo, desenhado para levantar a arquibancada. A pergunta direta do refrão final ('Tá todo mundo aí? Levante a mão') reforça a vocação participativa da Mocidade e dialoga com o carisma de sua comunidade.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Mocidade Independente de Padre Miguel 2011",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/mocidade-independente-de-padre-miguel/2011/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da Mocidade",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mocidade#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 2011",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2011/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Uma luz no céu brilhou, liberdade!",
+        "Meu coração venceu o medo",
+        "O que era gelo se tornou felicidade",
+        "A esperança se espalhando pelo chão",
+        "A natureza tem mistérios e magias",
+        "Rituais, feitiçarias, deuses a me abençoar",
+        "Guiado pela luz da estrela guia",
+        "Eu vou por onde a semente me levar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "O que eu plantei, o mundo colheu",
+        "Um milagre aconteceu",
+        "A vida celebrou um ideal",
+        "E a fartura se transforma em festival"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Festa de Ísis, a Farra do Vinho",
+        "Até em Roma a semente foi brotar",
+        "Mudaram meu papel, oh Padre Miguel!",
+        "Hoje ninguém vai me censurar",
+        "O baile da máscara negra",
+        "Até a nobreza teve que engolir",
+        "Meu Brasil, de norte a sul sou manifestação",
+        "Aonde vou, arrasto a multidão",
+        "De cada cem só não vem um",
+        "Vou voltar, um dia ao espaço sideral",
+        "E reviver o meu ziriguidum, em alto astral"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Tá todo mundo aí? Levante a mão",
+        "Quem é filho desse chão",
+        "Chegou a Mocidade, fazendo a alegria do povo",
+        "Meu coração vai disparar de novo"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "mo11-1",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "estrela guia",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Estrela-Guia",
+      "texto": [
+        "Símbolo tradicional de orientação luminosa nos sambas-enredo, aqui também evocando a estrela presente no pavilhão e no imaginário da Mocidade Independente."
+      ],
+      "glossario_id": "estrela-guia"
+    },
+    {
+      "id": "mo11-2",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "semente",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Os divinos semeadores",
+      "texto": [
+        "Imagem central da 'Parábola dos Divinos Semeadores', representando tanto o ciclo agrícola quanto a disseminação da alegria e da festa humana."
+      ]
+    },
+    {
+      "id": "mo11-3",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "fartura se transforma em festival",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Da colheita à celebração",
+      "texto": [
+        "Sintetiza a tese antropológica do enredo: as primeiras grandes festas coletivas da humanidade nasceram para agradecer e celebrar a abundância das colheitas."
+      ]
+    },
+    {
+      "id": "mo11-4",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Festa de Ísis",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Festa de Ísis e rituais do vinho",
+      "texto": [
+        "Alusão às festividades em honra à deusa egípcia Ísis, ligadas à fertilidade e à navegação, seguidas pela menção às celebrações do vinho no mundo antigo."
+      ]
+    },
+    {
+      "id": "mo11-5",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Padre Miguel",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Bairro de origem",
+      "texto": [
+        "Bairro da Zona Oeste carioca que abriga a Mocidade Independente e dá nome à sua identidade histórica no carnaval."
+      ]
+    },
+    {
+      "id": "mo11-6",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "espaço sideral",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Memória de Ziriguidum 2001",
+      "texto": [
+        "Referência afetiva ao clássico 'Ziriguidum 2001, um Carnaval nas Estrelas' (1985), um dos desfiles mais marcantes da história da Mocidade."
+      ]
+    },
+    {
+      "id": "mo11-7",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Tá todo mundo aí? Levante a mão",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Chamada de arquibancada",
+      "texto": [
+        "Construção interativa que rompe a quarta parede do samba-enredo e convoca o público a cantar e gesticular junto com a escola."
+      ]
+    }
+  ]
+}

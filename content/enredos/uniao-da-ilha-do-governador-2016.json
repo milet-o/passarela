@@ -1,0 +1,193 @@
+{
+  "id": "uniao-da-ilha-do-governador-2016",
+  "status": "anotado",
+  "compositores_full": "Marquinhus do Banjo, Capitão Barreto, Miguel, Roger Linhares, Paulo Guimarães, Dr. Robson, Jamiro Faria e Gugu das Cadonga",
+  "subtitulo_editorial": "O Rio de Janeiro como palco olímpico de encontro entre deuses, povos e alegria",
+  "resumo_curto": "Com \"Olímpico por natureza, todo mundo se encontra no Rio!\", a União da Ilha do Governador ficou em 11º lugar no Grupo Especial de 2016 (265,8 pontos) e levou 2 Estandartes de Ouro.",
+  "narrador": "Um anfitrião carioca da Ilha do Governador que recebe atletas, visitantes e os próprios deuses do Olimpo de braços abertos.",
+  "tese_ensaio": [
+    "No ano em que o Rio de Janeiro sediava os Jogos Olímpicos, a União da Ilha propõe uma recepção solar e acolhedora. Logo na abertura, a escola transforma a Ilha do Governador em porta de entrada do Brasil, imaginando os deuses abençoados por Zeus desembarcando entre águas serenas e natureza deslumbrante.",
+    "No desenvolvimento, o samba celebra o espírito carioca como síntese de hospitalidade, mistura urbana e paixão. A frase \"alô meu Rio, aquele abraço\" dialoga com o repertório afetivo da cidade enquanto anuncia o início dos jogos e a confraternização universal no samba.",
+    "O fecho traz a metáfora esportiva diretamente para o pavilhão tricolor: a medalha de ouro bordada nos louros da escola expressa a alegria e o desejo de vencer da União da Ilha na avenida."
+  ],
+  "bastidores": "Carnavalescos: Jack Vasconcelos e Paulo Menezes. Compositores: Marquinhus do Banjo, Capitão Barreto, Miguel, Roger Linhares, Paulo Guimarães, Dr. Robson, Jamiro Faria e Gugu das Cadonga. Intérprete: Acraílson Forde (Ito Melodia). Direção de bateria: Moacyr da Silva Pinto (Ciça). Casal de mestre-sala e porta-bandeira: Cristiane Caldas e Marcinho. Presidente: Ney Filardi.",
+  "na_avenida": [
+    "A União da Ilha do Governador obteve o 11º lugar no Grupo Especial de 2016 com 265,8 pontos (entre 12 escolas), mas destacou-se na premiação paralela conquistando 2 Estandartes de Ouro.",
+    "O melhor desempenho oficial foi em bateria (9,97), seguida por evolução (9,90), harmonia (9,85), mestre-sala e porta-bandeira (9,80), alegorias e adereços (9,80), samba-enredo (9,78), comissão de frente (9,78), fantasias (9,78) e enredo (9,77)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Boas-vindas dos deuses à Ilha",
+      "resumo": "Recebe Zeus e os visitantes olímpicos sob o sol e as águas da Ilha do Governador."
+    },
+    {
+      "numero": 2,
+      "titulo": "Beleza natural do Rio",
+      "resumo": "Exalta a mãe natureza e a paisagem carioca vista do alto."
+    },
+    {
+      "numero": 3,
+      "titulo": "Jeito carioca e início dos Jogos",
+      "resumo": "Celebra a hospitalidade, a palma da mão, o samba e o abraço aos povos."
+    },
+    {
+      "numero": 4,
+      "titulo": "Medalha de ouro para a União",
+      "resumo": "Transforma o ideal olímpico em exaltação ao pavilhão da Ilha."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba privilegia a leveza, o vocabulário coloquial (\"tipo assim\") e a vocação festiva da escola. Versos curtos e rimas fáceis facilitam a comunicação com o público, ecoando hinos cariocas clássicos como \"Aquele Abraço\" na transição para o refrão final.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — União da Ilha do Governador 2016",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/uniao-da-ilha-do-governador/2016/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2016",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/"
+    },
+    {
+      "label": "Sambario — União da Ilha",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=uniaodailha#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Vem, chega mais perto, sente o meu calor",
+        "bem-vindo à Ilha do Governador",
+        "braços abertos, vou te ver chegar",
+        "os deuses, por Zeus abençoados",
+        "na terra onde o sol é mais dourado",
+        "é lindo o meu amanhecer",
+        "águas... que vão me banhar, serenas...",
+        "descendo ao encontro do mar",
+        "vem nas minhas ondas mergulhar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Trilhar caminhos de rara beleza",
+        "no solo sagrado, oh mãe natureza!",
+        "poder voar no azul do infinito",
+        "do alto sou ainda mais bonito"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Ser carioca é tipo assim",
+        "paixão, prazer, amor sem fim",
+        "se misturar pela cidade",
+        "compartilhar felicidade",
+        "firma a batida na palma da mão",
+        "os jogos vão começar",
+        "já somos todos irmãos",
+        "os deuses querem ficar",
+        "e todo mundo cai no samba",
+        "na ginga, no batuque e no compasso",
+        "alô meu Rio, aquele abraço"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Medalha de ouro a nossa União",
+        "bordada nos louros do meu pavilhão",
+        "a minha alegria encanta você",
+        "meu maior desejo é vencer ou vencer",
+        "Ilha... razão do meu viver"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "ui16-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Ilha do Governador",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Porta de entrada do Rio",
+      "texto": [
+        "O verso valoriza a localização do bairro da escola, sede do aeroporto internacional que recebe os visitantes dos Jogos."
+      ]
+    },
+    {
+      "id": "ui16-2",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Zeus",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Mitologia olímpica",
+      "texto": [
+        "Na mitologia grega, Zeus é o deus supremo em cuja honra foram celebrados os Jogos Olímpicos da Antiguidade."
+      ]
+    },
+    {
+      "id": "ui16-3",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "mãe natureza",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Rio olímpico por natureza",
+      "texto": [
+        "A estrofe retoma o título do enredo ao destacar a vocação natural do Rio para receber o evento."
+      ]
+    },
+    {
+      "id": "ui16-4",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Ser carioca é tipo assim",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Tom coloquial",
+      "texto": [
+        "O uso da gíria \"tipo assim\" aproxima o discurso oficial do desfile da fala espontânea das ruas do Rio."
+      ]
+    },
+    {
+      "id": "ui16-5",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "no batuque",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Pulso rítmico da avenida",
+      "texto": [
+        "Ao lado da ginga e do compasso, o termo celebra a percussão popular que convida visitantes e deuses a cair no samba."
+      ]
+    },
+    {
+      "id": "ui16-6",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "alô meu Rio, aquele abraço",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Citação de Gilberto Gil",
+      "texto": [
+        "A saudação ecoa o refrão clássico de \"Aquele Abraço\", símbolo musical da cidade do Rio de Janeiro."
+      ]
+    },
+    {
+      "id": "ui16-7",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Medalha de ouro",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Metáfora de vitória",
+      "texto": [
+        "A conquista máxima do esporte é transferida para a própria paixão da comunidade pela União da Ilha."
+      ]
+    }
+  ]
+}

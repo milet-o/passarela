@@ -1,0 +1,210 @@
+{
+  "id": "imperio-da-tijuca-2014",
+  "status": "anotado",
+  "compositores_full": "Márcio André, Vaguinho, Marcão, Alexandre Alegria, Rono Maia e Karine Santos",
+  "subtitulo_editorial": "O poder ancestral do tambor atravessa da África aos salões e ao morro da Formiga",
+  "resumo_curto": "Décima segunda colocada do Grupo Especial em 2014 com 291,6 pontos, o Império da Tijuca apresentou 'Batuk', uma celebração da percussão afro-brasileira e do tambor como força de união.",
+  "narrador": "Um batuqueiro da Sinfonia Imperial que evoca a vibração ancestral dos tambores desde a África até os blocos, o jongo e a corte do samba.",
+  "tese_ensaio": [
+    "Com 'Batuk', o Império da Tijuca coloca a própria bateria e o tambor no centro da narrativa. A abertura ('Vai tremer o chão') convoca o ouvinte pela sensação física do couro e da madeira antes de revelar a linhagem ancestral que liga a percussão à África.",
+    "A segunda estrofe apresenta o tambor como tecnologia espiritual e comunitária: comunicação na aldeia, cura em devoção, festa para Zumbi e ponto firmado na gira. O som não é apenas ritmo, mas memória viva que eleva a alma e aproxima raças.",
+    "No trecho final, o batuque transborda para o folclore brasileiro — capoeira, blocos, cordões e jongo — até conquistar os salões e a nobreza, culminando no orgulho do 'primeiro Império da corte do samba'."
+  ],
+  "bastidores": "Carnavalesco: Junior Pernambucano. Compositores: Márcio André, Vaguinho, Marcão, Alexandre Alegria, Rono Maia e Karine Santos. Intérprete: Roosevelt Martins Gomes da Cunha (Pixulé). Direção de bateria: Capoeira. Casal de mestre-sala e porta-bandeira: Jaçanã e Peixinho. Presidente: Antônio Marcos Telles (Tê).",
+  "na_avenida": [
+    "O Império da Tijuca encerrou o Grupo Especial de 2014 na 12ª colocação, com 291,6 pontos, sem premiações no Estandarte de Ouro.",
+    "Na base consultada não constam as notas detalhadas por quesito para este desfile; o resultado colocou a escola na última posição do grupo naquele ano."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Chamado da Sinfonia Imperial",
+      "resumo": "O refrão de abertura anuncia o 'batuk ancestral' e apresenta a bateria do Império da Tijuca."
+    },
+    {
+      "numero": 2,
+      "titulo": "África, rituais e kizomba",
+      "resumo": "O tambor surge como dom de comunicação, cura, festa de Zumbi e firmeza na gira."
+    },
+    {
+      "numero": 3,
+      "titulo": "Ginga, axé e esperança",
+      "resumo": "O corpo e o pé acompanham a batida que eleva a alma e une as raças na fé."
+    },
+    {
+      "numero": 4,
+      "titulo": "Do folclore aos salões",
+      "resumo": "Capoeira, blocos, cordões e jongo chegam à nobreza, afirmando o Império da Tijuca como celeiro de bambas."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A construção do samba privilegia percussividade verbal e rimas abertas, perfeitas para a cadência da bateria. Expressões como 'É nó na madeira', 'Coisa de pele' e 'Ecoou' criam pausas dramáticas e arrancadas rítmicas que fazem o próprio texto soar como um toque de tambor.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Império da Tijuca 2014",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperio-da-tijuca/2014/"
+    },
+    {
+      "label": "SAMBARIO — Império da Tijuca",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperiotijuca#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2014",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Vai tremer o chão vai tremer",
+        "É nó na madeira, segura que eu quero ver",
+        "Coisa de pele batuk ancestral",
+        "Lá vem a Sinfonia Imperial"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Bateu mais forte o coração",
+        "Tocou, senti a vibração",
+        "Da África, ressoou",
+        "A batucada que se espalha nesse chão",
+        "Lua clareia na aldeia, celebração",
+        "É dom de comunicação",
+        "Em cada cultura entoa rituais",
+        "Cura em devoção, magia dos sinais",
+        "É festa é kizomba, no toque pra Zumbi",
+        "Firma o ponto na gira não deixa cair"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Na ginga do corpo",
+        "Na batida do pé, axé, axé!",
+        "Eleva a alma, o canto e a dança",
+        "Unindo as raças na fé e na esperança"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Ecoou",
+        "O som divino do folclore popular",
+        "Batam palmas o cortejo vai passar",
+        "É o \"fervo\" que desce a ladeira",
+        "O batuque levanta poeira... capoeira",
+        "Dita moda, faz inclusão",
+        "Recria uma nação... guerreira",
+        "Batuqueiro, arrasta multidões",
+        "Nos blocos e cordões",
+        "Do Jongo aos salões",
+        "Conquistou a nobreza, fez sua realeza",
+        "O primeiro Império da corte do samba",
+        "Meu Império celeiro de bambas"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "it14-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "nó na madeira",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Força da percussão",
+      "texto": [
+        "Expressão popular que exalta a firmeza e a pressão rítmica dos tambores e da bateria da escola."
+      ]
+    },
+    {
+      "id": "it14-2",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Sinfonia Imperial",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Bateria do Império da Tijuca",
+      "texto": [
+        "Nome consagrado da bateria do Império da Tijuca, protagonista natural de um enredo dedicado ao tambor."
+      ]
+    },
+    {
+      "id": "it14-3",
+      "secao_idx": 1,
+      "linha_idx": 8,
+      "match": "kizomba",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Festa de resistência",
+      "texto": [
+        "Termo de origem africana associado à confraternização e à resistência negra, evocado junto ao nome de Zumbi."
+      ]
+    },
+    {
+      "id": "it14-4",
+      "secao_idx": 1,
+      "linha_idx": 9,
+      "match": "gira",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "gira",
+      "titulo": "Gira",
+      "texto": [
+        "Roda espiritual e ritual marcada por cantos e tambores; firmar o ponto significa sustentar a energia da celebração."
+      ]
+    },
+    {
+      "id": "it14-5",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "axé",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Energia vital",
+      "texto": [
+        "Nas religiões de matriz africana, axé designa a força sagrada que anima o canto, a dança e o encontro comunitário."
+      ]
+    },
+    {
+      "id": "it14-6",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "batuque",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "batuque-gaucho",
+      "titulo": "Batuque",
+      "texto": [
+        "Referência à tradição percussiva afro-brasileira que aqui se cruza com a roda de capoeira."
+      ]
+    },
+    {
+      "id": "it14-7",
+      "secao_idx": 3,
+      "linha_idx": 9,
+      "match": "Jongo",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "jongo",
+      "titulo": "Jongo",
+      "texto": [
+        "Dança de tambor de matriz africana que simboliza a travessia da cultura popular até os salões."
+      ]
+    },
+    {
+      "id": "it14-8",
+      "secao_idx": 3,
+      "linha_idx": 11,
+      "match": "primeiro Império",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Pioneirismo tijucano",
+      "texto": [
+        "O Império da Tijuca reivindica sua precedência histórica entre as agremiações de nome 'Império' no carnaval carioca."
+      ]
+    }
+  ]
+}

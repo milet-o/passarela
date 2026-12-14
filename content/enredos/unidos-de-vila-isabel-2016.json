@@ -1,0 +1,225 @@
+{
+  "id": "unidos-de-vila-isabel-2016",
+  "status": "anotado",
+  "compositores_full": "Martinho da Vila, André Diniz, Mart’nália, Arlindo Cruz e Leonel",
+  "subtitulo_editorial": "Miguel Arraes, o Movimento de Cultura Popular e a festa pernambucana na Vila",
+  "resumo_curto": "Com \"Memórias do 'Pai Arraia' - um sonho pernambucano, um legado brasileiro!\", a Unidos de Vila Isabel terminou em 8º lugar em 2016 (267,9 pontos) e recebeu 1 Estandarte de Ouro.",
+  "narrador": "A voz memorialista de Miguel Arraes, o \"Pai Arraia\", que relembra a seca, a luta por dignidade e educação e se emociona ao ver sua história celebrada pela Vila Isabel.",
+  "tese_ensaio": [
+    "Assinado por um time de peso liderado por Martinho da Vila, André Diniz, Mart’nália, Arlindo Cruz e Leonel, o samba de 2016 da Vila Isabel adota a primeira pessoa para dar voz a Miguel Arraes. A narrativa parte da dureza do sertão e da precariedade das palafitas, estabelecendo a busca por \"dignidade e amor\" como fio condutor da biografia política do homenageado.",
+    "O miolo do samba articula justiça social, reforma agrária implícita nos canaviais e educação popular. Ao mencionar o encontro de artistas e intelectuais e a \"cartilha no cordel\", a letra resgata diretamente o Movimento de Cultura Popular (MCP), unindo alfabetização, arte e cidadania.",
+    "No encerramento, o tom reflexivo abre caminho para a festa pernambucana. Frevo, ciranda, maracatu e Galo da Madrugada invadem a bateria da Vila Isabel sob o grito firme de \"silenciar jamais!!!\", transformando memória política em encontro de carnavais."
+  ],
+  "bastidores": "Carnavalesco: Alex de Souza. Compositores: Martinho da Vila, André Diniz, Mart’nália, Arlindo Cruz e Leonel. Intérprete: Igor da Silva Moreira (Igor Sorriso). Direção de bateria: Wallan Amaral. Casal de mestre-sala e porta-bandeira: Dandara Ventapane e Phelipe Lemos. Presidente: Luciano Ferreira.",
+  "na_avenida": [
+    "A Unidos de Vila Isabel ficou em 8º lugar no Grupo Especial de 2016 com 267,9 pontos (entre 12 escolas) e levou 1 Estandarte de Ouro.",
+    "Seus melhores desempenhos nas notas oficiais vieram em samba-enredo (9,97), enredo (9,95) e alegorias e adereços (9,93), seguidos por mestre-sala e porta-bandeira (9,90), harmonia (9,90), bateria (9,90), fantasias (9,88), evolução (9,85) e comissão de frente (9,80)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Seca, sertão e palafitas",
+      "resumo": "Retrata o sofrimento no campo e na cidade como origem do compromisso social por dignidade."
+    },
+    {
+      "numero": 2,
+      "titulo": "Esperança nos canaviais",
+      "resumo": "Evoca o despertar do trabalhador rural e a luta por justiça no campo."
+    },
+    {
+      "numero": 3,
+      "titulo": "Pai Arraia e cultura popular",
+      "resumo": "Celebra a aliança entre educação, artistas, intelectuais e cartilha no cordel."
+    },
+    {
+      "numero": 4,
+      "titulo": "Misturando carnavais",
+      "resumo": "Une frevo, ciranda, maracatu e Galo da Madrugada à cadência da Vila Isabel."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba equilibra emoção confessional e discurso cívico sem perder a leveza melódica característica da parceria de Martinho da Vila. O breve refrão bisado (\"Dignidade e amor\") funciona como coluna vertebral ética do samba, preparando o crescimento vibrante da última estrofe dedicada aos ritmos pernambucanos.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Unidos de Vila Isabel 2016",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-de-vila-isabel/2016/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2016",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/"
+    },
+    {
+      "label": "Sambario — Vila Isabel",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=vilaisabel#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Meus olhos ficavam rasos d’água",
+        "a seca minha alma castigava",
+        "o sol queimava e rachava o chão",
+        "até os carcarás sofriam no sertão",
+        "cresci, sonhando renovar os sonhos",
+        "revitalizar a vida",
+        "que se equilibra sobre palafita",
+        "dar pra gente tão sofrida"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "[BIS]Dignidade e amor[FBIS]"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Acordei o campo pra haver justiça",
+        "com o futuro santo, fé nos ideais",
+        "despertei o povo para um novo dia",
+        "brotou esperança nos canaviais"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Com ternura me chamavam Pai Arraia",
+        "onde os arrecifes desenham a praia",
+        "um sentimento no coração, no pensamento, soluções reais",
+        "liberdade se conquista com educação",
+        "juntei os artistas e intelectuais"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Pra fazer a cartilha no cordel",
+        "ensinar, abraçar a profissão",
+        "buscando na arte a inspiração"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Tão bom cantarolar, me emocionar, estar aqui",
+        "pra ver na avenida, meu valor na mensageira Vila",
+        "gente aguerrida que defende a tradição do seu lugar",
+        "um movimento de cultura popular"
+      ]
+    },
+    {
+      "label": "Estrofe 7",
+      "linhas": [
+        "Vem dançar o frevo e a ciranda",
+        "silenciar jamais!!!",
+        "tem maracatu na batucada",
+        "e o galo da madrugada misturando carnavais"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vi16-vi-1",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "sertão",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Sertão",
+      "texto": [
+        "O sertão aparece como espaço de seca extrema e ponto de partida da consciência social narrada pelo eu-lírico."
+      ],
+      "glossario_id": "sertao"
+    },
+    {
+      "id": "vi16-vi-2",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "palafita",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Palafita",
+      "texto": [
+        "Habitação precária sobre estacas em áreas alagadas, muito associada à paisagem urbana periférica do Recife."
+      ],
+      "glossario_id": "palafita"
+    },
+    {
+      "id": "vi16-vi-3",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Pai Arraia",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Pai Arraia",
+      "texto": [
+        "Apelido afetuoso pelo qual o político pernambucano Miguel Arraes ficou conhecido popularmente."
+      ],
+      "glossario_id": "miguel-arraes"
+    },
+    {
+      "id": "vi16-vi-4",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "arrecifes",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Referência ao Recife",
+      "texto": [
+        "Os arrecifes naturais desenham a costa pernambucana e dão origem ao nome da capital do estado."
+      ]
+    },
+    {
+      "id": "vi16-vi-5",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "cartilha no cordel",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Alfabetização e cultura popular",
+      "texto": [
+        "O verso evoca as iniciativas de educação popular apoiadas por Arraes que uniam alfabetização e literatura de cordel."
+      ]
+    },
+    {
+      "id": "vi16-vi-6",
+      "secao_idx": 5,
+      "linha_idx": 3,
+      "match": "movimento de cultura popular",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Movimento de Cultura Popular (MCP)",
+      "texto": [
+        "Alusão direta ao MCP, criado em Pernambuco no início dos anos 1960 para promover arte, educação e valorização das tradições locais."
+      ]
+    },
+    {
+      "id": "vi16-vi-7",
+      "secao_idx": 6,
+      "linha_idx": 0,
+      "match": "frevo",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Frevo",
+      "texto": [
+        "Ritmo e dança emblemáticos do carnaval de Pernambuco, trazidos para o diálogo com o samba carioca."
+      ],
+      "glossario_id": "frevo"
+    },
+    {
+      "id": "vi16-vi-8",
+      "secao_idx": 6,
+      "linha_idx": 2,
+      "match": "maracatu",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Maracatu",
+      "texto": [
+        "Manifestação percussiva e cortejo tradicional pernambucano integrado à batucada da Vila Isabel."
+      ],
+      "glossario_id": "maracatu"
+    }
+  ]
+}

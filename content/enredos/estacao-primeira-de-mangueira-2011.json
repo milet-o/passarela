@@ -1,0 +1,222 @@
+{
+  "id": "estacao-primeira-de-mangueira-2011",
+  "status": "anotado",
+  "compositores_full": "Aílton, Cesinha Maluco, Alemão Xavier, Te e Baiano",
+  "subtitulo_editorial": "Na voz em primeira pessoa de Nelson Cavaquinho, a Mangueira canta o seu filho fiel e imortal.",
+  "resumo_curto": "Homenageando Nelson Cavaquinho em 'O filho fiel, sempre Mangueira', a verde e rosa ficou em 3º lugar em 2011 com 297,2 pontos e 3 Estandartes de Ouro.",
+  "narrador": "O próprio Nelson Cavaquinho, falando em primeira pessoa como menestrel do morro que retorna à Mangueira.",
+  "tese_ensaio": [
+    "Ao homenagear Nelson Cavaquinho no ano de seu centenário de nascimento, a Mangueira escolheu a estratégia mais íntima possível: dar voz ao próprio poeta. Do primeiro verso ('Quis o criador me abençoar') ao grito final de fidelidade, o samba se desenvolve como confissão de vida de um compositor marcado pela boêmia, pela dor amorosa e pelo amor incondicional à Estação Primeira.",
+    "O percurso biográfico é desenhado por lugares reais da geografia afetiva de Nelson: o Buraco Quente, Olaria e Chalé, além dos redutos culturais Zicartola e Opinião. Essa cartografia liga o morro ao centro da cidade e lembra como o samba mangueirense ultrapassou as fronteiras da comunidade para se tornar referência maior da música popular brasileira.",
+    "O ponto alto da emoção acontece na evocação de 'Folhas Secas', obra-prima de Nelson Cavaquinho e Guilherme de Brito. Quando a letra transforma as folhas secas em tapete que cobre o chão para delírio da multidão, o enredo funde biografia, clássico do cancioneiro e catarse carnavalesca numa única imagem."
+  ],
+  "bastidores": "Carnavalescos: Mauro Quintaes e Wagner Gonçalves. Compositores: Aílton, Cesinha Maluco, Alemão Xavier, Te e Baiano. Intérpretes: Luizito, Zé Paulo Sierra e Ciganerey. Direção de bateria: Aílton André Nunes. Casal de mestre-sala e porta-bandeira: Marcella Alves e Raphael. Presidente: Ivo Meirelles.",
+  "na_avenida": [
+    "A Estação Primeira de Mangueira conquistou o 3º lugar entre as 12 escolas do Grupo Especial em 2011, com 297,2 pontos, e levou 3 Estandartes de Ouro.",
+    "Entre os quesitos, a escola obteve nota máxima (10,0) em Enredo e em Samba-enredo, além de 9,96 em Mestre-sala e Porta-bandeira."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A vocação do menestrel",
+      "resumo": "Apresenta o narrador abençoado para o samba e guiado pelos surdos de primeira da Mangueira."
+    },
+    {
+      "numero": 2,
+      "titulo": "A geografia da boêmia",
+      "resumo": "Percorre vielas e pontos históricos do morro ao lado dos parceiros de fé."
+    },
+    {
+      "numero": 3,
+      "titulo": "Do Zicartola ao Opinião",
+      "resumo": "Relembra os palcos em que o compositor encantou o público e vendia suas canções."
+    },
+    {
+      "numero": 4,
+      "titulo": "Identidade revelada",
+      "resumo": "Evoca amores e dores antes de apresentar oficialmente Nelson Cavaquinho."
+    },
+    {
+      "numero": 5,
+      "titulo": "Folhas secas e retorno à raiz",
+      "resumo": "Traz a memória do maior clássico do compositor e celebra a fidelidade eterna à bandeira verde e rosa."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Construído com lirismo contido e melodias de sabor tradicional, o samba reverencia o estilo do homenageado sem cair na paródia. As pausas expressivas ('Passei...', 'Prazer...', 'Chorei...') e o encaixe natural de referências musicais dão ao texto um tom de conversa emocionada com a arquibancada.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Estação Primeira de Mangueira 2011",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/2011/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da Mangueira",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 2011",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2011/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Quis o criador me abençoar",
+        "Fazer de mim um menestrel",
+        "Traço o meu passo no compasso",
+        "Dos surdos de primeira..."
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Trilhei ruas e vielas",
+        "Morro de alegria, emoção!",
+        "Procurando harmonia, encontrei a poesia",
+        "E me entreguei à boêmia",
+        "No Buraco Quente, Olaria e Chalé",
+        "Com meus parceiros de fé"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Trago violão",
+        "No Zicartola, Opinião...",
+        "Se te encantei com meu talentos",
+        "Acabo te vendendo uma canção"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Passei... aquela dor venceu espinhos",
+        "Amor perfeito em nosso ninho",
+        "Que foi desfeito ao luar",
+        "Prazer... “me chamam” Nelson Cavaquinho",
+        "Tatuei em meu caminho",
+        "Seletas obras musicais"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Sonhei que folhas secas cobriam meu chão",
+        "Pra delírio dessa multidão",
+        "Impossível não emocionar",
+        "Chorei... Ao voltar para minha raiz",
+        "Ao teu lado eu sou mais feliz",
+        "Pra sempre vou te amar"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Mangueira é nação, é comunidade",
+        "Minha festa, teu samba, ninguém vai calar",
+        "Sou teu filho fiel, Estação Primeira",
+        "Por tua bandeira vou sempre lutar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "mg11-1",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "surdos de primeira",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Marcação mangueirense",
+      "texto": [
+        "Marca registrada da bateria da Mangueira, que historicamente utiliza apenas um surdo na marcação de primeira, conferindo balanço e identidade sonora inconfundíveis."
+      ]
+    },
+    {
+      "id": "mg11-2",
+      "secao_idx": 1,
+      "linha_idx": 4,
+      "match": "Buraco Quente, Olaria e Chalé",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Redutos da Mangueira",
+      "texto": [
+        "Locais emblemáticos do Morro da Mangueira associados à boemia, às rodas de samba e à convivência de compositores históricos da Estação Primeira."
+      ]
+    },
+    {
+      "id": "mg11-3",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Zicartola, Opinião",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Palcos históricos do samba",
+      "texto": [
+        "O Zicartola foi o célebre restaurante e casa de samba de Zica e Cartola no Centro do Rio nos anos 1960; o Teatro Opinião, em Copacabana, abrigou espetáculos fundamentais da resistência cultural e da música popular."
+      ]
+    },
+    {
+      "id": "mg11-4",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "Acabo te vendendo uma canção",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O boêmio e suas parcerias",
+      "texto": [
+        "Episódio célebre da biografia de Nelson Cavaquinho, conhecido por negociar ou ceder parcerias musicais nas noites boêmias para sustentar sua vida errante."
+      ]
+    },
+    {
+      "id": "mg11-5",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "“me chamam” Nelson",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O poeta homenageado",
+      "texto": [
+        "Nascido Nelson Antônio da Silva em 1911, foi um dos maiores compositores da história do samba, célebre por canções densas e melancólicas sobre amor, morte e devoção à Mangueira."
+      ]
+    },
+    {
+      "id": "mg11-6",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Cavaquinho",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Cavaquinho",
+      "texto": [
+        "Instrumento de quatro cordas indispensável na harmonia e no ritmo do samba, que deu o nome artístico ao compositor mangueirense."
+      ],
+      "glossario_id": "cavaquinho"
+    },
+    {
+      "id": "mg11-7",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "folhas secas",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Clássico \"Folhas Secas\"",
+      "texto": [
+        "Referência a 'Folhas Secas' (1973), composta por Nelson Cavaquinho e Guilherme de Brito — um dos hinos máximos da Mangueira e da música brasileira."
+      ]
+    },
+    {
+      "id": "mg11-8",
+      "secao_idx": 5,
+      "linha_idx": 2,
+      "match": "filho fiel",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Devoção eterna",
+      "texto": [
+        "Retoma o título do enredo ('O filho fiel, sempre Mangueira') para reafirmar o vínculo inseparável entre o homenageado e sua escola do coração."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "unidos-do-viradouro-2014",
+  "status": "anotado",
+  "compositores_full": "Dudu Nobre, Diego Tavares, Zé Glória, Paulo Oliveira, Dílson Marimba e Junior Fragga",
+  "subtitulo_editorial": "De Araribóia à Ponte, Niterói atravessa a baía para abraçar o Rio",
+  "resumo_curto": "Campeã em 2014 com 299,9 pontos e 1 Estandarte de Ouro, a Unidos do Viradouro celebrou Niterói e a travessia pela Baía de Guanabara com um enredo de identidade local.",
+  "narrador": "O próprio povo niteroiense e a comunidade da Viradouro, que se apresentam em primeira pessoa como a terra de Ismael que atravessa a baía para saudar o Rio de Janeiro.",
+  "tese_ensaio": [
+    "O samba da Viradouro em 2014 estrutura-se como uma declaração de pertencimento que parte da memória indígena de Niterói até a integração moderna com o Rio de Janeiro. Ao invocar Guaraci e Araribóia logo na abertura, a letra ancora a cidade em sua fundação ancestral antes de narrar sua transformação em vila e metrópole.",
+    "A travessia da Baía de Guanabara funciona como o eixo simbólico central do enredo. Os trilhos da história, a ousadia do barão e a embarcação que cruza o espelho d'água transformam a geografia fluminense em metáfora afetiva, culminando na imagem da Ponte como elo de esperança e paz entre as duas margens.",
+    "Por fim, a narrativa se converte em autoafirmação carnavalesca. A escola assume o protagonismo no palco da avenida, reivindica o orgulho de ser Niterói e encerra em tom de prece e celebração, associando a imagem da cidade ao próprio brilho de seu pavilhão."
+  ],
+  "bastidores": "Carnavalesco: João Victor Araújo. Compositores: Dudu Nobre, Diego Tavares, Zé Glória, Paulo Oliveira, Dílson Marimba e Junior Fragga. Intérprete: José Paulo Ferreira Sierra (Zé Paulo). Direção de bateria: Pablo. Casal de mestre-sala e porta-bandeira: Alessandra Chagas e Marlon Flores. Presidente: Carlos Gustavo Coutinho (Clarão).",
+  "na_avenida": [
+    "A Unidos do Viradouro conquistou o 1º lugar na apuração registrada em 2014, somando 299,9 pontos (em grupo listado com 17 escolas na base oficial consultada) e levando 1 Estandarte de Ouro.",
+    "A escola gabaritou oito dos dez quesitos: Enredo (10,0), Fantasias (10,0), Alegorias (10,0), Samba-Enredo (10,0), Mestre-Sala e Porta-Bandeira (10,0), Evolução (10,0), Harmonia (10,0) e Conjunto (10,0), cedendo apenas décimos em Comissão de Frente (9,93) e Bateria (9,97)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Raízes indígenas e fundação",
+      "resumo": "A saudação tupi, Guaraci e a vitória de Araribóia evocam a origem de Niterói antes do avanço histórico que deu nobreza ao vilarejo."
+    },
+    {
+      "numero": 2,
+      "titulo": "O artista no palco do samba",
+      "resumo": "O refrão do meio desloca o olhar para o presente, colocando o próprio folião da Viradouro como protagonista da arte do samba."
+    },
+    {
+      "numero": 3,
+      "titulo": "A travessia da Guanabara",
+      "resumo": "Contemplação da paisagem, a lembrança da gentileza e a travessia pelas águas culminam na imagem da ponte que une esperança e paz."
+    },
+    {
+      "numero": 4,
+      "titulo": "Orgulho de Niterói",
+      "resumo": "O desfecho reafirma a identidade da cidade e o brilho da escola, encerrando o canto em tom de proteção e euforia."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinada por um time encabeçado por Dudu Nobre e Zé Glória, a obra aposta em frases curtas e diretas, de fácil assimilação pela arquibancada. A abertura exclamativa ('Anauê') cria impacto imediato, enquanto os dois refrões funcionam como polos de comunicação popular: o primeiro afirma a presença da escola ('Pode apostar, sou eu!') e o segundo sintetiza o orgulho territorial em cadência crescente até o verso final ('Canta Viradouro').",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Viradouro 2014",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-do-viradouro/2014/"
+    },
+    {
+      "label": "SAMBARIO — Viradouro",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=viradouro#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2014",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Anauê",
+        "Guaraci raiou no horizonte",
+        "Lá onde a água se esconde",
+        "Índio guerreiro lutou",
+        "Araribóia venceu",
+        "Sopra a brisa do tempo em seu chão",
+        "Trilhos da história, evolução",
+        "Clareou do barão, a ousadia",
+        "Se vilarejo, foi um dia",
+        "Ganhou nobreza em seu brasão"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Tem arte do samba no pé",
+        "Nesse palco o artista quem é?",
+        "Pode apostar, sou eu!",
+        "(sou eu, sou eu)"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Que trago o sorriso no rosto",
+        "Contemplando a natureza",
+        "Divina gentileza floresceu",
+        "Na fé, vai a embarcação",
+        "O sol refletido no mar",
+        "Caminhos que o mestre traçou",
+        "Se curvam ao meu cantar",
+        "Elo do amor não se desfaz",
+        "Ponte que une esperança e paz",
+        "Me leva aos grandes carnavais"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Orgulho de ser Niterói",
+        "Reluz no rio, o meu tesouro",
+        "De braços abertos, olhai por nós",
+        "Canta Viradouro"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vd14-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Anauê",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Saudação indígena",
+      "texto": [
+        "Expressão associada ao imaginário tupi e usada na abertura do samba para evocar a origem indígena da terra niteroiense."
+      ]
+    },
+    {
+      "id": "vd14-2",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Guaraci",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Guaraci, o sol tupi",
+      "texto": [
+        "Na cosmologia tupi-guarani, Guaraci representa o sol e a luz primordial, abrindo o horizonte narrativo da letra."
+      ]
+    },
+    {
+      "id": "vd14-3",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Araribóia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Cacique Araribóia",
+      "texto": [
+        "Líder temiminó aliado dos portugueses na guerra contra franceses e tamoios, tradicionalmente celebrado como fundador de Niterói."
+      ]
+    },
+    {
+      "id": "vd14-4",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "barão",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ousadia do barão",
+      "texto": [
+        "Referência aos impulsos modernizadores ligados a Irineu Evangelista de Sousa, o Barão de Mauá, associado às ferrovias e à navegação na região da baía."
+      ]
+    },
+    {
+      "id": "vd14-5",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Divina gentileza",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Gentileza na travessia",
+      "texto": [
+        "Evocação poética da figura do Profeta Gentileza, personagem urbano intimamente ligado à travessia entre Rio e Niterói."
+      ]
+    },
+    {
+      "id": "vd14-6",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Ponte",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Ponte Rio-Niterói",
+      "texto": [
+        "Símbolo máximo da ligação entre as duas cidades através da Baía de Guanabara, transformado em metáfora de esperança e paz."
+      ]
+    },
+    {
+      "id": "vd14-7",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Niterói",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Identidade niteroiense",
+      "texto": [
+        "Cidade-sede da Unidos do Viradouro, cujo nome em tupi remete às 'águas escondidas', já aludidas no verso 'Lá onde a água se esconde'."
+      ]
+    },
+    {
+      "id": "vd14-8",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "meu tesouro",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Metáfora do pavilhão",
+      "texto": [
+        "A expressão joga com duplo sentido: exalta o valor afetivo da cidade e prepara a rima final com o nome da escola ('Viradouro')."
+      ]
+    }
+  ]
+}

@@ -3,13 +3,13 @@
     "titulo": "Classificação Temática Auditada dos Enredos do Carnaval Carioca (1932–2027)",
     "total_desfiles": 2845,
     "periodo": "1932–2027",
-    "total_dossies_usados": 170,
+    "total_dossies_usados": 257,
     "total_auditados_manual": 120,
     "distribuicao_confianca": {
-      "alta": 1214,
-      "baixa": 1155,
+      "alta": 1225,
+      "baixa": 1137,
       "auditado_manual": 120,
-      "media": 356
+      "media": 363
     },
     "fontes": [
       "data/sambas.json (2.833 desfiles, 1932–2026)",
@@ -42,32 +42,32 @@
           "pct": 1.79
         },
         "Outras Mitologias & Espiritualidades": {
-          "count": 51,
-          "pct": 1.79
+          "count": 52,
+          "pct": 1.83
         },
         "História & Cultura Afro-Brasileira (Laica)": {
           "count": 176,
           "pct": 6.19
         },
         "História do Brasil & Povos Originários": {
-          "count": 137,
-          "pct": 4.82
+          "count": 136,
+          "pct": 4.78
         },
         "Homenagens & Biografias": {
-          "count": 197,
-          "pct": 6.92
+          "count": 198,
+          "pct": 6.96
         },
         "Regiões, Cidades & Países": {
-          "count": 347,
-          "pct": 12.2
+          "count": 345,
+          "pct": 12.13
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 413,
-          "pct": 14.52
+          "count": 421,
+          "pct": 14.8
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 1361,
-          "pct": 47.84
+          "count": 1354,
+          "pct": 47.59
         }
       },
       "camadas": {
@@ -76,24 +76,24 @@
           "pct": 3.94
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 153,
-          "pct": 5.38
+          "count": 156,
+          "pct": 5.48
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 51,
           "pct": 1.79
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
-          "count": 53,
-          "pct": 1.86
+          "count": 58,
+          "pct": 2.04
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 118,
-          "pct": 4.15
+          "count": 123,
+          "pct": 4.32
         },
         "Laico (sem eixo religioso)": {
-          "count": 2358,
-          "pct": 82.88
+          "count": 2345,
+          "pct": 82.43
         }
       },
       "afro_estrito": {
@@ -101,24 +101,24 @@
         "pct": 3.94
       },
       "afro_amplo": {
-        "count": 265,
-        "pct": 9.31
+        "count": 268,
+        "pct": 9.42
       },
       "crista_estrito": {
         "count": 51,
         "pct": 1.79
       },
       "crista_amplo": {
-        "count": 104,
-        "pct": 3.66
+        "count": 109,
+        "pct": 3.83
       },
       "outras_esp": {
-        "count": 118,
-        "pct": 4.15
+        "count": 123,
+        "pct": 4.32
       },
       "laico": {
-        "count": 2358,
-        "pct": 82.88
+        "count": 2345,
+        "pct": 82.43
       }
     },
     "grupo_especial_1932_2027": {
@@ -133,32 +133,32 @@
           "pct": 1.66
         },
         "Outras Mitologias & Espiritualidades": {
-          "count": 21,
-          "pct": 2.32
+          "count": 22,
+          "pct": 2.43
         },
         "História & Cultura Afro-Brasileira (Laica)": {
           "count": 54,
           "pct": 5.97
         },
         "História do Brasil & Povos Originários": {
-          "count": 45,
-          "pct": 4.98
+          "count": 44,
+          "pct": 4.87
         },
         "Homenagens & Biografias": {
-          "count": 81,
-          "pct": 8.96
+          "count": 82,
+          "pct": 9.07
         },
         "Regiões, Cidades & Países": {
-          "count": 113,
-          "pct": 12.5
+          "count": 111,
+          "pct": 12.28
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 134,
-          "pct": 14.82
+          "count": 142,
+          "pct": 15.71
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 410,
-          "pct": 45.35
+          "count": 403,
+          "pct": 44.58
         }
       },
       "camadas": {
@@ -167,24 +167,24 @@
           "pct": 3.43
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 50,
-          "pct": 5.53
+          "count": 53,
+          "pct": 5.86
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 15,
           "pct": 1.66
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
-          "count": 15,
-          "pct": 1.66
+          "count": 20,
+          "pct": 2.21
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 41,
-          "pct": 4.54
+          "count": 46,
+          "pct": 5.09
         },
         "Laico (sem eixo religioso)": {
-          "count": 752,
-          "pct": 83.19
+          "count": 739,
+          "pct": 81.75
         }
       },
       "afro_estrito": {
@@ -192,24 +192,24 @@
         "pct": 3.43
       },
       "afro_amplo": {
-        "count": 81,
-        "pct": 8.96
+        "count": 84,
+        "pct": 9.29
       },
       "crista_estrito": {
         "count": 15,
         "pct": 1.66
       },
       "crista_amplo": {
-        "count": 30,
-        "pct": 3.32
+        "count": 35,
+        "pct": 3.87
       },
       "outras_esp": {
-        "count": 41,
-        "pct": 4.54
+        "count": 46,
+        "pct": 5.09
       },
       "laico": {
-        "count": 752,
-        "pct": 83.19
+        "count": 739,
+        "pct": 81.75
       }
     },
     "grupo_especial_1984_2027": {
@@ -224,32 +224,32 @@
           "pct": 1.37
         },
         "Outras Mitologias & Espiritualidades": {
-          "count": 16,
-          "pct": 2.43
+          "count": 17,
+          "pct": 2.58
         },
         "História & Cultura Afro-Brasileira (Laica)": {
           "count": 39,
           "pct": 5.93
         },
         "História do Brasil & Povos Originários": {
-          "count": 23,
-          "pct": 3.5
+          "count": 22,
+          "pct": 3.34
         },
         "Homenagens & Biografias": {
-          "count": 65,
-          "pct": 9.88
+          "count": 66,
+          "pct": 10.03
         },
         "Regiões, Cidades & Países": {
-          "count": 84,
-          "pct": 12.77
+          "count": 82,
+          "pct": 12.46
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 88,
-          "pct": 13.37
+          "count": 96,
+          "pct": 14.59
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 309,
-          "pct": 46.96
+          "count": 302,
+          "pct": 45.9
         }
       },
       "camadas": {
@@ -258,24 +258,24 @@
           "pct": 3.8
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 46,
-          "pct": 6.99
+          "count": 49,
+          "pct": 7.45
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 9,
           "pct": 1.37
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
-          "count": 12,
-          "pct": 1.82
+          "count": 17,
+          "pct": 2.58
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 33,
-          "pct": 5.02
+          "count": 38,
+          "pct": 5.78
         },
         "Laico (sem eixo religioso)": {
-          "count": 533,
-          "pct": 81.0
+          "count": 520,
+          "pct": 79.03
         }
       },
       "afro_estrito": {
@@ -283,24 +283,24 @@
         "pct": 3.8
       },
       "afro_amplo": {
-        "count": 71,
-        "pct": 10.79
+        "count": 74,
+        "pct": 11.25
       },
       "crista_estrito": {
         "count": 9,
         "pct": 1.37
       },
       "crista_amplo": {
-        "count": 21,
-        "pct": 3.19
+        "count": 26,
+        "pct": 3.95
       },
       "outras_esp": {
-        "count": 33,
-        "pct": 5.02
+        "count": 38,
+        "pct": 5.78
       },
       "laico": {
-        "count": 533,
-        "pct": 81.0
+        "count": 520,
+        "pct": 79.03
       }
     },
     "grupo_especial_2015_2027": {
@@ -319,28 +319,28 @@
           "pct": 1.72
         },
         "História & Cultura Afro-Brasileira (Laica)": {
-          "count": 16,
-          "pct": 9.2
+          "count": 17,
+          "pct": 9.77
         },
         "História do Brasil & Povos Originários": {
           "count": 8,
           "pct": 4.6
         },
         "Homenagens & Biografias": {
-          "count": 32,
-          "pct": 18.39
+          "count": 33,
+          "pct": 18.97
         },
         "Regiões, Cidades & Países": {
           "count": 19,
           "pct": 10.92
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 25,
-          "pct": 14.37
+          "count": 26,
+          "pct": 14.94
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 45,
-          "pct": 25.86
+          "count": 42,
+          "pct": 24.14
         }
       },
       "camadas": {
@@ -349,24 +349,24 @@
           "pct": 12.07
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 24,
-          "pct": 13.79
+          "count": 25,
+          "pct": 14.37
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 5,
           "pct": 2.87
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
-          "count": 6,
-          "pct": 3.45
+          "count": 8,
+          "pct": 4.6
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 9,
-          "pct": 5.17
+          "count": 10,
+          "pct": 5.75
         },
         "Laico (sem eixo religioso)": {
-          "count": 109,
-          "pct": 62.64
+          "count": 105,
+          "pct": 60.34
         }
       },
       "afro_estrito": {
@@ -374,24 +374,24 @@
         "pct": 12.07
       },
       "afro_amplo": {
-        "count": 45,
-        "pct": 25.86
+        "count": 46,
+        "pct": 26.44
       },
       "crista_estrito": {
         "count": 5,
         "pct": 2.87
       },
       "crista_amplo": {
-        "count": 11,
-        "pct": 6.32
+        "count": 13,
+        "pct": 7.47
       },
       "outras_esp": {
-        "count": 9,
-        "pct": 5.17
+        "count": 10,
+        "pct": 5.75
       },
       "laico": {
-        "count": 109,
-        "pct": 62.64
+        "count": 105,
+        "pct": 60.34
       }
     },
     "grupo_especial_2020_2027": {
@@ -1318,32 +1318,32 @@
           "pct": 1.78
         },
         "Outras Mitologias & Espiritualidades": {
-          "count": 17,
-          "pct": 2.33
+          "count": 18,
+          "pct": 2.47
         },
         "História & Cultura Afro-Brasileira (Laica)": {
           "count": 51,
           "pct": 6.99
         },
         "História do Brasil & Povos Originários": {
-          "count": 14,
-          "pct": 1.92
+          "count": 13,
+          "pct": 1.78
         },
         "Homenagens & Biografias": {
-          "count": 38,
-          "pct": 5.21
+          "count": 39,
+          "pct": 5.34
         },
         "Regiões, Cidades & Países": {
-          "count": 88,
-          "pct": 12.05
+          "count": 86,
+          "pct": 11.78
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 110,
-          "pct": 15.07
+          "count": 118,
+          "pct": 16.16
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 373,
-          "pct": 51.1
+          "count": 366,
+          "pct": 50.14
         }
       },
       "camadas": {
@@ -1352,24 +1352,24 @@
           "pct": 3.56
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 51,
-          "pct": 6.99
+          "count": 54,
+          "pct": 7.4
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 13,
           "pct": 1.78
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
-          "count": 16,
-          "pct": 2.19
+          "count": 21,
+          "pct": 2.88
         },
         "Outras espiritualidades / Mitologias": {
-          "count": 46,
-          "pct": 6.3
+          "count": 51,
+          "pct": 6.99
         },
         "Laico (sem eixo religioso)": {
-          "count": 578,
-          "pct": 79.18
+          "count": 565,
+          "pct": 77.4
         }
       },
       "afro_estrito": {
@@ -1377,24 +1377,24 @@
         "pct": 3.56
       },
       "afro_amplo": {
-        "count": 77,
-        "pct": 10.55
+        "count": 80,
+        "pct": 10.96
       },
       "crista_estrito": {
         "count": 13,
         "pct": 1.78
       },
       "crista_amplo": {
-        "count": 29,
-        "pct": 3.97
+        "count": 34,
+        "pct": 4.66
       },
       "outras_esp": {
-        "count": 46,
-        "pct": 6.3
+        "count": 51,
+        "pct": 6.99
       },
       "laico": {
-        "count": 578,
-        "pct": 79.18
+        "count": 565,
+        "pct": 77.4
       }
     },
     "2020s": {
@@ -2230,32 +2230,32 @@
           "pct": 1.45
         },
         "Outras Mitologias & Espiritualidades": {
-          "count": 2,
-          "pct": 1.45
+          "count": 3,
+          "pct": 2.17
         },
         "História & Cultura Afro-Brasileira (Laica)": {
           "count": 6,
           "pct": 4.35
         },
         "História do Brasil & Povos Originários": {
-          "count": 4,
-          "pct": 2.9
+          "count": 3,
+          "pct": 2.17
         },
         "Homenagens & Biografias": {
-          "count": 14,
-          "pct": 10.14
+          "count": 15,
+          "pct": 10.87
         },
         "Regiões, Cidades & Países": {
-          "count": 27,
-          "pct": 19.57
+          "count": 25,
+          "pct": 18.12
         },
         "Arte, Literatura, Folclore & Carnaval": {
-          "count": 23,
-          "pct": 16.67
+          "count": 31,
+          "pct": 22.46
         },
         "Sociedade, Ciência, Cotidiano & Fantasia": {
-          "count": 57,
-          "pct": 41.3
+          "count": 50,
+          "pct": 36.23
         }
       },
       "camadas": {
@@ -2264,24 +2264,24 @@
           "pct": 2.17
         },
         "Afro-brasileira (elemento secundário / sincretismo)": {
-          "count": 10,
-          "pct": 7.25
+          "count": 13,
+          "pct": 9.42
         },
         "Cristã / Católica / Bíblica (central)": {
           "count": 2,
           "pct": 1.45
         },
         "Cristã / Católica / Bíblica (elemento secundário)": {
-          "count": 3,
-          "pct": 2.17
-        },
-        "Outras espiritualidades / Mitologias": {
           "count": 8,
           "pct": 5.8
         },
+        "Outras espiritualidades / Mitologias": {
+          "count": 13,
+          "pct": 9.42
+        },
         "Laico (sem eixo religioso)": {
-          "count": 112,
-          "pct": 81.16
+          "count": 99,
+          "pct": 71.74
         }
       },
       "afro_estrito": {
@@ -2289,24 +2289,24 @@
         "pct": 2.17
       },
       "afro_amplo": {
-        "count": 13,
-        "pct": 9.42
+        "count": 16,
+        "pct": 11.59
       },
       "crista_estrito": {
         "count": 2,
         "pct": 1.45
       },
       "crista_amplo": {
-        "count": 5,
-        "pct": 3.62
+        "count": 10,
+        "pct": 7.25
       },
       "outras_esp": {
-        "count": 8,
-        "pct": 5.8
+        "count": 13,
+        "pct": 9.42
       },
       "laico": {
-        "count": 112,
-        "pct": 81.16
+        "count": 99,
+        "pct": 71.74
       }
     },
     "2020s": {
@@ -2415,46 +2415,46 @@
       "taxa_campea_pct": 0.0
     },
     "Outras Mitologias & Espiritualidades": {
-      "desfiles": 16,
+      "desfiles": 17,
       "campeas": 1,
-      "podios": 5,
-      "taxa_campea_pct": 6.25
+      "podios": 6,
+      "taxa_campea_pct": 5.88
     },
     "História & Cultura Afro-Brasileira (Laica)": {
       "desfiles": 37,
       "campeas": 4,
-      "podios": 12,
+      "podios": 11,
       "taxa_campea_pct": 10.81
     },
     "História do Brasil & Povos Originários": {
-      "desfiles": 23,
+      "desfiles": 22,
       "campeas": 4,
       "podios": 5,
-      "taxa_campea_pct": 17.39
+      "taxa_campea_pct": 18.18
     },
     "Homenagens & Biografias": {
-      "desfiles": 61,
+      "desfiles": 62,
       "campeas": 9,
       "podios": 15,
-      "taxa_campea_pct": 14.75
+      "taxa_campea_pct": 14.52
     },
     "Regiões, Cidades & Países": {
-      "desfiles": 84,
-      "campeas": 12,
+      "desfiles": 82,
+      "campeas": 13,
       "podios": 26,
-      "taxa_campea_pct": 14.29
+      "taxa_campea_pct": 15.85
     },
     "Arte, Literatura, Folclore & Carnaval": {
-      "desfiles": 86,
+      "desfiles": 94,
       "campeas": 7,
-      "podios": 18,
-      "taxa_campea_pct": 8.14
+      "podios": 20,
+      "taxa_campea_pct": 7.45
     },
     "Sociedade, Ciência, Cotidiano & Fantasia": {
-      "desfiles": 308,
-      "campeas": 18,
-      "podios": 66,
-      "taxa_campea_pct": 5.84
+      "desfiles": 301,
+      "campeas": 17,
+      "podios": 64,
+      "taxa_campea_pct": 5.65
     }
   },
   "desempenho_ge_2015_2026": {
@@ -2477,10 +2477,10 @@
       "taxa_campea_pct": 0.0
     },
     "História & Cultura Afro-Brasileira (Laica)": {
-      "desfiles": 14,
+      "desfiles": 15,
       "campeas": 2,
       "podios": 5,
-      "taxa_campea_pct": 14.29
+      "taxa_campea_pct": 13.33
     },
     "História do Brasil & Povos Originários": {
       "desfiles": 8,
@@ -2489,28 +2489,28 @@
       "taxa_campea_pct": 12.5
     },
     "Homenagens & Biografias": {
-      "desfiles": 28,
+      "desfiles": 29,
       "campeas": 4,
       "podios": 7,
-      "taxa_campea_pct": 14.29
+      "taxa_campea_pct": 13.79
     },
     "Regiões, Cidades & Países": {
       "desfiles": 19,
-      "campeas": 1,
-      "podios": 4,
-      "taxa_campea_pct": 5.26
+      "campeas": 2,
+      "podios": 5,
+      "taxa_campea_pct": 10.53
     },
     "Arte, Literatura, Folclore & Carnaval": {
-      "desfiles": 23,
+      "desfiles": 24,
       "campeas": 1,
       "podios": 4,
-      "taxa_campea_pct": 4.35
+      "taxa_campea_pct": 4.17
     },
     "Sociedade, Ciência, Cotidiano & Fantasia": {
-      "desfiles": 44,
-      "campeas": 5,
-      "podios": 12,
-      "taxa_campea_pct": 11.36
+      "desfiles": 41,
+      "campeas": 4,
+      "podios": 11,
+      "taxa_campea_pct": 9.76
     }
   },
   "desempenho_ge_2020_2026": {
@@ -2577,16 +2577,16 @@
       "Cristã / Católica / Bíblica (central)": 51
     },
     "Outras Mitologias & Espiritualidades": {
-      "Outras espiritualidades / Mitologias": 51
+      "Outras espiritualidades / Mitologias": 52
     },
     "História & Cultura Afro-Brasileira (Laica)": {
-      "Laico (sem eixo religioso)": 133,
-      "Afro-brasileira (elemento secundário / sincretismo)": 39,
+      "Laico (sem eixo religioso)": 132,
+      "Afro-brasileira (elemento secundário / sincretismo)": 40,
       "Outras espiritualidades / Mitologias": 3,
       "Cristã / Católica / Bíblica (elemento secundário)": 1
     },
     "História do Brasil & Povos Originários": {
-      "Laico (sem eixo religioso)": 132,
+      "Laico (sem eixo religioso)": 131,
       "Outras espiritualidades / Mitologias": 2,
       "Afro-brasileira (elemento secundário / sincretismo)": 2,
       "Cristã / Católica / Bíblica (elemento secundário)": 1
@@ -2594,26 +2594,26 @@
     "Homenagens & Biografias": {
       "Laico (sem eixo religioso)": 173,
       "Cristã / Católica / Bíblica (elemento secundário)": 6,
-      "Afro-brasileira (elemento secundário / sincretismo)": 13,
+      "Afro-brasileira (elemento secundário / sincretismo)": 14,
       "Outras espiritualidades / Mitologias": 5
     },
     "Regiões, Cidades & Países": {
-      "Laico (sem eixo religioso)": 299,
+      "Laico (sem eixo religioso)": 295,
       "Afro-brasileira (elemento secundário / sincretismo)": 19,
-      "Cristã / Católica / Bíblica (elemento secundário)": 14,
+      "Cristã / Católica / Bíblica (elemento secundário)": 16,
       "Outras espiritualidades / Mitologias": 15
     },
     "Arte, Literatura, Folclore & Carnaval": {
-      "Laico (sem eixo religioso)": 369,
+      "Laico (sem eixo religioso)": 376,
       "Afro-brasileira (elemento secundário / sincretismo)": 15,
       "Outras espiritualidades / Mitologias": 15,
-      "Cristã / Católica / Bíblica (elemento secundário)": 14
+      "Cristã / Católica / Bíblica (elemento secundário)": 15
     },
     "Sociedade, Ciência, Cotidiano & Fantasia": {
-      "Laico (sem eixo religioso)": 1252,
-      "Cristã / Católica / Bíblica (elemento secundário)": 17,
-      "Outras espiritualidades / Mitologias": 27,
-      "Afro-brasileira (elemento secundário / sincretismo)": 65
+      "Laico (sem eixo religioso)": 1238,
+      "Cristã / Católica / Bíblica (elemento secundário)": 19,
+      "Outras espiritualidades / Mitologias": 31,
+      "Afro-brasileira (elemento secundário / sincretismo)": 66
     }
   },
   "cruzamento_ge_1984_2027": {
@@ -2624,39 +2624,39 @@
       "Cristã / Católica / Bíblica (central)": 9
     },
     "Outras Mitologias & Espiritualidades": {
-      "Outras espiritualidades / Mitologias": 16
+      "Outras espiritualidades / Mitologias": 17
     },
     "História & Cultura Afro-Brasileira (Laica)": {
-      "Laico (sem eixo religioso)": 24,
-      "Afro-brasileira (elemento secundário / sincretismo)": 15
+      "Laico (sem eixo religioso)": 23,
+      "Afro-brasileira (elemento secundário / sincretismo)": 16
     },
     "História do Brasil & Povos Originários": {
-      "Laico (sem eixo religioso)": 22,
+      "Laico (sem eixo religioso)": 21,
       "Outras espiritualidades / Mitologias": 1
     },
     "Homenagens & Biografias": {
       "Laico (sem eixo religioso)": 51,
-      "Afro-brasileira (elemento secundário / sincretismo)": 10,
+      "Afro-brasileira (elemento secundário / sincretismo)": 11,
       "Outras espiritualidades / Mitologias": 3,
       "Cristã / Católica / Bíblica (elemento secundário)": 1
     },
     "Regiões, Cidades & Países": {
-      "Laico (sem eixo religioso)": 71,
+      "Laico (sem eixo religioso)": 67,
       "Afro-brasileira (elemento secundário / sincretismo)": 6,
-      "Cristã / Católica / Bíblica (elemento secundário)": 2,
+      "Cristã / Católica / Bíblica (elemento secundário)": 4,
       "Outras espiritualidades / Mitologias": 5
     },
     "Arte, Literatura, Folclore & Carnaval": {
-      "Laico (sem eixo religioso)": 74,
+      "Laico (sem eixo religioso)": 81,
       "Afro-brasileira (elemento secundário / sincretismo)": 5,
       "Outras espiritualidades / Mitologias": 4,
-      "Cristã / Católica / Bíblica (elemento secundário)": 5
+      "Cristã / Católica / Bíblica (elemento secundário)": 6
     },
     "Sociedade, Ciência, Cotidiano & Fantasia": {
-      "Laico (sem eixo religioso)": 291,
-      "Cristã / Católica / Bíblica (elemento secundário)": 4,
-      "Afro-brasileira (elemento secundário / sincretismo)": 10,
-      "Outras espiritualidades / Mitologias": 4
+      "Laico (sem eixo religioso)": 277,
+      "Cristã / Católica / Bíblica (elemento secundário)": 6,
+      "Afro-brasileira (elemento secundário / sincretismo)": 11,
+      "Outras espiritualidades / Mitologias": 8
     }
   },
   "enredos": [
@@ -34121,11 +34121,11 @@
       "posicao": 2,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: apoteose"
+      "justificativa": "título: apoteose | dossiê: avenida, carnaval, desfile"
     },
     {
       "id": "academicos-do-salgueiro-2010",
@@ -34138,11 +34138,11 @@
       "posicao": 5,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, crianca, esperanca, fantasia"
+      "confianca": "media",
+      "justificativa": "dossiê: carnaval, harmonia, imprensa"
     },
     {
       "id": "beija-flor-de-nilopolis-2010",
@@ -34155,7 +34155,7 @@
       "posicao": 3,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "auditado_manual",
@@ -34172,11 +34172,11 @@
       "posicao": 6,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "título: mangueira"
+      "confianca": "alta",
+      "justificativa": "título: musica | dossiê: avenida, costura, desfile"
     },
     {
       "id": "imperatriz-leopoldinense-2010",
@@ -34189,7 +34189,7 @@
       "posicao": 8,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Outras Mitologias & Espiritualidades",
       "camada_religiosa": "Outras espiritualidades / Mitologias",
       "confianca": "auditado_manual",
@@ -34206,11 +34206,11 @@
       "posicao": 7,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
       "confianca": "alta",
-      "justificativa": "título: loucura"
+      "justificativa": "título: loucura | dossiê: escola, felicidade, jardim"
     },
     {
       "id": "paraiso-do-tuiuti-2010",
@@ -34223,11 +34223,11 @@
       "posicao": 12,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: pierrot"
+      "justificativa": "título: pierrot | dossiê: arlequim, bailes, bateria"
     },
     {
       "id": "portela-2010",
@@ -34240,11 +34240,11 @@
       "posicao": 9,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: liberdade, paz"
+      "justificativa": "título: liberdade, paz | dossiê: aguia, dia, digital"
     },
     {
       "id": "unidos-da-tijuca-2010",
@@ -34274,7 +34274,7 @@
       "posicao": 4,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "auditado_manual",
@@ -34291,11 +34291,11 @@
       "posicao": 10,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: samba"
+      "justificativa": "título: samba | dossiê: avenida, bateria, moda"
     },
     {
       "id": "unidos-do-viradouro-2010",
@@ -34308,7 +34308,7 @@
       "posicao": 12,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "auditado_manual",
@@ -34325,11 +34325,11 @@
       "posicao": 11,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "has_dossier": true,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "título: dom quixote"
+      "confianca": "alta",
+      "justificativa": "título: sonhos | dossiê: amor, cores, escola"
     },
     {
       "id": "academicos-do-sossego-2010",
@@ -35226,11 +35226,11 @@
       "posicao": null,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Outras espiritualidades / Mitologias",
-      "confianca": "baixa",
-      "justificativa": "título: conto"
+      "confianca": "alta",
+      "justificativa": "título: conto | dossiê: conto, contos, desfile"
     },
     {
       "id": "academicos-do-salgueiro-2011",
@@ -35243,11 +35243,11 @@
       "posicao": 5,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: salgueiro"
+      "confianca": "baixa",
+      "justificativa": "título: salgueiro | dossiê: cinelandia, salgueiro, rio de janeiro"
     },
     {
       "id": "beija-flor-de-nilopolis-2011",
@@ -35277,11 +35277,11 @@
       "posicao": 3,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: mangueira"
+      "confianca": "media",
+      "justificativa": "dossiê: cavaquinho, poeta, samba"
     },
     {
       "id": "imperatriz-leopoldinense-2011",
@@ -35294,11 +35294,11 @@
       "posicao": 6,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Outras espiritualidades / Mitologias",
       "confianca": "alta",
-      "justificativa": "título: saude"
+      "justificativa": "título: saude | dossiê: cura, escola, esperanca"
     },
     {
       "id": "mocidade-independente-de-padre-miguel-2011",
@@ -35311,11 +35311,11 @@
       "posicao": 7,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: norte, roma, sul, padre miguel"
+      "confianca": "media",
+      "justificativa": "dossiê: egito, norte, roma"
     },
     {
       "id": "paraiso-do-tuiuti-2011",
@@ -35328,11 +35328,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: caetano veloso"
+      "confianca": "alta",
+      "justificativa": "título: caetano veloso | dossiê: gandhi, homenagem, caetano veloso"
     },
     {
       "id": "portela-2011",
@@ -35345,11 +35345,11 @@
       "posicao": null,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: cor, mar"
+      "justificativa": "título: cor, mar | dossiê: aguas, aguia, aventura"
     },
     {
       "id": "sao-clemente-2011",
@@ -35362,11 +35362,11 @@
       "posicao": 9,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: natureza"
+      "justificativa": "título: natureza | dossiê: amor, ecologico, natureza"
     },
     {
       "id": "unidos-da-tijuca-2011",
@@ -35379,11 +35379,11 @@
       "posicao": 2,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: noite"
+      "justificativa": "título: noite | dossiê: ilusao, medo, noite"
     },
     {
       "id": "unidos-de-vila-isabel-2011",
@@ -35396,11 +35396,11 @@
       "posicao": 4,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Outras Mitologias & Espiritualidades",
       "camada_religiosa": "Outras espiritualidades / Mitologias",
       "confianca": "alta",
-      "justificativa": "título: mitos"
+      "justificativa": "título: mitos | dossiê: hindu, mito, mitos"
     },
     {
       "id": "unidos-do-porto-da-pedra-2011",
@@ -35413,11 +35413,11 @@
       "posicao": 8,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Outras espiritualidades / Mitologias",
       "confianca": "alta",
-      "justificativa": "título: sonhar, sonho"
+      "justificativa": "título: sonhar, sonho | dossiê: cores, ilusao, imaginacao"
     },
     {
       "id": "unidos-do-viradouro-2011",
@@ -35430,11 +35430,11 @@
       "posicao": 2,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, comunicacao, espaco, esperanca"
+      "confianca": "media",
+      "justificativa": "dossiê: arte, bateria, samba"
     },
     {
       "id": "uniao-da-ilha-do-governador-2011",
@@ -35447,11 +35447,11 @@
       "posicao": null,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: aguas, alegria, animais, arvore"
+      "confianca": "media",
+      "justificativa": "dossiê: alegria, animais, escola"
     },
     {
       "id": "boemios-de-inhauma-2011",
@@ -36535,11 +36535,11 @@
       "posicao": 5,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: amor, dia, esperanca, felicidade"
+      "justificativa": "dossiê: arte, carnaval, desfile"
     },
     {
       "id": "academicos-do-salgueiro-2012",
@@ -36569,11 +36569,11 @@
       "posicao": 4,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
       "confianca": "alta",
-      "justificativa": "título: maranhao, sao luis"
+      "justificativa": "título: maranhao, sao luis | dossiê: maranhao, nilopolis, para"
     },
     {
       "id": "estacao-primeira-de-mangueira-2012",
@@ -36586,11 +36586,11 @@
       "posicao": 7,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "História do Brasil & Povos Originários",
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "título: cacique"
+      "confianca": "alta",
+      "justificativa": "título: mangueira | dossiê: carioca, mangueira, para"
     },
     {
       "id": "imperatriz-leopoldinense-2012",
@@ -36603,11 +36603,11 @@
       "posicao": 10,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
       "confianca": "alta",
-      "justificativa": "título: jorge amado"
+      "justificativa": "título: jorge amado | dossiê: centenario de, max lopes, jorge amado"
     },
     {
       "id": "mocidade-independente-de-padre-miguel-2012",
@@ -36620,11 +36620,11 @@
       "posicao": 9,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "has_dossier": true,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "título: tela"
+      "confianca": "media",
+      "justificativa": "dossiê: cor, criancas, paz"
     },
     {
       "id": "paraiso-do-tuiuti-2012",
@@ -36637,11 +36637,11 @@
       "posicao": 9,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Homenagens & Biografias",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
       "confianca": "alta",
-      "justificativa": "título: clara nunes"
+      "justificativa": "título: clara nunes | dossiê: homenagem, clara nunes"
     },
     {
       "id": "portela-2012",
@@ -36671,11 +36671,11 @@
       "posicao": 13,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: alegria"
+      "confianca": "alta",
+      "justificativa": "título: alegria | dossiê: cor, cores, esperanca"
     },
     {
       "id": "sao-clemente-2012",
@@ -36688,11 +36688,11 @@
       "posicao": 11,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: musical, sapucai"
+      "justificativa": "título: musical, sapucai | dossiê: desfile, mascaras, musical"
     },
     {
       "id": "unidos-da-tijuca-2012",
@@ -36722,11 +36722,11 @@
       "posicao": 3,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: africano, capoeira, escravidao, jongo"
+      "confianca": "media",
+      "justificativa": "dossiê: carioca, rio de janeiro, vila isabel"
     },
     {
       "id": "unidos-do-porto-da-pedra-2012",
@@ -36739,11 +36739,11 @@
       "posicao": 12,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, cores, dia, doce"
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
+      "camada_religiosa": "Outras espiritualidades / Mitologias",
+      "confianca": "media",
+      "justificativa": "dossiê: para, porto, sao goncalo"
     },
     {
       "id": "unidos-do-viradouro-2012",
@@ -36756,11 +36756,11 @@
       "posicao": 5,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: amor, cores, fantasia, ilusao"
+      "justificativa": "dossiê: bateria, cinema, harmonia"
     },
     {
       "id": "uniao-da-ilha-do-governador-2012",
@@ -36773,11 +36773,11 @@
       "posicao": 8,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: londres"
+      "confianca": "baixa",
+      "justificativa": "título: londres | dossiê: brasilidade, carioca, londres"
     },
     {
       "id": "canarios-das-laranjeiras-2012",
@@ -37776,11 +37776,11 @@
       "posicao": 6,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: ouro"
+      "confianca": "alta",
+      "justificativa": "título: ouro | dossiê: cidadania, mar, natureza"
     },
     {
       "id": "academicos-do-salgueiro-2013",
@@ -37793,11 +37793,11 @@
       "posicao": 5,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "baixa",
-      "justificativa": "letra: noite, orgulho, paixao, som"
+      "justificativa": "dossiê: escola, ouro"
     },
     {
       "id": "beija-flor-de-nilopolis-2013",
@@ -37810,11 +37810,11 @@
       "posicao": 2,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Outras espiritualidades / Mitologias",
       "confianca": "alta",
-      "justificativa": "título: cavalo"
+      "justificativa": "título: cavalo | dossiê: cafe, cavalo, ouro"
     },
     {
       "id": "estacao-primeira-de-mangueira-2013",
@@ -37827,7 +37827,7 @@
       "posicao": 8,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "auditado_manual",
@@ -37844,11 +37844,11 @@
       "posicao": 4,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: fantasia"
+      "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
+      "confianca": "alta",
+      "justificativa": "título: fantasia | dossiê: culinaria, fantasia, floresta"
     },
     {
       "id": "inocentes-de-belford-roxo-2013",
@@ -37861,11 +37861,11 @@
       "posicao": 12,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: coreia, sul"
+      "justificativa": "título: coreia, sul | dossiê: coreia, paulistano, porto"
     },
     {
       "id": "mocidade-independente-de-padre-miguel-2013",
@@ -37878,11 +37878,11 @@
       "posicao": 11,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: rock, samba"
+      "justificativa": "título: rock, samba | dossiê: apoteose, musical, pandeiro"
     },
     {
       "id": "paraiso-do-tuiuti-2013",
@@ -37895,11 +37895,11 @@
       "posicao": 13,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: ao mestre"
+      "justificativa": "título: ao mestre | dossiê: homenagem, trajetoria, ao mestre"
     },
     {
       "id": "portela-2013",
@@ -37912,11 +37912,11 @@
       "posicao": 7,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
+      "has_dossier": true,
+      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: madureira"
+      "confianca": "media",
+      "justificativa": "dossiê: amor, espaco, ferrovia"
     },
     {
       "id": "sao-clemente-2013",
@@ -37929,11 +37929,11 @@
       "posicao": 10,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, doce, espelho, orgulho"
+      "confianca": "media",
+      "justificativa": "dossiê: desfile, gabriela, opera"
     },
     {
       "id": "unidos-da-tijuca-2013",
@@ -37946,11 +37946,11 @@
       "posicao": 3,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
+      "has_dossier": true,
+      "tema_principal": "Outras Mitologias & Espiritualidades",
       "camada_religiosa": "Outras espiritualidades / Mitologias",
-      "confianca": "baixa",
-      "justificativa": "título: alemanha"
+      "confianca": "media",
+      "justificativa": "título: thor | dossiê: fadas, mitologia, odin"
     },
     {
       "id": "unidos-de-vila-isabel-2013",
@@ -37980,11 +37980,11 @@
       "posicao": 2,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
-      "confianca": "baixa",
-      "justificativa": "título: para"
+      "confianca": "alta",
+      "justificativa": "título: para | dossiê: carioca, para, salgueiro"
     },
     {
       "id": "uniao-da-ilha-do-governador-2013",
@@ -37997,11 +37997,11 @@
       "posicao": 9,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
       "confianca": "alta",
-      "justificativa": "título: carnaval, poesia"
+      "justificativa": "título: carnaval, poesia | dossiê: carnaval, musical, poesia"
     },
     {
       "id": "academicos-da-rocinha-2013",
@@ -38949,11 +38949,11 @@
       "posicao": 6,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: mar"
+      "confianca": "alta",
+      "justificativa": "título: mar | dossiê: cor, fauna, flora"
     },
     {
       "id": "academicos-do-salgueiro-2014",
@@ -38966,7 +38966,7 @@
       "posicao": 2,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Outras espiritualidades / Mitologias",
       "confianca": "auditado_manual",
@@ -38983,7 +38983,7 @@
       "posicao": 7,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "auditado_manual",
@@ -39000,11 +39000,11 @@
       "posicao": 8,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: mangueira"
+      "confianca": "alta",
+      "justificativa": "título: samba | dossiê: avenida, costura, fogueira"
     },
     {
       "id": "imperatriz-leopoldinense-2014",
@@ -39017,7 +39017,7 @@
       "posicao": 5,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "auditado_manual",
@@ -39034,11 +39034,11 @@
       "posicao": 12,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: comunicacao, cura, esperanca, inclusao"
+      "confianca": "media",
+      "justificativa": "dossiê: comunicacao, cura, formiga"
     },
     {
       "id": "mocidade-independente-de-padre-miguel-2014",
@@ -39051,11 +39051,11 @@
       "posicao": 9,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: alegria, amor, dia, espaco"
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
+      "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
+      "confianca": "media",
+      "justificativa": "dossiê: arte, avenida, baiao"
     },
     {
       "id": "paraiso-do-tuiuti-2014",
@@ -39068,11 +39068,11 @@
       "posicao": 8,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
       "confianca": "alta",
-      "justificativa": "título: kizomba"
+      "justificativa": "título: kizomba | dossiê: abolicao, caxambu, jongo"
     },
     {
       "id": "portela-2014",
@@ -39102,11 +39102,11 @@
       "posicao": 11,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, esperanca, felicidade, fome"
+      "confianca": "media",
+      "justificativa": "dossiê: justica, paixao, solidariedade"
     },
     {
       "id": "unidos-da-tijuca-2014",
@@ -39136,11 +39136,11 @@
       "posicao": 10,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: doce, espelho, floresta, luz"
+      "confianca": "media",
+      "justificativa": "dossiê: diversidade, espaco, esperanca"
     },
     {
       "id": "unidos-do-viradouro-2014",
@@ -39153,11 +39153,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: para"
+      "confianca": "alta",
+      "justificativa": "título: para | dossiê: guanabara, niteroi, para"
     },
     {
       "id": "uniao-da-ilha-do-governador-2014",
@@ -39170,11 +39170,11 @@
       "posicao": 4,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: brincadeira, brinquedo"
+      "justificativa": "título: brincadeira, brinquedo | dossiê: brincadeira, brinquedos, infancia"
     },
     {
       "id": "academicos-da-rocinha-2014",
@@ -39833,11 +39833,11 @@
       "posicao": 3,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: baralho"
+      "justificativa": "título: baralho | dossiê: baralho, escola, jogo"
     },
     {
       "id": "academicos-do-salgueiro-2015",
@@ -39850,11 +39850,11 @@
       "posicao": 2,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: sapucai"
+      "confianca": "alta",
+      "justificativa": "título: sapucai | dossiê: musical, sapucai, marques de sapucai"
     },
     {
       "id": "beija-flor-de-nilopolis-2015",
@@ -39884,11 +39884,11 @@
       "posicao": 10,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: mulher"
+      "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
+      "confianca": "alta",
+      "justificativa": "título: mulher | dossiê: escola, esperanca, feminino"
     },
     {
       "id": "imperatriz-leopoldinense-2015",
@@ -39901,7 +39901,7 @@
       "posicao": 6,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
       "camada_religiosa": "Afro-brasileira (elemento secundário / sincretismo)",
       "confianca": "auditado_manual",
@@ -39918,11 +39918,11 @@
       "posicao": 7,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: dia"
+      "justificativa": "título: dia | dossiê: alegria, dia, fantasia"
     },
     {
       "id": "paraiso-do-tuiuti-2015",
@@ -39935,11 +39935,11 @@
       "posicao": 5,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "História do Brasil & Povos Originários",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: curumim"
+      "confianca": "baixa",
+      "justificativa": "título: curumim | dossiê: curumim"
     },
     {
       "id": "portela-2015",
@@ -39952,11 +39952,11 @@
       "posicao": 5,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: carioca, guanabara, ipanema, lapa"
+      "confianca": "media",
+      "justificativa": "dossiê: guanabara, ipanema, lapa"
     },
     {
       "id": "sao-clemente-2015",
@@ -39969,11 +39969,11 @@
       "posicao": 8,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: medo"
+      "confianca": "media",
+      "justificativa": "dossiê: avenida, carnaval, carnavalesco"
     },
     {
       "id": "unidos-da-tijuca-2015",
@@ -39986,11 +39986,11 @@
       "posicao": 4,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "media",
-      "justificativa": "título: tempo"
+      "confianca": "alta",
+      "justificativa": "título: tempo | dossiê: cao, fantasias, imaginacao"
     },
     {
       "id": "unidos-de-vila-isabel-2015",
@@ -40003,11 +40003,11 @@
       "posicao": 11,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Regiões, Cidades & Países",
+      "has_dossier": true,
+      "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: vila isabel"
+      "justificativa": "título: noel | dossiê: noel, noel rosa, max lopes"
     },
     {
       "id": "unidos-do-viradouro-2015",
@@ -40020,11 +40020,11 @@
       "posicao": 12,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
+      "has_dossier": true,
+      "tema_principal": "História & Cultura Afro-Brasileira (Laica)",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "alta",
-      "justificativa": "título: dia"
+      "confianca": "baixa",
+      "justificativa": "dossiê: africana, diaspora, afro brasileira"
     },
     {
       "id": "uniao-da-ilha-do-governador-2015",
@@ -40037,11 +40037,11 @@
       "posicao": 9,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: amor, cor, espelho, ilusao"
+      "confianca": "media",
+      "justificativa": "dossiê: amor, critica, natureza"
     },
     {
       "id": "academicos-de-santa-cruz-2015",
@@ -40989,7 +40989,7 @@
       "posicao": 7,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "auditado_manual",
@@ -41006,11 +41006,11 @@
       "posicao": 4,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: opera"
+      "justificativa": "título: opera | dossiê: avenida, opera, palco"
     },
     {
       "id": "beija-flor-de-nilopolis-2016",
@@ -41023,11 +41023,11 @@
       "posicao": 5,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Arte, Literatura, Folclore & Carnaval",
       "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
       "confianca": "alta",
-      "justificativa": "título: poeta, sapucai, marques de sapucai"
+      "justificativa": "título: poeta, sapucai, marques de sapucai | dossiê: poeta, samba, sapucai"
     },
     {
       "id": "estacao-primeira-de-mangueira-2016",
@@ -41057,7 +41057,7 @@
       "posicao": 12,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Religiosidade Cristã, Bíblica & Fé Popular",
       "camada_religiosa": "Cristã / Católica / Bíblica (central)",
       "confianca": "auditado_manual",
@@ -41074,7 +41074,7 @@
       "posicao": 6,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "auditado_manual",
@@ -41091,11 +41091,11 @@
       "posicao": 10,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: padre miguel"
+      "justificativa": "título: padre miguel | dossiê: para, ramos, padre miguel"
     },
     {
       "id": "paraiso-do-tuiuti-2016",
@@ -41108,11 +41108,11 @@
       "posicao": 1,
       "is_campea": true,
       "is_podio": true,
-      "has_dossier": false,
-      "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: agua, escola, feira, imaginacao"
+      "has_dossier": true,
+      "tema_principal": "Regiões, Cidades & Países",
+      "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
+      "confianca": "media",
+      "justificativa": "dossiê: ceara, juazeiro, para"
     },
     {
       "id": "portela-2016",
@@ -41125,11 +41125,11 @@
       "posicao": 3,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Outras espiritualidades / Mitologias",
       "confianca": "alta",
-      "justificativa": "título: aguia, viagem"
+      "justificativa": "título: aguia, viagem | dossiê: aguia, aventura, imaginacao"
     },
     {
       "id": "sao-clemente-2016",
@@ -41142,11 +41142,11 @@
       "posicao": 9,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
-      "confianca": "baixa",
-      "justificativa": "letra: alegria, amor, crianca, doce"
+      "confianca": "media",
+      "justificativa": "dossiê: crianca, critica, fantasia"
     },
     {
       "id": "unidos-da-tijuca-2016",
@@ -41159,11 +41159,11 @@
       "posicao": 2,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Regiões, Cidades & Países",
-      "camada_religiosa": "Laico (sem eixo religioso)",
+      "camada_religiosa": "Cristã / Católica / Bíblica (elemento secundário)",
       "confianca": "media",
-      "justificativa": "título: tijuca"
+      "justificativa": "título: tijuca | dossiê: para, tijuca"
     },
     {
       "id": "unidos-de-vila-isabel-2016",
@@ -41176,7 +41176,7 @@
       "posicao": 8,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Homenagens & Biografias",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "auditado_manual",
@@ -41193,7 +41193,7 @@
       "posicao": 3,
       "is_campea": false,
       "is_podio": true,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Religiosidade de Matriz Africana",
       "camada_religiosa": "Afro-brasileira (central)",
       "confianca": "auditado_manual",
@@ -41210,11 +41210,11 @@
       "posicao": 11,
       "is_campea": false,
       "is_podio": false,
-      "has_dossier": false,
+      "has_dossier": true,
       "tema_principal": "Sociedade, Ciência, Cotidiano & Fantasia",
       "camada_religiosa": "Laico (sem eixo religioso)",
       "confianca": "alta",
-      "justificativa": "título: natureza"
+      "justificativa": "título: natureza | dossiê: aguas, alegria, escola"
     },
     {
       "id": "favo-de-acari-2016",

@@ -1,0 +1,181 @@
+{
+  "id": "renascer-de-jacarepagua-2012",
+  "status": "anotado",
+  "compositores_full": "Claudio Russo, Adriano Cesário, Fabio Costa e Isaac",
+  "subtitulo_editorial": "O pop art colorido de Romero Britto na estreia da Renascer no Grupo Especial",
+  "resumo_curto": "Décima terceira colocada do Grupo Especial de 2012 com 290,2 pontos, a Renascer de Jacarepaguá levou à avenida as cores e o otimismo do artista plástico pernambucano Romero Britto.",
+  "narrador": "Um entusiasta das artes visuais que celebra a trajetória de Romero Britto desde a infância no Recife até o reconhecimento internacional.",
+  "tese_ensaio": [
+    "Estreando no Grupo Especial em 2012, a Renascer de Jacarepaguá escolheu celebrar Romero Britto, artista plástico pernambucano conhecido pela estética pop colorida, de contornos marcados e mensagem otimista.",
+    "Concebido por Edson Pereira, o enredo articulou a biografia do homenageado — o 'moleque Recife' que sonhava desenhando — à difusão global de sua arte e à visão de que a cor e a beleza também podem ser instrumentos de esperança para jovens sonhadores.",
+    "Na apuração oficial, a escola ficou em 13º lugar com 290,2 pontos, apresentando como melhores notas Mestre-Sala e Porta-Bandeira (9,75), Evolução (9,65) e Comissão de Frente (9,65)."
+  ],
+  "bastidores": "Carnavalesco: Edson Pereira. Compositores: Claudio Russo, Adriano Cesário, Fabio Costa e Isaac. Intérprete: Rogerinho Renascer. Direção de bateria: Paulão. Casal de mestre-sala e porta-bandeira: Jéssica e Fábio Júnior. Presidente: Antônio Carlos Salomão.",
+  "na_avenida": [
+    "A Renascer de Jacarepaguá encerrou sua estreia no Grupo Especial de 2012 na 13ª posição, com 290,2 pontos.",
+    "Os melhores desempenhos nos quesitos foram Mestre-Sala e Porta-Bandeira (9,75), Evolução (9,65) e Comissão de Frente (9,65), enquanto Harmonia (9,57) e Bateria (9,6) receberam as menores notas."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "O dom e o universo do artista",
+      "resumo": "A abertura exalta a inspiração criativa de Romero Britto e sua forma própria de enxergar contrastes e cores."
+    },
+    {
+      "numero": 2,
+      "titulo": "Valores brincando na tela",
+      "resumo": "O refrão central destaca o abraço, a alegria e o giro do compasso para o samba."
+    },
+    {
+      "numero": 3,
+      "titulo": "Da infância no Recife à Cidade Luz",
+      "resumo": "A segunda parte acompanha a projeção internacional da pop art, o encontro com o Rio do Redentor e a memória do 'moleque Recife'."
+    },
+    {
+      "numero": 4,
+      "titulo": "Galeria Jacarepaguá",
+      "resumo": "O refrão final transforma a própria comunidade da escola em galeria de arte e folia."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba equilibra elegância poética e clareza comunicativa. Imagens como 'O inverso se abriu', 'Contraste que se refletiu' e 'Na galeria Jacarepaguá' traduzem de modo engenhoso o traço gráfico e colorido da pop art sem perder o balanço do desfile.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Renascer 2012",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/renascer-de-jacarepagua/2012/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da Renascer de Jacarepaguá",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=renascer#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial 2012",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2012/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Esse dom que faz o artista imortal",
+        "É luz do céu para pintar",
+        "A Renascer no carnaval",
+        "O faz buscar em cada cor o infinito",
+        "Acreditar Romero Britto",
+        "Que Deus mora na inspiração",
+        "Em páginas arte que viu",
+        "O inverso se abriu, presente de irmão",
+        "Contraste que se refletiu",
+        "Universo do artista, outra direção"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Nas cores de sua aquarela",
+        "Valores brincando na tela",
+        "Aquele abraço desenhar",
+        "Gira o compasso eu quero outra vez sambar"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Sensibilidade, pop arte ao mundo espalhou",
+        "Sorrir é brilhar,",
+        "Dar ao papel a emoção que seduz",
+        "Eu sei que arte vai reinar",
+        "Tal qual as telas na cidade luz",
+        "Do alto do morro o redentor abraça o gênio",
+        "Que hoje repinta esta cidade",
+        "Moleque Recife é saudade",
+        "Há tantos meninos assim",
+        "Querendo um sonho,",
+        "Na liberdade das cores sem fim"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Pintor da alegria, calor da emoção",
+        "Pintou Renascer no meu coração",
+        "No tom da folia vou me apresentar",
+        "Na galeria Jacarepaguá"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "rj12-1",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Romero Britto",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O artista homenageado",
+      "texto": [
+        "Pintor e escultor pernambucano radicado nos Estados Unidos, Romero Britto se tornou conhecido mundialmente por obras coloridas de linguagem pop."
+      ]
+    },
+    {
+      "id": "rj12-2",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Aquele abraço",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Motivo do abraço e da saudação",
+      "texto": [
+        "O verso aproxima o tema recorrente da afetividade na obra de Romero Britto ao célebre gesto de acolhimento do samba carioca."
+      ]
+    },
+    {
+      "id": "rj12-3",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "pop arte",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Estética pop art",
+      "texto": [
+        "A expressão identifica o estilo visual de cores chapadas, linhas negras marcadas e temas acessíveis associados à produção de Romero Britto."
+      ]
+    },
+    {
+      "id": "rj12-4",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "cidade luz",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Exposição em Paris",
+      "texto": [
+        "Alusão a Paris ('Cidade Luz'), onde o artista apresentou exposições e consolidou sua presença no circuito internacional de arte."
+      ]
+    },
+    {
+      "id": "rj12-5",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "Moleque Recife",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Infância em Pernambuco",
+      "texto": [
+        "O verso evoca a infância humilde de Romero Britto no Recife, quando já desenhava em superfícies improvisadas antes da fama."
+      ]
+    },
+    {
+      "id": "rj12-6",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "galeria Jacarepaguá",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A escola como galeria a céu aberto",
+      "texto": [
+        "A metáfora final une a pintura do homenageado ao bairro de origem da Renascer, na Zona Oeste do Rio de Janeiro."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "portela-2015",
+  "status": "anotado",
+  "compositores_full": "Noca da Portela, Celso Lopes, Charlles André, Vinicius Ferreira e Xandy Azevedo",
+  "subtitulo_editorial": "O Rio de Janeiro aos 450 anos em retrato surrealista e colagem de canções",
+  "resumo_curto": "Com \"ImaginaRio, 450 janeiros de uma cidade surreal\", a Portela obteve o 5º lugar do Grupo Especial de 2015 com 269,0 pontos e 1 Estandarte de Ouro.",
+  "narrador": "O narrador é um sambista portelense de Madureira que conduz um abraço aéreo da águia ao Rio de Janeiro aniversariante, entrelaçando paisagem, poesia e canções clássicas.",
+  "tese_ensaio": [
+    "Para celebrar os 450 anos da cidade do Rio de Janeiro, a Portela de 2015 escolheu uma chave lúdica e onírica: em vez da crônica histórica linear, \"ImaginaRio\" propõe olhar a capital como uma pintura surrealista em constante metamorfose. A concepção de Alexandre Louzada soma a fantasia de Salvador Dalí à iconografia afetiva da própria cidade.",
+    "A grande sacada da letra é costurar citações musicais e literárias quase em estado de colagem: a \"feliz cidade\", a \"formosa mulher\" da Guanabara, o \"Menino do Rio\", a \"Princesinha do Mar\", a \"Garota de Ipanema\" e o \"tom\" da Lapa aparecem como pedaços de memória compartilhada que o público reconhece imediatamente.",
+    "Nos versos finais, a narrativa sai dos cartões-postais da Zona Sul e ancora a celebração no subúrbio ferroviário e no samba tradicional. O trem, a viola, o batuque, a Central do Brasil e a bateria Tabajara reafirmam que o Rio surreal só se completa com o pulso popular de Madureira."
+  ],
+  "bastidores": "Enredo assinado pelo carnavalesco Alexandre Louzada. Samba-enredo composto por Noca da Portela, Celso Lopes, Charlles André, Vinicius Ferreira e Xandy Azevedo, interpretado por Wantuir, Richahs, Rogerinho e Cremilson. Direção de bateria de Nilo Sérgio, casal de mestre-sala e porta-bandeira Danielle Nascimento e Alex Marcelino, e presidência de Serginho Procópio.",
+  "na_avenida": [
+    "A Portela encerrou o Grupo Especial de 2015 em 5º lugar entre as 12 escolas, com 269,0 pontos e 1 Estandarte de Ouro.",
+    "Na apuração registrada, a escola gabaritou três quesitos: Fantasias (10,0), Samba-enredo (10,0) e Enredo (10,0). Também obteve 9,95 em Harmonia e Mestre-Sala e Porta-Bandeira; 9,93 em Bateria; 9,9 em Comissão de Frente; e 9,88 em Alegorias e Adereços e Evolução."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A águia saúda a feliz cidade",
+      "resumo": "A abertura anuncia o voo comemorativo da Portela sobre o Rio de Janeiro aniversariante."
+    },
+    {
+      "numero": 2,
+      "titulo": "Traço surreal à moda de Dalí",
+      "resumo": "Um dístico-ponte estabelece o jogo sonoro entre \"daqui\" e \"Dali\", chave estética do enredo."
+    },
+    {
+      "numero": 3,
+      "titulo": "Guanabara, cobiça e jardim",
+      "resumo": "A estrofe exalta a exuberância natural da baía e do Rio como paisagem que sempre despertou fascínio e disputa."
+    },
+    {
+      "numero": 4,
+      "titulo": "Colagem da canção carioca",
+      "resumo": "Ícones da música brasileira (\"Menino do Rio\", \"Princesinha do Mar\", \"Garota de Ipanema\") compõem o retrato afetivo da orla."
+    },
+    {
+      "numero": 5,
+      "titulo": "Da Lapa à Central e a Madureira",
+      "resumo": "O samba atravessa a boemia, o trem, o batuque e a Tabajara, firmando o encontro entre a cidade inteira e o chão portelense."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um dos sambas mais engenhosos da safra, premiado com nota máxima no quesito, a composição brinca com citações entre aspas e trocadilhos de rápida apreensão (\"daqui\" / \"Dali\", \"tom\" pra boemia). A transição da leveza lírica das referências da bossa nova e da MPB para a cadência vibrante do refrão final de Madureira garante dinamismo melódico e forte comunhão popular.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 2015",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/2015/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2015",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2015/resultado/"
+    },
+    {
+      "label": "Sambario Carnaval — Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Oh meu Rio",
+        "a águia vem te abraçar e festejar",
+        "\"feliz cidade\" sem igual",
+        "paraíso divinal"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "E eu \"daqui\" feito \"Dali\"",
+        "em traços te retrato surreal"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "A natureza lhe foi generosa",
+        "na Guanabara \"formosa mulher\"",
+        "despertou cobiça, beleza sem fim",
+        "\"delícias\" de um \"nobre jardim\""
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Eu vi o \"Menino do Rio\" versar",
+        "um lindo poema",
+        "para impressionar a \"Princesinha do Mar\"",
+        "sonhando com a \"Garota de Ipanema\""
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Vem amor, a Lapa dá o \"tom\" pra boemia",
+        "vem amor, a nave da emoção nos contagia",
+        "lá vem o trem chegando com o povo do samba",
+        "lá vai viola, o batuque só tem gente bamba",
+        "tão bela! orgulhosamente a Portela",
+        "vem cantar em seu louvor ô ô ô ô",
+        "\"Central\" do meu brasil inteiro",
+        "morada do Redentor"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Sou carioca, sou de Madureira",
+        "a Tabajara levanta poeira",
+        "pra essa festa maneira meu bem me chamou",
+        "lá vem Portela malandro, o samba chegou"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "por15-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "a águia",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Símbolo da Portela",
+      "texto": [
+        "A águia altaneira é o emblema histórico da Portela, aqui imaginada sobrevoando e abraçando a cidade do Rio no seu aniversário de 450 anos."
+      ]
+    },
+    {
+      "id": "por15-2",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "\"daqui\" feito \"Dali\"",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Trocadilho com Salvador Dalí",
+      "texto": [
+        "A paronomásia aproxima o olhar local do sambista (\"daqui\") da estética surrealista do pintor espanhol Salvador Dalí, inspiração visual explícita do enredo."
+      ]
+    },
+    {
+      "id": "por15-3",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Guanabara",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A baía na memória da cidade",
+      "texto": [
+        "Cenário fundador do Rio de Janeiro, a Baía de Guanabara é celebrada pela beleza que atraiu navegadores, pintores e poetas — e também despertou cobiça colonial."
+      ]
+    },
+    {
+      "id": "por15-4",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "\"Menino do Rio\"",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Citação musical em mosaico",
+      "texto": [
+        "A estrofe reúne três grandes referências da canção carioca: \"Menino do Rio\", \"Princesinha do Mar\" (Copacabana) e \"Garota de Ipanema\", criando uma colagem afetiva imediatamente reconhecível."
+      ]
+    },
+    {
+      "id": "por15-5",
+      "secao_idx": 4,
+      "linha_idx": 0,
+      "match": "a Lapa dá o \"tom\" pra boemia",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Homenagem implícita a Tom Jobim",
+      "texto": [
+        "O substantivo \"tom\" entre aspas funciona tanto em sentido musical quanto como piscadela direta para Tom Jobim, mestre maior da canção carioca."
+      ]
+    },
+    {
+      "id": "por15-6",
+      "secao_idx": 4,
+      "linha_idx": 3,
+      "match": "batuque",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Percussão e roda de samba",
+      "texto": [
+        "No contexto da estrofe, \"batuque\" remete às rodas de samba e à percussão popular que chegam de trem ao lado da viola e da gente bamba."
+      ]
+    },
+    {
+      "id": "por15-7",
+      "secao_idx": 4,
+      "linha_idx": 6,
+      "match": "\"Central\"",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Central do Brasil",
+      "texto": [
+        "A icônica estação ferroviária liga o subúrbio ao Centro do Rio e é aqui evocada como coração simbólico de encontro do Brasil inteiro."
+      ]
+    },
+    {
+      "id": "por15-8",
+      "secao_idx": 5,
+      "linha_idx": 1,
+      "match": "Tabajara",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "A bateria da Portela",
+      "texto": [
+        "A \"Tabajara do Samba\" é o apelido histórico da bateria portelense, responsável por encerrar o refrão com a assinatura sonora de Madureira."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "paraiso-do-tuiuti-2012",
+  "status": "anotado",
+  "compositores_full": "Jurandir, Anibal, Adauto Alves, Reza e Pelé",
+  "subtitulo_editorial": "O canto luminoso e devocional de Clara Nunes revivido no morro do Tuiuti",
+  "resumo_curto": "Nona colocada com 296,0 pontos em 2012, a Paraíso do Tuiuti gabaritou Samba-Enredo (10,0) ao homenagear Clara Nunes, 'a tal mineira'.",
+  "narrador": "Um devoto-sambista do Morro do Tuiuti que transforma a saudade de Clara Nunes em prece coletiva na Sapucaí.",
+  "tese_ensaio": [
+    "No carnaval de 2012, a Paraíso do Tuiuti prestou uma homenagem serena e comovente a Clara Nunes (1942–1983), cantora mineira que marcou a história da música brasileira com sua devoção à cultura popular e às religiões de matriz africana.",
+    "Sob a criação de Jack Vasconcelos, o enredo articulou saudade, luminosidade, natureza e espiritualidade — evocando o sabiá, a maré cheia, Oxalá e o encontro das raças — sem perder a simplicidade afetiva do morro de São Cristóvão.",
+    "O samba de Jurandir, Anibal, Adauto Alves, Reza e Pelé foi o grande trunfo do desfile: gabaritou o quesito Samba-Enredo com nota máxima (10,0), além de Bateria (9,95) e Enredo (9,9), fechando a apuração com 296,0 pontos."
+  ],
+  "bastidores": "Carnavalesco: Jack Vasconcelos. Compositores: Jurandir, Anibal, Adauto Alves, Reza e Pelé. Intérprete: Daniel Silva. Direção de bateria: Celinho. Casal de mestre-sala e porta-bandeira: Mara Rosa e Zé Roberto. Presidente: Renato Marins Ribeiro (Thor).",
+  "na_avenida": [
+    "A Paraíso do Tuiuti encerrou sua participação em 2012 na 9ª colocação com 296,0 pontos.",
+    "O destaque absoluto nas notas oficiais foi o gabarito em Samba-Enredo (10,0), acompanhado por Bateria (9,95), Enredo (9,9) e Harmonia (9,88). As maiores perdas ocorreram em Evolução (9,67), Fantasias (9,7) e Comissão de Frente (9,75)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A saudade e a luz do sabiá",
+      "resumo": "A abertura evoca a mineira iluminada, a natureza e a proteção de Oxalá na maré cheia."
+    },
+    {
+      "numero": 2,
+      "titulo": "Morena mineira, mestiça raiz",
+      "resumo": "O refrão central celebra a síntese afro-brasileira da voz e da presença de Clara Nunes."
+    },
+    {
+      "numero": 3,
+      "titulo": "O canto como prece e ritual",
+      "resumo": "A segunda parte percorre morros e vielas para apresentar o samba como devoção simples e luminosa."
+    },
+    {
+      "numero": 4,
+      "titulo": "Uma estrela sobre o Tuiuti",
+      "resumo": "O refrão final transforma Clara em estrela-guia que ilumina a Sapucaí."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A força do samba-enredo nota 10 está na simplicidade emocionante e no diálogo com o próprio repertório de Clara Nunes ('Maré cheia', 'Clareia', 'Morena mineira', 'Canto das Três Raças'). Cada verso flui sem excessos retóricos, permitindo um canto doce, claro e profundamente envolvente.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Paraíso do Tuiuti 2012",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/paraiso-do-tuiuti/2012/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da Paraíso do Tuiuti",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=tuiuti#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial 2012",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2012/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Oh! quanta saudade",
+        "Da tal mineira doce inspiração",
+        "Que felicidade!",
+        "Meu Tuiuti vai revivendo a emoção",
+        "Um ser de luz",
+        "A iluminar meu caminhar",
+        "Quem nos conduz",
+        "Nesta avenida é o sabiá",
+        "A natureza sorrindo",
+        "Fazendo a vida florescer",
+        "Eternizando a bela voz",
+        "Que não dá mais pra esquecer",
+        "É água no mar... é maré cheia",
+        "Com a proteção de oxalá, clareia"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "E lá no infinito seu canto ecoou",
+        "Morena mineira... mestiça raiz",
+        "Encontro das raças, rufar do tambor",
+        "Trazendo axé pra nos fazer feliz"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Mais vem",
+        "Vem de longe a batucada",
+        "Entre morros e vielas",
+        "Salve a deusa, salve o samba",
+        "Encantando a passarela",
+        "Seu canto",
+        "Traz a paz ao coração",
+        "É mais que uma prece é devoção",
+        "E o povo vai fazer seu ritual",
+        "E na simplicidade",
+        "Acende a chama do meu carnaval"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Hoje eu vi uma estrela no céu",
+        "Sorrindo pro morro do meu Tuiuti",
+        "É Clara guerreira, num gesto de amor",
+        "Iluminando a Sapucaí... (eu vi! eu vi!)"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt12-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "tal mineira",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A tal mineira",
+      "texto": [
+        "Epíteto carinhoso associado a Clara Nunes, nascida em Caetanópolis (MG), que conquistou o Rio de Janeiro e o país como grande intérprete do samba."
+      ]
+    },
+    {
+      "id": "pt12-2",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "sabiá",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Clara, o sabiá da música brasileira",
+      "texto": [
+        "O apelido de 'Sabiá' remete ao canto límpido de Clara Nunes e à sua célebre ligação afetiva com a Portela e o mundo do samba."
+      ]
+    },
+    {
+      "id": "pt12-3",
+      "secao_idx": 0,
+      "linha_idx": 12,
+      "match": "maré cheia",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Eco de 'O Mar Serenou'",
+      "texto": [
+        "A imagem marítima dialoga com 'O Mar Serenou' (de Candeia) e outras canções de tema religioso e oceânico imortalizadas por Clara Nunes."
+      ]
+    },
+    {
+      "id": "pt12-4",
+      "secao_idx": 0,
+      "linha_idx": 13,
+      "match": "oxalá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Oxalá",
+      "glossario_id": "oxala",
+      "texto": [
+        "Orixá maior da criação e da paz no candomblé e na umbanda, ligado às vestes brancas que se tornaram marca estética e espiritual de Clara Nunes."
+      ]
+    },
+    {
+      "id": "pt12-5",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Encontro das raças",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Alusão ao 'Canto das Três Raças'",
+      "texto": [
+        "O verso evoca o clássico 'Canto das Três Raças', de Mauro Duarte e Paulo César Pinheiro, uma das gravações mais emblemáticas da voz de Clara."
+      ]
+    },
+    {
+      "id": "pt12-6",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "mais que uma prece é devoção",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Música como rito sagrado",
+      "texto": [
+        "O samba traduz a postura reverente de Clara Nunes diante dos pontos, orixás e manifestações populares brasileiras."
+      ]
+    },
+    {
+      "id": "pt12-7",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "morro do meu Tuiuti",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O Morro do Tuiuti",
+      "texto": [
+        "Localizado em São Cristóvão, na Zona Norte do Rio, o Morro do Tuiuti é o berço comunitário da escola desde 1952."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "beija-flor-de-nilopolis-2013",
+  "status": "anotado",
+  "compositores_full": "J Veloso, Ribeirinho, Marquinho Beija-Flor, Gilberto, Silvio Romai e Dilson Marimba",
+  "subtitulo_editorial": "Do cavalo mitológico ao Mangalarga Marchador: a travessia equina da Beija-Flor até o vice-campeonato de 2013",
+  "resumo_curto": "Vice-campeã do Grupo Especial em 2013 com 299,4 pontos e 1 Estandarte de Ouro, a Beija-Flor transformou a história do cavalo — da antiguidade mítica às fazendas mineiras de café — em um samba épico em primeira pessoa.",
+  "narrador": "O próprio cavalo, que percorre as eras desde o amanhecer da humanidade até vestir as cores azul e branco da Beija-Flor como o Mangalarga Marchador.",
+  "tese_ensaio": [
+    "Em \"Amigo fiel - Do cavalo do amanhecer ao Mangalarga Marchador\", a Beija-Flor de Nilópolis adotou um recurso clássico e eficaz do samba-enredo: dar voz ao próprio protagonista. Ao narrar a jornada na primeira pessoa, o cavalo deixa de ser apenas tema zoológico ou histórico para se tornar testemunha e agente da civilização, atravessando mitos antigos, campanhas militares, viagens de nobres e o ciclo econômico brasileiro.",
+    "A estrutura da letra equilibra referências universais — o Cavalo de Troia, o cavalo alado Pégaso, a tradição árabe e o olhar cigano — com o enraizamento nacional no sul de Minas Gerais e no Rio da corte. A transição do mito para a história agrária do país prepara o momento em que a raça Mangalarga Marchador emerge como síntese de elegância, resistência e identidade brasileira.",
+    "No desfecho, a identificação entre o animal e a escola de Nilópolis se completa sem artificialismo. Ao se declarar \"puro sangue azul e branco\" e \"cavalo de batalha\", o narrador devolve à avenida a metáfora competitiva que sempre marcou a trajetória da Beija-Flor, encerrando o desfile em tom de clamor pelo título."
+  ],
+  "bastidores": "Desfile assinado pela Comissão de Carnaval da Beija-Flor, sob presidência de Nelson David. O samba foi composto por J Veloso, Ribeirinho, Marquinho Beija-Flor, Gilberto, Silvio Romai e Dilson Marimba, e defendido na avenida pelo intérprete Neguinho da Beija-Flor (Luiz Antônio Feliciano Marconde). A bateria foi comandada pelos mestres Plínio e Rodney, e o primeiro casal de mestre-sala e porta-bandeira foi Selminha Sorriso e Claudinho.",
+  "na_avenida": [
+    "A Beija-Flor conquistou o vice-campeonato do Grupo Especial em 2013, somando 299,4 pontos entre 12 escolas e faturando 1 Estandarte de Ouro. Na apuração, o único quesito gabaritado com nota 10,0 foi Mestre-Sala e Porta-Bandeira, enquanto Harmonia, Bateria, Samba-Enredo, Fantasias e Evolução ficaram muito próximos da pontuação máxima, com média 9,97.",
+    "Com médias de 9,95 em Conjunto e Enredo e 9,90 em Comissão de Frente e Alegorias e Adereços, a escola manteve regularidade ao longo de todo o julgamento e terminou logo atrás da campeã do ano."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Origens míticas e antiguidade",
+      "resumo": "O cavalo se apresenta desde a era milenar, passando pela estrela-guia, pelo Cavalo de Troia, por Pégaso, pela tradição árabe e pelo imaginário cigano."
+    },
+    {
+      "numero": 2,
+      "titulo": "Realeza e deslocamentos históricos",
+      "resumo": "O refrão do meio evoca bondes, carruagens e a nobreza conduzida pelo animal como símbolo de prestígio e movimento."
+    },
+    {
+      "numero": 3,
+      "titulo": "Ciclos brasileiros e identidade azul e branca",
+      "resumo": "A narrativa chega ao Brasil imperial, ao sul de Minas Gerais, à mineração e ao café, até fundir a raça Mangalarga Marchador à força da Beija-Flor."
+    },
+    {
+      "numero": 4,
+      "titulo": "Consagração do Mangalarga Marchador",
+      "resumo": "O refrão principal sintetiza a vitória e a lealdade do animal, celebrado como guerreiro e amigo fiel."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A composição aposta em métrica envolvente e melodia de fôlego, conduzindo o canto por imagens encadeadas que vão do épico ao afetivo. Os refrãos cumprem função estrutural clara: o primeiro (Estrofe 2) cria balanço cadenciado com o paralelo entre bonde e carruagem, enquanto o principal (Estrofe 4) explode em versos curtos e assertivos, ideais para o coro da avenida e para o timbre marcante de Neguinho da Beija-Flor.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Beija-Flor de Nilópolis 2013",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/beija-flor-de-nilopolis/2013/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 2013",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2013/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Eu vou cavalgar, pra encontrar",
+        "A minha história nesse mundo de meu Deus!",
+        "Venho de longe de uma era milenar,",
+        "Fui coroado quando o dia amanheceu!",
+        "Brilha, estrela guia... Um viajante, a sua sede a matar!",
+        "Presente de grego, que grande ironia",
+        "Herói das batalhas, real montaria!",
+        "Com asas surgiu do infinito, tão claro mito..",
+        "A joia rara de Alah!",
+        "Cigano... Buscando a purificação!",
+        "Trotando elegância e bravura,",
+        "A minha aventura se torna canção!"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "É o bonde que vai, carruagem que vem...",
+        "Na viajem que trás, o amor de alguém!",
+        "Indomável corcel, alazão da coroa...",
+        "Troféu da nobreza, estrela que voa!"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Amigo do Rei, pela estrada lá vai o Barão!",
+        "Sul de Minas Gerais, galopei...",
+        "A riqueza da mineração!",
+        "Café me fez marchar... Ao rio da corte a bailar!",
+        "Acreditar... Que fui a raça escolhida!",
+        "Sou um puro sangue azul e branco,",
+        "um acalanto... a mais sublime criação!",
+        "Sou eu o seu cavalo de batalha,",
+        "Se a memória não me falha...",
+        "Chegou a hora de gritar é campeão!"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Sou Manga Larga Marchador!",
+        "Um vencedor, meu limite é o céu!",
+        "Eu vim brilhar com a Beija-Flor...",
+        "Valente guerreiro, amigo fiel"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "bf13-1",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "estrela guia",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Estrela-Guia",
+      "texto": [
+        "Referência à estrela que orienta os viajantes, aqui associada tanto à travessia ancestral do cavalo quanto à simbologia de orientação espiritual no universo do enredo."
+      ],
+      "glossario_id": "estrela-guia"
+    },
+    {
+      "id": "bf13-2",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Presente de grego",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "O Cavalo de Troia",
+      "texto": [
+        "A expressão evoca o célebre estratagema atribuído aos gregos na Guerra de Troia: um gigantesco cavalo de madeira oferecido como presente, mas usado para infiltrar guerreiros na cidade sitiada."
+      ]
+    },
+    {
+      "id": "bf13-3",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Com asas surgiu do infinito",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Alusão a Pégaso",
+      "texto": [
+        "O verso remete a Pégaso, o cavalo alado da mitologia grega, sintetizando a dimensão lendária e aérea atribuída ao animal na primeira parte do desfile."
+      ]
+    },
+    {
+      "id": "bf13-4",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "joia rara de Alah",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Tradição do cavalo árabe",
+      "texto": [
+        "A imagem celebra a reverência histórica do mundo islâmico ao cavalo árabe, reconhecido por sua resistência, nobreza e velocidade nas travessias do deserto."
+      ]
+    },
+    {
+      "id": "bf13-5",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Sul de Minas Gerais",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Berço do Mangalarga Marchador",
+      "texto": [
+        "Foi na região do Sul de Minas Gerais que, a partir do cruzamento de animais trazidos da Península Ibérica e de éguas crioulas, desenvolveu-se a raça Mangalarga Marchador, homenageada pelo enredo."
+      ]
+    },
+    {
+      "id": "bf13-6",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "Café me fez marchar",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ciclo do café e marcha",
+      "texto": [
+        "O verso liga a marcha confortável da raça às grandes fazendas cafeeiras do século XIX e às rotas que conectavam o interior mineiro e fluminense à capital do Império."
+      ]
+    },
+    {
+      "id": "bf13-7",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "puro sangue azul e branco",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Fusão com a identidade da Beija-Flor",
+      "texto": [
+        "As cores azul e branco identificam a Beija-Flor de Nilópolis. A metáfora equina transforma a própria escola em \"puro sangue\" pronta para disputar o título na avenida."
+      ]
+    },
+    {
+      "id": "bf13-8",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Manga Larga Marchador",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Protagonista do enredo",
+      "texto": [
+        "A letra grafa o nome em três palavras no refrão final para destacar a raça nacional que dá título ao enredo e encerra a viagem iniciada nos mitos da antiguidade."
+      ]
+    }
+  ]
+}

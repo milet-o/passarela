@@ -1,0 +1,208 @@
+{
+  "id": "unidos-da-tijuca-2015",
+  "status": "anotado",
+  "compositores_full": "Gustavinho Oliveira, Caio Alves, Rafael Tinguinha, Cosminho, Josemar Manfredini, Fadico, Zé Luiz e Carlinhos",
+  "subtitulo_editorial": "Clóvis Bornay, Suíça e a invenção do tempo no olhar de uma lenda do carnaval",
+  "resumo_curto": "Com \"Um conto marcado no tempo - O olhar suíço de Clóvis Bornay\", a Unidos da Tijuca ficou em 4º lugar no Grupo Especial de 2015 com 269,0 pontos e 1 Estandarte de Ouro.",
+  "narrador": "A voz do samba dialoga com a memória paterna e com a fantasia infantil, revisitando a Suíça através do olhar encantado e carnavalesco associado a Clóvis Bornay.",
+  "tese_ensaio": [
+    "Em 2015, a Unidos da Tijuca propôs uma viagem à Suíça filtrada pela imaginação de Clóvis Bornay — museólogo, figurinista e grande nome dos concursos de fantasias, cuja herança familiar suíça serve de ponte entre os Alpes europeus e o carnaval do Rio de Janeiro. A comissão de carnaval formada por Annik Salmon, Carlos Carvalho, Hélcio Paim, Marcus Paulo e Mauro Quintaes constrói o enredo como um conto de fadas sobre memória e tempo.",
+    "A letra começa na intimidade de uma saudade paterna e logo se abre para ícones do imaginário alpino: criaturas aladas, castelos, o herói destemido e o cão São Bernardo nos montes de neve. Em seguida, o tempo suíço ganha corpo mecânico nos relógios de bolso e nas caixinhas de música, traduzindo precisão técnica em poesia afetiva.",
+    "Na segunda parte, o samba desloca a reflexão para a ciência moderna — aludindo à relatividade e ao gênio que explica a vida — antes de retornar ao chão da Tijuca. A brincadeira final com o \"prêmio nobel do samba\" une o prestígio intelectual associado à Suíça ao orgulho comunitário do Morro do Borel."
+  ],
+  "bastidores": "Comissão de carnaval composta por Annik Salmon, Carlos Carvalho, Hélcio Paim, Marcus Paulo e Mauro Quintaes. Samba-enredo de Gustavinho Oliveira, Caio Alves, Rafael Tinguinha, Cosminho, Josemar Manfredini, Fadico, Zé Luiz e Carlinhos, interpretado por Tinga. Bateria sob direção de Casagrande, casal de mestre-sala e porta-bandeira Rute e Julinho, e presidência de José Fernando Horta de Sousa Vieira.",
+  "na_avenida": [
+    "A Unidos da Tijuca alcançou o 4º lugar entre as 12 escolas do Grupo Especial de 2015, com 269,0 pontos e 1 Estandarte de Ouro.",
+    "No mapa de notas registrado, a escola atingiu nota máxima em Comissão de Frente (10,0) e Bateria (10,0). Também obteve 9,95 em Harmonia, Fantasias, Alegorias e Adereços e Enredo; 9,93 em Evolução; 9,85 em Mestre-Sala e Porta-Bandeira; e 9,82 em Samba-enredo."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Saudade paterna e contos alpinos",
+      "resumo": "O narrador evoca a emoção do carnaval e o desejo de reencontrar o pai, desfilando seres alados, castelos, heróis e o protetor dos montes de neve."
+    },
+    {
+      "numero": 2,
+      "titulo": "Relógios e caixinhas de música",
+      "resumo": "O refrão menor celebra a tradição relojoeira e sonora da Suíça como \"templo da invenção\" que cabe no bolso ou na palma da mão."
+    },
+    {
+      "numero": 3,
+      "titulo": "Relatividade, memória e sabores suíços",
+      "resumo": "A segunda parte alude à teoria da relatividade e à passagem do tempo, culminando no encontro dos sabores suíços com o pavão tijucano."
+    },
+    {
+      "numero": 4,
+      "titulo": "O relógio dispara rumo ao Borel",
+      "resumo": "O refrão principal traz a viagem de volta à comunidade, brincando com o \"prêmio nobel do samba\" para coroar o Borel."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba equilibra lirismo confessional na abertura e energia de marcha no refrão final. A costura temática do tempo aparece como fio condutor literal e metafórico: está na memória do pai, no relógio de bolso, na \"relativa idade do conhecimento\" e no disparo final do relógio que anuncia a entrada triunfal da escola.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Unidos da Tijuca 2015",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-da-tijuca/2015/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2015",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2015/resultado/"
+    },
+    {
+      "label": "Sambario Carnaval — Unidos da Tijuca",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=unidostijuca#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Carnaval",
+        "eterna é nossa união",
+        "que bom voltar",
+        "pra reviver esta emoção",
+        "quem dera com o meu pai rencontrar",
+        "tantas histórias encantadas",
+        "se fez o sonho e não quero acordar",
+        "seres alados, castelos erguidos",
+        "sopro gigante, herói destemido",
+        "nos montes de neve um anjo a proteger",
+        "melhor amigo que o homem pode ter"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Gira mundo no tempo, templo da invenção",
+        "tudo cabe no bolso ou na palma da mão",
+        "''o som da caixa'', jóia de valor",
+        "quem procura acha, a senha do amor"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Novo tempo",
+        "relativa idade do conhecimento",
+        "brilhante pensamento",
+        "explica a vida em todas as direções",
+        "sábia mente, a hora voa com o viajante",
+        "brilha o sol num instante",
+        "aquecendo tantas gerações",
+        "hoje eu vejo que o ontem",
+        "é o aprendizado para o amanhã",
+        "Suíça, em tua história a inspiração",
+        "com teus sabores na avenida",
+        "quebrando o gelo, lá vem o pavão"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Deixa o dia clarear Tijuca",
+        "tá na hora a gente vai à luta",
+        "o relógio disparou alô gente bamba",
+        "vai pro Borel o prêmio nobel do samba"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "ut15-1",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "com o meu pai rencontrar",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Afeto filial e herança suíça",
+      "texto": [
+        "O verso evoca a relação afetiva de Clóvis Bornay com a memória de seu pai suíço, ponto de partida emocional para a viagem imaginária do enredo."
+      ]
+    },
+    {
+      "id": "ut15-2",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "nos montes de neve um anjo a proteger",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O cão São Bernardo",
+      "texto": [
+        "Associado ao verso seguinte (\"melhor amigo que o homem pode ter\"), o trecho alude ao famoso cão de resgate dos Alpes suíços."
+      ]
+    },
+    {
+      "id": "ut15-3",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Gira",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Gira no tempo",
+      "texto": [
+        "Embora empregada em sentido cósmico e mecânico (\"Gira mundo no tempo\"), a palavra ressoa também no vocabulário rítmico e circular do samba e das tradições afro-brasileiras."
+      ],
+      "glossario_id": "gira"
+    },
+    {
+      "id": "ut15-4",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "''o som da caixa''",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Caixinha de música suíça",
+      "texto": [
+        "A imagem remete às tradicionais caixas de música suíças, reconhecidas pela delicadeza artesanal e pelo vínculo com o universo dos contos infantis."
+      ]
+    },
+    {
+      "id": "ut15-5",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "relativa idade do conhecimento",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Alusão à relatividade",
+      "texto": [
+        "O trocadilho poético com \"relativa idade\" remete à teoria da relatividade de Albert Einstein, que viveu e trabalhou na Suíça ao formular descobertas decisivas sobre espaço e tempo."
+      ]
+    },
+    {
+      "id": "ut15-6",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "pavão",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Símbolo da Unidos da Tijuca",
+      "texto": [
+        "O pavão é o símbolo máximo da escola do Borel, aqui colocado em contraste bem-humorado com o inverno europeu (\"quebrando o gelo\")."
+      ]
+    },
+    {
+      "id": "ut15-7",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Borel",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O morro-sede tijucano",
+      "texto": [
+        "O Morro do Borel, berço comunitário da Unidos da Tijuca, é saudado como destinatário simbólico da máxima honraria do samba."
+      ]
+    },
+    {
+      "id": "ut15-8",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "prêmio nobel do samba",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Hipérbole lúdica no refrão",
+      "texto": [
+        "A imagem aproxima o prestígio científico e internacional do Prêmio Nobel — frequentemente associado ao ambiente acadêmico europeu — da excelência artística reivindicada pela escola."
+      ]
+    }
+  ]
+}

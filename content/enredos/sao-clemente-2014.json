@@ -1,0 +1,198 @@
+{
+  "id": "sao-clemente-2014",
+  "status": "anotado",
+  "compositores_full": "Ricardo Góes, Serginho Machado, Grey, Anderson, FM e Flavinho Segal",
+  "subtitulo_editorial": "Dignidade, arquitetura do cotidiano e o samba que nasce nas vielas",
+  "resumo_curto": "Décima primeira colocada do Grupo Especial em 2014 com 294,3 pontos, a São Clemente levou para a avenida o enredo 'Favela', exaltando a luta, a fé e a cultura dos morros cariocas.",
+  "narrador": "Um morador da favela que narra em primeira pessoa a construção do próprio lar, a luta por justiça e o orgulho de ver o samba nascer nas vielas.",
+  "tese_ensaio": [
+    "Em 'Favela', a São Clemente constrói um retrato direto e afetuoso do cotidiano dos morros. Sem romantizar a dificuldade, a abertura combina a herança imigrante e a miscigenação com a figura do trabalhador que constrói seu chão 'sem régua, sem esquadro', transformando carência em emoção.",
+    "Os contrastes estruturam toda a poética da letra: 'Pobre... Mas rico de emoção', 'Livre... Mas preso na paixão' e a 'gangorra da vida' mostram um território marcado por desigualdades, mas sustentado pela fé, pela solidariedade e pela reivindicação clara de justiça.",
+    "Nos versos finais, a favela reafirma sua vocação artística como berço do samba — lugar onde a batucada revela bambas e onde a São Clemente encontra a luz de sua estrela."
+  ],
+  "bastidores": "Carnavalescos: Bruno Cesar, João Vitor, Max Lopes e Tiago Martins. Compositores: Ricardo Góes, Serginho Machado, Grey, Anderson, FM e Flavinho Segal. Intérprete: Igor da Silva Moreira (Igor Sorriso). Direção de bateria: Gilberto e Caliquinho. Casal de mestre-sala e porta-bandeira: Denadir e Fabricio Pirez. Presidente: Renato Almeida Gomes.",
+  "na_avenida": [
+    "A São Clemente encerrou o Grupo Especial de 2014 na 11ª colocação, com 294,3 pontos, sem premiações no Estandarte de Ouro.",
+    "Na base consultada não constam as notas detalhadas por quesito para este desfile; o resultado final manteve a escola no grupo à frente da última colocada."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Arquitetura da esperança",
+      "resumo": "Imigração, miscigenação e luta diária erguem a favela 'sem régua, sem esquadro', emoldurada em aquarela na avenida."
+    },
+    {
+      "numero": 2,
+      "titulo": "A força da fé",
+      "resumo": "O primeiro refrão reafirma a confiança no amanhã e a vitória do bem."
+    },
+    {
+      "numero": 3,
+      "titulo": "Gangorra da vida e justiça",
+      "resumo": "A letra reivindica justiça e união ao exaltar a beleza e a luta de quem desce o morro para vencer."
+    },
+    {
+      "numero": 4,
+      "titulo": "Berço do samba e amor à escola",
+      "resumo": "Das vielas e batucadas dos guetos emerge o canto de felicidade e devoção eterna à São Clemente."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba privilegia frases curtas, antíteses marcantes e um tom confessional muito direto. A imagem do 'arquiteto da ilusão' que constrói sem régua nem esquadro sintetiza com força a criatividade popular das favelas cariocas, preparando o terreno para refrões simples e emotivos voltados ao canto popular.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — São Clemente 2014",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/sao-clemente/2014/"
+    },
+    {
+      "label": "SAMBARIO — São Clemente",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=saoclemente#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2014",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Em busca da felicidade",
+        "Trago a esperança no olhar",
+        "Sou bisneto de imigrantes",
+        "À miscigenação eu vou brindar",
+        "Sem régua, sem esquadro",
+        "Arquiteto da ilusão",
+        "Com muita luta construí o nosso chão...",
+        "Pobre... Mas rico de emoção",
+        "Livre... Mas preso na paixão",
+        "Favela... Te emoldurei em aquarela",
+        "Linda nesta Passarela"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "A força da fé... Sou eu",
+        "Se o bem vence o mal... Valeu",
+        "O amanhã, vou conquistar",
+        "É preciso acreditar"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Gangorra da vida",
+        "De que lado está?",
+        "A fome de amor faz meu sonho sonhar",
+        "Na minha lida desço o morro pra vencer",
+        "Quero justiça pra poder viver",
+        "Devemos dar as mãos e juntos caminhar",
+        "Minha favela coisa mais bela não há"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "É nas vielas que nasce o mais puro samba",
+        "Se tem batucada nos guetos tem bamba",
+        "É o coração quem manda..."
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Eu quero mais é ser feliz",
+        "A minha estrela vai brilhar",
+        "Oh! São Clemente, eternamente",
+        "Vou te amar..."
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sc14-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "bisneto de imigrantes",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Formação plural dos morros",
+      "texto": [
+        "A letra destaca o encontro de migrantes, imigrantes e afrodescendentes na construção histórica das favelas brasileiras."
+      ]
+    },
+    {
+      "id": "sc14-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Sem régua, sem esquadro",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Engenharia intuitiva",
+      "texto": [
+        "Imagem expressiva da autoconstrução popular nas encostas, feita pela inventividade e pelo esforço coletivo."
+      ]
+    },
+    {
+      "id": "sc14-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Favela",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Retrato em aquarela",
+      "texto": [
+        "O verso centraliza o título do enredo e o traduz em imagem plástica de beleza para o desfile na Passarela."
+      ]
+    },
+    {
+      "id": "sc14-4",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Gangorra da vida",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Metáfora da desigualdade",
+      "texto": [
+        "A imagem questiona os altos e baixos sociais e interpela diretamente o ouvinte ('De que lado está?')."
+      ]
+    },
+    {
+      "id": "sc14-5",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "desço o morro pra vencer",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Trabalho e dignidade",
+      "texto": [
+        "A descida do morro é apresentada não como estereótipo, mas como jornada cotidiana de trabalho e busca por justiça."
+      ]
+    },
+    {
+      "id": "sc14-6",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "vielas",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Raiz do samba",
+      "texto": [
+        "A transição reafirma a relação histórica entre os becos e vielas das comunidades cariocas e o nascimento do samba."
+      ]
+    },
+    {
+      "id": "sc14-7",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "nos guetos tem bamba",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Autoridade dos bambas",
+      "texto": [
+        "Reconhecimento dos mestres anônimos da batucada que sustentam a memória musical e rítmica fora dos espaços oficiais."
+      ]
+    }
+  ]
+}

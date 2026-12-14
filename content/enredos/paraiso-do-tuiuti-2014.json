@@ -1,0 +1,220 @@
+{
+  "id": "paraiso-do-tuiuti-2014",
+  "status": "anotado",
+  "compositores_full": "Rodolpho, Jonas e Luiz Carlos da Vila",
+  "subtitulo_editorial": "O clássico Kizomba revisitado como manifesto de resistência e confraternização",
+  "resumo_curto": "Em 2014, o Paraíso do Tuiuti reeditou o célebre 'Kizomba - A festa da raça', encerrando em 8º lugar com 297,5 pontos na apuração registrada na base oficial.",
+  "narrador": "Uma voz coletiva afro-brasileira que saúda Zumbi, convoca ritmos e ancestrais negros e proclama a Kizomba como pacto social contra o preconceito.",
+  "tese_ensaio": [
+    "Reeditando a obra-prima composta por Rodolpho, Jonas e Luiz Carlos da Vila, o Paraíso do Tuiuti devolveu à avenida em 2014 um dos maiores manifestos poéticos da história do samba-enredo. A narrativa abre com o grito de Palmares, ligando a resistência de Zumbi ao horizonte da abolição.",
+    "Ao longo das estrofes, a festa se afirma como espaço político e espiritual: batuque, jongo, maracatu, caxambu, ajeum e orixás convivem com figuras de resistência e cultura como Anastácia, Clementina de Jesus e a mítica Nega Mina.",
+    "O clímax ético emerge na síntese 'Esta Kizomba é nossa Constituição' e no apelo internacional da estrofe final, quando a lua de Luanda ilumina o pedido urgente pela destruição do apartheid."
+  ],
+  "bastidores": "Carnavalesco: Severo Luzardo. Compositores: Rodolpho, Jonas e Luiz Carlos da Vila. Intérprete: Daniel Silva. Direção de bateria: Ricardinho. Casal de mestre-sala e porta-bandeira: Jaqueline e Vinícius. Presidente: Jorge Honorato.",
+  "na_avenida": [
+    "Na apuração registrada em 2014 (em grupo listado com 17 escolas na base oficial consultada), o Paraíso do Tuiuti conquistou a 8ª colocação com 297,5 pontos, sem Estandartes de Ouro.",
+    "A escola gabaritou Bateria (10,0) e recebeu notas muito altas em Samba-Enredo (9,97), Fantasias (9,97) e Mestre-Sala e Porta-Bandeira (9,93), mantendo regularidade em todos os demais quesitos."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Zumbi e as danças da diáspora",
+      "resumo": "A saudação a Palmares introduz a Kizomba através do batuque, do jongo, do maracatu e do caxambu."
+    },
+    {
+      "numero": 2,
+      "titulo": "Ancestrais e celebração coletiva",
+      "resumo": "Nega Mina, Anastácia e Clementina preparam o momento em que todas as raças se irmanam sob a ideia de Constituição."
+    },
+    {
+      "numero": 3,
+      "titulo": "Rituais, cultura e bravura",
+      "resumo": "Reza, ajeum e orixás sustentam a força estética e política da cultura afro-brasileira."
+    },
+    {
+      "numero": 4,
+      "titulo": "Lua de Luanda e fim do apartheid",
+      "resumo": "O encerramento projeta a festa brasileira para o diálogo com a África na luta contra a segregação racial."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A força atemporal de 'Kizomba' nasce da precisão de seus refrões curtíssimos — cada um com um único verso de impacto ('Vem menininha pra dançar o caxambu' e 'Esta Kizomba é nossa Constituição'). A rima rica e a economia verbal fazem com que cada palavra carregue peso histórico, rítmico e espiritual.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Paraíso do Tuiuti 2014",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/paraiso-do-tuiuti/2014/"
+    },
+    {
+      "label": "SAMBARIO — Paraíso do Tuiuti",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=tuiuti#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2014",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Valeu Zumbi!",
+        "O grito forte dos Palmares",
+        "Que correu terras, céus e mares",
+        "Influenciando a abolição",
+        "Zumbi valeu!",
+        "Hoje a Vila é Kizomba",
+        "É batuque, canto e dança",
+        "Jongo e maracatu"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Vem menininha pra dançar o caxambu"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Ôô, ôô, Nega Mina",
+        "Anastácia não se deixou escravizar",
+        "Ôô, ôô Clementina",
+        "O pagode é o partido popular",
+        "O sacerdote ergue a taça",
+        "Convocando toda a massa",
+        "Neste evento que congraça",
+        "Gente de todas as raças",
+        "Numa mesma emoção"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Esta Kizomba é nossa Constituição"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Que magia",
+        "Reza, ajeum e orixás",
+        "Tem a força da cultura",
+        "Tem a arte e a bravura",
+        "E um bom jogo de cintura",
+        "Faz valer seus ideais",
+        "E a beleza pura dos seus rituais"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Vem a lua de Luanda",
+        "Para iluminar a rua",
+        "Nossa sede é nossa sede",
+        "De que o \"apartheid\" se destrua"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "pt14-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Zumbi",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Zumbi dos Palmares",
+      "texto": [
+        "Líder quilombola que se tornou o maior símbolo da resistência negra contra a escravidão no Brasil."
+      ]
+    },
+    {
+      "id": "pt14-2",
+      "secao_idx": 0,
+      "linha_idx": 5,
+      "match": "Kizomba",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Encontro de povos",
+      "texto": [
+        "Palavra de origem quimbundo que significa festa, encontro ou confraternização, dando nome ao enredo reeditado."
+      ]
+    },
+    {
+      "id": "pt14-3",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "batuque",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "batuque-gaucho",
+      "titulo": "Batuque",
+      "texto": [
+        "Expressão percussiva e religiosa afro-brasileira celebrada na abertura do cortejo da Kizomba."
+      ]
+    },
+    {
+      "id": "pt14-4",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "Jongo",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "jongo",
+      "titulo": "Jongo",
+      "texto": [
+        "Dança e canto de matriz africana enraizados no Sudeste, também conhecido como caxambu (citado no verso seguinte)."
+      ]
+    },
+    {
+      "id": "pt14-5",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "maracatu",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "maracatu",
+      "titulo": "Maracatu",
+      "texto": [
+        "Manifestação cultural pernambucana de raízes africanas que completa a geografia musical do verso."
+      ]
+    },
+    {
+      "id": "pt14-6",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "Anastácia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Escrava Anastácia",
+      "texto": [
+        "Figura emblemática da memória popular e religiosa brasileira, símbolo de resistência espiritual e dignidade."
+      ]
+    },
+    {
+      "id": "pt14-7",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Clementina",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Clementina de Jesus",
+      "texto": [
+        "Cantora fundamental da memória do samba e dos cantos afro-brasileiros, reverenciada ao lado do partido-alto e do pagode."
+      ]
+    },
+    {
+      "id": "pt14-8",
+      "secao_idx": 4,
+      "linha_idx": 1,
+      "match": "ajeum",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "ajeum",
+      "titulo": "Ajeum",
+      "texto": [
+        "Comida ritual compartilhada nos terreiros de candomblé, simbolizando comunhão e força espiritual."
+      ]
+    }
+  ]
+}

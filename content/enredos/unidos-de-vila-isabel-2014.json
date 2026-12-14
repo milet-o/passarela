@@ -1,0 +1,211 @@
+{
+  "id": "unidos-de-vila-isabel-2014",
+  "status": "anotado",
+  "compositores_full": "Evandro Bocão, Arlindo Cruz, André Diniz, Professor Wladimir e Artur das Ferragens",
+  "subtitulo_editorial": "Um mosaico dos biomas, povos e lendas que desenham o Brasil plural",
+  "resumo_curto": "Décima colocada do Grupo Especial em 2014 com 295,9 pontos e 1 Estandarte de Ouro, a Vila Isabel celebrou a diversidade étnica e ecológica do Brasil.",
+  "narrador": "Um canto coletivo da Vila Isabel que exalta a mestiçagem e a força dos biomas brasileiros, assumindo o papel de guardião da vida e do samba.",
+  "tese_ensaio": [
+    "Em 'Retratos de um Brasil plural', a Vila Isabel costura dois grandes eixos: a formação mestiça do povo brasileiro e a preservação de seus biomas. A abertura celebra a Mãe África e o 'gigante-mestiço' de rosto caboclo, cafuzo e mulato que aflora desde o sertão.",
+    "No refrão do meio, o olhar se detém na resistência sertaneja diante da seca: a chuva faz brotar a flor do mandacaru e renova a esperança do povo em oração. A natureza surge como espaço de fé e sobrevivência.",
+    "A terceira estrofe realiza um amplo percurso geográfico pelos biomas e lendas nacionais: Amazônia (uirapuru e seringueiras ameaçadas), Cerrado (capim dourado), Pantanal e o Sul dos campos, pinheirais e do Negrinho do Pastoreiro, até concluir no coração da marcação azul e branca da escola."
+  ],
+  "bastidores": "Carnavalesco: Cid Carvalho, Erler Schall Junior, Alex Varela, Rita de Cássia e Julio Cerqueira. Compositores: Evandro Bocão, Arlindo Cruz, André Diniz, Professor Wladimir e Artur das Ferragens. Intérprete: Gilson da Conceição (Gilsinho). Direção de bateria: Wallan Conceição Amaral. Casal de mestre-sala e porta-bandeira: Giovanna e Marquinho. Presidente: Wilson Alves (Wilsinho).",
+  "na_avenida": [
+    "A Unidos de Vila Isabel ficou em 10º lugar no Grupo Especial de 2014, com 295,9 pontos, e recebeu 1 Estandarte de Ouro.",
+    "Na apuração, os melhores resultados foram em Mestre-Sala e Porta-Bandeira (9,93) e Bateria (9,93), seguidos por Alegorias (9,88), enquanto Comissão de Frente (9,7) e Enredo (9,75) tiveram as menores pontuações."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Raízes e mestiçagem",
+      "resumo": "A abertura celebra o encontro de sementes que formou o Brasil caboclo, cafuzo e mulato sob a luz da Mãe África."
+    },
+    {
+      "numero": 2,
+      "titulo": "A chuva no sertão",
+      "resumo": "O refrão central transforma a floração do mandacaru em imagem de fé e renovação após a seca."
+    },
+    {
+      "numero": 3,
+      "titulo": "Biomas e lendas do país",
+      "resumo": "Amazônia, Cerrado, Pantanal e Sul se sucedem num chamado à preservação e ao respeito aos ancestrais."
+    },
+    {
+      "numero": 4,
+      "titulo": "Sangue azul na marcação",
+      "resumo": "O desfecho reafirma a autoridade do samba da Vila Isabel em refrão firme e cadenciado."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Composto por nomes tarimbados como Arlindo Cruz, André Diniz e Evandro Bocão, o samba destaca-se pelo apuro lexical e poético. O jogo entre 'sertão' e 'Ser tão exuberante' e o contraste visual 'O branco verdejou' mostram refinamento literário sem abrir mão da pegada firme exigida pelo refrão final ('Tem que respeitar').",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Vila Isabel 2014",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-de-vila-isabel/2014/"
+    },
+    {
+      "label": "SAMBARIO — Vila Isabel",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=vilaisabel#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2014",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Brasil minha terra adorada",
+        "Moldada pelo criador",
+        "Mistura de cada semente",
+        "Nasceu realmente quando aportou",
+        "Mãe África a luz do teu solo",
+        "No espelho perfeito do mar",
+        "Cultura se deita em teu colo",
+        "Gigante-mestiço se fez despertar",
+        "A brasilidade aflora no sertão",
+        "Ser tão exuberante na raiz",
+        "De um rosto caboclo, cafuzo ou mulato",
+        "Retratos do meu país"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Tem no baile o arrasta-pé",
+        "Quando a chuva molha o chão",
+        "Mandacaru em flor",
+        "Com as lágrimas do céu e o povo em oração",
+        "O branco verdejou"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Doce canto do uirapuru",
+        "Choram seringueiras, cobiça ameaça,",
+        "Floresta entrelaça pela salvação",
+        "O grito da preservação",
+        "Cerrado manto de capim dourado",
+        "Que vença a chama dos ancestrais",
+        "No barco pantaneiro",
+        "Divino som dos rituais",
+        "Com o Negrinho do Pastoreiro",
+        "Protegendo campos e pinheirais",
+        "Unidos, guardiões da vida",
+        "De corpo e alma, nós somos a Vila"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "O coração vem na marcação",
+        "E o sangue azul tá na veia com certeza",
+        "O samba é a minha natureza, é bom lembrar",
+        "Tem que respeitar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vi14-1",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Mãe África",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Matriz africana",
+      "texto": [
+        "A letra reconhece na herança africana a base luminosa e cultural sobre a qual se ergueu a brasilidade."
+      ]
+    },
+    {
+      "id": "vi14-2",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "sertão",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "sertao",
+      "titulo": "Sertão",
+      "texto": [
+        "Região símbolo da cultura e da resistência popular brasileira, ponto de partida do jogo sonoro com o verso seguinte."
+      ]
+    },
+    {
+      "id": "vi14-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "Ser tão exuberante",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Paronomásia com sertão",
+      "texto": [
+        "Recurso sonoro elegante que ecoa a palavra 'sertão' do verso anterior para exaltar a grandeza da raiz brasileira."
+      ]
+    },
+    {
+      "id": "vi14-4",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Mandacaru",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "mandacaru",
+      "titulo": "Mandacaru",
+      "texto": [
+        "Cacto típico da Caatinga cuja floração é associada, na tradição sertaneja, à chegada das chuvas e da esperança."
+      ]
+    },
+    {
+      "id": "vi14-5",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "uirapuru",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Lenda amazônica",
+      "texto": [
+        "Ave amazônica célebre pelo canto e cercada de lendas indígenas, abrindo o segmento dedicado à floresta ameaçada."
+      ]
+    },
+    {
+      "id": "vi14-6",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "capim dourado",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Riqueza do Cerrado",
+      "texto": [
+        "Planta símbolo do Cerrado brasileiro, especialmente associada ao artesanato e à preservação ambiental."
+      ]
+    },
+    {
+      "id": "vi14-7",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Negrinho do Pastoreiro",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Mito do Sul do Brasil",
+      "texto": [
+        "Personagem do folclore gaúcho que representa os pampas e os campos de pinheirais na travessia dos biomas brasileiros."
+      ]
+    },
+    {
+      "id": "vi14-8",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "sangue azul",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Nobreza do samba da Vila",
+      "texto": [
+        "Referência à cor azul do pavilhão da Vila Isabel e à linhagem nobre do samba do bairro de Noel."
+      ]
+    }
+  ]
+}

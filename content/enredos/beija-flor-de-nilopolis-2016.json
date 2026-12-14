@@ -1,0 +1,197 @@
+{
+  "id": "beija-flor-de-nilopolis-2016",
+  "status": "anotado",
+  "compositores_full": "Marcelo Guimarães, Sidney de Pilares, Manolo, Jorginho Moreira, Kirraizinho e Diogo Rosa",
+  "subtitulo_editorial": "Da velha Congonhas de Sabará ao templo maior do samba na passarela",
+  "resumo_curto": "Com \"Mineirinho genial! Nova Lima - Cidade natal. Marquês de Sapucaí, o poeta imortal!\", a Beija-Flor de Nilópolis obteve o 5º lugar em 2016 (269,3 pontos) e 1 Estandarte de Ouro.",
+  "narrador": "Um cronista-trovador da Beija-Flor que percorre a biografia do Marquês de Sapucaí e celebra o encontro entre Minas Gerais e o samba carioca.",
+  "tese_ensaio": [
+    "A Beija-Flor de 2016 resgata a figura histórica de Cândido José de Araújo Viana, o Marquês de Sapucaí, nascido em Congonhas de Sabará — atual Nova Lima, em Minas Gerais. O samba estrutura-se em arco biográfico: parte do ouro das Minas Gerais, acompanha a formação jurídica em terras portuguesas e celebra o retorno ao Brasil marcado pelos ventos da Independência.",
+    "Na segunda metade, a narrativa desloca o foco da política imperial para a vocação artística do homenageado, lembrado como poeta, músico e escritor. Essa ponte permite que a escola reinterprete o nome \"Marquês de Sapucaí\" sob a ótica do carnaval moderno, transformando a passarela em \"apoteose de todo sambista\" e espaço herdeiro de Tia Ciata.",
+    "No encerramento, a Beija-Flor entrelaça a nobreza histórica do Marquês à sua própria trajetória vitoriosa na avenida. \"Primeira na história do Marquês\", a escola reafirma sua soberania nilopolitana em uma síntese que une memória nacional e orgulho de pavilhão."
+  ],
+  "bastidores": "Carnavalesco: Comissão de Carnaval. Compositores: Marcelo Guimarães, Sidney de Pilares, Manolo, Jorginho Moreira, Kirraizinho e Diogo Rosa. Intérprete: Luiz Antônio Feliciano Marconde (Neguinho da Beija-Flor). Direção de bateria: Plínio e Rodney. Casal de mestre-sala e porta-bandeira: Selminha Sorriso e Claudinho. Presidente: Farid Abraão David.",
+  "na_avenida": [
+    "A Beija-Flor de Nilópolis fechou o Grupo Especial de 2016 em 5º lugar, com 269,3 pontos entre 12 escolas, e conquistou 1 Estandarte de Ouro.",
+    "A escola alcançou nota máxima (10,0) em quatro quesitos: comissão de frente, mestre-sala e porta-bandeira, harmonia e alegorias e adereços. Também obteve samba-enredo (9,97), evolução (9,97), bateria (9,95), enredo (9,90) e fantasias (9,88)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Raízes mineiras e estudos em Portugal",
+      "resumo": "Narra o nascimento em Congonhas de Sabará (Nova Lima) e a formação em Direito além-mar."
+    },
+    {
+      "numero": 2,
+      "titulo": "Independência e liberdade",
+      "resumo": "Situa o retorno ao Brasil em meio ao brado da Independência."
+    },
+    {
+      "numero": 3,
+      "titulo": "Do poeta à Sapucaí do samba",
+      "resumo": "Conecta o legado literário e musical do Marquês ao palco maior do carnaval e a Tia Ciata."
+    },
+    {
+      "numero": 4,
+      "titulo": "Soberania da Beija-Flor",
+      "resumo": "Afirma a história da azul e branco de Nilópolis na passarela do samba."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba adota dicção solene e linear, típica dos enredos biográficos tradicionais da escola, alternando fatos históricos com imagens líricas de exaltação ao samba. O refrão central (\"Ecoou um brado de resistência\") dá cadência épica à passagem entre a vida política do Marquês e a festa carnavalesca.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Beija-Flor de Nilópolis 2016",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/beija-flor-de-nilopolis/2016/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2016",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/"
+    },
+    {
+      "label": "Sambario — Beija-Flor",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=beijaflor#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Abriu-se a cortina do tempo",
+        "emoldurando a história a Beija-Flor ôôô",
+        "de nova lima à poesia se fez",
+        "na genialidade do marquês",
+        "nasceu em Congonhas de Sabará",
+        "o mais puro ouro das Minas Gerais",
+        "atravessou o mar, no afã de conquistar",
+        "conhecimento em terras lusitanas",
+        "brilhou aos olhos da lei,",
+        "formou-se bacharel",
+        "fiel à nação, enfim regressou",
+        "a saudade apertou"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Ecoou um brado de resistência",
+        "ao longe se ouviu a voz da independência",
+        "pelo Brasil, impera felicidade",
+        "já raiou a liberdade"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Um homem de real valor",
+        "um vencedor na estrada da vida",
+        "em seu legado a primazia",
+        "na gratidão que herdaria",
+        "poeta, músico, escritor",
+        "o mineirinho que o Rio imortalizou",
+        "teu chão floresce a nobreza pro samba passar",
+        "um templo sagrado a luz do luar",
+        "apoteose de todo sambista",
+        "artista! herdeiro verdadeiro de Ciata",
+        "que hoje te abraça aos pés da praça",
+        "em mais um carnaval"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Sou Beija-Flor, na alegria ou na dor",
+        "a deusa da passarela, é ela!",
+        "primeira na história do Marquês",
+        "que na Sapucaí é soberana",
+        "de fato nilopolitana"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "bf16-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "nova lima",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Nova Lima (MG)",
+      "texto": [
+        "Cidade mineira onde nasceu Cândido José de Araújo Viana, o Marquês de Sapucaí, então denominada Congonhas de Sabará."
+      ]
+    },
+    {
+      "id": "bf16-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "Congonhas de Sabará",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Nome histórico da cidade natal",
+      "texto": [
+        "A menção ao antigo topônimo ancora o início da narrativa no período colonial mineiro."
+      ]
+    },
+    {
+      "id": "bf16-3",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "terras lusitanas",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Formação em Portugal",
+      "texto": [
+        "O verso alude aos estudos jurídicos realizados em Portugal antes do retorno definitivo ao Brasil."
+      ]
+    },
+    {
+      "id": "bf16-4",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "voz da independência",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Participação no Império",
+      "texto": [
+        "O refrão conecta a trajetória pública do Marquês ao contexto da Independência do Brasil."
+      ]
+    },
+    {
+      "id": "bf16-5",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "poeta, músico, escritor",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Faceta artística do homenageado",
+      "texto": [
+        "A letra destaca o perfil cultural do Marquês para construir a ponte simbólica com o universo do samba."
+      ]
+    },
+    {
+      "id": "bf16-6",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "Ciata",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Tia Ciata",
+      "texto": [
+        "Referência a Hilária Batista de Almeida, matriarca fundamental da história do samba carioca."
+      ]
+    },
+    {
+      "id": "bf16-7",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "primeira na história do Marquês",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Memória vitoriosa na avenida",
+      "texto": [
+        "O verso lembra o protagonismo histórico da Beija-Flor nos desfiles do Sambódromo da Marquês de Sapucaí."
+      ]
+    }
+  ]
+}

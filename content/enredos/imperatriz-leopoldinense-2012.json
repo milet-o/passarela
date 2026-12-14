@@ -1,0 +1,222 @@
+{
+  "id": "imperatriz-leopoldinense-2012",
+  "status": "anotado",
+  "compositores_full": "Jeferson Lima, Ribamar, Alexandre D'Mendes, Cristóvão Luiz e Tuninho Professor",
+  "subtitulo_editorial": "A Bahia de Oxalá, Iemanjá e Jorge Amado no centenário do mestre escritor",
+  "resumo_curto": "Décima colocada do Grupo Especial de 2012 com 295,0 pontos e 1 Estandarte de Ouro, a Imperatriz Leopoldinense celebrou o centenário de Jorge Amado e a alma mística da Bahia.",
+  "narrador": "Um folião-devoto que saúda a Bahia sagrada e reverencia Jorge Amado como 'mestre escritor' em tom festivo e religioso.",
+  "tese_ensaio": [
+    "No ano do centenário de nascimento de Jorge Amado, a Imperatriz Leopoldinense levou à Sapucaí uma grande ode à Bahia literária e espiritual do escritor, reunindo praias, acarajé, dendê, lavagem do Bonfim, Pelourinho e capoeira.",
+    "Assinado por Max Lopes, o desfile deu destaque especial à religiosidade de matriz africana que atravessa toda a obra amadiana: Oxalá, Iemanjá, Xangô (invocado em 'Kaô kabesilê') e Oxum aparecem como protetores dessa Bahia de santos, encantos e magia.",
+    "Com 295,0 pontos e o 10º lugar no Grupo Especial, a escola conquistou 1 Estandarte de Ouro, tendo Mestre-Sala e Porta-Bandeira (9,88) e Bateria (9,85) entre suas melhores avaliações."
+  ],
+  "bastidores": "Carnavalesco: Max Lopes. Compositores: Jeferson Lima, Ribamar, Alexandre D'Mendes, Cristóvão Luiz e Tuninho Professor. Intérprete: Domingos da Costa Ferreira (Dominguinhos do Estácio). Direção de bateria: Noca. Casal de mestre-sala e porta-bandeira: Rafaela Teodoro e Phelipe Lemos. Presidente: Luiz Pacheco Drumond.",
+  "na_avenida": [
+    "A Imperatriz Leopoldinense finalizou o Grupo Especial de 2012 na 10ª colocação, com 295,0 pontos, sendo agraciada com 1 Estandarte de Ouro.",
+    "Nas notas oficiais, os melhores resultados foram em Mestre-Sala e Porta-Bandeira (9,88), Bateria (9,85), Comissão de Frente (9,82), Enredo (9,82) e Samba-Enredo (9,82). As maiores perdas ocorreram em Alegorias e Adereços (9,72) e Conjunto (9,75)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Ave, Bahia sagrada",
+      "resumo": "A abertura evoca Oxalá, Iemanjá e o destino poético do menino nascido para encantar o mundo com palavras."
+    },
+    {
+      "numero": 2,
+      "titulo": "Acarajé, dendê e Lavagem do Bonfim",
+      "resumo": "O refrão do meio celebra a culinária de tabuleiro e a caminhada de fé até a Colina Sagrada."
+    },
+    {
+      "numero": 3,
+      "titulo": "Pelô, orixás e capoeira",
+      "resumo": "A segunda parte entrelaça o mar, a literatura em liberdade, as saudações a Xangô e Oxum e a festa nas ladeiras do Pelourinho."
+    },
+    {
+      "numero": 4,
+      "titulo": "Jorge Amado, saravá!",
+      "resumo": "O refrão final une a voz da Imperatriz ao povo da Bahia numa reverência direta ao escritor."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba adota uma cadência solar e bailada, muito adequada à condução de Dominguinhos do Estácio. A profusão de saudações religiosas e expressões baianas ('axé', 'dendê', 'Kaô kabesilê', 'Ora iê iê Oxum', 'saravá') confere cor local imediata e forte poder de canto na passarela.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Imperatriz 2012",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/2012/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da Imperatriz",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperatriz#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Oficial 2012",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2012/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Ave, Bahia sagrada!",
+        "Abençoada por Oxalá!",
+        "O mar, beijando a esperança,",
+        "Descansa nos braços de Iemanjá.",
+        "Menino amado...",
+        "Destino bordado de inspiração.",
+        "Iluminado...",
+        "Vestiu palavras de fascinação."
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Olha o acarajé! Quem vai querer?",
+        "Temperado no axé e dendê",
+        "Quem tem fé vai a pé... Vai, sim!",
+        "Abrir caminhos na lavagem do Bonfim"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "O vento soprou",
+        "As letras em liberdade.",
+        "Joga a rede, pescador!",
+        "O povo tem sede de felicidade.",
+        "A brisa a embalar",
+        "Histórias que falam de amor.",
+        "Memórias sob o lume do luar.",
+        "O doce perfume da flor.",
+        "Ê Bahia! Ê Bahia!",
+        "Dos santos, encantos, magia.",
+        "Kaô kabesilê! Ora iê iê Oxum!",
+        "Tem festa no Pelô",
+        "Na ladeira, capoeira mata um."
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Sou Imperatriz! Sou emoção!",
+        "Meu coração quer festejar!",
+        "Ao mestre escritor, um canto de amor",
+        "Jorge Amado, saravá!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "il12-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Oxalá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Oxalá",
+      "glossario_id": "oxala",
+      "texto": [
+        "Orixá maior da criação e da paz no candomblé, sincretizado em Salvador com Nosso Senhor do Bonfim."
+      ]
+    },
+    {
+      "id": "il12-2",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Iemanjá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Iemanjá",
+      "glossario_id": "iemanja",
+      "texto": [
+        "Orixá das águas salgadas e grande mãe no imaginário afro-brasileiro, figura central nas festas e romances baianos de Jorge Amado."
+      ]
+    },
+    {
+      "id": "il12-3",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "dendê",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Dendê",
+      "glossario_id": "dende",
+      "texto": [
+        "Azeite extraído do fruto do dendezeiro, elemento essencial da culinária baiana e das oferendas rituais do candomblé."
+      ]
+    },
+    {
+      "id": "il12-4",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "lavagem do Bonfim",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "A Lavagem do Bonfim",
+      "texto": [
+        "Tradicional manifestação de sincretismo em Salvador na qual baianas vestidas de branco lavam as escadarias da Igreja de Nosso Senhor do Bonfim com águas de cheiro."
+      ]
+    },
+    {
+      "id": "il12-5",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "Kaô kabesilê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação a Xangô",
+      "texto": [
+        "Expressão litúrgica de reverência a Xangô, orixá da justiça e do trovão, fortemente presente na religiosidade baiana retratada por Jorge Amado."
+      ]
+    },
+    {
+      "id": "il12-6",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "Oxum",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Oxum",
+      "glossario_id": "oxum",
+      "texto": [
+        "Orixá das águas doces, da fertilidade, da beleza e do amor, saudada no verso com 'Ora iê iê'."
+      ]
+    },
+    {
+      "id": "il12-7",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "Pelô",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Festa no Pelourinho",
+      "texto": [
+        "Forma carinhosa de se referir ao Pelourinho, centro histórico de Salvador e cenário recorrente da literatura e das festas de rua baianas."
+      ]
+    },
+    {
+      "id": "il12-8",
+      "secao_idx": 2,
+      "linha_idx": 12,
+      "match": "capoeira mata um",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Eco de 'Na Baixa do Sapateiro' e dos pontos de capoeira",
+      "texto": [
+        "Verso tradicional do imaginário baiano e dos cantos de roda de capoeira que exalta a astúcia e a valentia nas ladeiras de Salvador."
+      ]
+    },
+    {
+      "id": "il12-9",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "saravá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Saravá",
+      "glossario_id": "sarava",
+      "texto": [
+        "Saudação de paz, força e respeito usada nas religiões afro-brasileiras e incorporada ao vocabulário afetivo da música popular."
+      ]
+    }
+  ]
+}

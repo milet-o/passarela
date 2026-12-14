@@ -1,0 +1,204 @@
+{
+  "id": "sao-clemente-2011",
+  "status": "anotado",
+  "compositores_full": "Ricardo Góes, Ronaldo Soares, FM, Grey, Serginho Machado, Flavinho Segal, Helinho 107, Cláudio Filé, Armandinho do Cavaco, Nelson Amatuzzi, Fabio Portugal, Rodrigo Maia, J.J. Santos e Xandão",
+  "subtitulo_editorial": "A São Clemente celebra a beleza natural, a história urbana e a consciência ambiental do Rio de Janeiro.",
+  "resumo_curto": "Com 'O seu, o meu, o nosso Rio, abençoado por Deus e bonito por natureza!', a São Clemente ficou em 9º lugar em 2011 com 290,9 pontos e 1 Estandarte de Ouro.",
+  "narrador": "Um carioca irreverente e apaixonado pela Zona Sul que canta o Rio como obra divina e patrimônio que precisa ser preservado.",
+  "tese_ensaio": [
+    "Na volta ao Grupo Especial em 2011, a São Clemente apresentou uma declaração de amor ao Rio de Janeiro que articula contemplação paisagística, memória urbana e alerta ecológico. Logo na abertura, a cidade surge como criação esculpida pela natureza e abençoada pelo padroeiro, retomando o imaginário de 'Cidade Maravilhosa'.",
+    "Na parte central, a letra traça a modernização do Rio — da reforma de Pereira Passos aos traços do modernismo — e reverencia a trilha sonora carioca por meio de referências diretas a 'Aquarela do Brasil' ('Minha alma canta') e à bossa nova de Tom Jobim. A cultura e a geografia aparecem como uma mesma herança.",
+    "Em vez de encerrar apenas no elogio ufanista, o samba introduz um apelo claro de preservação ('Preservar! É o caminho vamos respeitar'), tratando o Rio como patrimônio mundial. No refrão final, a escola de Botafogo assume sua identidade bem-humorada e canta o orgulho da Zona Sul diante do mar azul."
+  ],
+  "bastidores": "Carnavalesco: Fábio Ricardo. Compositores: Ricardo Góes, Ronaldo Soares, FM, Grey, Serginho Machado, Flavinho Segal, Helinho 107, Cláudio Filé, Armandinho do Cavaco, Nelson Amatuzzi, Fabio Portugal, Rodrigo Maia, J.J. Santos e Xandão. Intérprete: Igor da Silva Moreira (Igor Sorriso). Direção de bateria: Gil e Caliquinho. Casal de mestre-sala e porta-bandeira: Jaqueline e Bira. Presidente: Renato Almeida Gomes.",
+  "na_avenida": [
+    "A São Clemente terminou o Carnaval de 2011 na 9ª colocação entre as 12 escolas do Grupo Especial, somando 290,9 pontos e conquistando 1 Estandarte de Ouro."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Registro de autoria",
+      "resumo": "Nota da fonte listando a numerosa parceria responsável pelo samba-enredo."
+    },
+    {
+      "numero": 2,
+      "titulo": "A criação da maravilha",
+      "resumo": "Celebra o relevo carioca, a luz natural e a bênção de São Sebastião."
+    },
+    {
+      "numero": 3,
+      "titulo": "Águas do império tropical",
+      "resumo": "Refrão curto que exalta a natureza e a fertilidade da cidade."
+    },
+    {
+      "numero": 4,
+      "titulo": "Modernismo, bossa e preservação",
+      "resumo": "Percorre Pereira Passos, a bossa nova e o chamado à consciência ambiental."
+    },
+    {
+      "numero": 5,
+      "titulo": "Canta Zona Sul!",
+      "resumo": "Encerra reafirmando a irreverência e a identidade clementiana."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um samba solar e de fácil comunicação, construído com frases curtas e exclamações de efeito ('Preservar!', 'Cidade maravilhosa!', 'Canta Zona Sul!'). O jogo de palavras em 'Passo a Passos' e 'o \"tom\" da canção' traz leveza e humor ao relato urbano.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — São Clemente 2011",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/sao-clemente/2011/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da São Clemente",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=saoclemente#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 2011",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2011/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "(*) Compositores - Ricardo Góes, Ronaldo Soares, FM, Grey, Serginho Machado, Flavinho Segal, Helinho 107, Cláudio Filé, Armandinho do Cavaco, Nelson Amatuzzi, Fabio Portugal, Rodrigo Maia, J.J. Santos e Xandão"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "E Deus fez a maravilha",
+        "Mistérios brotam deste chão",
+        "Que a natureza esculpiu",
+        "Divina emoção",
+        "O Rio nasceu do sol da canção",
+        "Terra cobiçada, iluminada",
+        "Gente feliz",
+        "Menina dos olhos",
+        "Do pai criador",
+        "Que o padroeiro abençoou"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Nas suas águas me banhar",
+        "Da fonte vou beber",
+        "E nesse império tropical, amanhecer"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Passo a Passos...civilização",
+        "O modernismo surgiu",
+        "Entre riscos e traços se rebatizou",
+        "Cidade maravilhosa!",
+        "\"Minha alma canta\", de tanta emoção",
+        "A bossa embala o \"tom\" da canção",
+        "Preservar!",
+        "É o caminho vamos respeitar",
+        "Ter consciência é saber cuidar",
+        "Do patrimônio mundial",
+        "Rio seu pôr-do-sol é um poema",
+        "Braços abertos entra em cena",
+        "Nesse carnaval!"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "Sou carioca e São Clemente",
+        "Irreverente, minha paixão",
+        "Meu Rio sua beleza inspira o mar azul",
+        "Canta Zona Sul!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sc11-1",
+      "secao_idx": 1,
+      "linha_idx": 9,
+      "match": "padroeiro",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "São Sebastião",
+      "texto": [
+        "Padroeiro da cidade do Rio de Janeiro, evocado no samba como protetor histórico e espiritual das terras cariocas."
+      ]
+    },
+    {
+      "id": "sc11-2",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Passo a Passos",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Reforma de Pereira Passos",
+      "texto": [
+        "Trocadilho com o nome do prefeito Pereira Passos, responsável pelas grandes reformas urbanísticas que transformaram o Centro do Rio no início do século XX."
+      ]
+    },
+    {
+      "id": "sc11-3",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "O modernismo surgiu",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Arquitetura modernista carioca",
+      "texto": [
+        "Evoca a marca da arquitetura moderna no Rio de Janeiro, associada a nomes como Oscar Niemeyer e Lúcio Costa e ao redesenho urbano da cidade."
+      ]
+    },
+    {
+      "id": "sc11-4",
+      "secao_idx": 3,
+      "linha_idx": 4,
+      "match": "\"Minha alma canta\"",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Hino e memória musical",
+      "texto": [
+        "Citação célebre do 'Samba do Avião', de Tom Jobim, que sintetiza a emoção de avistar o Rio de Janeiro e a beleza da Baía de Guanabara."
+      ]
+    },
+    {
+      "id": "sc11-5",
+      "secao_idx": 3,
+      "linha_idx": 5,
+      "match": "A bossa embala o \"tom\"",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Bossa Nova e Tom Jobim",
+      "texto": [
+        "Jogo de palavras entre o sentido musical de 'tom' e o maestro Antônio Carlos Jobim (Tom Jobim), maior ícone da bossa nova carioca."
+      ]
+    },
+    {
+      "id": "sc11-6",
+      "secao_idx": 3,
+      "linha_idx": 6,
+      "match": "Preservar!",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Consciência ambiental",
+      "texto": [
+        "Palavra de ordem que orienta o desfecho do enredo, lembrando que a beleza natural do Rio exige respeito e cuidado coletivo."
+      ]
+    },
+    {
+      "id": "sc11-7",
+      "secao_idx": 4,
+      "linha_idx": 3,
+      "match": "Canta Zona Sul!",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Identidade de Botafogo",
+      "texto": [
+        "Reafirma o orgulho da São Clemente como tradicional representante da Zona Sul carioca no Grupo Especial."
+      ]
+    }
+  ]
+}

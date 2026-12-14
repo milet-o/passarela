@@ -1,0 +1,181 @@
+{
+  "id": "paraiso-do-tuiuti-2010",
+  "status": "anotado",
+  "compositores_full": "Anibal, Jr. Fionda, Luiz Caxias, Reza, Marcio de Campos e Ceí",
+  "subtitulo_editorial": "Tributo à pioneira que registrou a memória do Carnaval brasileiro",
+  "resumo_curto": "12º colocado com 262,7 pontos na apuração registrada em 2010, o Paraíso do Tuiuti homenageou a jornalista Eneida de Moraes e seu clássico \"História do Carnaval Carioca\". A bateria gabaritou o quesito com nota 10,0.",
+  "narrador": "O cronista e folião do Tuiuti, que atravessa a noite em busca dos personagens clássicos da folia imortalizados por Eneida.",
+  "tese_ensaio": [
+    "Em 2010, o Paraíso do Tuiuti dedicou seu desfile a Eneida de Moraes, escritora, jornalista e pesquisadora fundamental para a valorização cultural do Carnaval. Seu livro \"História do Carnaval Carioca\" é evocado na letra como marco de memória popular, capaz de guardar \"o que o tempo não levou\".",
+    "O samba constrói o tributo em diálogo direto com o imaginário romântico dos antigos bailes de salão e de rua. Pierrô, colombina, arlequim, confete e serpentina compõem uma atmosfera lírica e nostálgica, na qual o pierrô que chorava na lua finalmente encontra consolo no retorno da festa.",
+    "Ao celebrar \"a mais pura arte popular\", a escola de São Cristóvão reafirma o papel da mulher intelectual e militante que lutou pelo povo e elevou a folia carioca à condição de patrimônio histórico."
+  ],
+  "bastidores": "Carnavalesco: Eduardo Gonçalves. Compositores: Anibal, Jr. Fionda, Luiz Caxias, Reza, Marcio de Campos e Ceí. Intérprete: Anderson Fernandes da Silva (Anderson Paz). Direção de bateria: Ricardinho. Casal de mestre-sala e porta-bandeira: Lívia e Zé Roberto. Presidente: Renato Marins Ribeiro (Thor).",
+  "na_avenida": [
+    "Na apuração registrada no briefing para 2010, o Paraíso do Tuiuti terminou na 12ª colocação, somando 262,7 pontos, sem conquista de Estandarte de Ouro nesta edição.",
+    "Nos quesitos divulgados, a bateria alcançou nota máxima (10,0), seguida por Comissão de Frente (9,95), Enredo (9,9) e Samba-Enredo (9,88). As perdas mais acentuadas ocorreram em Evolução (9,32) e Fantasias (9,43)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Guerreira mulher e memória",
+      "resumo": "Apresenta Eneida de Moraes como lutadora e cronista que eternizou a história do Carnaval."
+    },
+    {
+      "numero": 2,
+      "titulo": "O pierrô volta da lua",
+      "resumo": "O refrão central convida o Tuiuti a encerrar a saudade do pierrô em uma canção de amor."
+    },
+    {
+      "numero": 3,
+      "titulo": "Colombina, arlequim e confetes",
+      "resumo": "Recria a magia lírica dos antigos bailes e exalta a arte popular dos foliões."
+    },
+    {
+      "numero": 4,
+      "titulo": "O baile do Tuiuti",
+      "resumo": "O refrão final reafirma a essência do samba e assina a homenagem explícita a Eneida de Moraes."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba adota uma cadência romântica e saudosista, muito coerente com o universo da Commedia dell'Arte (pierrô, colombina, arlequim) e dos antigos bailes cariocas. A melodia favorece frases longas e emotivas, enquanto o refrão do meio aposta em uma imagem poética simples e delicada — ir buscar na lua o pierrô choroso para lhe dizer que a saudade acabou.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Paraíso do Tuiuti 2010",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/paraiso-do-tuiuti/2010/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Carnaval 2010",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2010/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Tuiuti",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=tuiuti#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Guerreira mulher",
+        "Um marco na história",
+        "Estrela em meus versos vou dizer",
+        "Seu brilho está guardado na memória",
+        "Quis assim um deus menino",
+        "Ao traçar o seu destino",
+        "Contar o que o tempo não levou",
+        "Luta pelo povo, impõe seu ideal",
+        "Rompe as barreiras do bem e do mal",
+        "Escreve a \"História do Carnaval\"",
+        "Faz da vida imortal"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Viaja Tuiuti...nessa canção de amor",
+        "Voa e vai buscar na lua",
+        "Onde ainda chora, o seu pierrot",
+        "E diz a ele que a saudade terminou"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Onde andará a colombina",
+        "O banho de confete e serpentina",
+        "A chuva prateada que cai sobre mim",
+        "Me faz lembrar do arlequim",
+        "Personagens fascinantes",
+        "Rainhas, piratas, amantes",
+        "No carnaval, o novo artista",
+        "Me faz recordar",
+        "A mais pura arte popular",
+        "Que vou eternizar"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Dando um baile na avenida",
+        "Prá te seduzir... Sou Tuiuti",
+        "A essência do samba, não morrerá jamais",
+        "Meu Paraíso canta \"Eneida de Moraes\""
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "tui10-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Guerreira mulher",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Perfil de Eneida de Moraes",
+      "texto": [
+        "Eneida de Moraes (1904–1971) foi jornalista, escritora e militante política paraense que se tornou referência indispensável na pesquisa sobre a folia carioca."
+      ]
+    },
+    {
+      "id": "tui10-2",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "História do Carnaval",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Obra clássica de 1958",
+      "texto": [
+        "Alusão ao livro \"História do Carnaval Carioca\", publicado por Eneida de Moraes em 1958 e considerado um dos registros inaugurais mais importantes da memória da festa."
+      ]
+    },
+    {
+      "id": "tui10-3",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "pierrot",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "O triângulo da Commedia dell'Arte",
+      "texto": [
+        "A figura romântica e melancólica do pierrô, apaixonado pela colombina e rival do arlequim, atravessa toda a tradição dos antigos bailes de Carnaval e marchinhas brasileiras."
+      ]
+    },
+    {
+      "id": "tui10-4",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "confete e serpentina",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Símbolos dos antigos bailes",
+      "texto": [
+        "Elementos sensoriais que remetem aos corsos e bailes de salão da primeira metade do século XX, universo resgatado com carinho por Eneida em suas crônicas."
+      ]
+    },
+    {
+      "id": "tui10-5",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "pura arte popular",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Valorização do folião",
+      "texto": [
+        "Destaca o olhar democrático da homenagem, reconhecendo no povo anônimo que se fantasia o verdadeiro artista da festa."
+      ]
+    },
+    {
+      "id": "tui10-6",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Eneida de Moraes",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Assinatura do tributo",
+      "texto": [
+        "O verso final explicita o nome completo da homenageada, fechando a homenagem do Paraíso do Tuiuti com reverência e identidade."
+      ]
+    }
+  ]
+}

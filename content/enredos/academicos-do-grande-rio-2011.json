@@ -1,0 +1,179 @@
+{
+  "id": "academicos-do-grande-rio-2011",
+  "status": "anotado",
+  "compositores_full": "Edispuma, Licinho Jr., Marcelinho Santos e Foca",
+  "subtitulo_editorial": "O folclore de Florianópolis e os contos de Franklin Cascaes num desfile de superação hors-concours.",
+  "resumo_curto": "Com 'Y-Jurerê Mirim - A encantadora ilha das bruxas (Um conto de Cascaes)', a Grande Rio desfilou hors-concours em 2011 após o incêndio na Cidade do Samba.",
+  "narrador": "Um folião da Grande Rio que atravessa a ponte rumo à Ilha de Santa Catarina, celebrando as bruxas, o folclore e a beleza de Florianópolis.",
+  "tese_ensaio": [
+    "O enredo de 2011 da Grande Rio mergulha na mitologia popular de Florianópolis, especialmente no imaginário pesquisado e ilustrado por Franklin Cascaes. Do nome indígena 'Y-Jurerê Mirim' às travessuras das bruxas da ilha, o samba constrói uma narrativa lúdica em que sagrado e profano convivem entre o mar e a mata.",
+    "A letra valoriza a mistura cultural catarinense: evoca a herança dos povos carijós, a crença protetora expressa no patuá e a tradição do folclore açoriano e brasileiro. O refrão central transforma a feitiçaria em metáfora de afeto, prometendo ferver o caldeirão com 'uma poção de amor'.",
+    "Marcado pela tragédia do incêndio que atingiu os barracões da Cidade do Samba em fevereiro de 2011, o desfile da Grande Rio ganhou uma dimensão histórica de resistência. A celebração da ilha encantada na Sapucaí converteu-se em abraço solidário entre o Rio de Janeiro e Florianópolis."
+  ],
+  "bastidores": "Carnavalesco: Cahê Rodrigues. Compositores: Edispuma, Licinho Jr., Marcelinho Santos e Foca. Intérprete: Wantuir. Direção de bateria: Ciça. Casal de mestre-sala e porta-bandeira: Squel e Luiz Felipe. Presidente: Hélio Ribeiro de Oliveira (Helinho).",
+  "na_avenida": [
+    "No Carnaval de 2011, a Acadêmicos do Grande Rio sofreu o incêndio na Cidade do Samba e desfilou hors-concours (sem julgamento oficial e sem colocação), não recebendo Estandartes de Ouro."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Encantos de Y-Jurerê Mirim",
+      "resumo": "Apresenta a ilha paradisíaca, a herança carijó e a proteção contra assombrações."
+    },
+    {
+      "numero": 2,
+      "titulo": "A poção de amor da Grande Rio",
+      "resumo": "Refrão central que associa o caldeirão das bruxas à chegada da escola."
+    },
+    {
+      "numero": 3,
+      "titulo": "Folclore, sagrado e profano",
+      "resumo": "Valoriza a cultura popular e contempla a beleza natural da ilha encantada."
+    },
+    {
+      "numero": 4,
+      "titulo": "O abraço do Rio a Floripa",
+      "resumo": "Transforma a ponte cartão-postal em luz da passarela e sela o encontro das duas cidades."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A composição aposta em dicção leve, melodia solar e clima de fantasia popular. O refrão curto ('Caldeirão vai ferver / A Grande Rio chegou') cumpre papel imediato de comunicação com o público, equilibrando a temática mágica com o pulso direto do samba.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Acadêmicos do Grande Rio 2011",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-grande-rio/2011/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da Grande Rio",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=granderio#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Yjurerê mirim...",
+        "Meu paraíso... que maravilha!",
+        "Foi Deus quem fez assim",
+        "Com todo encanto... essa magia",
+        "Entre contos e lendas",
+        "Quanta imaginação",
+        "Celebrando a natureza",
+        "Rituais de gratidão",
+        "Eu também sou carijó",
+        "E bendito o meu lugar",
+        "Rezei forte... nesse chão",
+        "Sai pra lá assombração",
+        "Já peguei meu patuá"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Caldeirão vai ferver",
+        "A Grande Rio chegou",
+        "Vem trazer pra você",
+        "Uma poção de amor",
+        "É a receita que a bruxinha ensinou"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "O Folclore é tradição",
+        "Valorizando a cultura popular",
+        "O canto... a dança",
+        "O sagrado e o profano",
+        "Minha Ilha encantada",
+        "Vivo te admirando Beleza... riqueza",
+        "Repousando sobre o mar",
+        "Santuário pra sonhar"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Meu Rio te abraça...",
+        "Floripa tão bela",
+        "A tua história virou carnaval",
+        "Essa ponte é a luz da passarela",
+        "É obra-prima... esse cartão postal"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "gr11-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Yjurerê mirim",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Y-Jurerê Mirim",
+      "texto": [
+        "Designação de origem tupi-guarani associada à Ilha de Santa Catarina (Florianópolis), que inspirou o título do enredo baseado nos contos de Franklin Cascaes."
+      ]
+    },
+    {
+      "id": "gr11-2",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "carijó",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Povos Carijós",
+      "texto": [
+        "Povo indígena de tronco tupi que habitava o litoral sul brasileiro, incluindo a região de Santa Catarina, antes da colonização europeia."
+      ]
+    },
+    {
+      "id": "gr11-3",
+      "secao_idx": 0,
+      "linha_idx": 12,
+      "match": "patuá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Patuá",
+      "texto": [
+        "Amuleto de proteção da religiosidade popular e afro-brasileira, invocado no samba para afastar assombrações e más energias."
+      ],
+      "glossario_id": "patua"
+    },
+    {
+      "id": "gr11-4",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Uma poção de amor",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Feitiço benigno",
+      "texto": [
+        "Subverte a imagem ameaçadora da bruxa ao associá-la a uma receita de afeto e alegria carnavalesca."
+      ]
+    },
+    {
+      "id": "gr11-5",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "O sagrado e o profano",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Dualidade das festas populares",
+      "texto": [
+        "Fórmula clássica do folclore e do carnaval brasileiro, onde devoção religiosa, mitos e celebração irreverente caminham lado a lado."
+      ]
+    },
+    {
+      "id": "gr11-6",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "Essa ponte",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ponte Hercílio Luz",
+      "texto": [
+        "Alusão à histórica Ponte Hercílio Luz, principal cartão-postal de Florianópolis, transformada em símbolo de ligação luminosa com a passarela do samba."
+      ]
+    }
+  ]
+}

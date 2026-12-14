@@ -1,0 +1,212 @@
+{
+  "id": "estacao-primeira-de-mangueira-2015",
+  "status": "anotado",
+  "compositores_full": "Renan Brandão, Cadu, Alemão do Cavaco, Paulinho Bandolim, Deivid Domênico e Almy",
+  "subtitulo_editorial": "As mulheres da Mangueira e do Brasil no altar da Estação Primeira",
+  "resumo_curto": "Com \"Agora chegou a vez vou cantar: mulher de Mangueira, mulher brasileira em primeiro lugar!\", a Mangueira ficou em 10º lugar com 267,1 pontos e conquistou 3 Estandartes de Ouro.",
+  "narrador": "Um filho ou filha do Morro da Mangueira que revive a infância guiada pela avó e reverencia as matriarcas, baianas, cantoras, porta-estandartes e mulheres anônimas da escola.",
+  "tese_ensaio": [
+    "Em 2015, a Estação Primeira de Mangueira colocou no centro de sua passarela o alicerce histórico que sustenta a própria escola e o país: as mulheres. O enredo concebido por Cid Carvalho constrói um tributo afetivo e reverente que une memória comunitária, espiritualidade afro-brasileira e protagonismo feminino.",
+    "A letra começa na esfera doméstica e afetiva do morro: a alvorada, a infância verde e esperança e a figura da avó que guiava a imaginação. Logo em seguida, o refrão menor mergulha no sagrado com a saudação a Oxum (\"Ora yê yê\") e o giro da baiana que dança para o seu orixá.",
+    "Na segunda parte, a galeria de homenagens ganha nomes e arquétipos emblemáticos da história mangueirense: as pastorinhas, as estrelas da canção, a porta-estandarte, Dona Neuma e Dona Zica, até desaguar na \"nossa Maria\" — símbolo de todas as mulheres guerreiras, comparadas à firmeza do jequitibá."
+  ],
+  "bastidores": "Enredo assinado pelo carnavalesco Cid Carvalho. Samba-enredo composto por Renan Brandão, Cadu, Alemão do Cavaco, Paulinho Bandolim, Deivid Domênico e Almy, interpretado por José Luiz Couto Pereira da Silva (Luizito). Direção de bateria de Vitor Art e Rodrigo Explosão, casal de mestre-sala e porta-bandeira Squel e Raphael, e presidência de Francisco Manoel de Carvalho (Chiquinho da Mangueira).",
+  "na_avenida": [
+    "A Estação Primeira de Mangueira encerrou o Grupo Especial de 2015 na 10ª colocação entre as 12 escolas, com 267,1 pontos, mas destacou-se nos prêmios ao conquistar 3 Estandartes de Ouro.",
+    "Na apuração registrada, a escola gabaritou dois quesitos: Mestre-Sala e Porta-Bandeira (10,0) e Samba-enredo (10,0). Também obteve 9,9 em Harmonia e Enredo; 9,85 em Fantasias, Bateria e Evolução; 9,8 em Comissão de Frente; e 9,75 em Alegorias e Adereços."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Infância no morro e gratidão à avó",
+      "resumo": "A abertura evoca a alvorada na Mangueira, a memória de criança e as rosas que perfumam a passarela."
+    },
+    {
+      "numero": 2,
+      "titulo": "Saudação a Oxum e giro das baianas",
+      "resumo": "O refrão menor reverencia a mãe do samba dançando para seu orixá ao som de \"Ora yê yê\"."
+    },
+    {
+      "numero": 3,
+      "titulo": "Dona Neuma, Dona Zica e a nossa Maria",
+      "resumo": "A segunda parte desfila pastorinhas, cantoras, a porta-estandarte e as grandes matriarcas verde e rosa, culminando na força do jequitibá."
+    },
+    {
+      "numero": 4,
+      "titulo": "Mulher brasileira em primeiro lugar",
+      "resumo": "O refrão principal consagra a primazia da mulher brasileira no canto eterno da Mangueira."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Premiado com nota máxima em Samba-enredo, o hino mangueirense alia delicadeza lírica e contundência afirmativa. O contraste entre imagens suaves (\"alvorada\", \"mar de rosas\", \"doces melodias\") e vocábulos de resistência (\"raça\", \"fibra\", \"jequitibá\") traduz com precisão a dupla face das mulheres homenageadas.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Mangueira 2015",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/2015/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2015",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2015/resultado/"
+    },
+    {
+      "label": "Sambario Carnaval — Mangueira",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Oh, divina dama!",
+        "Em cada alvorada te agradeço",
+        "Quando me lembro dos meus tempos de criança",
+        "Sinto tanto orgulho deste chão…",
+        "Cercado pelo verde da esperança",
+        "Vovó guiava minha imaginação",
+        "Descendo o morro entre becos e vielas",
+        "Vejo a primavera desabrochar",
+        "Um mar de rosas perfumando a passarela",
+        "Deixa a Mangueira passar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Ora yê yê… vem, menininha!",
+        "Entra na roda, quero ver você girar",
+        "Ê ê girar… baiana gira",
+        "A mãe do samba dança pro seu orixá"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "É tão bom ouvir as pastorinhas",
+        "Ao som de doces melodias",
+        "E as estrelas da nossa canção",
+        "Linda… na beleza tem poesia",
+        "A rainha veste a magia",
+        "Das flores em nossa estação",
+        "Brilha a porta estandarte",
+        "Revelando toda arte",
+        "Num bailar que não tem fim",
+        "Desperta, amor!",
+        "Pra ver a Neuma na Avenida",
+        "O povo aplaude dona Zica",
+        "Sagrado verde e rosa nessa história",
+        "Glória a essas divas tão guerreiras",
+        "a nossa maria não é brincadeira",
+        "É raça, é fibra, é jequitibá!"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Eu vou cantar a vida inteira",
+        "Pra sempre Mangueira, tem que respeitar!",
+        "Eu vou cantar a vida inteira",
+        "Mulher brasileira em primeiro lugar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "man15-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "alvorada",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Alvorada",
+      "texto": [
+        "O nascer do dia simboliza recomeço e gratidão cotidiana — palavra cara também à própria memória afetiva do samba carioca."
+      ],
+      "glossario_id": "alvorada"
+    },
+    {
+      "id": "man15-2",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Ora yê yê",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação a Oxum",
+      "texto": [
+        "Expressão litúrgica de saudação a Oxum, orixá das águas doces, da fertilidade e do feminino, invocada na abertura do refrão das baianas."
+      ]
+    },
+    {
+      "id": "man15-3",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "gira",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "O giro da baiana",
+      "texto": [
+        "O verbo evoca tanto a dança circular da ala das baianas na avenida quanto a gira ritual das tradições religiosas afro-brasileiras."
+      ],
+      "glossario_id": "gira"
+    },
+    {
+      "id": "man15-4",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "pastorinhas",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Tradição lírica e popular",
+      "texto": [
+        "As pastorinhas remetem às manifestações musicais femininas que marcaram a cultura popular brasileira e dialogam com a formação do samba no morro."
+      ]
+    },
+    {
+      "id": "man15-5",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "Neuma",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Dona Neuma",
+      "texto": [
+        "Uma das maiores matriarcas da Estação Primeira de Mangueira, ícone de acolhimento comunitário, organização e memória da escola."
+      ]
+    },
+    {
+      "id": "man15-6",
+      "secao_idx": 2,
+      "linha_idx": 11,
+      "match": "dona Zica",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Dona Zica",
+      "texto": [
+        "Lenda da Mangueira e companheira de Cartola, símbolo da hospitalidade, da culinária e da alma verde e rosa."
+      ]
+    },
+    {
+      "id": "man15-7",
+      "secao_idx": 2,
+      "linha_idx": 15,
+      "match": "jequitibá",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Metáfora de solidez e raiz",
+      "texto": [
+        "Árvore imponente da flora brasileira, o jequitibá sintetiza a firmeza, a longevidade e a resistência atribuídas às mulheres brasileiras."
+      ]
+    },
+    {
+      "id": "man15-8",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "tem que respeitar!",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Grito de afirmação verde e rosa",
+      "texto": [
+        "A expressão reforça o duplo respeito pedido pelo samba: à história da Mangueira e ao lugar central da mulher na sociedade."
+      ]
+    }
+  ]
+}

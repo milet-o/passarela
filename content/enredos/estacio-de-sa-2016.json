@@ -1,0 +1,194 @@
+{
+  "id": "estacio-de-sa-2016",
+  "status": "anotado",
+  "compositores_full": "Edson Marinho, Adilson Alves, Jorge Xavier, André Felix, JB e Salviano",
+  "subtitulo_editorial": "O santo guerreiro da Capadócia em prece, sincretismo e axé na avenida",
+  "resumo_curto": "Com \"Salve Jorge! O guerreiro na fé\", a Estácio de Sá terminou em 12º lugar no Grupo Especial de 2016 com 265,0 pontos.",
+  "narrador": "Um devoto e batuqueiro da Estácio de Sá que veste as armas de São Jorge e transforma a Sapucaí em altar de proteção e fé.",
+  "tese_ensaio": [
+    "\"Salve Jorge! O guerreiro na fé\" é um samba-oração direto e vigoroso em louvor a São Jorge, um dos santos mais populares do Brasil e do Rio de Janeiro. Desde o primeiro verso, o eu-lírico declara-se filho da legião do guerreiro e rememora sua origem na Capadócia, onde enfrentou o imperador em defesa da fé.",
+    "No refrão central, a letra dialoga diretamente com a célebre Oração de São Jorge (\"Estou vestindo com as armas de Jorge / meus inimigos não vão me alcançar\"), traduzindo o imaginário protetor do santo para o cotidiano da comunidade. Em seguida, a narrativa abraça o sincretismo carioca: a lua de São Jorge, a alvorada, o feijão da baiana e o couro do batuqueiro preparam o altar da escola.",
+    "O encerramento sintetiza a devoção popular brasileira na frase \"por dia mato um dragão, sou brasileiro\", vestindo o manto da Estácio de Sá carregado de axé para pedir força e esperança."
+  ],
+  "bastidores": "Carnavalescos: Chico Spinoza, Amauri Santos e Tarcísio Zanon. Compositores: Edson Marinho, Adilson Alves, Jorge Xavier, André Felix, JB e Salviano. Intérpretes: Dominguinhos do Estácio e Wander Pires. Direção de bateria: Reinaldo Chagas (Chuvisco). Casal de mestre-sala e porta-bandeira: Alcione Carvalho e Marcinho Souza. Presidente: Leziário José do Nascimento.",
+  "na_avenida": [
+    "A Estácio de Sá encerrou o Grupo Especial de 2016 em 12º lugar, somando 265,0 pontos entre 12 escolas, sem conquistas no Estandarte de Ouro registradas no levantamento.",
+    "O grande destaque nas notas oficiais foi a bateria (9,97). Os demais quesitos registraram samba-enredo (9,80), enredo (9,80), mestre-sala e porta-bandeira (9,80), fantasias (9,78), alegorias e adereços (9,78), comissão de frente (9,75), harmonia (9,75) e evolução (9,72)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A legião e a Capadócia",
+      "resumo": "Apresenta o fiel seguidor do santo guerreiro e recorda sua coragem diante do imperador."
+    },
+    {
+      "numero": 2,
+      "titulo": "Oração das armas de Jorge",
+      "resumo": "Adapta a oração popular de proteção contra inimigos em refrão forte."
+    },
+    {
+      "numero": 3,
+      "titulo": "Alvorada, feijoada e altar",
+      "resumo": "Une a lua, a alvorada, a baiana e a bateria na celebração sincrética do 23 de abril."
+    },
+    {
+      "numero": 4,
+      "titulo": "Manto carregado de axé",
+      "resumo": "Afirma a luta diária do brasileiro e veste a Estácio de Sá com a fé em São Jorge."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "O samba aposta em dicção guerreira, rimas marcantes e imagens de imediato reconhecimento popular (lança, dragão, lua, alvorada, feijão). A força interpretativa de Dominguinhos do Estácio e Wander Pires encontra terreno fértil nos versos curtos e devocionais que convidam o público a cantar junto como numa prece.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Estácio de Sá 2016",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacio-de-sa/2016/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2016",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/"
+    },
+    {
+      "label": "Sambario — Estácio de Sá",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=estacio#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "A pé eu vou",
+        "empunhando a lança",
+        "do santo guerreiro",
+        "sou eu mais um filho de Jorge",
+        "nesta legião herdeiro fiel",
+        "vou seguir na missão",
+        "na Capadócia nasceu, o menino lutou",
+        "enfrentou desatino do imperador",
+        "o ser amado admirado",
+        "invencível defensor"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Estou vestindo com as armas de Jorge",
+        "meus inimigos não vão me alcançar",
+        "tu és bondade pelo mundo inteiro",
+        "santo padroeiro igual não há"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Rogar seus milagres em devoção",
+        "fazer a criança virar um leão",
+        "em proteção, orai ao glorioso Pai",
+        "mesmo da lua por nós olhai",
+        "amanheceu a alvorada anuncia",
+        "divina alteza senhor da cavalaria",
+        "prepare o feijão, ê baiana, põe tempero",
+        "dá no couro batuqueiro",
+        "pra minha Estácio de Sá",
+        "fazer da avenida seu altar"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Sou teu fiel seguidor, meu cavaleiro",
+        "por dia mato um dragão, sou brasileiro",
+        "Estácio veste seu manto carregado de axé",
+        "salve Jorge, guerreiro na fé"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "es16-1",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "Capadócia",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Origem histórica do santo",
+      "texto": [
+        "Região da antiga Anatólia (atual Turquia) tradicionalmente apontada como terra natal de São Jorge."
+      ]
+    },
+    {
+      "id": "es16-2",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "armas de Jorge",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Oração de São Jorge",
+      "texto": [
+        "O refrão parafraseia a célebre oração popular católica e umbandista pedindo proteção contra os inimigos."
+      ]
+    },
+    {
+      "id": "es16-3",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "da lua",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "São Jorge na lua",
+      "texto": [
+        "Referência à crença popular brasileira de que as manchas da lua desenham a silhueta do santo guerreiro a cavalo."
+      ]
+    },
+    {
+      "id": "es16-4",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "alvorada",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Alvorada",
+      "texto": [
+        "Na devoção a São Jorge, a alvorada marca o amanhecer festivo com fogos e saudações ao santo em 23 de abril."
+      ],
+      "glossario_id": "alvorada"
+    },
+    {
+      "id": "es16-5",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "prepare o feijão, ê baiana",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Feijoada de São Jorge",
+      "texto": [
+        "O preparo da feijoada pelas baianas integra a tradição festiva e comunitária dedicada ao santo no Rio de Janeiro."
+      ]
+    },
+    {
+      "id": "es16-6",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Estácio de Sá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Estácio de Sá",
+      "texto": [
+        "A escola carrega o nome do bairro considerado o berço do samba carioca, levando a devoção a São Jorge para a avenida."
+      ],
+      "glossario_id": "estacio"
+    },
+    {
+      "id": "es16-7",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "por dia mato um dragão",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Metáfora da luta cotidiana",
+      "texto": [
+        "A imagem do dragão enfrentado por São Jorge é reinterpretada como a batalha diária pela sobrevivência do povo brasileiro."
+      ]
+    }
+  ]
+}

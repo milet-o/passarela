@@ -1,0 +1,213 @@
+{
+  "id": "estacao-primeira-de-mangueira-2014",
+  "status": "anotado",
+  "compositores_full": "Lequinho, Júnior Fionda, Igor Leal, Paulinho Carvalho e Flavinho Horta",
+  "subtitulo_editorial": "Um roteiro verde e rosa pelas festas populares e pela diversidade do Brasil",
+  "resumo_curto": "Oitava colocada do Grupo Especial em 2014 com 296,2 pontos e 3 Estandartes de Ouro, a Mangueira percorreu as celebrações brasileiras sob a assinatura de Rosa Magalhães.",
+  "narrador": "A própria voz do morro da Mangueira, que desce para conduzir o país em um grande cortejo de festas populares, devoções e encontros culturais.",
+  "tese_ensaio": [
+    "No enredo 'A festança brasileira cai no samba da Mangueira', a escola transforma a avenida em um mapa vivo das celebrações nacionais. Partindo da descida do morro e do encontro histórico em 1500, o samba costura o congado mineiro, a lavagem das escadarias na Bahia e a fé em Iemanjá.",
+    "No refrão do meio, o foco se volta ao Nordeste junino: quadrilha, fogueira de São João, sanfona, zabumba e forró transformam a Sapucaí no 'arraiá da Estação Primeira'. Essa troca de ritmos literários dá dinamismo e colorido regional à narrativa.",
+    "A terceira estrofe amplia o horizonte geográfico e político: do Norte dos bois Garantido e Caprichoso chega-se à Parada da Diversidade em São Paulo, antes de retornar ao carnaval como apoteose da cultura popular brasileira."
+  ],
+  "bastidores": "Carnavalesca: Rosa Magalhães. Compositores: Lequinho, Júnior Fionda, Igor Leal, Paulinho Carvalho e Flavinho Horta. Intérprete: José Luiz Couto Pereira da Silva (Luizito). Direção de bateria: Aílton André Nunes. Casal de mestre-sala e porta-bandeira: Squel e Raphael. Presidente: Francisco Manoel de Carvalho (Chiquinho da Mangueira).",
+  "na_avenida": [
+    "A Estação Primeira de Mangueira terminou o Grupo Especial de 2014 em 8º lugar, com 296,2 pontos, mas brilhou nos prêmios paralelos com 3 Estandartes de Ouro.",
+    "Na apuração oficial, os melhores desempenhos vieram de Samba-Enredo (9,95), Fantasias (9,93) e Enredo (9,9), enquanto Alegorias (9,65) pesou negativamente na classificação final."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Da história às águas da Bahia",
+      "resumo": "A descida do morro abre caminho para a viagem pelo país: encontro indígena, congado em Vila Rica, lavagem em Salvador e pedido a Iemanjá."
+    },
+    {
+      "numero": 2,
+      "titulo": "Arraiá no sertão",
+      "resumo": "O refrão central celebra São João com quadrilha, fogueira, sanfona e zabumba em ritmo contagiante."
+    },
+    {
+      "numero": 3,
+      "titulo": "Amazônia, diversidade e carnaval",
+      "resumo": "A festa atravessa os bois de Parintins e a bandeira da diversidade em São Paulo antes de culminar no desfile mangueirense."
+    },
+    {
+      "numero": 4,
+      "titulo": "Festança verde e rosa",
+      "resumo": "O refrão final sintetiza o encontro entre folia popular e as cores da Estação Primeira."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinado por Lequinho, Júnior Fionda e parceiros, o samba é estruturado como uma viagem ágil em que cada região brasileira ganha uma marca verbal clara. O refrão junino funciona como momento de explosão melódica e lúdica, enquanto os trocadilhos entre aspas ('Garanto'/'caprichar') e a referência à 'super campeã' evidenciam o apuro artesanal da parceria.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Mangueira 2014",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/estacao-primeira-de-mangueira/2014/"
+    },
+    {
+      "label": "SAMBARIO — Mangueira",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2014",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Vem ouvir a voz do povo a cantar",
+        "Ao longe todo mundo me conhece",
+        "O meu samba é uma prece",
+        "Desço o morro pra mostrar",
+        "A festa Mangueira, começou",
+        "Conta a história que Cabral",
+        "Chegou de Portugal e o índio então dançou",
+        "De norte a sul a alegria se espalhava",
+        "Vila Rica se enfeitava, pro congado coroar",
+        "Ôôô... lá em São Salvador",
+        "Vou lavar a escadaria na fé do nosso senhor",
+        "Faço um pedido a rainha Iemanjá",
+        "Ilumine a passarela pra minha escola passar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Pegue seu par, dance quadrilha",
+        "Simbora pro meu sertão",
+        "Vem pular fogueira viva São João!!!",
+        "Com sanfona e zabumba",
+        "Tem forró a noite inteira",
+        "No arraiá da Estação Primeira"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Sou brasileiro, vou festejar",
+        "Meu palco é a rua e a luz o luar",
+        "No coração da floresta magia que encanta",
+        "\"Garanto\" que vai \"caprichar\"",
+        "Chegando a terra da garoa um arco-íris despertou",
+        "Orgulho, respeito, igualdade",
+        "Tremula a bandeira da diversidade",
+        "Um novo tempo nascerá, explode em cores pelo ar",
+        "É carnaval estou aqui de novo lá vem meu povo a desfilar",
+        "Na \"super campeã\" da maior festa da cultura popular"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Oba, oba, eu quero ver quem vai",
+        "Cair na folia sambar com a Mangueira",
+        "É bom se segurar, levanta poeira",
+        "É verde e rosa a festança brasileira"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "mg14-1",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "congado",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Congado em Vila Rica",
+      "texto": [
+        "Manifestação afro-brasileira de coroação de reis negros ligada às irmandades religiosas em Minas Gerais."
+      ]
+    },
+    {
+      "id": "mg14-2",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "lavar a escadaria",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Lavagem do Bonfim",
+      "texto": [
+        "Referência à tradicional Lavagem das Escadarias da Igreja do Bonfim, em Salvador, símbolo do sincretismo baiano."
+      ]
+    },
+    {
+      "id": "mg14-3",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "Iemanjá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "iemanja",
+      "titulo": "Iemanjá",
+      "texto": [
+        "Rainha do mar e orixá das águas salgadas, invocada para iluminar e proteger a passagem da escola."
+      ]
+    },
+    {
+      "id": "mg14-4",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "sertão",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "sertao",
+      "titulo": "Sertão",
+      "texto": [
+        "Território emblemático da cultura popular nordestina, cenário das grandes celebrações juninas."
+      ]
+    },
+    {
+      "id": "mg14-5",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "zabumba",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "zabumba",
+      "titulo": "Zabumba",
+      "texto": [
+        "Tambor grave essencial na marcação do forró e das festas de São João, em dupla com a sanfona."
+      ]
+    },
+    {
+      "id": "mg14-6",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "arraiá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "arraia",
+      "titulo": "Arraiá",
+      "texto": [
+        "Forma popular de designar a festa junina comunitária, aqui apropriada pela Estação Primeira."
+      ]
+    },
+    {
+      "id": "mg14-7",
+      "secao_idx": 2,
+      "linha_idx": 3,
+      "match": "\"Garanto\" que vai \"caprichar\"",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Jogo com os bois de Parintins",
+      "texto": [
+        "Os verbos entre aspas aludem diretamente aos bois-bumbás Garantido e Caprichoso, protagonistas do Festival Folclórico de Parintins."
+      ]
+    },
+    {
+      "id": "mg14-8",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "bandeira da diversidade",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Parada do Orgulho em São Paulo",
+      "texto": [
+        "A imagem do arco-íris na 'terra da garoa' celebra a Parada do Orgulho LGBT+ paulistana como manifestação contemporânea da cultura de rua."
+      ]
+    }
+  ]
+}

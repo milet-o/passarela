@@ -1,0 +1,202 @@
+{
+  "id": "unidos-de-vila-isabel-2010",
+  "status": "anotado",
+  "compositores_full": "Martinho da Vila",
+  "subtitulo_editorial": "O encontro lírico entre Martinho e o centenário de Noel Rosa",
+  "resumo_curto": "4ª colocada do Grupo Especial de 2010 com 298,1 pontos, a Vila Isabel foi o grande destaque de crítica ao vencer 4 Estandartes de Ouro. Com samba solo de Martinho da Vila e nota 10,0 no quesito Samba-Enredo, a escola celebrou Noel Rosa.",
+  "narrador": "O próprio sambista da Vila Isabel (voz de Martinho), que conversa com a saudade e afirma a presença espiritual de Noel no bairro.",
+  "tese_ensaio": [
+    "No ano do centenário de nascimento de Noel Rosa (1910–2010), a Unidos de Vila Isabel confiou a assinatura integral de seu samba-enredo a Martinho da Vila. O resultado rompe com a fórmula grandiloquente e hiper-descritiva comum aos sambas do século XXI: em vez de empilhar dados biográficos, o compositor adota uma cadência íntima, conversada e elegante, digna do Poeta da Vila.",
+    "A estrutura narrativa parte de uma pergunta afetiva — \"por onde anda Noel?\" — e responde com a permanência espiritual do artista pelas ruas, botequins e morros cariocas. A passagem do cometa Halley e a Revolta da Chibata situam poeticamente o nascimento de 1910, enquanto nomes como Lindaura, Dama do Cabaré, Cartola, Araci, Tangarás, Lamartine e Ismael reconstituem a constelação boêmia e musical do seu tempo.",
+    "Essa economia poética transformou a homenagem em diálogo entre gerações. Martinho não trata Noel como estátua de museu, mas como presença viva no \"ar de Vila Isabel\", encerrando a canção com a convicção de que sambar na Avenida é manter acesa a energia do menestrel."
+  ],
+  "bastidores": "Carnavalesco: Alex de Souza. Compositor: Martinho da Vila. Intérprete: Anderson Antônio dos Santos (Tinga). Direção de bateria: Átila. Casal de mestre-sala e porta-bandeira: Rute e Julinho. Presidente: Wilson Vieira Alves (Moisés).",
+  "na_avenida": [
+    "A Unidos de Vila Isabel conquistou a 4ª colocação no Grupo Especial de 2010, somando 298,1 pontos. Mesmo fora do pódio final, foi a escola mais premiada pela crítica ao levar 4 Estandartes de Ouro naquela edição.",
+    "Na apuração oficial, o grande trunfo foi o gabarito em Samba-Enredo (10,0), acompanhado de notas muito fortes em Harmonia (9,98), Conjunto (9,96), Mestre-Sala e Porta-Bandeira (9,94) e Evolução (9,94). O principal desconto ocorreu em Alegorias e Adereços (9,76)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Por onde anda Noel?",
+      "resumo": "A abertura estabelece o tom íntimo do samba, afirmando que Noel vive na terra, no céu e no ar de Vila Isabel."
+    },
+    {
+      "numero": 2,
+      "titulo": "O cometa e o ano de 1910",
+      "resumo": "A segunda estrofe evoca o contexto do nascimento do poeta e sua circulação sem preconceitos entre blocos, boêmios e morros."
+    },
+    {
+      "numero": 3,
+      "titulo": "Luto, afetos e constelação do samba",
+      "resumo": "Relembra a morte precoce de Noel, figuras queridas e grandes parceiros e contemporâneos da música popular brasileira."
+    },
+    {
+      "numero": 4,
+      "titulo": "A energia da Vila",
+      "resumo": "O verso final resume a fantasia e a comunhão entre a escola atual e o legado eterno de seu menestrel."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinado solitariamente por Martinho da Vila, o samba é uma obra-prima de concisão e suingue. A rima contínua em \"-el\" na primeira estrofe (Noel, céu, léu, Isabel, bordel, laurel) cria uma sonoridade refinada e imediatamente reconhecível, que presta tributo direto ao estilo malemolente do homenageado. Ao privilegiar o ritmo da fala e a melodia cativante sobre o excesso de exclamações, a obra destoou positivamente no concurso e garantiu nota máxima oficial.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Unidos de Vila Isabel 2010",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-de-vila-isabel/2010/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado Carnaval 2010",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2010/resultado/"
+    },
+    {
+      "label": "SAMBARIO — Vila Isabel",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=vilaisabel#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Se um dia na orgia me chamassem",
+        "Com saudades perguntassem",
+        "Por onde anda Noel",
+        "Com toda minha fé responderia",
+        "Vaga na noite e no dia",
+        "Vive na terra e no céu",
+        "Seus sambas muito curti",
+        "Com a cabeça ao léu",
+        "Sua presença senti",
+        "No ar de Vila Isabel",
+        "Com o sedutor não bebi",
+        "Nem fui com ele a bordel",
+        "Mas sei que está presente",
+        "Com a gente neste laurel"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Veio ao planeta com os auspícios de um cometa",
+        "Naquele ano da Revolta da Chibata",
+        "A sua vida foi de notas musicais",
+        "Seus lindos sambas animavam carnavais",
+        "Brincava em blocos com boêmios e mulatas",
+        "Subia morros sem preconceitos sociais"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Foi um grande chororô",
+        "Quando o gênio descansou",
+        "Todo o samba lamentou",
+        "Ô ô ô",
+        "Que enorme dissabor",
+        "Foi-se o nosso professor",
+        "A Lindaura soluçou",
+        "E a Dama do Cabaré não dançou",
+        "Fez a passagem pro espaço sideral",
+        "Mas está vivo neste nosso carnaval",
+        "Também presentes Cartola",
+        "Araci e os Tangarás",
+        "Lamartine, Ismael e outros mais",
+        "E a fantasia que se usa",
+        "Pra sambar com o menestrel"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Tem a energia da nossa Vila Isabel"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vi10-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Noel",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Centenário de Noel Rosa",
+      "texto": [
+        "Noel Rosa (1910–1937), o \"Poeta da Vila\", completou cem anos de nascimento em 2010. O samba de Martinho trata sua memória como presença viva e cotidiana no bairro."
+      ]
+    },
+    {
+      "id": "vi10-2",
+      "secao_idx": 0,
+      "linha_idx": 13,
+      "match": "laurel",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Rima contínua em -el",
+      "texto": [
+        "A escolha lexical refinada (\"laurel\", coroa de louros) mantém a cadência rimática em \"-el\" ao longo de toda a primeira estrofe, evocando a engenhosidade poética do homenageado."
+      ]
+    },
+    {
+      "id": "vi10-3",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "Revolta da Chibata",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "revolta-da-chibata",
+      "titulo": "O Brasil de 1910",
+      "texto": [
+        "O levante dos marinheiros liderado por João Cândido ocorreu em novembro de 1910, mesmo ano do nascimento de Noel Rosa (dezembro de 1910) e da passagem do cometa Halley."
+      ]
+    },
+    {
+      "id": "vi10-4",
+      "secao_idx": 1,
+      "linha_idx": 5,
+      "match": "Subia morros sem preconceitos sociais",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ponte entre o asfalto e o morro",
+      "texto": [
+        "Destaca o papel de Noel na aproximação entre os compositores de classe média da Vila Isabel e os bambas dos morros cariocas, consolidando o samba urbano."
+      ]
+    },
+    {
+      "id": "vi10-5",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "Lindaura",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Lindaura Martins",
+      "texto": [
+        "Esposa de Noel Rosa, lembrada aqui ao lado da \"Dama do Cabaré\" — personagem que evoca a musa Ceci e o universo boêmio imortalizado nas canções do poeta."
+      ]
+    },
+    {
+      "id": "vi10-6",
+      "secao_idx": 2,
+      "linha_idx": 10,
+      "match": "Cartola",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "glossario_id": "cartola",
+      "titulo": "Cartola e os mestres",
+      "texto": [
+        "A estrofe reúne grandes nomes que gravitaram em torno da obra de Noel Rosa: Cartola (da Mangueira), Araci de Almeida (intérprete marcante de seus sambas), o conjunto Bando de Tangarás, Lamartine Babo e Ismael Silva."
+      ]
+    },
+    {
+      "id": "vi10-7",
+      "secao_idx": 2,
+      "linha_idx": 12,
+      "match": "Lamartine, Ismael",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Parceiros da era de ouro",
+      "texto": [
+        "Lamartine Babo e Ismael Silva foram parceiros e interlocutores fundamentais de Noel na afirmação do samba moderno durante a década de 1930."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "academicos-do-salgueiro-2016",
+  "status": "anotado",
+  "compositores_full": "Marcelo Motta, Fred Camacho, Guinga, Getúlio Coelho, Ricardo Fernandes e Francisco Aquino",
+  "subtitulo_editorial": "O malandro carioca, Zé Pelintra e a boemia da ladeira no palco da avenida",
+  "resumo_curto": "Com \"A Ópera dos Malandros\", o Acadêmicos do Salgueiro terminou em 4º lugar no Grupo Especial de 2016 (269,5 pontos) e conquistou 3 Estandartes de Ouro.",
+  "narrador": "Um malandro batuqueiro, cria do Morro do Salgueiro, que pede licença ao povo de fé e conduz a ópera noturna da boemia carioca.",
+  "tese_ensaio": [
+    "Em \"A Ópera dos Malandros\", o Salgueiro transforma a figura clássica do malandro carioca em protagonista de uma ópera popular sob as estrelas. Abrindo com saudações de religiosidade afro-brasileira (\"Iaroiê, mojuobá, axé!\"), o samba imediatamente vincula a malandragem à ancestralidade e à proteção espiritual de Zé Pelintra.",
+    "Ao longo das estrofes, a letra recria a estética e a filosofia da boemia: terno de linho branco, chapéu refletindo a lua, sapato bicolor, jogo de cartas e samba vadio pelos becos e vielas. O malandro surge não apenas como personagem pícara da madrugada, mas como \"barão das favelas\" e mensageiro da paz na luta cotidiana.",
+    "O encerramento funde o personagem diretamente à identidade vermelha e branca. Ao declarar-se \"malandro, batuqueiro / Cria lá do morro do Salgueiro\", o samba convoca a plateia e a comunidade para uma celebração desafiadora e vibrante, que garantiu à escola três Estandartes de Ouro e seis notas máximas."
+  ],
+  "bastidores": "Carnavalescos: Renato Lage e Márcia Lage. Compositores: Marcelo Motta, Fred Camacho, Guinga, Getúlio Coelho, Ricardo Fernandes e Francisco Aquino. Intérpretes: Serginho do Porto e Leonardo Bessa. Direção de bateria: Marco Antônio da Silva (Marcão). Casal de mestre-sala e porta-bandeira: Marcella Alves e Sidcley. Presidente: Regina Celi Fernandes.",
+  "na_avenida": [
+    "O Acadêmicos do Salgueiro alcançou o 4º lugar no Grupo Especial de 2016 com 269,5 pontos (entre 12 escolas) e levou 3 Estandartes de Ouro.",
+    "A escola gabaritou seis dos nove quesitos: samba-enredo, enredo, mestre-sala e porta-bandeira, harmonia, evolução e bateria (todos 10,0). As pequenas perdas ocorreram em comissão de frente (9,97), fantasias (9,90) e alegorias e adereços (9,88)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Licença e descida da ladeira",
+      "resumo": "Pede passagem com axé e apresenta o malandro de linho branco e bicolor como rei da noite."
+    },
+    {
+      "numero": 2,
+      "titulo": "A sorte e o jogo",
+      "resumo": "Celebra a malandragem, a gira da sorte e o domínio das cartas."
+    },
+    {
+      "numero": 3,
+      "titulo": "Boemia e proteção nas vielas",
+      "resumo": "Percorre bares, becos e favelas sob a guarda espiritual dos larôs e saravás."
+    },
+    {
+      "numero": 4,
+      "titulo": "Assinatura salgueirense",
+      "resumo": "Reivindica a malandragem batuqueira como herança direta do Morro do Salgueiro."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A composição combina suingue de morro e teatralidade de ópera popular. A citação direta entre aspas (\"Pra se viver do amor\") dialoga com o imaginário musical da Ópera do Malandro, enquanto as interjeições rituais e o refrão de cabeça curto (\"Ê, filho da sorte eu sou\") dão pulso firme e apelo imediato na avenida.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Acadêmicos do Salgueiro 2016",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-salgueiro/2016/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2016",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/"
+    },
+    {
+      "label": "Sambario — Salgueiro",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=salgueiro#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Iaroiê, mojuobá, axé!",
+        "Salve o povo de fé, me dê licença!",
+        "Eu vou pra rua que a lua me chamou",
+        "Refletida em meu chapéu",
+        "O rei da noite eu sou",
+        "Num palco sob as estrelas",
+        "De linho branco vou me apresentar",
+        "Malandro descendo a ladeira... ê, Zé!",
+        "Da ginga e do bicolor no pé",
+        "\"Pra se viver do amor\" pelas calçadas",
+        "Um mestre-sala das madrugadas"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Ê, filho da sorte eu sou",
+        "Vento sopra a meu favor",
+        "Gira sorte, gira mundo, malandro deixa girar",
+        "Quem dá as cartas sou eu, pode apostar!"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "O samba vadio, meu povo a cantar",
+        "Dia a dia, bar em bar",
+        "Eis minha filosofia",
+        "Nos braços da boemia, me deixo levar...",
+        "Eu vou por becos e vielas",
+        "Chegou o barão das favelas",
+        "Quem me protege não dorme",
+        "Meu santo é forte, é quem me guia",
+        "Na luta de cada manhã, um mensageiro da paz",
+        "De larôs e saravás!"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "É que eu sou malandro, batuqueiro",
+        "Cria lá do morro do Salgueiro",
+        "se não acredita, vem no meu samba pra ver",
+        "O couro vai comer!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sa16-1",
+      "secao_idx": 0,
+      "linha_idx": 0,
+      "match": "Iaroiê, mojuobá, axé!",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudação de abertura",
+      "texto": [
+        "As expressões rituais abrem os caminhos do desfile e evocam a proteção espiritual ligada às religiões de matriz africana."
+      ]
+    },
+    {
+      "id": "sa16-2",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "ê, Zé!",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Referência a Zé Pelintra",
+      "texto": [
+        "A saudação \"ê, Zé!\" remete à entidade Zé Pelintra, ícone do terno branco, do chapéu e da proteção ao povo da rua."
+      ]
+    },
+    {
+      "id": "sa16-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "\"Pra se viver do amor\"",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Intertexto musical",
+      "texto": [
+        "A expressão entre aspas evoca o universo lírico e boêmio das canções e óperas populares dedicadas à malandragem carioca."
+      ]
+    },
+    {
+      "id": "sa16-4",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "mestre-sala",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Mestre-sala das madrugadas",
+      "texto": [
+        "A metáfora transfere a elegância, a ginga e o bailado do mestre-sala de avenida para a figura noturna do malandro."
+      ],
+      "glossario_id": "mestre-sala"
+    },
+    {
+      "id": "sa16-5",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Gira sorte",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Gira",
+      "texto": [
+        "Além de sugerir a roleta e o movimento do destino, \"gira\" ecoa o vocabulário ritual de encontro espiritual."
+      ],
+      "glossario_id": "gira"
+    },
+    {
+      "id": "sa16-6",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "barão das favelas",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Nobreza popular do morro",
+      "texto": [
+        "O título inverte a hierarquia social tradicional, conferindo prestígio aristocrático ao protagonista periférico."
+      ]
+    },
+    {
+      "id": "sa16-7",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "larôs e saravás",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Saudações de proteção",
+      "texto": [
+        "\"Larô\" (Laroyê) e \"saravá\" reafirmam a ligação do malandro e do samba com os rituais afro-brasileiros."
+      ]
+    },
+    {
+      "id": "sa16-8",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "morro do Salgueiro",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Identidade territorial",
+      "texto": [
+        "O encerramento devolve o personagem universal da malandragem ao território fundador da escola da Tijuca."
+      ]
+    }
+  ]
+}

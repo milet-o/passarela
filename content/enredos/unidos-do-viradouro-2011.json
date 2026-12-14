@@ -1,0 +1,206 @@
+{
+  "id": "unidos-do-viradouro-2011",
+  "status": "anotado",
+  "compositores_full": "Renan Gêmeo, P.C. Portugal, Rodrigo, Fernando Johara, Diego Moura e Jeferson Lima",
+  "subtitulo_editorial": "A história da comunicação como laço que vence a solidão e une a humanidade.",
+  "resumo_curto": "Com 'Quem sou eu sem você?', a Unidos do Viradouro conquistou o 2º lugar em 2011 com 299,0 pontos, gabaritando Alegorias, Bateria, Enredo e Samba-enredo.",
+  "narrador": "Um eu-lírico coletivo da Viradouro que fala diretamente a um 'você' — interlocutor, irmão e parceiro de jornada — para celebrar a união.",
+  "tese_ensaio": [
+    "O samba de 2011 da Unidos do Viradouro aborda a comunicação humana por uma chave filosófica e afetiva. Em vez de concentrar a narrativa apenas na sucessão técnica de inventos, a letra parte da experiência da solidão para explicar por que os seres humanos criaram gestos, sinais, arte, verbo e verso.",
+    "A progressão dos versos acompanha a ampliação dos horizontes da conexão: começa no encontro íntimo de dois olhares, atravessa fronteiras físicas e geográficas, e projeta a comunicação em escala espacial e cósmica. Mesmo quando menciona 'universos paralelos', o samba retorna ao essencial ao afirmar que 'até a dor precisa de alguém'.",
+    "Essa reflexão encontra síntese natural no pavilhão da escola. No refrão de encerramento, esperança, aliança e união deixam de ser conceitos abstratos e se tornam atributos concretos da Viradouro, transformando a pergunta do título — 'Quem sou eu sem você?' — em declaração de pertencimento coletivo."
+  ],
+  "bastidores": "Carnavalesco: Jack Vasconcelos. Compositores: Renan Gêmeo, P.C. Portugal, Rodrigo, Fernando Johara, Diego Moura e Jeferson Lima. Intérpretes: Leléu, Diego Nicolau, Gilberto Gomes e Niu. Direção de bateria: Pablo. Casal de mestre-sala e porta-bandeira: Ana Paula e Robson. Presidente: Carlos Gustavo Coutinho (Clarão).",
+  "na_avenida": [
+    "No Carnaval de 2011, a Unidos do Viradouro obteve a 2ª colocação (entre 11 escolas no registro consultado) com 299,0 pontos, sem prêmios do Estandarte de Ouro.",
+    "A escola alcançou nota máxima (10,0) em quatro quesitos: Alegorias e Adereços, Bateria, Enredo e Samba-enredo."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Do gesto à palavra",
+      "resumo": "Narra o encontro que rompe a solidão e evolui dos sinais e do fogo até a arte, o verbo e a escrita."
+    },
+    {
+      "numero": 2,
+      "titulo": "Laços sem fronteiras",
+      "resumo": "Refrão que sintetiza a superação de distâncias para manter vidas conectadas."
+    },
+    {
+      "numero": 3,
+      "titulo": "Comunicação universal",
+      "resumo": "Expande a ideia de conexão até o espaço sideral e reafirma a necessidade do outro."
+    },
+    {
+      "numero": 4,
+      "titulo": "Aliança vermelha e branca",
+      "resumo": "Traduz o enredo em mensagem de amor, paz e união sob o pavilhão da Viradouro."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A composição aposta em lirismo fluido e forte simetria entre verbo e sentimento. A gradação 'O fogo esquentou / A arte pintou / O verbo coloriu / E o verso sorriu' condensa milênios de cultura em quatro imagens curtas, preparando o terreno para o verso-tese 'Eu sem você sou ninguém'.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Unidos do Viradouro 2011",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-do-viradouro/2011/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da Unidos do Viradouro",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=viradouro#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 2011",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2011/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Juntos vamos chegar",
+        "Ao nosso lugar tão especial",
+        "Unidos por um pavilhão",
+        "Um aperto de mãos e o mesmo ideal",
+        "Quando a solidão me abraçou",
+        "Pediu por favor: me deixa ficar",
+        "Fiz gestos sinais, tentei ser capaz",
+        "Encontrei a luz em outro olhar",
+        "O fogo esquentou o sentimento",
+        "A arte pintou o entendimento",
+        "O verbo coloriu o saber",
+        "E o verso sorriu ao te escrever"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Venci barreiras, distâncias, fronteiras",
+        "Busquei maneiras de te encontrar",
+        "Segui teus passos, liguei nossas vidas",
+        "Num forte laço pra não desatar"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "A comunicação",
+        "Une o irmão, traz felicidade",
+        "Eu quero ver sempre mais perto",
+        "De peito aberto a humanidade",
+        "Aproximar, conectar",
+        "Enxergar no espaço um caminho",
+        "Em universos paralelos",
+        "E no plano mais belo, não ser sozinho",
+        "Se até a dor precisa de alguém",
+        "Eu sem você sou ninguém"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "O amor está dentro de nós",
+        "Na paz, na voz do coração",
+        "Na Viradouro a esperança",
+        "É aliança, é união"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "uv11-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "pavilhão",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Símbolo de união",
+      "texto": [
+        "A bandeira da escola abre o samba já funcionando como metáfora concreta do tema: um código visual e afetivo que reúne pessoas em torno do mesmo ideal."
+      ]
+    },
+    {
+      "id": "uv11-2",
+      "secao_idx": 0,
+      "linha_idx": 6,
+      "match": "Fiz gestos sinais",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Origens da linguagem",
+      "texto": [
+        "Evoca as primeiras formas de comunicação humana anteriores à fala articulada e à escrita, baseadas em gestualidade, expressões e sinais."
+      ]
+    },
+    {
+      "id": "uv11-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "A arte pintou o entendimento",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Da caverna ao símbolo",
+      "texto": [
+        "Resume o surgimento das expressões artísticas e rupestres como meio de compartilhar ideias, memórias e visões de mundo entre grupos humanos."
+      ]
+    },
+    {
+      "id": "uv11-4",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "E o verso sorriu ao te escrever",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Personificação da escrita",
+      "texto": [
+        "Ao atribuir um sorriso ao verso, a letra humaniza a palavra escrita, mostrando-a como extensão do afeto e da busca por encontro."
+      ]
+    },
+    {
+      "id": "uv11-5",
+      "secao_idx": 2,
+      "linha_idx": 5,
+      "match": "Enxergar no espaço um caminho",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Comunicação contemporânea",
+      "texto": [
+        "Remete às telecomunicações por satélite e à expansão digital, que permitem encurtar distâncias físicas e conectar pessoas em escala global."
+      ]
+    },
+    {
+      "id": "uv11-6",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Se até a dor precisa de alguém",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Aforismo afetivo",
+      "texto": [
+        "Verso-chave que sintetiza a dimensão emocional do enredo: mesmo no sofrimento, a experiência humana exige escuta, companhia e partilha."
+      ]
+    },
+    {
+      "id": "uv11-7",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "Eu sem você sou ninguém",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Eco direto do enredo",
+      "texto": [
+        "Responde à pergunta do título ('Quem sou eu sem você?') com uma afirmação de interdependência radical entre os indivíduos."
+      ]
+    },
+    {
+      "id": "uv11-8",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "É aliança, é união",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Encerramento comunitário",
+      "texto": [
+        "Amarra o tema universal à identidade da Viradouro, encerrando o desfile com um apelo à coesão da comunidade."
+      ]
+    }
+  ]
+}

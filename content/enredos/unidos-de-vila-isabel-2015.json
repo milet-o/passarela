@@ -1,0 +1,201 @@
+{
+  "id": "unidos-de-vila-isabel-2015",
+  "status": "anotado",
+  "compositores_full": "Carlinhos Petisco, Serginho 20, Machadinho, Paulinho Valença e Henrique Hoffman, Victor Alves, P",
+  "subtitulo_editorial": "Isaac Karabtchevsky e a música brasileira de concerto na terra de Noel",
+  "resumo_curto": "Com \"O maestro brasileiro está na terra de Noel, a partitura é azul e branco, da nossa Vila Isabel\", a Vila Isabel ficou em 11º lugar com 266,2 pontos e 1 Estandarte de Ouro.",
+  "narrador": "Um sambista da Vila Isabel que acolhe o maestro Isaac Karabtchevsky na terra de Noel Rosa, celebrando a união entre orquestra sinfônica e bateria.",
+  "tese_ensaio": [
+    "No carnaval de 2015, a Unidos de Vila Isabel convidou a música erudita brasileira para desfilar sob sua batuta azul e branca. O enredo assinado por Max Lopes homenageou o maestro Isaac Karabtchevsky, aproximando o universo das orquestras sinfônicas da poesia popular de Noel Rosa e da comunidade de Vila Isabel.",
+    "A letra costura um verdadeiro programa de concerto brasileiro: evoca \"O Guarani\" e o amor de Ceci e Peri (Carlos Gomes), o \"Canto do Uirapuru\" e \"O Trenzinho do Caipira\" (Villa-Lobos), além do diálogo entre a swingueira do samba e o rigor da orquestra e do balé.",
+    "Mais do que uma homenagem biográfica, o samba carrega um forte sentimento de recuperação institucional e afetiva. Nos versos finais, quando \"Dignidade volta pro ninho / Isaac e Martinho dão o tom\", a Vila Isabel expressa o desejo de renascimento comunitário amparado pela música e por seus grandes referenciais."
+  ],
+  "bastidores": "Enredo assinado pelo carnavalesco Max Lopes. Samba-enredo registrado no briefing como composição de Carlinhos Petisco, Serginho 20, Machadinho, Paulinho Valença e Henrique Hoffman, Victor Alves, P (lista truncada na fonte), interpretado por Gilson da Conceição (Gilsinho). Bateria sob direção de Wallan Amaral, casal de mestre-sala e porta-bandeira Dandara Ventapane e Diego Machado, e presidência de Elizabeth Aquino (D. Beta).",
+  "na_avenida": [
+    "A Unidos de Vila Isabel terminou o Grupo Especial de 2015 na 11ª colocação entre as 12 escolas, somando 266,2 pontos e conquistando 1 Estandarte de Ouro.",
+    "Na apuração registrada, nenhum quesito atingiu a nota máxima 10,0. As maiores notas foram em Mestre-Sala e Porta-Bandeira (9,88) e Bateria (9,88), seguidas por Fantasias, Alegorias e Adereços e Samba-enredo (9,85), Harmonia, Comissão de Frente e Evolução (9,8) e Enredo (9,75)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A batuta encontra a terra de Noel",
+      "resumo": "A abertura une a regência do maestro, a poesia de Vila Isabel e clássicos de Carlos Gomes e Heitor Villa-Lobos."
+    },
+    {
+      "numero": 2,
+      "titulo": "Trem caipira e encantos das estações",
+      "resumo": "O refrão menor traduz em movimento o célebre \"Trenzinho do Caipira\", cruzando florestas, águas e estações."
+    },
+    {
+      "numero": 3,
+      "titulo": "Orquestra, balé e swingueira",
+      "resumo": "A segunda parte coloca lado a lado passistas, porta-bandeira e bailarinas no mesmo compasso musical."
+    },
+    {
+      "numero": 4,
+      "titulo": "Dignidade e renascimento em azul e branco",
+      "resumo": "O verso-ponte cita Isaac e Martinho como guias do recomeço, preparando a sinfonia final da comunidade sorrindo."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A construção melódica privilegia cadência envolvente e dicção clara, aproximando termos de concerto (\"batuta\", \"partitura\", \"cordas\", \"metais\", \"sinfonia\") do vocabulário afetivo da escola (\"swingueira\", \"ninho\", \"comunidade\"). O dístico \"Dignidade volta pro ninho / Isaac e Martinho dão o tom\" condensa com emoção direta a busca da Vila por autoestima.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Vila Isabel 2015",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-de-vila-isabel/2015/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2015",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2015/resultado/"
+    },
+    {
+      "label": "Sambario Carnaval — Vila Isabel",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=vilaisabel#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "O envolvimento suave da batuta",
+        "Com a poesia do povo de Noel",
+        "Em sintonia o maestro e seus movimentos",
+        "E o samba de vila Isabel",
+        "Tá na sua regência a doce magia e a inspiração",
+        "Pra gente tocar feliz o clássico na mais pura raiz",
+        "Mais cordas, metais a valorizar as notas musicais",
+        "Traz o sopro de paz",
+        "Eu quero curtir \"O Guarani\"",
+        "Na arte retratos da vida, o amor de Ceci e Peri",
+        "Viver é amar e sonhar.",
+        "Ao som do \"Menino Brasil\"",
+        "o \"Canto do Uirapuru\"",
+        "Villa-Lobos a emocionar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Lá vem o trem, o trem caipira",
+        "Cruzando a floresta, trazendo emoções",
+        "Lá vai embarcação por águas sombrias",
+        "E o puro encanto das quatro estações"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Seguem no compasso a swingueira,",
+        "Orquestra Brasileira, o balé",
+        "Bailam passistas, porta-bandeira,",
+        "E a bailarina na ponta do pé.",
+        "Solto então a voz na canção",
+        "Que emociona a todos nós"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Dignidade volta pro ninho",
+        "Isaac e Martinho dão o tom"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "No ar a mais bela sinfonia",
+        "É de arrepiar",
+        "Comunidade unida a cantar",
+        "Renasce num sonho lindo",
+        "A Vila de novo sorrindo",
+        "E a música vem brindar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "vi15-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "Noel",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Noel Rosa",
+      "texto": [
+        "Patrono espiritual de Vila Isabel, Noel Rosa simboliza a poesia urbana carioca convidada a dialogar com a música de concerto."
+      ]
+    },
+    {
+      "id": "vi15-2",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "\"O Guarani\"",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ópera de Carlos Gomes",
+      "texto": [
+        "Obra-prima de Carlos Gomes inspirada no romance de José de Alencar, cuja história de Ceci e Peri é evocada no verso seguinte."
+      ]
+    },
+    {
+      "id": "vi15-3",
+      "secao_idx": 0,
+      "linha_idx": 13,
+      "match": "Villa-Lobos",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Heitor Villa-Lobos",
+      "texto": [
+        "Maior nome da música erudita brasileira, lembrado pela obra \"Canto do Uirapuru\" e pelo diálogo profundo com as raízes populares do país."
+      ]
+    },
+    {
+      "id": "vi15-4",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "o trem caipira",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "O Trenzinho do Caipira",
+      "texto": [
+        "Famoso movimento das Bachianas Brasileiras nº 2, de Villa-Lobos, que dá ritmo descritivo ao refrão menor do samba."
+      ]
+    },
+    {
+      "id": "vi15-5",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "passistas, porta-bandeira",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Encontro de danças",
+      "texto": [
+        "O samba aproxima a coreografia tradicional das escolas de samba da técnica clássica da \"bailarina na ponta do pé\"."
+      ]
+    },
+    {
+      "id": "vi15-6",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "Isaac e Martinho",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O maestro e o embaixador da Vila",
+      "texto": [
+        "Isaac Karabtchevsky (homenageado do enredo) e Martinho da Vila (grande ícone vivo da escola) simbolizam a união que conduz a Vila de volta à dignidade."
+      ]
+    },
+    {
+      "id": "vi15-7",
+      "secao_idx": 4,
+      "linha_idx": 4,
+      "match": "A Vila de novo sorrindo",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Símbolo de retomada comunitária",
+      "texto": [
+        "O refrão final transforma a celebração sinfônica em mensagem de superação e reencontro da comunidade azul e branca."
+      ]
+    }
+  ]
+}

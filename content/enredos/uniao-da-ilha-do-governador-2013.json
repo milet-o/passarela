@@ -1,0 +1,208 @@
+{
+  "id": "uniao-da-ilha-do-governador-2013",
+  "status": "anotado",
+  "compositores_full": "Ginho, Júnior, Vinícius do Cavaco, Eduardo Conti, Professor Hugo e Jair Turra",
+  "subtitulo_editorial": "O centenário do Poetinha na passarela: paixão, bossa nova, Bahia e Arca de Noé pela União da Ilha",
+  "resumo_curto": "Nona colocada do Grupo Especial em 2013 com 294,9 pontos e 1 Estandarte de Ouro, a União da Ilha celebrou o centenário de Vinicius de Moraes em um samba repleto de citações à sua obra poética e musical.",
+  "narrador": "Um folião da União da Ilha que conversa diretamente com Vinicius de Moraes, revivendo sua juventude à beira-mar, suas parcerias musicais e sua saudade.",
+  "tese_ensaio": [
+    "Em \"Vinicius, no plural. Paixão, poesia e carnaval\", a União da Ilha do Governador homenageou o centenário de nascimento de Vinicius de Moraes (1913–2013) apostando no encontro afetivo entre o poeta e a geografia insular. Ao evocar o menino \"que brincava na areia\", a letra estabelece desde o início uma intimidade natural entre o \"Poetinha\" nascido no Rio e a escola da Ilha do Governador.",
+    "O corpo do samba funciona como uma colagem lírica de marcos essenciais da obra viniciana: a peça \"Orfeu da Conceição\", a bossa nova no \"tom\" de Tom Jobim, o \"Canto de Ossanha\" e a virada afro-baiana dos anos finais. No refrão intermediário, as citações diretas à Bahia, a Mãe Menininha, a Xangô, a Iemanjá e a Oxalá traduzem a espiritualidade e a amizade do poeta com o candomblé.",
+    "Na segunda metade, o samba percorre o mar de Itapuã, a doçura feminina, a leveza infantil da \"Arca de Noé\" e o lirismo amoroso que resume a trajetória do artista. O refrão final, ao perguntar \"Onde anda você...'Poetinha'?\", fecha o desfile com o mesmo misto de saudade e alegria que Vinicius sempre defendeu no samba e na poesia."
+  ],
+  "bastidores": "Carnaval assinado por Alex de Souza, sob presidência de Ney Filardi. O samba-enredo foi composto por Ginho, Júnior, Vinícius do Cavaco, Eduardo Conti, Professor Hugo e Jair Turra, e defendido pelo intérprete Ito Melodia (Acraílson Forde). A bateria foi comandada por Riquinho, Odilon e Paulão, com o casal de mestre-sala e porta-bandeira Cristiane Caldas e Ubirajara.",
+  "na_avenida": [
+    "A União da Ilha do Governador terminou o Grupo Especial de 2013 em 9º lugar entre 12 escolas, somando 294,9 pontos e faturando 1 Estandarte de Ouro. Na apuração, o quesito de maior destaque foi Enredo (9,95), seguido por Fantasias (9,88) e Alegorias e Adereços (9,85).",
+    "Harmonia marcou 9,83; Mestre-Sala e Porta-Bandeira, 9,82; Conjunto e Evolução, 9,78; Bateria e Samba-Enredo, 9,72; e Comissão de Frente fechou em 9,70."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Infância, Orfeu, bossa nova e afro-sambas",
+      "resumo": "O poeta surge à beira-mar e atravessa a pátria, o morro de Orfeu, a bossa de Tom Jobim e o universo dos afro-sambas."
+    },
+    {
+      "numero": 2,
+      "titulo": "A Bahia de Menininha e dos orixás",
+      "resumo": "O refrão intermediário evoca o candomblé baiano com referências diretas a Xangô, Iemanjá e Oxalá."
+    },
+    {
+      "numero": 3,
+      "titulo": "Itapuã, amor e Arca de Noé",
+      "resumo": "A letra celebra o cotidiano solar da Bahia, a doçura do olhar e a imaginação infantil da Arca de Noé."
+    },
+    {
+      "numero": 4,
+      "titulo": "Saudade do Poetinha",
+      "resumo": "O refrão principal pergunta por Vinicius e reafirma a paixão da Ilha na passarela."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A beleza do samba está na delicadeza de suas citações. Em vez de listar datas biográficas, os compositores costuram títulos e versos célebres de Vinicius — \"Canto de Ossanha\", \"Onde Anda Você\", \"A Arca de Noé\", \"Pela Luz dos Olhos Teus\" e os pontos baianos — em um fluxo contínuo e solar, muito afinado com o estilo leve da União da Ilha.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — União da Ilha do Governador 2013",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/uniao-da-ilha-do-governador/2013/"
+    },
+    {
+      "label": "SAMBARIO — União da Ilha do Governador",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=uniaodailha#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado do Carnaval 2013",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2013/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Surgiu, ao som do mar, um poeta",
+        "Que brincava na areia",
+        "Na Ilha um menino, sempre a sonhar",
+        "Fez da sua vida um poema",
+        "E viveu a declamar",
+        "\"Como é bom se apaixonar\"!",
+        "Ó pátria amada, recebe esse menestrel!",
+        "Voz do morro na folia, orfeu chegou, raiou o dia!",
+        "Levou a bossa no \"tom\" d'alegria",
+        "Se é canto de ossanha menina, então não vá!",
+        "Um berimbau vai ecoar...",
+        "Vem, meu camará!"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "\"Menininha me chamou...vou pra Bahia",
+        "Sou da linha de xangô...caô meu guia",
+        "Odoyá...Yemanjá!",
+        "A benção meu pai Oxalá!\""
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Ê jangada...na luz da manhã já vai navegar",
+        "Segue pra itapuã, no brilho do sol...é bom vadiar!",
+        "Um jeitinho que fascina,",
+        "Num doce balanço que não tem igual",
+        "Quando abrir a arca de noé...",
+        "Um riso de criança em cada olhar",
+        "Enfim, o que importa é amar",
+        "A noite é sua passarela,",
+        "O show não pode parar"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Onde anda você...\"Poetinha\"?",
+        "Saudade mandou te buscar",
+        "A Ilha é paixão na avenida",
+        "Mais que nunca é preciso cantar!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "ui13-1",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "orfeu chegou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Orfeu da Conceição",
+      "texto": [
+        "Referência à peça teatral escrita por Vinicius de Moraes com trilha de Tom Jobim, que levou o mito grego de Orfeu para os morros cariocas e abriu caminho para a bossa nova."
+      ]
+    },
+    {
+      "id": "ui13-2",
+      "secao_idx": 0,
+      "linha_idx": 8,
+      "match": "\"tom\"",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Trocadilho com Tom Jobim",
+      "texto": [
+        "As aspas destacam o duplo sentido entre o tom musical e Antônio Carlos Jobim, maior parceiro de Vinicius na criação da bossa nova."
+      ]
+    },
+    {
+      "id": "ui13-3",
+      "secao_idx": 0,
+      "linha_idx": 9,
+      "match": "canto de ossanha",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Os afro-sambas",
+      "texto": [
+        "Citação direta a \"Canto de Ossanha\", clássico composto por Vinicius e Baden Powell que marcou o mergulho do poeta na musicalidade afro-brasileira."
+      ]
+    },
+    {
+      "id": "ui13-4",
+      "secao_idx": 1,
+      "linha_idx": 1,
+      "match": "xangô",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Xangô",
+      "texto": [
+        "Orixá da justiça, dos raios e do trovão. O verso cita o refrão que associa Vinicius à tradição do candomblé baiano e ao terreiro de Mãe Menininha."
+      ],
+      "glossario_id": "xango"
+    },
+    {
+      "id": "ui13-5",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Odoyá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Odoyá",
+      "texto": [
+        "Saudação tradicional a Iemanjá, rainha do mar, evocada no refrão intermediário junto à proteção dos orixás."
+      ],
+      "glossario_id": "odoya"
+    },
+    {
+      "id": "ui13-6",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Oxalá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Oxalá",
+      "texto": [
+        "Orixá maior da paz e da criação nas religiões de matriz africana, encerrando a louvação baiana com pedido de bênção."
+      ],
+      "glossario_id": "oxala"
+    },
+    {
+      "id": "ui13-7",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "arca de noé",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Poesia infantil de Vinicius",
+      "texto": [
+        "Alusão ao célebre livro e álbum \"A Arca de Noé\", que levou os poemas infantis de Vinicius de Moraes para gerações de crianças brasileiras."
+      ]
+    },
+    {
+      "id": "ui13-8",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "Onde anda você",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Saudade e citação musical",
+      "texto": [
+        "O verso retoma o título da canção \"Onde Anda Você\" (parceria de Vinicius e Hermano Silva) e incorpora o apelido carinhoso \"Poetinha\" para encerrar a homenagem."
+      ]
+    }
+  ]
+}

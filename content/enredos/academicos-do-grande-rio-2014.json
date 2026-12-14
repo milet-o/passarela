@@ -1,0 +1,190 @@
+{
+  "id": "academicos-do-grande-rio-2014",
+  "status": "anotado",
+  "compositores_full": "Deré, Robson Moratelli, Rafael Ribeiro, Hugo e Toni Vietnã",
+  "subtitulo_editorial": "Do piano de Maysa às praias e lagoas de Maricá",
+  "resumo_curto": "Sexta colocada do Grupo Especial em 2014 com 297,2 pontos e 3 Estandartes de Ouro, a Grande Rio cantou Maricá tendo o olhar verde e a música de Maysa como fio condutor.",
+  "narrador": "Um viajante encantado pela paisagem de Maricá que percorre sua história — dos povos originários e pescadores aos naturalistas e à poesia musical de Maysa.",
+  "tese_ensaio": [
+    "O samba da Grande Rio une duas referências distintas em uma só paisagem afetiva: a cantora e compositora Maysa, cujos olhos verdes dão cor à abertura e ao final da narrativa, e a cidade fluminense de Maricá, revisitada da origem indígena até a vocação turística contemporânea.",
+    "A progressão da letra acompanha os ciclos históricos do município. Primeiro vêm os habitantes originários e a fé dos pescadores sob a proteção de Nossa Senhora; em seguida, o olhar do naturalista, a fauna, a flora e os trilhos do progresso desenham o retrato da terra.",
+    "Na reta final, a descrição retorna à luz do mar e à canção, encerrando com o chamado direto da escola de Duque de Caxias ('Grande Rio vai passar... O couro vai comer!')."
+  ],
+  "bastidores": "Carnavalesco: Fábio Ricardo. Compositores: Deré, Robson Moratelli, Rafael Ribeiro, Hugo e Toni Vietnã. Intérprete: Emerson Dias. Direção de bateria: Ciça. Casal de mestre-sala e porta-bandeira: Verônica e Luiz Felipe. Presidente: Milton Abreu do Nascimento (Milton Perácio).",
+  "na_avenida": [
+    "O Acadêmicos do Grande Rio ficou em 6º lugar no Grupo Especial de 2014, com 297,2 pontos, e conquistou 3 Estandartes de Ouro.",
+    "O destaque na apuração foi o gabarito em Alegorias (10,0), acompanhado por notas altas em Fantasias (9,97) e Evolução (9,95), enquanto Samba-Enredo fechou com 9,68."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Maysa e os primeiros habitantes",
+      "resumo": "O mar na areia se mistura ao piano de Maysa e à presença indígena diante da beleza do litoral."
+    },
+    {
+      "numero": 2,
+      "titulo": "Fé e pesca",
+      "resumo": "O refrão do meio retrata o trabalho dos pescadores e a devoção a Nossa Senhora do Amparo."
+    },
+    {
+      "numero": 3,
+      "titulo": "Natureza, progresso e canção",
+      "resumo": "Do olhar do naturalista aos trilhos do progresso, Maricá emerge como lugar de sol, mar e inspiração musical."
+    },
+    {
+      "numero": 4,
+      "titulo": "Grande Rio em festa",
+      "resumo": "O refrão final convoca o público a sambar e proclama a felicidade em Maricá."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A composição aposta em fluidez melódica e imagens marítimas recorrentes ('mar', 'areia', 'ondas brancas', 'rede', 'barquinho'). O refrão do meio ganha força com a repetição incantatória de 'Joga a rede pescador', enquanto o refrão principal fecha em tom vibrante e direto para a evolução na avenida.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Grande Rio 2014",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-grande-rio/2014/"
+    },
+    {
+      "label": "SAMBARIO — Grande Rio",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=granderio#SAMBAS-ENREDO"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2014",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "O mar quando quebra na areia",
+        "Desliza na beira da praia",
+        "Ao som do piano, poesia no papel",
+        "Maysa compondo, estrela no céu",
+        "Vem ver que foi o índio quem admirou",
+        "A imensidão da beleza local",
+        "Primeiro habitante, inocente brincou",
+        "Nas ondas brancas do seu litoral"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Joga a rede pescador, quero ver multiplicar",
+        "Joga a rede pescador, o milagre vem de lá",
+        "Do amparo à devoção, minha fé se revigora",
+        "Na proteção de Nossa Senhora"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "O meu lugar, seu nome da terra brotou... Maricá",
+        "Do naturalista surge um novo olhar",
+        "A claridade, a negra visão",
+        "A fauna e flora... A evolução",
+        "Nos trilhos do progresso um novo ideal",
+        "À riqueza do meu chão... Uma doce canção",
+        "O sol que bronzeia a morena",
+        "Revela em seus olhos o brilho do mar",
+        "Deixei o vento me levar",
+        "No meu barquinho pelo mundo a navegar"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Vou daqui, vou pra lá, vou sambando com você",
+        "Grande Rio vai passar... O couro vai comer!",
+        "Eu sou feliz em Maricá, sou emoção",
+        "Canta meu povo, bate forte coração!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "gr14-1",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Maysa",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Maysa em Maricá",
+      "texto": [
+        "Cantora e compositora brasileira que viveu em Maricá e serve de fio condutor afetivo para a homenagem da Grande Rio."
+      ]
+    },
+    {
+      "id": "gr14-2",
+      "secao_idx": 0,
+      "linha_idx": 4,
+      "match": "índio",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Presença originária",
+      "texto": [
+        "A letra recorda os povos indígenas como primeiros habitantes do litoral e das lagoas da região de Maricá."
+      ]
+    },
+    {
+      "id": "gr14-3",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "Joga a rede pescador",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Tradição pesqueira",
+      "texto": [
+        "Referência à pesca artesanal nas lagoas e praias do município, associada aqui ao imaginário bíblico da multiplicação."
+      ]
+    },
+    {
+      "id": "gr14-4",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "Nossa Senhora",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Nossa Senhora do Amparo",
+      "texto": [
+        "Padroeira de Maricá, já sugerida no verso anterior pela palavra 'amparo'."
+      ]
+    },
+    {
+      "id": "gr14-5",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "Maricá",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Origem do nome",
+      "texto": [
+        "O verso alude à etimologia indígena da cidade, cujo nome brota da flora local ('maricá', espécie vegetal nativa)."
+      ]
+    },
+    {
+      "id": "gr14-6",
+      "secao_idx": 2,
+      "linha_idx": 1,
+      "match": "naturalista",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Olhar científico sobre a paisagem",
+      "texto": [
+        "Evocação dos viajantes e naturalistas que documentaram a fauna e a flora do litoral fluminense no século XIX."
+      ]
+    },
+    {
+      "id": "gr14-7",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "meu barquinho",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Citação à bossa nova",
+      "texto": [
+        "Alusão poética ao imaginário praiano de 'O Barquinho', clássico da canção brasileira ligado à época de Maysa."
+      ]
+    }
+  ]
+}

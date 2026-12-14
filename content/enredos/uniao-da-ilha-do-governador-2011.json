@@ -1,0 +1,186 @@
+{
+  "id": "uniao-da-ilha-do-governador-2011",
+  "status": "anotado",
+  "compositores_full": "Gugu das Candongas, Marquinhus do Banjo, João Paulo, Márcio André Filho, Arlindo Neto e Ito Melodia",
+  "subtitulo_editorial": "A viagem de Charles Darwin e o encanto da evolução celebrados com leveza em desfile hors-concours.",
+  "resumo_curto": "Com 'O mistério da vida', a União da Ilha desfilou hors-concours em 2011 após o incêndio na Cidade do Samba, conquistando 3 Estandartes de Ouro.",
+  "narrador": "Um viajante alegre e curioso da União da Ilha que acompanha as descobertas de Darwin dos oceanos primitivos à preservação da vida.",
+  "tese_ensaio": [
+    "Em 2011, a União da Ilha do Governador levou à avenida uma celebração luminosa da teoria da evolução e da biodiversidade. Ao abrir o samba dizendo que sua alegria 'vai girar o mundo / trazendo Darwin na memória', a escola transforma a viagem científica do HMS Beagle em expedição de encantamento poético.",
+    "A narrativa evolutiva é traduzida em imagens claras e coloridas: a vida que brota no fundo do mar, os seres alados e antenados que bailam no ar, os animais na passarela e o surgimento da espécie humana ('Não sei se é bicho, não sei se é gente?'). Tudo conduz a uma consciência ecológica direta: 'A árvore da vida vamos preservar'.",
+    "Mesmo diante do incêndio na Cidade do Samba em fevereiro de 2011, que forçou a escola a desfilar hors-concours, o samba ganhou ressonância comovente. O verso 'O meu amanhã, só Deus saberá / A vida vamos celebrar' deixou de ser apenas fecho de refrão para se tornar hino de superação reconhecido com 3 Estandartes de Ouro."
+  ],
+  "bastidores": "Carnavalesco: Alex de Souza. Compositores: Gugu das Candongas, Marquinhus do Banjo, João Paulo, Márcio André Filho, Arlindo Neto e Ito Melodia. Intérprete: Acraílson Forde (Ito Melodia). Direção de bateria: Riquinho. Casal de mestre-sala e porta-bandeira: Verônica e Ronaldinho. Presidente: Ney Filardi.",
+  "na_avenida": [
+    "No Carnaval de 2011, a União da Ilha do Governador sofreu o incêndio na Cidade do Samba e desfilou hors-concours (sem julgamento oficial e sem colocação).",
+    "Apesar da ausência de notas oficiais, a apresentação emocionou o público e a crítica, rendendo à escola 3 Estandartes de Ouro."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A expedição de Darwin",
+      "resumo": "Anuncia a viagem pelos mares trazendo Charles Darwin na memória rumo a um relicário natural."
+    },
+    {
+      "numero": 2,
+      "titulo": "A vida nasce nas águas",
+      "resumo": "Refrão que evoca a origem marinha dos seres vivos e os primeiros passos na terra."
+    },
+    {
+      "numero": 3,
+      "titulo": "A árvore da vida",
+      "resumo": "Celebra insetos, aves, animais e a origem comum da humanidade com apelo à preservação."
+    },
+    {
+      "numero": 4,
+      "titulo": "Brinde à vida na Ilha",
+      "resumo": "Encerra brindando à existência e ao mistério do amanhã na avenida dos sonhos."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Um dos sambas mais carismáticos e contagiantes do ano, fiel à leveza histórica da União da Ilha. A fraseologia simples, o toque de humor em 'Não sei se é bicho, não sei se é gente?' e a emoção universal de 'A vida vamos celebrar' garantiram adesão imediata da arquibancada.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — União da Ilha do Governador 2011",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/uniao-da-ilha-do-governador/2011/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da União da Ilha",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=uniaodailha#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Minha alegria vai girar o mundo",
+        "Aventureira vai cruzando o mar",
+        "Trazendo Darwin na memória",
+        "Mais uma história vou desvendar",
+        "Um relicário de beleza natural",
+        "É o esplendor do carnaval",
+        "Que maravilha, nessa terra vou desembarcar",
+        "O show da Ilha vai começar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "No fundo do mar eu vi brotar",
+        "Se multiplicar a vida",
+        "Mistérios vão se revelar",
+        "Nas águas que vão me levar... a caminhar"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "A terra abriu um sorriso",
+        "E o paraíso vai me ver chegar",
+        "Seres estão antenados",
+        "Pequenos alados bailando no ar",
+        "Lindos animais na passarela",
+        "E lá no céu, a mais linda aquarela",
+        "Do alto surgiu diferente",
+        "Não sei se é bicho, não sei se é gente?",
+        "Somos frutos do mesmo lugar",
+        "A árvore da vida vamos preservar"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Hoje eu quero brindar... com a Ilha",
+        "Nessa avenida dos sonhos brilhar",
+        "O meu amanhã, só Deus saberá",
+        "A vida vamos celebrar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "ui11-1",
+      "secao_idx": 0,
+      "linha_idx": 2,
+      "match": "Darwin",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Charles Darwin",
+      "texto": [
+        "Naturalista britânico (1809–1882), formulador da teoria da evolução pela seleção natural após sua célebre expedição científica a bordo do navio HMS Beagle, que passou pelo Brasil."
+      ]
+    },
+    {
+      "id": "ui11-2",
+      "secao_idx": 1,
+      "linha_idx": 0,
+      "match": "No fundo do mar eu vi brotar",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Origem aquática da vida",
+      "texto": [
+        "Traduz de forma poética a compreensão científica de que as primeiras formas de vida na Terra surgiram nos oceanos."
+      ]
+    },
+    {
+      "id": "ui11-3",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "Seres estão antenados",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Humor e biodiversidade",
+      "texto": [
+        "Brinca com o duplo sentido da palavra 'antenados' para evocar os insetos e outros pequenos seres que povoam a natureza."
+      ]
+    },
+    {
+      "id": "ui11-4",
+      "secao_idx": 2,
+      "linha_idx": 7,
+      "match": "Não sei se é bicho, não sei se é gente?",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Irreverência insular",
+      "texto": [
+        "Verso bem-humorado que traduz a transição evolutiva e o espanto diante da semelhança entre os seres humanos e os demais primatas."
+      ]
+    },
+    {
+      "id": "ui11-5",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "A árvore da vida",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Metáfora darwiniana",
+      "texto": [
+        "Conceito célebre de Darwin usado para ilustrar o parentesco e a origem comum de todas as espécies vivas, aqui convertido em apelo à preservação ambiental."
+      ]
+    },
+    {
+      "id": "ui11-6",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "O meu amanhã, só Deus saberá",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Fé e incerteza do futuro",
+      "texto": [
+        "Verso que une ciência e espiritualidade popular ao reconhecer o mistério do futuro; após o incêndio na Cidade do Samba, ganhou ainda mais força emocional na avenida."
+      ]
+    },
+    {
+      "id": "ui11-7",
+      "secao_idx": 3,
+      "linha_idx": 3,
+      "match": "A vida vamos celebrar",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Hino de celebração",
+      "texto": [
+        "Sintetiza a leveza característica da União da Ilha e o espírito de superação do desfile hors-concours de 2011."
+      ]
+    }
+  ]
+}

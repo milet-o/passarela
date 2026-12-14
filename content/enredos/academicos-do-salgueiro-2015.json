@@ -1,0 +1,203 @@
+{
+  "id": "academicos-do-salgueiro-2015",
+  "status": "anotado",
+  "compositores_full": "Xande de Pilares, Jassa, Betinho de Pilares, Miudinho, Luiz Pião e W. Correa",
+  "subtitulo_editorial": "A culinária mineira como patrimônio afetivo e encontro de matrizes culturais",
+  "resumo_curto": "Com \"Do fundo do quintal, sabores e saberes na Sapucaí\", o Salgueiro alcançou o vice-campeonato do Grupo Especial de 2015 com 269,5 pontos.",
+  "narrador": "O narrador é um sambista-anfitrião que convida o público para a mesa do quintal mineiro, articulando memória ancestral, devoção popular e orgulho salgueirense.",
+  "tese_ensaio": [
+    "Em 2015, o Acadêmicos do Salgueiro levou à Marquês de Sapucaí uma homenagem à culinária de Minas Gerais tratada menos como inventário gastronômico e mais como linguagem de memória e convivência. A partir do quintal — espaço doméstico onde o fogão a lenha, o tacho e a colher de pau reúnem gerações — o enredo de Renato e Márcia Lage aproxima o universo rural mineiro da sociabilidade comunitária do morro carioca.",
+    "A narrativa musical acompanha a formação histórica do paladar brasileiro por camadas: primeiro o ensinamento indígena de aproveitar o que a terra oferece, depois a irrupção do ouro como motor de ambição e escassez, e finalmente o encontro entre brancos, negros e povos originários na invenção de pratos nascidos da necessidade e transformados em arte e tradição.",
+    "Ao amarrar o cheiro do tempero à fé em Nossa Senhora e à expressão coloquial mineira, o samba evita o tom didático e aposta na sensorialidade imediata. A cozinha aparece como elo de comunhão em que comer, rezar e sambar pertencem ao mesmo gesto de celebração coletiva."
+  ],
+  "bastidores": "Enredo assinado pelo casal de carnavalescos Renato Lage e Márcia Lage. Samba-enredo composto por Xande de Pilares, Jassa, Betinho de Pilares, Miudinho, Luiz Pião e W. Correa, interpretado na avenida por Serginho do Porto e Leonardo Bessa. Bateria sob direção de Marco Antônio da Silva (Marcão), primeiro casal de mestre-sala e porta-bandeira Marcella Alves e Sidcley, e presidência de Regina Celi Fernandes.",
+  "na_avenida": [
+    "O Salgueiro conquistou o 2º lugar entre as 12 escolas do Grupo Especial de 2015, somando 269,5 pontos, sem conquistas de Estandarte de Ouro no registro do ano.",
+    "Na apuração registrada, a escola gabaritou três quesitos: Harmonia (10,0), Fantasias (10,0) e Comissão de Frente (10,0). Também obteve notas elevadas em Alegorias e Adereços (9,97), Samba-enredo (9,97), Bateria (9,97), Evolução (9,95), Enredo (9,92) e Mestre-Sala e Porta-Bandeira (9,9)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Tempero ancestral e sabedoria indígena",
+      "resumo": "A abertura convida ao banquete sensorial e atribui aos povos indígenas o aprendizado inicial de extrair sustento e sabor da terra."
+    },
+    {
+      "numero": 2,
+      "titulo": "Cheiro mineiro e cachaça na Academia",
+      "resumo": "O primeiro refrão funde o vocabulário mineiro (\"sô\", \"ô sinhá\", \"purinha\") à identidade do Salgueiro como Academia do Samba."
+    },
+    {
+      "numero": 3,
+      "titulo": "Ouro, escassez e sincretismo à mesa",
+      "resumo": "A segunda parte narra como a mineração e a fome estimularam a criatividade culinária no encontro de brancos e negros, sob a bênção de Nossa Senhora."
+    },
+    {
+      "numero": 4,
+      "titulo": "A mesa posta em louvação",
+      "resumo": "O refrão principal transforma a refeição em rito de fé e canto coletivo, culminando na saudação direta a Minas Gerais."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "A construção poética privilegia frases curtas, interjeições regionais e apelos sinestésicos (\"água na boca\", \"cheiro\", \"paladar\"), garantindo comunicação instantânea com a arquibancada. O uso de reticências marca pausas rítmicas que simulam a fala cadenciada do interior mineiro, enquanto a repetição de \"ô sinhá\" no refrão menor e a exclamação final \"Oh Minas Gerais!\" oferecem âncoras melódicas de forte efeito coral.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Salgueiro 2015",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/academicos-do-salgueiro/2015/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2015",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2015/resultado/"
+    },
+    {
+      "label": "Sambario Carnaval — Salgueiro",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=salgueiro#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Tem amor nesse tempero... Salgueiro",
+        "Esse \"trem é bom demais\"",
+        "Vem dos tempos dos meus ancestrais",
+        "Foi o índio que ensinou",
+        "Com sua sabedoria",
+        "O jeito de aproveitar, tudo que a terra dá, no dia-a-dia",
+        "É de dar água na boca, se lambuzar",
+        "Visitar o paraíso.... e sonhar"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "O danado desse cheiro sô... ô sinhá",
+        "Atiçou meu paladar... ô sinhá",
+        "Já bebi uma \"purinha\" vim sambar na Academia",
+        "E não quero mais parar..."
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "O ouro desperta ambição",
+        "Da fome nasce a criatividade",
+        "O branco, o negro e seus costumes",
+        "Trazendo muito mais variedade",
+        "Um elo em comunhão",
+        "E a culinária virou arte e tradição",
+        "É no tacho... na panela... mexe com a colher de pau",
+        "Saberes e sabores lá do fundo do quintal",
+        "Peço a Nossa Senhora pra não deixar faltar",
+        "É divina... que delícia... pronta pra saborear"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Prepara a mesa bota a fé no coração",
+        "Numa só voz vai meu samba em louvação",
+        "É o meu Salgueiro com gosto de quero mais",
+        "Oh Minas Gerais!"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "sal15-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "trem é bom demais",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Sotaque mineiro na abertura",
+      "texto": [
+        "A expressão coloquial \"trem\", marca registrada da fala mineira, aparece já no segundo verso entre aspas para sinalizar o ambiente afetivo e humorado do enredo antes mesmo da citação direta ao estado."
+      ]
+    },
+    {
+      "id": "sal15-2",
+      "secao_idx": 0,
+      "linha_idx": 3,
+      "match": "Foi o índio que ensinou",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Matriz indígena na cozinha",
+      "texto": [
+        "A letra reconhece os povos originários como primeira base da culinária brasileira, destacando o conhecimento empírico sobre raízes, frutas e recursos da terra."
+      ]
+    },
+    {
+      "id": "sal15-3",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "purinha",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "A cachaça artesanal",
+      "texto": [
+        "\"Purinha\" é o apelido tradicional da cachaça de alambique, bebida emblemática da cultura mineira que abre o apetite e integra o ritual de convivência do quintal."
+      ]
+    },
+    {
+      "id": "sal15-4",
+      "secao_idx": 1,
+      "linha_idx": 2,
+      "match": "Academia",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Academia do Samba",
+      "texto": [
+        "Epíteto histórico do Acadêmicos do Salgueiro, que reforça a autoimagem da escola como referência estética e inovadora no carnaval carioca."
+      ],
+      "glossario_id": "academia-do-samba"
+    },
+    {
+      "id": "sal15-5",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "O ouro desperta ambição",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Ciclo do ouro e abastecimento",
+      "texto": [
+        "O verso alude ao século XVIII em Minas Gerais, quando a corrida pelo ouro gerou crises de abastecimento alimentar e forçou soluções engenhosas no aproveitamento de ingredientes."
+      ]
+    },
+    {
+      "id": "sal15-6",
+      "secao_idx": 2,
+      "linha_idx": 6,
+      "match": "colher de pau",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Objetos do cotidiano doméstico",
+      "texto": [
+        "Tacho, panela e colher de pau funcionam como símbolos concretos da transmissão oral e gestual das receitas entre gerações."
+      ]
+    },
+    {
+      "id": "sal15-7",
+      "secao_idx": 2,
+      "linha_idx": 8,
+      "match": "Nossa Senhora",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Fé popular à mesa",
+      "texto": [
+        "A invocação a Nossa Senhora remete à devoção católica profundamente enraizada em Minas Gerais e ao hábito doméstico de agradecer pela fartura e pedir que o alimento não falte."
+      ]
+    },
+    {
+      "id": "sal15-8",
+      "secao_idx": 3,
+      "linha_idx": 2,
+      "match": "Salgueiro",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Identidade da escola no clímax",
+      "texto": [
+        "No refrão final, a metáfora gastronômica (\"gosto de quero mais\") é transferida diretamente para a experiência emocional de assistir e cantar com o Salgueiro na Sapucaí."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "imperatriz-leopoldinense-2016",
+  "status": "anotado",
+  "compositores_full": "Zé Katimba, Adriano Ganso, Jorge do Finge, Moisés Santiago e Aldir Sena",
+  "subtitulo_editorial": "O cerrado goiano, a família e a saga musical de Zezé Di Camargo & Luciano",
+  "resumo_curto": "Com \"\\\"É o amor, que mexe com a minha cabeça e me deixa assim\\\". Do sonho de um caipira, nascem os filhos do Brasil\", a Imperatriz Leopoldinense ficou em 6º lugar em 2016 (269,2 pontos) e levou 1 Estandarte de Ouro.",
+  "narrador": "Um sertanejo goiano que recorda o cerrado, a lida no campo e o sonho familiar transformado em sucesso na música brasileira.",
+  "tese_ensaio": [
+    "Em 2016, a Imperatriz Leopoldinense mergulha no Brasil caipira e sertanejo para narrar a trajetória de Zezé Di Camargo & Luciano e de seu pai, Francisco. Antes mesmo de falar de fama ou música, o samba estabelece a paisagem afetiva de Goiás: o galo anunciando o dia, a porteira do coração, os girassóis e a dourada serra do cerrado.",
+    "A narrativa articula trabalho rural e cultura popular por meio de festas e símbolos regionais — berrante, peão, vaquejada, cavalhada, romaria e mascarados. É desse caldo de fé e persistência que emerge o \"sonho de um pai\", convertido na vitória artística dos filhos que o Brasil consagrou.",
+    "Na reta final, a letra apropria-se do verso mais famoso da dupla (\"É o amor...\") para unir o universo sertanejo à paixão verde e branca de Ramos. O fechamento reúne cavaco, viola e sanfona, celebrando o encontro sonoro entre o samba carioca e a raiz caipira."
+  ],
+  "bastidores": "Carnavalesco: Cahê Rodrigues. Compositores: Zé Katimba, Adriano Ganso, Jorge do Finge, Moisés Santiago e Aldir Sena. Intérprete: Marquinho Art'Samba. Direção de bateria: Lolo. Casal de mestre-sala e porta-bandeira: Rafaela Teodoro e Rogerinho Dornelles. Presidente: Luiz Pacheco Drumond.",
+  "na_avenida": [
+    "A Imperatriz Leopoldinense obteve o 6º lugar no Grupo Especial de 2016 com 269,2 pontos (entre 12 escolas), conquistando 1 Estandarte de Ouro.",
+    "A bateria gabaritou o quesito (10,0). Nas demais avaliações, a escola somou samba-enredo (9,97), harmonia (9,97), alegorias e adereços (9,97), evolução (9,95), enredo (9,93), comissão de frente (9,90), fantasias (9,90) e mestre-sala e porta-bandeira (9,90)."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "Amanhecer no cerrado goiano",
+      "resumo": "Retrata a lida sertaneja, a saudade da terra e as paisagens de Goiás."
+    },
+    {
+      "numero": 2,
+      "titulo": "Cultura caipira e boiada",
+      "resumo": "Evoca berrante, vaquejada, rima popular e orgulho da identidade do interior."
+    },
+    {
+      "numero": 3,
+      "titulo": "Festas de fé e o sonho do pai",
+      "resumo": "Conecta cavalhadas e romarias à consagração dos filhos que superaram a adversidade."
+    },
+    {
+      "numero": 4,
+      "titulo": "É o amor: encontro de ritmos",
+      "resumo": "Funde o refrão-emblema da dupla à paixão pela Imperatriz e une cavaco, viola e sanfona."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Assinado por veteranos da casa como Zé Katimba, o samba privilegia melodia lírica e vocabulário simples e caloroso. O refrão dividido em duas estrofes curtas iniciadas por \"É o amor...\" cria um gancho imediato com o título do enredo e facilita a comunhão com o público nas arquibancadas.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Imperatriz Leopoldinense 2016",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/2016/"
+    },
+    {
+      "label": "Galeria do Samba — Resultado 2016",
+      "url": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/"
+    },
+    {
+      "label": "Sambario — Imperatriz Leopoldinense",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=imperatriz#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Sagrada lida, vida sertaneja",
+        "guardo as lembranças lá do meu torrão",
+        "o galo canta anuncia novo dia",
+        "abre a porteira do meu coração",
+        "minhas andanças marejadas de saudade",
+        "semeiam sonhos... felicidade",
+        "ouvir a orquestra espantar, vibrar numa só voz",
+        "dançar no vento... os girassóis",
+        "no amanhã hei de colher, o que hoje for plantar",
+        "visão que o tempo não desfaz",
+        "dourada serra que reluz no meu Goiás"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Minha terra...",
+        "sou som do cerrado brejeiro",
+        "onde a lua inocente vagueia",
+        "berrante, peão, vaquejada",
+        "tocando a boiada",
+        "a estrela que clareia",
+        "sou matuta, ribeira, caipira",
+        "não desgoste de mim quem não viu... ô",
+        "paixão derramada na rima",
+        "o encanto da menina",
+        "um pedaço feliz do Brasil"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "Festa... tem cavalhada e romaria",
+        "risos... os mascarados vêm brincar",
+        "na fé que une e faz o povo acreditar",
+        "que um grande sonho pode se alcançar",
+        "a esperança do pai... brilhou",
+        "nos filhos que o Brasil consagrou",
+        "talento e arte, vitória e superação",
+        "que um anjo caipira abençoou",
+        "se toda história tem início, meio e fim",
+        "a nossa começou assim"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "É o amor...",
+        "A receita da alegria",
+        "sentimento e magia",
+        "a razão do meu cantar"
+      ]
+    },
+    {
+      "label": "Estrofe 5",
+      "linhas": [
+        "É o amor...",
+        "Minha escola na avenida",
+        "a paixão da minha vida",
+        "verde é minha raiz",
+        "Imperatriz"
+      ]
+    },
+    {
+      "label": "Estrofe 6",
+      "linhas": [
+        "Chora cavaco, ponteia viola",
+        "pega a sanfona, meu irmão, chegou a hora",
+        "sou brasileiro, caipira Pirapora"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "il16-1",
+      "secao_idx": 0,
+      "linha_idx": 10,
+      "match": "meu Goiás",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Raiz goiana do enredo",
+      "texto": [
+        "Goiás é o estado de origem da família Camargo e cenário central da narrativa rural apresentada pela escola."
+      ]
+    },
+    {
+      "id": "il16-2",
+      "secao_idx": 1,
+      "linha_idx": 3,
+      "match": "berrante, peão, vaquejada",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Ícones do interior",
+      "texto": [
+        "A enumeração condensa imagens sonoras e culturais associadas à lida com o gado e à festa sertaneja."
+      ]
+    },
+    {
+      "id": "il16-3",
+      "secao_idx": 2,
+      "linha_idx": 0,
+      "match": "cavalhada e romaria",
+      "occurrence": 1,
+      "categoria": "religiosidade",
+      "titulo": "Tradições de fé em Goiás",
+      "texto": [
+        "Cavalhadas e romarias compõem o calendário festivo e religioso tradicional do Centro-Oeste brasileiro."
+      ]
+    },
+    {
+      "id": "il16-4",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "a esperança do pai",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Seu Francisco Camargo",
+      "texto": [
+        "O verso alude ao incentivo incansável de Francisco Camargo na formação musical dos filhos."
+      ]
+    },
+    {
+      "id": "il16-5",
+      "secao_idx": 3,
+      "linha_idx": 0,
+      "match": "É o amor...",
+      "occurrence": 1,
+      "categoria": "sinopse",
+      "titulo": "Citação do maior sucesso",
+      "texto": [
+        "A abertura do refrão retoma a canção-símbolo de Zezé Di Camargo & Luciano que dá título ao enredo."
+      ]
+    },
+    {
+      "id": "il16-6",
+      "secao_idx": 4,
+      "linha_idx": 3,
+      "match": "verde é minha raiz",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "Cor-símbolo de Ramos",
+      "texto": [
+        "O verde une a paisagem do campo à identidade histórica da Imperatriz Leopoldinense."
+      ]
+    },
+    {
+      "id": "il16-7",
+      "secao_idx": 5,
+      "linha_idx": 0,
+      "match": "cavaco, ponteia viola",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Diálogo entre samba e sertanejo",
+      "texto": [
+        "Ao juntar cavaquinho, viola e sanfona, o encerramento simboliza o encontro musical proposto pelo desfile."
+      ]
+    }
+  ]
+}

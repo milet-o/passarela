@@ -1,0 +1,196 @@
+{
+  "id": "portela-2011",
+  "status": "anotado",
+  "compositores_full": "Wanderley Monteiro, Gilsinho, Luiz Carlos Máximo, Jr. Scafura e Naldo",
+  "subtitulo_editorial": "Uma travessia oceânica que deságua na Baía de Guanabara e no azul do pavilhão portelense.",
+  "resumo_curto": "Com 'Rio, azul da cor do mar', a Portela desfilou hors-concours em 2011 após o incêndio na Cidade do Samba.",
+  "narrador": "Um navegador guiado pela águia portelense que percorre os mares da história humana até desembarcar na terra de São Sebastião.",
+  "tese_ensaio": [
+    "O samba de 2011 da Portela propõe uma epopeia marítima que cruza mito, comércio e memória. Guiado pela 'luz da águia, a estrela-guia', o narrador atravessa a antiguidade mediterrânea — Fenícia, Egito, Grécia, Roma e o farol de Alexandria — para celebrar a coragem humana diante do desconhecido.",
+    "A narrativa não se limita à aventura heroica dos navegadores europeus: na terceira estrofe, o samba registra com sensibilidade a tragédia dos navios negreiros e seus lamentos lançados nas águas de Iemanjá. É um gesto de equilíbrio histórico que reconhece a dor da diáspora africana no mesmo oceano das grandes viagens.",
+    "Na chegada ao porto centenário do Rio de Janeiro, todas as correntes marítimas convergem para o azul da Portela. Mesmo abalada pelo incêndio na Cidade do Samba em fevereiro de 2011, a escola transformou seu desfile hors-concours em afirmação serena de identidade: 'Lindo como o mar azul / Meu grande amor, minha Portela'."
+  ],
+  "bastidores": "Carnavalesco: Roberto Szaniecki. Compositores: Wanderley Monteiro, Gilsinho, Luiz Carlos Máximo, Jr. Scafura e Naldo. Intérprete: Gilson da Conceição (Gilsinho). Direção de bateria: Nilo Sérgio. Casal de mestre-sala e porta-bandeira: Lucinha e Rogerinho. Presidente: Nilo Figueiredo.",
+  "na_avenida": [
+    "No Carnaval de 2011, a Portela sofreu o incêndio na Cidade do Samba e desfilou hors-concours (sem julgamento oficial e sem colocação), não recebendo Estandartes de Ouro."
+  ],
+  "setores": [
+    {
+      "numero": 1,
+      "titulo": "A águia e os mares antigos",
+      "resumo": "Une a estrela-guia portelense às navegações da Fenícia, Egito, Grécia, Roma e ao farol de Alexandria."
+    },
+    {
+      "numero": 2,
+      "titulo": "A rota das especiarias",
+      "resumo": "Refrão que sintetiza o comércio marítimo e os caminhos até a Índia."
+    },
+    {
+      "numero": 3,
+      "titulo": "Atlântico negro e porto do Rio",
+      "resumo": "Evoca os navios negreiros, as águas de Iemanjá e a chegada à terra de São Sebastião."
+    },
+    {
+      "numero": 4,
+      "titulo": "Azul da cor do mar",
+      "resumo": "Identifica a beleza oceânica à força do pavilhão portelense."
+    }
+  ],
+  "setores_nota": "Agrupamento editorial baseado nas estrofes da letra-fonte; não reproduz necessariamente a setorização oficial do livro abre-alas.",
+  "analise_samba": "Obra de grande beleza melódica e equilíbrio poético, com a assinatura refinada da parceria de Wanderley Monteiro e Luiz Carlos Máximo. A alusão ao lema clássico 'pra viver é preciso navegar' e o chamado 'Oi leva mar, oi leva' conferem respiro lírico e balanço tradicional ao samba.",
+  "fontes": [
+    {
+      "label": "Galeria do Samba — Portela 2011",
+      "url": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/2011/"
+    },
+    {
+      "label": "SAMBARIO — Sambas-enredo da Portela",
+      "url": "https://www.sambariocarnaval.com/index.php?sambando=portela#SAMBAS-ENREDO"
+    }
+  ],
+  "secoes_letra": [
+    {
+      "label": "Estrofe 1",
+      "linhas": [
+        "Brilhou no céu",
+        "A luz da águia, a estrela-guia",
+        "Do coração navegador",
+        "Que na travessia enfrentou",
+        "Todo medo que havia",
+        "Era a mitologia do mar",
+        "A lenda deu lugar para a certeza",
+        "Que pra viver é preciso navegar",
+        "As galés do Oriente... Já vêm!",
+        "Da Fenícia e do Egito... Também!",
+        "Gregos e romanos partem para conquistar",
+        "E o farol de Alexandria fez a noite clarear"
+      ]
+    },
+    {
+      "label": "Estrofe 2",
+      "linhas": [
+        "Os mistérios vão desvendar",
+        "Um novo caminho encontrar",
+        "Lá na índia, especiarias",
+        "Leva-e-traz mercadorias"
+      ]
+    },
+    {
+      "label": "Estrofe 3",
+      "linhas": [
+        "A ambição do europeu se encantou",
+        "Com o novo mundo de riqueza natural,... Sem igual!",
+        "Os navios negreiros",
+        "Deixam seus lamentos pelo ar",
+        "Nas águas de Iemanjá",
+        "Nem pirata aventureiro ou rei podem mandar",
+        "Oi leva mar, oi leva",
+        "Leva as jangadas numa nova direção",
+        "O porto centenário abriu seus braços",
+        "Na terra de São Sebastião",
+        "Portela vai buscar no horizonte",
+        "Eterna fonte de inspiração",
+        "Um oceano de amor que virou arte",
+        "E deságua na imaginação"
+      ]
+    },
+    {
+      "label": "Estrofe 4",
+      "linhas": [
+        "Lindo como o mar azul",
+        "Meu grande amor, minha Portela",
+        "A força do seu pavilhão vai me levar",
+        "A navegar"
+      ]
+    }
+  ],
+  "anotacoes": [
+    {
+      "id": "po11-1",
+      "secao_idx": 0,
+      "linha_idx": 1,
+      "match": "estrela-guia",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Estrela-Guia",
+      "texto": [
+        "Símbolo de orientação nas travessias marítimas e espirituais, aqui unido diretamente à imagem da águia portelense."
+      ],
+      "glossario_id": "estrela-guia"
+    },
+    {
+      "id": "po11-2",
+      "secao_idx": 0,
+      "linha_idx": 7,
+      "match": "pra viver é preciso navegar",
+      "occurrence": 1,
+      "categoria": "poetica",
+      "titulo": "Eco de uma máxima célebre",
+      "texto": [
+        "Inverte poeticamente a frase clássica 'navegar é preciso, viver não é preciso', imortalizada na língua portuguesa por Fernando Pessoa e na música por Caetano Veloso."
+      ]
+    },
+    {
+      "id": "po11-3",
+      "secao_idx": 0,
+      "linha_idx": 11,
+      "match": "farol de Alexandria",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "Farol de Alexandria",
+      "texto": [
+        "Uma das sete maravilhas do mundo antigo, erguida no Egito helenístico para orientar as embarcações no Mar Mediterrâneo."
+      ]
+    },
+    {
+      "id": "po11-4",
+      "secao_idx": 2,
+      "linha_idx": 2,
+      "match": "navios negreiros",
+      "occurrence": 1,
+      "categoria": "historia",
+      "titulo": "A memória da travessia forçada",
+      "texto": [
+        "Evoca a tragédia do tráfico transatlântico de africanos escravizados, cujos lamentos integram a história das travessias oceânicas até o Brasil."
+      ]
+    },
+    {
+      "id": "po11-5",
+      "secao_idx": 2,
+      "linha_idx": 4,
+      "match": "Iemanjá",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "Iemanjá",
+      "texto": [
+        "Orixá das águas salgadas nas religiões afro-brasileiras, invocada como mãe protetora sobre os oceanos onde ecoam os lamentos dos navios negreiros."
+      ],
+      "glossario_id": "iemanja"
+    },
+    {
+      "id": "po11-6",
+      "secao_idx": 2,
+      "linha_idx": 9,
+      "match": "São Sebastião",
+      "occurrence": 1,
+      "categoria": "glossario",
+      "titulo": "São Sebastião",
+      "texto": [
+        "Padroeiro da cidade de São Sebastião do Rio de Janeiro, cujo porto centenário recebe as correntes marítimas celebradas no enredo."
+      ],
+      "glossario_id": "sao-sebastiao"
+    },
+    {
+      "id": "po11-7",
+      "secao_idx": 3,
+      "linha_idx": 1,
+      "match": "minha Portela",
+      "occurrence": 1,
+      "categoria": "escola",
+      "titulo": "O azul do pavilhão",
+      "texto": [
+        "Funde o azul do oceano à cor histórica da Portela, encerrando o samba em tom de devoção serena à escola de Oswaldo Cruz e Madureira."
+      ]
+    }
+  ]
+}
