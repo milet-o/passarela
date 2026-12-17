@@ -43,7 +43,8 @@
     state.mode = mode === "person" ? "person" : "school";
     if (a) state.a = a;
     if (b) state.b = b;
-    window.SAMBAS_APP?.switchTab("compare", { skipUrlSync: true });
+    window.SAMBAS_RANKINGS?.setMode?.("comparar");
+    window.SAMBAS_APP?.switchTab("rankings", { skipUrlSync: true });
     if (!opts.skipUrlSync && window.SAMBAS_ROUTER?.syncPath) {
       const slug = state.a && state.b ? `/${state.mode}/${encodeURIComponent(state.a)}-vs-${encodeURIComponent(state.b)}` : "";
       window.SAMBAS_ROUTER.syncPath(`/comparar${slug}`, {
@@ -146,8 +147,8 @@
     return { winsA, winsB, ties, total: clashes.length, clashes };
   }
 
-  function renderTab() {
-    const container = document.getElementById("tab-compare");
+  function renderInto(targetEl) {
+    const container = targetEl || document.getElementById("rkCompareWrap") || document.getElementById("tab-compare");
     if (!container) return;
     const prof = window.SAMBAS_PROFILES;
     if (!prof?.buildIndex) return;
@@ -356,6 +357,7 @@
 
   window.SAMBAS_COMPARE = {
     openCompare,
-    renderTab,
+    renderInto,
+    renderTab: () => renderInto(),
   };
 })();

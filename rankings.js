@@ -11,6 +11,7 @@
     { key: "casal_mspb", label: "1º Casal MS/PB", short: "Casais", roleKey: "casal_mspb", quesitos: ["mspb"], quesitoLabel: "Nota MS/PB" },
     { key: "escolas", label: "Escolas de Samba", short: "Escolas", roleKey: null, quesitos: ["samba", "bateria", "enredo", "harmonia", "evolucao"], quesitoLabel: "Média Quesitos" },
     { key: "outros", label: "Dirigentes & Outros", short: "Outros Cargos", roleKey: "presidente", quesitos: [], quesitoLabel: "Nota Média" },
+    { key: "comparar", label: "Cara a Cara", short: "Cara a Cara", roleKey: null, quesitos: [], quesitoLabel: "" },
   ];
 
   const EXTRA_ROLES = [
@@ -740,7 +741,7 @@
       <div class="sub-tabs rk-mode-tabs" role="tablist" aria-label="Categoria do ranking">
         ${modeTabs}
       </div>
-
+      ${rkState.mode === "comparar" ? '<div id="rkCompareWrap"></div>' : `
       <article class="data-panel rk-filters-panel">
         <div class="rk-filters-grid">
           ${rkState.mode === "outros" ? `
@@ -837,9 +838,14 @@
         </header>
         <div id="rkTableWrap"></div>
       </article>
+      `}
     `;
 
-    updateDynamic(container);
+    if (rkState.mode === "comparar") {
+      window.SAMBAS_COMPARE?.renderInto?.(container.querySelector("#rkCompareWrap"));
+    } else {
+      updateDynamic(container);
+    }
     bindControls(container);
   }
 
@@ -959,5 +965,8 @@
   window.SAMBAS_RANKINGS = {
     renderTab,
     applyQueryParams,
+    setMode: (mode) => {
+      rkState.mode = mode || "interprete";
+    },
   };
 })();

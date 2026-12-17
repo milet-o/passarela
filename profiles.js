@@ -239,9 +239,9 @@
   }
 
   function buildIndex() {
-    if (profState.built) return;
+    if (profState.built) return { schoolsMap: profState.schoolsMap, peopleMap: profState.peopleMap };
     const db = window.SAMBAS_DB;
-    if (!db?.sambas) return;
+    if (!db?.sambas) return { schoolsMap: profState.schoolsMap, peopleMap: profState.peopleMap };
 
     const schoolsMap = new Map();
     const schoolByName = new Map();
@@ -579,6 +579,7 @@
       return (b.histCount + (b.has2027 ? 1 : 0)) - (a.histCount + (a.has2027 ? 1 : 0)) || bRecent - aRecent || b.titles - a.titles;
     });
     profState.built = true;
+    return { schoolsMap: profState.schoolsMap, peopleMap: profState.peopleMap };
   }
 
   function makeEnredoLink(rec) {

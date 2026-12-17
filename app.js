@@ -1882,6 +1882,10 @@
 
   function switchTab(tab, opts = {}) {
     if (!tab) return;
+    if (tab === "compare" && !opts.skipCompareRedirect && window.SAMBAS_COMPARE?.openCompare) {
+      window.SAMBAS_COMPARE.openCompare("school", "", "", opts);
+      return;
+    }
     if (tab === "freq" || tab === "ranking" || tab === "lyrics" || tab === "decades") {
       state.palavrasSub = tab;
       tab = "palavras";
