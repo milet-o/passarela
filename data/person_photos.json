@@ -498,5 +498,365 @@
     "size_kb": 22.4,
     "source_url": "https://commons.wikimedia.org/wiki/File%3ANeguinho%20da%20Beija-Flor%202014%20%28bf55%29.jpg",
     "source_title": "Wikimedia Commons: File:Neguinho da Beija-Flor 2014 (bf55).jpg"
+  },
+  "leandro vieira": {
+    "key": "leandro vieira",
+    "slug": "leandro-vieira",
+    "name": "Leandro Vieira",
+    "wave": 1,
+    "url": "assets/pessoas/leandro-vieira.jpg",
+    "size_kb": 16.1,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Leandro_Vieira_carnavalesco_da_Mangueira.jpg",
+    "source_title": "Wikimedia Commons: File:Leandro Vieira carnavalesco da Mangueira.jpg"
+  },
+  "gabriel haddad": {
+    "key": "gabriel haddad",
+    "slug": "gabriel-haddad",
+    "name": "Gabriel Haddad",
+    "wave": 1,
+    "url": "assets/pessoas/gabriel-haddad.jpg",
+    "size_kb": 26.9,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carnavalesco_Gabriel_Hadad_no_desfile_de_2019_da_Cubango.jpg",
+    "source_title": "Wikimedia Commons: File:Carnavalesco Gabriel Hadad no desfile de 2019 da Cubango.jpg"
+  },
+  "lucas milato": {
+    "key": "lucas milato",
+    "slug": "lucas-milato",
+    "name": "Lucas Milato",
+    "wave": 1,
+    "url": "assets/pessoas/lucas-milato.jpg",
+    "size_kb": 27.6,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lucas_Milato_Carnavalesco.jpg",
+    "source_title": "Wikimedia Commons: File:Lucas Milato Carnavalesco.jpg"
+  },
+  "pixule": {
+    "key": "pixule",
+    "slug": "pixule",
+    "name": "Pixulé",
+    "wave": 1,
+    "url": "assets/pessoas/pixule.jpg",
+    "size_kb": 41.6,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Final_da_disputa_de_samba-enredo_do_Imp%C3%A9rio_da_Tijuca_na_quadra_da_Unidos_da_Tijuca.jpg",
+    "source_title": "Wikimedia Commons: File:Final da disputa de samba-enredo do Império da Tijuca na quadra da Unidos da Tijuca.jpg"
+  },
+  "evandro malandro": {
+    "key": "evandro malandro",
+    "slug": "evandro-malandro",
+    "name": "Evandro Malandro",
+    "wave": 1,
+    "url": "assets/pessoas/evandro-malandro.jpg",
+    "size_kb": 29.6,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cantor_Evandro_Malandro_no_Samb%C3%B3rdomo_no_ensaio_t%C3%A9cnico_da_Grande_Rio_para_o_carnaval_2019.jpg",
+    "source_title": "Wikimedia Commons: File:Cantor Evandro Malandro no Sambórdomo no ensaio técnico da Grande Rio para o carnaval 2019.jpg"
+  },
+  "pitty de menezes": {
+    "key": "pitty de menezes",
+    "slug": "pitty-de-menezes",
+    "name": "Pitty de Menezes",
+    "wave": 1,
+    "url": "assets/pessoas/pitty-de-menezes.jpg",
+    "size_kb": 39.8,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pitty_De_Menezes_(53574530660).jpg",
+    "source_title": "Wikimedia Commons: File:Pitty De Menezes (53574530660).jpg"
+  },
+  "rafaela theodoro": {
+    "key": "rafaela theodoro",
+    "slug": "rafaela-theodoro",
+    "name": "Rafaela Theodoro",
+    "wave": 1,
+    "url": "assets/pessoas/rafaela-theodoro.jpg",
+    "size_kb": 47.4,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ensaio_t%C3%A9cnico_da_Imperatriz_Leopoldinense_no_Samb%C3%B3dromo_2013_04.jpg",
+    "source_title": "Wikimedia Commons: File:Ensaio técnico da Imperatriz Leopoldinense no Sambódromo 2013 04.jpg"
+  },
+  "cintya santos": {
+    "key": "cintya santos",
+    "slug": "cintya-santos",
+    "name": "Cintya Santos",
+    "wave": 1,
+    "url": "assets/pessoas/cintya-santos.jpg",
+    "size_kb": 60.0,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Casal_Mangueira_2024_(cropped).jpg",
+    "source_title": "Wikimedia Commons: File:Casal Mangueira 2024 (cropped).jpg"
+  },
+  "sidnei franca": {
+    "key": "sidnei franca",
+    "slug": "sidnei-franca",
+    "name": "Sidnei França",
+    "wave": 1,
+    "url": "assets/pessoas/sidnei-franca.jpg",
+    "size_kb": 26.3,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sidnei_Fran%C3%A7a.jpg",
+    "source_title": "Wikimedia Commons: File:Sidnei França.jpg"
+  },
+  "laila": {
+    "key": "laila",
+    "slug": "laila",
+    "name": "Laíla",
+    "wave": 2,
+    "url": "assets/pessoas/laila.jpg",
+    "size_kb": 34.9,
+    "source_url": "https://commons.wikimedia.org/wiki/File:La%C3%ADla_da_Beija_Flor_(4591).jpg",
+    "source_title": "Wikimedia Commons: File:Laíla da Beija Flor (4591).jpg"
+  },
+  "rosa magalhaes": {
+    "key": "rosa magalhaes",
+    "slug": "rosa-magalhaes",
+    "name": "Rosa Magalhães",
+    "wave": 2,
+    "url": "assets/pessoas/rosa-magalhaes.jpg",
+    "size_kb": 26.9,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rosa-2008.jpg",
+    "source_title": "Wikimedia Commons: File:Rosa-2008.jpg"
+  },
+  "dominguinhos do estacio": {
+    "key": "dominguinhos do estacio",
+    "slug": "dominguinhos-do-estacio",
+    "name": "Dominguinhos do Estácio",
+    "wave": 2,
+    "url": "assets/pessoas/dominguinhos-do-estacio.jpg",
+    "size_kb": 28.0,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Domest%C3%A1cio_tvbrasil.jpg",
+    "source_title": "Wikimedia Commons: File:Domestácio tvbrasil.jpg"
+  },
+  "rogerinho": {
+    "key": "rogerinho",
+    "slug": "rogerinho",
+    "name": "Rogerinho",
+    "wave": 2,
+    "url": "assets/pessoas/rogerinho.jpg",
+    "size_kb": 21.2,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Grava%C3%A7%C3%A3o_do_samba-enredo_da_Renascer_de_Jacarepagu%C3%A1_02.jpg",
+    "source_title": "Wikimedia Commons: File:Gravação do samba-enredo da Renascer de Jacarepaguá 02.jpg"
+  },
+  "neide": {
+    "key": "neide",
+    "slug": "neide",
+    "name": "Neide",
+    "wave": 2,
+    "url": "assets/pessoas/neide.jpg",
+    "size_kb": 59.6,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Neide_e_Delegado_no_desfile_da_Mangueira,_Rio,_1978.jpg",
+    "source_title": "Wikimedia Commons: File:Neide e Delegado no desfile da Mangueira, Rio, 1978.jpg"
+  },
+  "quinho": {
+    "key": "quinho",
+    "slug": "quinho",
+    "name": "Quinho",
+    "wave": 2,
+    "url": "assets/pessoas/quinho.jpg",
+    "size_kb": 26.6,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Desfile_das_escolas_de_samba_do_Rio_de_Janeiro_de_2014.jpg",
+    "source_title": "Wikimedia Commons: File:Desfile das escolas de samba do Rio de Janeiro de 2014.jpg"
+  },
+  "marcelo misailidis": {
+    "key": "marcelo misailidis",
+    "slug": "marcelo-misailidis",
+    "name": "Marcelo Misailidis",
+    "wave": 2,
+    "url": "assets/pessoas/marcelo-misailidis.jpg",
+    "size_kb": 22.9,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Core%C3%B3grafo_Marcelo_Misailidis_no_desfile_de_2017_da_Beija-Flor.jpg",
+    "source_title": "Wikimedia Commons: File:Coreógrafo Marcelo Misailidis no desfile de 2017 da Beija-Flor.jpg"
+  },
+  "nego": {
+    "key": "nego",
+    "slug": "nego",
+    "name": "Nego",
+    "wave": 2,
+    "url": "assets/pessoas/nego.jpg",
+    "size_kb": 41.0,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ensaio_do_Imp%C3%A9rio_Serrano_(Fot%C3%B3grafo_Henrique_Matos)_01.jpg",
+    "source_title": "Wikimedia Commons: File:Ensaio do Império Serrano (Fotógrafo Henrique Matos) 01.jpg"
+  },
+  "david do pandeiro": {
+    "key": "david do pandeiro",
+    "slug": "david-do-pandeiro",
+    "name": "David do Pandeiro",
+    "wave": 2,
+    "url": "assets/pessoas/david-do-pandeiro.jpg",
+    "size_kb": 30.9,
+    "source_url": "https://commons.wikimedia.org/wiki/File:David_do_Pandeiro.jpg",
+    "source_title": "Wikimedia Commons: File:David do Pandeiro.jpg"
+  },
+  "ciganerey": {
+    "key": "ciganerey",
+    "slug": "ciganerey",
+    "name": "Ciganerey",
+    "wave": 2,
+    "url": "assets/pessoas/ciganerey.jpg",
+    "size_kb": 28.7,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ciganerey.jpg",
+    "source_title": "Wikimedia Commons: File:Ciganerey.jpg"
+  },
+  "vilma": {
+    "key": "vilma",
+    "slug": "vilma",
+    "name": "Vilma",
+    "wave": 2,
+    "url": "assets/pessoas/vilma.jpg",
+    "size_kb": 60.9,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Desfile_da_Escola_de_Samba_Portela_-_1978.jpg",
+    "source_title": "Wikimedia Commons: File:Desfile da Escola de Samba Portela - 1978.jpg"
+  },
+  "wantuir": {
+    "key": "wantuir",
+    "slug": "wantuir",
+    "name": "Wantuir",
+    "wave": 2,
+    "url": "assets/pessoas/wantuir.jpg",
+    "size_kb": 25.9,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ensaio_da_Acad%C3%AAmicos_do_Grande_Rio_no_Samb%C3%B3dromo_2010_03.jpg",
+    "source_title": "Wikimedia Commons: File:Ensaio da Acadêmicos do Grande Rio no Sambódromo 2010 03.jpg"
+  },
+  "wagner araujo": {
+    "key": "wagner araujo",
+    "slug": "wagner-araujo",
+    "name": "Wagner Araújo",
+    "wave": 2,
+    "url": "assets/pessoas/wagner-araujo.jpg",
+    "size_kb": 24.5,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wagner_Tavares_Ara%C3%BAjo_(4376).jpg",
+    "source_title": "Wikimedia Commons: File:Wagner Tavares Araújo (4376).jpg"
+  },
+  "preto joia": {
+    "key": "preto joia",
+    "slug": "preto-joia",
+    "name": "Preto Jóia",
+    "wave": 2,
+    "url": "assets/pessoas/preto-joia.jpg",
+    "size_kb": 27.2,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Final_da_disputa_de_samba-enredo_dos_Acad%C3%AAmicos_do_Cubango_018.jpg",
+    "source_title": "Wikimedia Commons: File:Final da disputa de samba-enredo dos Acadêmicos do Cubango 018.jpg"
+  },
+  "ghislaine cavalcanti": {
+    "key": "ghislaine cavalcanti",
+    "slug": "ghislaine-cavalcanti",
+    "name": "Ghislaine Cavalcanti",
+    "wave": 2,
+    "url": "assets/pessoas/ghislaine-cavalcanti.jpg",
+    "size_kb": 22.5,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coreografa_Ghislaine_Cavalcanti_no_desfile_da_Portela_de_2014.jpg",
+    "source_title": "Wikimedia Commons: File:Coreografa Ghislaine Cavalcanti no desfile da Portela de 2014.jpg"
+  },
+  "alex de souza": {
+    "key": "alex de souza",
+    "slug": "alex-de-souza",
+    "name": "Alex de Souza",
+    "wave": 2,
+    "url": "assets/pessoas/alex-de-souza.jpg",
+    "size_kb": 22.1,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Alex_de_Souza_EBC.jpg",
+    "source_title": "Wikimedia Commons: File:Alex de Souza EBC.jpg"
+  },
+  "luciana yegros": {
+    "key": "luciana yegros",
+    "slug": "luciana-yegros",
+    "name": "Luciana Yegros",
+    "wave": 2,
+    "url": "assets/pessoas/luciana-yegros.png",
+    "size_kb": 234.3,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Luciana_Yegros.png",
+    "source_title": "Wikimedia Commons: File:Luciana Yegros.png"
+  },
+  "paulinho mocidade": {
+    "key": "paulinho mocidade",
+    "slug": "paulinho-mocidade",
+    "name": "Paulinho Mocidade",
+    "wave": 2,
+    "url": "assets/pessoas/paulinho-mocidade.jpg",
+    "size_kb": 25.8,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paulinho_mocidade_tvbrasil.jpg",
+    "source_title": "Wikimedia Commons: File:Paulinho mocidade tvbrasil.jpg"
+  },
+  "aroldo melodia": {
+    "key": "aroldo melodia",
+    "slug": "aroldo-melodia",
+    "name": "Aroldo Melodia",
+    "wave": 2,
+    "url": "assets/pessoas/aroldo-melodia.jpg",
+    "size_kb": 78.0,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carnaval_do_Rio_de_Janeiro_-_Desfile_das_Escolas_de_Samba_(03).jpg",
+    "source_title": "Wikimedia Commons: File:Carnaval do Rio de Janeiro - Desfile das Escolas de Samba (03).jpg"
+  },
+  "leonardo bessa": {
+    "key": "leonardo bessa",
+    "slug": "leonardo-bessa",
+    "name": "Leonardo Bessa",
+    "wave": 2,
+    "url": "assets/pessoas/leonardo-bessa.jpg",
+    "size_kb": 28.8,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_Bessa_(2012).jpg",
+    "source_title": "Wikimedia Commons: File:Leonardo Bessa (2012).jpg"
+  },
+  "nilo sergio": {
+    "key": "nilo sergio",
+    "slug": "nilo-sergio",
+    "name": "Nilo Sérgio",
+    "wave": 2,
+    "url": "assets/pessoas/nilo-sergio.jpg",
+    "size_kb": 42.5,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ensaio_da_Portela_no_Samb%C3%B3dromo_2010_01.jpg",
+    "source_title": "Wikimedia Commons: File:Ensaio da Portela no Sambódromo 2010 01.jpg"
+  },
+  "cid carvalho": {
+    "key": "cid carvalho",
+    "slug": "cid-carvalho",
+    "name": "Cid Carvalho",
+    "wave": 2,
+    "url": "assets/pessoas/cid-carvalho.jpg",
+    "size_kb": 18.6,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cid_Carvalho_EBC.jpg",
+    "source_title": "Wikimedia Commons: File:Cid Carvalho EBC.jpg"
+  },
+  "anderson paz": {
+    "key": "anderson paz",
+    "slug": "anderson-paz",
+    "name": "Anderson Paz",
+    "wave": 2,
+    "url": "assets/pessoas/anderson-paz.jpg",
+    "size_kb": 21.9,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Desfile_de_2011_dos_Acad%C3%AAmicos_da_Rocinha_08.jpg",
+    "source_title": "Wikimedia Commons: File:Desfile de 2011 dos Acadêmicos da Rocinha 08.jpg"
+  },
+  "gilsinho": {
+    "key": "gilsinho",
+    "slug": "gilsinho",
+    "name": "Gilsinho",
+    "wave": 2,
+    "url": "assets/pessoas/gilsinho.jpg",
+    "size_kb": 46.0,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lan%C3%A7amento_do_CD_do_Grupo_Especial_de_2012_06.jpg",
+    "source_title": "Wikimedia Commons: File:Lançamento do CD do Grupo Especial de 2012 06.jpg"
+  },
+  "clovis pe": {
+    "key": "clovis pe",
+    "slug": "clovis-pe",
+    "name": "Clóvis Pê",
+    "wave": 2,
+    "url": "assets/pessoas/clovis-pe.jpg",
+    "size_kb": 26.2,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lan%C3%A7amento_dos_sambas_para_2006_(Fot%C3%B3grafo_Henrique_Matos)_38.jpg",
+    "source_title": "Wikimedia Commons: File:Lançamento dos sambas para 2006 (Fotógrafo Henrique Matos) 38.jpg"
+  },
+  "squel": {
+    "key": "squel",
+    "slug": "squel",
+    "name": "Squel",
+    "wave": 2,
+    "url": "assets/pessoas/squel.jpg",
+    "size_kb": 35.9,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mangueira_encerra_o_desfile_das_campe%C3%A3s_2016_16.jpg",
+    "source_title": "Wikimedia Commons: File:Mangueira encerra o desfile das campeãs 2016 16.jpg"
+  },
+  "igor vianna": {
+    "key": "igor vianna",
+    "slug": "igor-vianna",
+    "name": "Igor Vianna",
+    "wave": 2,
+    "url": "assets/pessoas/igor-vianna.jpg",
+    "size_kb": 34.5,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sambanet_2009_27.jpg",
+    "source_title": "Wikimedia Commons: File:Sambanet 2009 27.jpg"
   }
 }
