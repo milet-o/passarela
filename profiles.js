@@ -593,19 +593,52 @@
     </button>`;
   }
 
-  function makePersonChip(key, displayName) {
+  function getPersonPhoto(key) {
+    return window.PERSON_PHOTOS?.[key] || null;
+  }
+
+  function getInitials(name) {
+    return String(name || "")
+      .split(/\s+/)
+      .filter(Boolean)
+      .slice(0, 2)
+      .map((w) => w[0])
+      .join("")
+      .toUpperCase() || "?";
+  }
+
+  function renderPersonAvatarHtml(key, displayName, theme, size = "lg") {
+    const api = getApi();
+    const photo = getPersonPhoto(key);
+    const initials = getInitials(displayName);
+    const clsSize = size === "sm" ? " is-sm" : "";
+    const style = `background:${theme.primary};border-color:${theme.secondary};color:${theme.textOnPrimary};`;
+    if (photo?.url) {
+      return `<div class="fm-person-avatar${clsSize} has-photo" style="${style}" data-initials="${api.escapeHtml(initials)}">
+        <img class="fm-person-photo" src="${api.escapeHtml(photo.url)}" alt="${api.escapeHtml(displayName)}" loading="lazy" decoding="async" onerror="this.parentElement.classList.remove('has-photo');this.parentElement.textContent=this.parentElement.dataset.initials;">
+      </div>`;
+    }
+    return `<div class="fm-person-avatar${clsSize}" style="${style}">${api.escapeHtml(initials)}</div>`;
+  }
+
+  function makePersonChip(key, displayName, showMiniPhoto = false) {
     const api = getApi();
     const p = profState.peopleMap.get(key);
     const label = p ? p.name : displayName;
-    return `<button type="button" class="person-chip" data-open-person="${api.escapeHtml(key)}" title="Abrir perfil FM de ${api.escapeHtml(label)}">${api.escapeHtml(label)}</button>`;
+    const photo = showMiniPhoto ? getPersonPhoto(key) : null;
+    const miniImg = photo?.url
+      ? `<img class="fm-mini-avatar" src="${api.escapeHtml(photo.url)}" alt="" loading="lazy" decoding="async">`
+      : "";
+    return `<button type="button" class="person-chip${miniImg ? " has-avatar" : ""}" data-open-person="${api.escapeHtml(key)}" title="Abrir perfil FM de ${api.escapeHtml(label)}">${miniImg}${api.escapeHtml(label)}</button>`;
   }
 
-  function makePersonChipsFromRaw(rawVal) {
+  function makePersonChipsFromRaw(rawVal, opts = {}) {
     const api = getApi();
     if (!rawVal) return '<span class="pct-sub">—</span>';
     const names = splitPersonNames(rawVal);
     if (!names.length) return api.escapeHtml(rawVal);
-    return names.map((nm) => makePersonChip(normPersonKey(nm), nm)).join(" ");
+    const showMini = Boolean(opts && opts.showMiniPhoto);
+    return names.map((nm) => makePersonChip(normPersonKey(nm), nm, showMini)).join(" ");
   }
 
   function renderFormPills(records) {
@@ -776,7 +809,7 @@
           </td>
           <td class="col-num">${sc.minYear}–${sc.maxYear}</td>
           <td class="col-num">${api.formatNum(sc.histCount)}</td>
-          <td class="col-num"><strong>${sc.titles}</strong> <span class="pct-sub">(${sc.titlesGE} GE)</span></td>
+          <td class="col-num"><strong>${sc.titlesGE}</strong>${sc.titles > sc.titlesGE ? ` <span class="pct-sub">+${sc.titles - sc.titlesGE} Acesso</span>` : ""}</td>
           <td class="col-num">${sc.podiums}</td>
           <td class="col-num"><strong>${sc.avgScore != null ? api.formatDec(sc.avgScore, 1) : "—"}</strong></td>
         </tr>
@@ -809,8 +842,13 @@
         const rName = ROLE_MAP.get(profState.dirRoleFilter !== "all" ? profState.dirRoleFilter : p.primaryRoleKey)?.shortLabel || "Integrante";
         return `<tr class="clickable-row" data-open-person="${api.escapeHtml(p.key)}">
           <td>
-            <strong>${api.escapeHtml(p.name)}</strong>
-            <div class="pct-sub" style="margin-left:0;">${api.escapeHtml(rName)} · ${p.minYear}–${p.maxYear}</div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              ${renderPersonAvatarHtml(p.key, p.name, curTheme, "sm")}
+              <div>
+                <strong>${api.escapeHtml(p.name)}</strong>
+                <div class="pct-sub" style="margin-left:0;">${api.escapeHtml(rName)} · ${p.minYear}–${p.maxYear}</div>
+              </div>
+            </div>
           </td>
           <td>
             <span class="school-dot" style="background:${curTheme.primary};border-color:${curTheme.secondary};"></span>
@@ -881,7 +919,7 @@
       const rDef = ROLE_MAP.get(rk);
       const latest = sc.currentRoles.get(rk);
       const yrTag = latest ? (latest.rec.is2027 ? "2027 (Atual)" : String(latest.rec.year)) : "—";
-      const valHtml = latest ? makePersonChipsFromRaw(latest.raw) : '<span class="pct-sub">Sem registro</span>';
+      const valHtml = latest ? makePersonChipsFromRaw(latest.raw, { showMiniPhoto: true }) : '<span class="pct-sub">Sem registro</span>';
       return `<div class="fm-staff-card">
         <div class="fm-staff-head">
           <span>${api.escapeHtml(rDef.shortLabel)}</span>
@@ -1245,7 +1283,7 @@
         <div class="fm-hero-stripe"></div>
         <div class="fm-hero-top">
           <div class="fm-hero-identity">
-            <div class="fm-person-avatar" style="background:${theme.primary};border-color:${theme.secondary};color:${theme.textOnPrimary};">${api.escapeHtml(initials || "?")}</div>
+            ${renderPersonAvatarHtml(p.key, p.name, theme, "lg")}
             <div>
               <div class="hero-meta-line">
                 ${allRoleLabels}

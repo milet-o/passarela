@@ -1,0 +1,532 @@
+{
+  "claudinho": {
+    "key": "claudinho",
+    "slug": "claudinho",
+    "name": "Claudinho",
+    "wave": 1,
+    "url": "assets/pessoas/claudinho.jpg",
+    "size_kb": 29.4,
+    "source_url": "https://pt.wikipedia.org/wiki/Claudinho_(mestre-sala)",
+    "source_title": "Wikipedia PT: Claudinho (mestre-sala)"
+  },
+  "paulo barros": {
+    "key": "paulo barros",
+    "slug": "paulo-barros",
+    "name": "Paulo Barros",
+    "wave": 1,
+    "url": "assets/pessoas/paulo-barros.jpg",
+    "size_kb": 24.3,
+    "source_url": "https://pt.wikipedia.org/wiki/Paulo_Barros_(carnavalesco)",
+    "source_title": "Wikipedia PT: Paulo Barros (carnavalesco)"
+  },
+  "renato lage": {
+    "key": "renato lage",
+    "slug": "renato-lage",
+    "name": "Renato Lage",
+    "wave": 1,
+    "url": "assets/pessoas/renato-lage.jpg",
+    "size_kb": 24.6,
+    "source_url": "https://pt.wikipedia.org/wiki/Renato_Lage",
+    "source_title": "Wikipedia PT: Renato Lage"
+  },
+  "fernando horta": {
+    "key": "fernando horta",
+    "slug": "fernando-horta",
+    "name": "Fernando Horta",
+    "wave": 1,
+    "url": "assets/pessoas/fernando-horta.jpg",
+    "size_kb": 33.5,
+    "source_url": "https://pt.wikipedia.org/wiki/Fernando_Horta",
+    "source_title": "Wikipedia PT: Fernando Horta"
+  },
+  "tarcisio zanon": {
+    "key": "tarcisio zanon",
+    "slug": "tarcisio-zanon",
+    "name": "Tarcísio Zanon",
+    "wave": 1,
+    "url": "assets/pessoas/tarcisio-zanon.jpg",
+    "size_kb": 37.0,
+    "source_url": "https://pt.wikipedia.org/wiki/Tarcisio_Zanon",
+    "source_title": "Wikipedia PT: Tarcisio Zanon"
+  },
+  "edson pereira": {
+    "key": "edson pereira",
+    "slug": "edson-pereira",
+    "name": "Edson Pereira",
+    "wave": 1,
+    "url": "assets/pessoas/edson-pereira.jpg",
+    "size_kb": 23.3,
+    "source_url": "https://pt.wikipedia.org/wiki/Edson_Pereira_(carnavalesco)",
+    "source_title": "Wikipedia PT: Edson Pereira (carnavalesco)"
+  },
+  "julinho nascimento": {
+    "key": "julinho nascimento",
+    "slug": "julinho-nascimento",
+    "name": "Julinho Nascimento",
+    "wave": 1,
+    "url": "assets/pessoas/julinho-nascimento.jpg",
+    "size_kb": 28.0,
+    "source_url": "https://pt.wikipedia.org/wiki/Julinho_Nascimento",
+    "source_title": "Wikipedia PT: Julinho Nascimento"
+  },
+  "leonardo bora": {
+    "key": "leonardo bora",
+    "slug": "leonardo-bora",
+    "name": "Leonardo Bora",
+    "wave": 1,
+    "url": "assets/pessoas/leonardo-bora.jpg",
+    "size_kb": 38.0,
+    "source_url": "https://pt.wikipedia.org/wiki/Leonardo_Bora",
+    "source_title": "Wikipedia PT: Leonardo Bora"
+  },
+  "jack vasconcelos": {
+    "key": "jack vasconcelos",
+    "slug": "jack-vasconcelos",
+    "name": "Jack Vasconcelos",
+    "wave": 1,
+    "url": "assets/pessoas/jack-vasconcelos.jpg",
+    "size_kb": 32.8,
+    "source_url": "https://pt.wikipedia.org/wiki/Jack_Vasconcelos",
+    "source_title": "Wikipedia PT: Jack Vasconcelos"
+  },
+  "bruno ribas": {
+    "key": "bruno ribas",
+    "slug": "bruno-ribas",
+    "name": "Bruno Ribas",
+    "wave": 1,
+    "url": "assets/pessoas/bruno-ribas.jpg",
+    "size_kb": 31.5,
+    "source_url": "https://pt.wikipedia.org/wiki/Bruno_Ribas",
+    "source_title": "Wikipedia PT: Bruno Ribas"
+  },
+  "wander pires": {
+    "key": "wander pires",
+    "slug": "wander-pires",
+    "name": "Wander Pires",
+    "wave": 1,
+    "url": "assets/pessoas/wander-pires.jpg",
+    "size_kb": 27.1,
+    "source_url": "https://pt.wikipedia.org/wiki/Wander_Pires",
+    "source_title": "Wikipedia PT: Wander Pires"
+  },
+  "evelyn bastos": {
+    "key": "evelyn bastos",
+    "slug": "evelyn-bastos",
+    "name": "Evelyn Bastos",
+    "wave": 1,
+    "url": "assets/pessoas/evelyn-bastos.jpg",
+    "size_kb": 73.0,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Evelyn_Bastos_(dsc3077).jpg",
+    "source_title": "Wikimedia Commons: File:Evelyn Bastos (dsc3077).jpg"
+  },
+  "marquinho art samba": {
+    "key": "marquinho art samba",
+    "slug": "marquinho-art-samba",
+    "name": "Marquinho Art Samba",
+    "wave": 1,
+    "url": "assets/pessoas/marquinho-art-samba.jpg",
+    "size_kb": 47.0,
+    "source_url": "https://pt.wikipedia.org/wiki/Marquinho_Art%27Samba",
+    "source_title": "Wikipedia PT: Marquinho Art'Samba"
+  },
+  "viviane araujo": {
+    "key": "viviane araujo",
+    "slug": "viviane-araujo",
+    "name": "Viviane Araújo",
+    "wave": 1,
+    "url": "assets/pessoas/viviane-araujo.jpg",
+    "size_kb": 52.2,
+    "source_url": "https://pt.wikipedia.org/wiki/Viviane_Ara%C3%BAjo",
+    "source_title": "Wikipedia PT: Viviane Araújo"
+  },
+  "phelipe lemos": {
+    "key": "phelipe lemos",
+    "slug": "phelipe-lemos",
+    "name": "Phelipe Lemos",
+    "wave": 1,
+    "url": "assets/pessoas/phelipe-lemos.jpg",
+    "size_kb": 34.3,
+    "source_url": "https://pt.wikipedia.org/wiki/Phelipe_Lemos",
+    "source_title": "Wikipedia PT: Phelipe Lemos"
+  },
+  "matheus oliverio": {
+    "key": "matheus oliverio",
+    "slug": "matheus-oliverio",
+    "name": "Matheus Olivério",
+    "wave": 1,
+    "url": "assets/pessoas/matheus-oliverio.jpg",
+    "size_kb": 38.5,
+    "source_url": "https://pt.wikipedia.org/wiki/Matheus_Oliv%C3%A9rio",
+    "source_title": "Wikipedia PT: Matheus Olivério"
+  },
+  "joao vitor araujo": {
+    "key": "joao vitor araujo",
+    "slug": "joao-vitor-araujo",
+    "name": "João Vitor Araújo",
+    "wave": 1,
+    "url": "assets/pessoas/joao-vitor-araujo.jpg",
+    "size_kb": 27.0,
+    "source_url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Vitor_Ara%C3%BAjo",
+    "source_title": "Wikipedia PT: João Vitor Araújo"
+  },
+  "squel jorgea": {
+    "key": "squel jorgea",
+    "slug": "squel-jorgea",
+    "name": "Squel Jorgea",
+    "wave": 1,
+    "url": "assets/pessoas/squel-jorgea.jpg",
+    "size_kb": 35.9,
+    "source_url": "https://pt.wikipedia.org/wiki/Squel_Jorgea",
+    "source_title": "Wikipedia PT: Squel Jorgea"
+  },
+  "ze paulo sierra": {
+    "key": "ze paulo sierra",
+    "slug": "ze-paulo-sierra",
+    "name": "Zé Paulo Sierra",
+    "wave": 1,
+    "url": "assets/pessoas/ze-paulo-sierra.jpg",
+    "size_kb": 15.9,
+    "source_url": "https://pt.wikipedia.org/wiki/Z%C3%A9_Paulo_Sierra",
+    "source_title": "Wikipedia PT: Zé Paulo Sierra"
+  },
+  "ito melodia": {
+    "key": "ito melodia",
+    "slug": "ito-melodia",
+    "name": "Ito Melodia",
+    "wave": 1,
+    "url": "assets/pessoas/ito-melodia.jpg",
+    "size_kb": 27.1,
+    "source_url": "https://pt.wikipedia.org/wiki/Ito_Melodia",
+    "source_title": "Wikipedia PT: Ito Melodia"
+  },
+  "rute alves": {
+    "key": "rute alves",
+    "slug": "rute-alves",
+    "name": "Rute Alves",
+    "wave": 1,
+    "url": "assets/pessoas/rute-alves.jpg",
+    "size_kb": 41.2,
+    "source_url": "https://pt.wikipedia.org/wiki/Rute_Alves",
+    "source_title": "Wikipedia PT: Rute Alves"
+  },
+  "mestre cica": {
+    "key": "mestre cica",
+    "slug": "mestre-cica",
+    "name": "Mestre Ciça",
+    "wave": 1,
+    "url": "assets/pessoas/mestre-cica.jpg",
+    "size_kb": 21.5,
+    "source_url": "https://pt.wikipedia.org/wiki/Mestre_Ci%C3%A7a",
+    "source_title": "Wikipedia PT: Mestre Ciça"
+  },
+  "jorge silveira": {
+    "key": "jorge silveira",
+    "slug": "jorge-silveira",
+    "name": "Jorge Silveira",
+    "wave": 1,
+    "url": "assets/pessoas/jorge-silveira.jpg",
+    "size_kb": 16.8,
+    "source_url": "https://pt.wikipedia.org/wiki/Jorge_Silveira",
+    "source_title": "Wikipedia PT: Jorge Silveira"
+  },
+  "igor sorriso": {
+    "key": "igor sorriso",
+    "slug": "igor-sorriso",
+    "name": "Igor Sorriso",
+    "wave": 1,
+    "url": "assets/pessoas/igor-sorriso.jpg",
+    "size_kb": 28.1,
+    "source_url": "https://pt.wikipedia.org/wiki/Igor_Sorriso",
+    "source_title": "Wikipedia PT: Igor Sorriso"
+  },
+  "chiquinho": {
+    "key": "chiquinho",
+    "slug": "chiquinho",
+    "name": "Chiquinho",
+    "wave": 2,
+    "url": "assets/pessoas/chiquinho.jpg",
+    "size_kb": 53.8,
+    "source_url": "https://pt.wikipedia.org/wiki/Chiquinho_(mestre-sala)",
+    "source_title": "Wikipedia PT: Chiquinho (mestre-sala)"
+  },
+  "max lopes": {
+    "key": "max lopes",
+    "slug": "max-lopes",
+    "name": "Max Lopes",
+    "wave": 2,
+    "url": "assets/pessoas/max-lopes.jpg",
+    "size_kb": 48.5,
+    "source_url": "https://pt.wikipedia.org/wiki/Max_Lopes",
+    "source_title": "Wikipedia PT: Max Lopes"
+  },
+  "alexandre louzada": {
+    "key": "alexandre louzada",
+    "slug": "alexandre-louzada",
+    "name": "Alexandre Louzada",
+    "wave": 2,
+    "url": "assets/pessoas/alexandre-louzada.jpg",
+    "size_kb": 22.5,
+    "source_url": "https://pt.wikipedia.org/wiki/Alexandre_Louzada",
+    "source_title": "Wikipedia PT: Alexandre Louzada"
+  },
+  "dodo": {
+    "key": "dodo",
+    "slug": "dodo",
+    "name": "Dodô",
+    "wave": 2,
+    "url": "assets/pessoas/dodo.jpg",
+    "size_kb": 25.6,
+    "source_url": "https://pt.wikipedia.org/wiki/Dod%C3%B4_da_Portela",
+    "source_title": "Wikipedia PT: Dodô da Portela"
+  },
+  "delegado": {
+    "key": "delegado",
+    "slug": "delegado",
+    "name": "Delegado",
+    "wave": 2,
+    "url": "assets/pessoas/delegado.jpg",
+    "size_kb": 15.8,
+    "source_url": "https://pt.wikipedia.org/wiki/Delegado_(mestre-sala)",
+    "source_title": "Wikipedia PT: Delegado (mestre-sala)"
+  },
+  "arlindo rodrigues": {
+    "key": "arlindo rodrigues",
+    "slug": "arlindo-rodrigues",
+    "name": "Arlindo Rodrigues",
+    "wave": 2,
+    "url": "assets/pessoas/arlindo-rodrigues.jpg",
+    "size_kb": 33.5,
+    "source_url": "https://pt.wikipedia.org/wiki/Arlindo_Rodrigues",
+    "source_title": "Wikipedia PT: Arlindo Rodrigues"
+  },
+  "mauro quintaes": {
+    "key": "mauro quintaes",
+    "slug": "mauro-quintaes",
+    "name": "Mauro Quintaes",
+    "wave": 2,
+    "url": "assets/pessoas/mauro-quintaes.jpg",
+    "size_kb": 31.3,
+    "source_url": "https://pt.wikipedia.org/wiki/Mauro_Quintaes",
+    "source_title": "Wikipedia PT: Mauro Quintaes"
+  },
+  "jorge caribe": {
+    "key": "jorge caribe",
+    "slug": "jorge-caribe",
+    "name": "Jorge Caribé",
+    "wave": 2,
+    "url": "assets/pessoas/jorge-caribe.jpg",
+    "size_kb": 35.7,
+    "source_url": "https://pt.wikipedia.org/wiki/Jorge_Carib%C3%A9",
+    "source_title": "Wikipedia PT: Jorge Caribé"
+  },
+  "raissa de oliveira": {
+    "key": "raissa de oliveira",
+    "slug": "raissa-de-oliveira",
+    "name": "Raíssa de Oliveira",
+    "wave": 2,
+    "url": "assets/pessoas/raissa-de-oliveira.jpg",
+    "size_kb": 43.8,
+    "source_url": "https://pt.wikipedia.org/wiki/Ra%C3%ADssa_de_Oliveira",
+    "source_title": "Wikipedia PT: Raíssa de Oliveira"
+  },
+  "maria helena": {
+    "key": "maria helena",
+    "slug": "maria-helena",
+    "name": "Maria Helena",
+    "wave": 2,
+    "url": "assets/pessoas/maria-helena.jpg",
+    "size_kb": 41.7,
+    "source_url": "https://pt.wikipedia.org/wiki/Maria_Helena_(porta-bandeira)",
+    "source_title": "Wikipedia PT: Maria Helena (porta-bandeira)"
+  },
+  "julinho": {
+    "key": "julinho",
+    "slug": "julinho",
+    "name": "Julinho",
+    "wave": 2,
+    "url": "assets/pessoas/julinho.jpg",
+    "size_kb": 28.0,
+    "source_url": "https://pt.wikipedia.org/wiki/Julinho_Nascimento",
+    "source_title": "Wikipedia PT: Julinho Nascimento"
+  },
+  "farid abrahao david": {
+    "key": "farid abrahao david",
+    "slug": "farid-abrahao-david",
+    "name": "Farid Abrahão David",
+    "wave": 2,
+    "url": "assets/pessoas/farid-abrahao-david.jpg",
+    "size_kb": 28.5,
+    "source_url": "https://pt.wikipedia.org/wiki/Farid_Abr%C3%A3o_David",
+    "source_title": "Wikipedia PT: Farid Abrão David"
+  },
+  "lane santana": {
+    "key": "lane santana",
+    "slug": "lane-santana",
+    "name": "Lane Santana",
+    "wave": 2,
+    "url": "assets/pessoas/lane-santana.jpg",
+    "size_kb": 30.6,
+    "source_url": "https://pt.wikipedia.org/wiki/Lane_Santana",
+    "source_title": "Wikipedia PT: Lane Santana"
+  },
+  "luiz fernando reis": {
+    "key": "luiz fernando reis",
+    "slug": "luiz-fernando-reis",
+    "name": "Luiz Fernando Reis",
+    "wave": 2,
+    "url": "assets/pessoas/luiz-fernando-reis.jpg",
+    "size_kb": 24.8,
+    "source_url": "https://pt.wikipedia.org/wiki/Luiz_Fernando_Reis",
+    "source_title": "Wikipedia PT: Luiz Fernando Reis"
+  },
+  "cica": {
+    "key": "cica",
+    "slug": "cica",
+    "name": "Ciça",
+    "wave": 2,
+    "url": "assets/pessoas/cica.jpg",
+    "size_kb": 21.5,
+    "source_url": "https://pt.wikipedia.org/wiki/Mestre_Ci%C3%A7a",
+    "source_title": "Wikipedia PT: Mestre Ciça"
+  },
+  "ronaldinho": {
+    "key": "ronaldinho",
+    "slug": "ronaldinho",
+    "name": "Ronaldinho",
+    "wave": 2,
+    "url": "assets/pessoas/ronaldinho.jpg",
+    "size_kb": 60.5,
+    "source_url": "https://pt.wikipedia.org/wiki/Ronaldinho_(mestre-sala)",
+    "source_title": "Wikipedia PT: Ronaldinho (mestre-sala)"
+  },
+  "celino dias": {
+    "key": "celino dias",
+    "slug": "celino-dias",
+    "name": "Celino Dias",
+    "wave": 2,
+    "url": "assets/pessoas/celino-dias.jpg",
+    "size_kb": 36.7,
+    "source_url": "https://pt.wikipedia.org/wiki/Celino_Dias",
+    "source_title": "Wikipedia PT: Celino Dias"
+  },
+  "cahe rodrigues": {
+    "key": "cahe rodrigues",
+    "slug": "cahe-rodrigues",
+    "name": "Cahê Rodrigues",
+    "wave": 2,
+    "url": "assets/pessoas/cahe-rodrigues.jpg",
+    "size_kb": 22.4,
+    "source_url": "https://pt.wikipedia.org/wiki/Cah%C3%AA_Rodrigues",
+    "source_title": "Wikipedia PT: Cahê Rodrigues"
+  },
+  "marcus ferreira": {
+    "key": "marcus ferreira",
+    "slug": "marcus-ferreira",
+    "name": "Marcus Ferreira",
+    "wave": 2,
+    "url": "assets/pessoas/marcus-ferreira.jpg",
+    "size_kb": 13.9,
+    "source_url": "https://pt.wikipedia.org/wiki/Marcus_Ferreira",
+    "source_title": "Wikipedia PT: Marcus Ferreira"
+  },
+  "fernando pamplona": {
+    "key": "fernando pamplona",
+    "slug": "fernando-pamplona",
+    "name": "Fernando Pamplona",
+    "wave": 2,
+    "url": "assets/pessoas/fernando-pamplona.jpg",
+    "size_kb": 25.6,
+    "source_url": "https://pt.wikipedia.org/wiki/Fernando_Pamplona",
+    "source_title": "Wikipedia PT: Fernando Pamplona"
+  },
+  "jamelao": {
+    "key": "jamelao",
+    "slug": "jamelao",
+    "name": "Jamelão",
+    "wave": 2,
+    "url": "assets/pessoas/jamelao.jpg",
+    "size_kb": 33.2,
+    "source_url": "https://pt.wikipedia.org/wiki/Jamel%C3%A3o_(cantor)",
+    "source_title": "Wikipedia PT: Jamelão (cantor)"
+  },
+  "rute": {
+    "key": "rute",
+    "slug": "rute",
+    "name": "Rute",
+    "wave": 2,
+    "url": "assets/pessoas/rute.jpg",
+    "size_kb": 41.2,
+    "source_url": "https://pt.wikipedia.org/wiki/Rute_Alves",
+    "source_title": "Wikipedia PT: Rute Alves"
+  },
+  "maria augusta": {
+    "key": "maria augusta",
+    "slug": "maria-augusta",
+    "name": "Maria Augusta",
+    "wave": 2,
+    "url": "assets/pessoas/maria-augusta.jpg",
+    "size_kb": 38.1,
+    "source_url": "https://pt.wikipedia.org/wiki/Maria_Augusta_Rodrigues",
+    "source_title": "Wikipedia PT: Maria Augusta Rodrigues"
+  },
+  "abilio martins": {
+    "key": "abilio martins",
+    "slug": "abilio-martins",
+    "name": "Abílio Martins",
+    "wave": 2,
+    "url": "assets/pessoas/abilio-martins.jpg",
+    "size_kb": 31.6,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Marlene_e_Ab%C3%ADlio_Martins_no_desfile_do_Imp%C3%A9rio_Serrano,_Rio,_1972.jpg",
+    "source_title": "Wikimedia Commons: File:Marlene e Abílio Martins no desfile do Império Serrano, Rio, 1972.jpg"
+  },
+  "serginho do porto": {
+    "key": "serginho do porto",
+    "slug": "serginho-do-porto",
+    "name": "Serginho do Porto",
+    "wave": 2,
+    "url": "assets/pessoas/serginho-do-porto.jpg",
+    "size_kb": 26.7,
+    "source_url": "https://pt.wikipedia.org/wiki/Serginho_do_Porto",
+    "source_title": "Wikipedia PT: Serginho do Porto"
+  },
+  "jaime cezario": {
+    "key": "jaime cezario",
+    "slug": "jaime-cezario",
+    "name": "Jaime Cezário",
+    "wave": 2,
+    "url": "assets/pessoas/jaime-cezario.jpg",
+    "size_kb": 29.9,
+    "source_url": "https://pt.wikipedia.org/wiki/Jaime_Cez%C3%A1rio",
+    "source_title": "Wikipedia PT: Jaime Cezário"
+  },
+  "severo luzardo": {
+    "key": "severo luzardo",
+    "slug": "severo-luzardo",
+    "name": "Severo Luzardo",
+    "wave": 2,
+    "url": "assets/pessoas/severo-luzardo.jpg",
+    "size_kb": 29.4,
+    "source_url": "https://pt.wikipedia.org/wiki/Severo_Luzardo",
+    "source_title": "Wikipedia PT: Severo Luzardo"
+  },
+  "joaosinho trinta": {
+    "key": "joaosinho trinta",
+    "slug": "joaosinho-trinta",
+    "name": "Joãosinho Trinta",
+    "wave": 2,
+    "url": "assets/pessoas/joaosinho-trinta.jpg",
+    "size_kb": 48.5,
+    "source_url": "https://commons.wikimedia.org/wiki/File%3AJo%C3%A3osinho%20Trinta%20%40%20Grand%20Rio%202010%20%285190031678%29.jpg",
+    "source_title": "Wikimedia Commons: File:Joãosinho Trinta @ Grand Rio 2010 (5190031678).jpg"
+  },
+  "neguinho da beija flor": {
+    "key": "neguinho da beija flor",
+    "slug": "neguinho-da-beija-flor",
+    "name": "Neguinho da Beija-Flor",
+    "wave": 2,
+    "url": "assets/pessoas/neguinho-da-beija-flor.jpg",
+    "size_kb": 22.4,
+    "source_url": "https://commons.wikimedia.org/wiki/File%3ANeguinho%20da%20Beija-Flor%202014%20%28bf55%29.jpg",
+    "source_title": "Wikimedia Commons: File:Neguinho da Beija-Flor 2014 (bf55).jpg"
+  }
+}
