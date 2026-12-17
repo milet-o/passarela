@@ -41,7 +41,8 @@ async function writeReports(token, reports) {
     method: "PUT",
     headers: {
       Authorization: `Bearer ${token}`,
-      "x-api-version": "7",
+      "x-api-version": "12",
+      "x-access": "private",
       "x-add-random-suffix": "0",
       "x-allow-overwrite": "1",
       "content-type": "application/json",
