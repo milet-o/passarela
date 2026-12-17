@@ -115,7 +115,9 @@
         desc: "Compare escolas de samba e integrantes da mesma função lado a lado.",
       });
     }
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (opts.scrollTop) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   }
 
   function buildSchoolEntity(sc, prof) {
@@ -277,7 +279,7 @@
     ] : [];
 
     container.innerHTML = `
-      <article class="data-panel pad-panel" style="margin-bottom:16px;">
+      <article class="data-panel pad-panel cmp-controls-panel" style="margin-bottom:16px;">
         <header class="panel-header" style="margin-bottom:12px;">
           <div>
             <h2>Comparador Cara a Cara · ${esc(catLabel)}</h2>
@@ -424,7 +426,7 @@
 
       const renderDrop = (q) => {
         const qn = normSearch(q);
-        const list = (qn ? candidates.filter((c) => c.searchHay.includes(qn)) : candidates).slice(0, 12);
+        const list = (qn ? candidates.filter((c) => c.searchHay.includes(qn)) : candidates).slice(0, 6);
         if (!list.length) {
           drop.innerHTML = '<div class="cmp-drop-empty">Nenhum resultado encontrado.</div>';
         } else {
