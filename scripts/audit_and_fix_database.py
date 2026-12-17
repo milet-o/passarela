@@ -29,6 +29,7 @@ CACHE_GALERIA = BASE_DIR / "scraper_cache" / "galeria_anos"
 
 SAMBAS_JSON = DATA_DIR / "sambas.json"
 SAMBAS_JS = DATA_DIR / "sambas.js"
+SAMBAS_LETRAS_JSON = DATA_DIR / "sambas_letras.json"
 SAMBAS_CSV = DATA_DIR / "sambas.csv"
 FORECAST_JSON = DATA_DIR / "forecast_2027.json"
 FORECAST_JS = DATA_DIR / "forecast_2027.js"
@@ -57,6 +58,7 @@ def strip_accents(s: str) -> str:
 
 RES_LINE_RE = re.compile(r"resultado\s*</span>\s*<br\s*/?>\s*([^<]{3,180})", re.I)
 DESF_LINE_RE = re.compile(r"(?:desfile|ordem\s+de\s+desfile)\s*</span>\s*<br\s*/?>\s*([^<]{3,180})", re.I)
+INTERP_LINE_RE = re.compile(r"int[ée]rprete[^<]{0,20}</span>\s*<br\s*/?>\s*([^<]{2,140})", re.I)
 
 
 def extract_raw_division_from_html(html_text: str) -> str:
@@ -68,6 +70,16 @@ def extract_raw_division_from_html(html_text: str) -> str:
     val = html_lib.unescape(re.sub(r"\s+", " ", m.group(1))).strip()
     dm = re.search(r"\b(?:no|do|da|na)\s+([^(]+?)(?:\s*\(|\s+com\s+|\s*$)", val, re.I)
     return dm.group(1).strip() if dm else val[:80]
+
+
+def extract_raw_interprete_from_html(html_text: str) -> str:
+    m = INTERP_LINE_RE.search(html_text[:60000])
+    if not m:
+        return ""
+    val = html_lib.unescape(re.sub(r"\s+", " ", m.group(1))).strip()
+    if not val or "não informado" in val.lower() or "nao informado" in val.lower() or "???" in val:
+        return ""
+    return val
 
 
 def classify_historical_grupo(raw_div: str, year: int, current_grupo: str) -> str:
@@ -284,26 +296,47 @@ def main() -> int:
 
     stats = Counter()
 
-    # 1. Reconstrução de grupo histórico + ajuste de campeãs GE (leitura paralela dos primeiros 45KB)
-    def _read_div(item):
+    # 1. Reconstrução de grupo histórico + backfill de intérprete + ajuste de campeãs GE (leitura paralela)
+    def _read_cache(item):
         slug = item.get("school_slug", "")
         yr = int(item["year"])
         cache_file = CACHE_GALERIA / f"{slug}_{yr}.html"
         if not cache_file.exists():
-            return ""
+            return "", ""
         with cache_file.open("r", encoding="utf-8", errors="replace") as fp:
-            return extract_raw_division_from_html(fp.read(45000))
+            chunk = fp.read(60000)
+            interp = "" if str(item.get("interprete") or "").strip() else extract_raw_interprete_from_html(chunk)
+            return extract_raw_division_from_html(chunk), interp
 
     with ThreadPoolExecutor(max_workers=12) as pool:
-        raw_divs = list(pool.map(_read_div, sambas))
+        cache_info = list(pool.map(_read_cache, sambas))
 
-    for s, raw_div in zip(sambas, raw_divs):
+    NON_GE_OVERRIDES = {
+        (1984, "unidos-do-viradouro"): "Série A / Acesso",
+        (1985, "unidos-do-viradouro"): "Série A / Acesso",
+        (1986, "unidos-do-viradouro"): "Série A / Acesso",
+        (2003, "paraiso-da-alvorada"): "Grupos D / E / Avaliação",
+        (2018, "imperio-de-petropolis"): "Grupos D / E / Avaliação",
+        (2019, "mocidade-independente-de-inhauma"): "Grupos D / E / Avaliação",
+        (2023, "imperio-de-petropolis"): "Grupos D / E / Avaliação",
+        (2025, "imperio-serrano"): "Série Ouro",
+        (2025, "unidos-de-bangu"): "Série Ouro",
+    }
+
+    for s, (raw_div, raw_interp) in zip(sambas, cache_info):
         yr = int(s["year"])
         yr_str = str(yr)
         slug = s.get("school_slug", "")
         old_grupo = s.get("grupo", "")
 
-        new_grupo = classify_historical_grupo(raw_div, yr, old_grupo) if raw_div else old_grupo
+        if raw_interp and not str(s.get("interprete") or "").strip():
+            s["interprete"] = raw_interp
+            stats["interprete_backfilled_from_cache"] += 1
+
+        if (yr, slug) in NON_GE_OVERRIDES:
+            new_grupo = NON_GE_OVERRIDES[(yr, slug)]
+        else:
+            new_grupo = classify_historical_grupo(raw_div, yr, old_grupo) if raw_div else old_grupo
         if new_grupo == "Série Ouro / Acesso":
             new_grupo = "Série Ouro" if yr >= 2022 else "Série A / Acesso"
         elif new_grupo == "Grupo de Avaliação / Outros":
@@ -384,8 +417,17 @@ def main() -> int:
         csv_fields = next(csv.reader(f))
 
     SAMBAS_JSON.write_text(json.dumps(sambas_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # Exporta letras separadamente para carregamento sob demanda (reduz ~85% do bundle inicial)
+    letras_map = {str(s["id"]): s["letra"] for s in sambas if s.get("id") and s.get("letra")}
+    SAMBAS_LETRAS_JSON.write_text(json.dumps(letras_map, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+    sambas_slim = {
+        **sambas_payload,
+        "sambas": [{**s, "letra": ""} for s in sambas],
+    }
     SAMBAS_JS.write_text(
-        f"window.SAMBAS_DB = {json.dumps(sambas_payload, ensure_ascii=False, separators=(',', ':'))};\n",
+        f"window.SAMBAS_DB = {json.dumps(sambas_slim, ensure_ascii=False, separators=(',', ':'))};\n",
         encoding="utf-8",
     )
     with SAMBAS_CSV.open("w", encoding="utf-8-sig", newline="") as f:

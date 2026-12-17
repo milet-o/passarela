@@ -1,0 +1,150 @@
+const fs = require("fs");
+const path = require("path");
+
+const SITE_ORIGIN = "https://passareladados.vercel.app";
+const DEFAULT_IMAGE = `${SITE_ORIGIN}/assets/og-passarela.jpg`;
+
+let cache = null;
+function loadData() {
+  if (cache) return cache;
+  const root = process.cwd();
+  let photos = {};
+  let forecastSchools = {};
+  try {
+    photos = JSON.parse(fs.readFileSync(path.join(root, "data", "person_photos.json"), "utf8"));
+  } catch (_) {}
+  try {
+    const fc = JSON.parse(fs.readFileSync(path.join(root, "data", "forecast_2027.json"), "utf8"));
+    for (const s of fc.schools || []) {
+      if (s.school_slug) forecastSchools[s.school_slug] = s;
+    }
+  } catch (_) {}
+  cache = { photos, forecastSchools };
+  return cache;
+}
+
+function escapeHtml(s) {
+  return String(s || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function titleCaseSlug(slug) {
+  const minor = new Set(["da", "de", "do", "das", "dos", "e", "em", "no", "na"]);
+  return String(slug || "")
+    .split("-")
+    .filter(Boolean)
+    .map((w, i) => (i > 0 && minor.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1)))
+    .join(" ");
+}
+
+const STATIC_META = {
+  "/": {
+    title: "passarela. · O carnaval carioca em números, palavras e previsão",
+    desc: "Acervo de 2.833 sambas (1932–2027), dossiês de enredos, perfis de escolas e integrantes, rankings históricos e previsão 2027.",
+  },
+  "/previsao-2027": {
+    title: "Previsão 2027 · passarela.",
+    desc: "Projeções estatísticas de Monte Carlo (Weighted Ridge V2 e Plackett-Luce) para o Grupo Especial de 2027.",
+  },
+  "/simulador": {
+    title: "Simulador 2027 · passarela.",
+    desc: "Simule cenários de crítica, ordem de desfile e barracão para o Carnaval de 2027.",
+  },
+  "/enredos": {
+    title: "Enredos (1932–2027) · passarela.",
+    desc: "Classificação temática auditada de 2.845 enredos do carnaval carioca com gráficos por década e filtros.",
+  },
+  "/rankings": {
+    title: "Rankings Históricos · passarela.",
+    desc: "Rankings filtráveis de intérpretes, carnavalescos, mestres de bateria, casais e escolas com evolução temporal (1932–2026).",
+  },
+  "/perfis": {
+    title: "Perfis de Escolas & Integrantes · passarela.",
+    desc: "Histórico, notas por quesito, fichas técnicas e elencos de escolas de samba e profissionais do carnaval carioca.",
+  },
+  "/palavras": {
+    title: "Palavras & Letras · passarela.",
+    desc: "Frequência lexical, ranking Bayesiano de palavras pé-quente, décadas e acervo completo de letras (1932–2026).",
+  },
+  "/metodologia": {
+    title: "Metodologia · passarela.",
+    desc: "Regras de coleta, classificação temática, suavização Bayesiana e validação do modelo de previsão.",
+  },
+};
+
+module.exports = async function handler(req, res) {
+  const rawPath = String(req.query.path || "/").split("?")[0];
+  const normPath = rawPath.startsWith("/") ? rawPath : `/${rawPath}`;
+  const cleanPath = normPath !== "/" && normPath.endsWith("/") ? normPath.slice(0, -1) : normPath;
+
+  const { photos, forecastSchools } = loadData();
+
+  let title = STATIC_META["/"].title;
+  let desc = STATIC_META["/"].desc;
+  let image = DEFAULT_IMAGE;
+
+  if (STATIC_META[cleanPath]) {
+    title = STATIC_META[cleanPath].title;
+    desc = STATIC_META[cleanPath].desc;
+  } else if (cleanPath.startsWith("/pessoa/")) {
+    const slug = cleanPath.slice("/pessoa/".length);
+    const key = slug.replace(/-/g, " ");
+    const pInfo = photos[key];
+    const displayName = pInfo?.name || titleCaseSlug(slug);
+    title = `${displayName} · Perfil no passarela.`;
+    desc = `Histórico de desfiles, títulos no Grupo Especial, passagens por escolas e desempenho por quesito de ${displayName}.`;
+    if (pInfo?.url) {
+      image = `${SITE_ORIGIN}/${pInfo.url}`;
+    }
+  } else if (cleanPath.startsWith("/escola/")) {
+    const slug = cleanPath.slice("/escola/".length);
+    const fc = forecastSchools[slug];
+    const displayName = fc?.school || titleCaseSlug(slug);
+    title = `${displayName} · Perfil & Histórico · passarela.`;
+    desc = `Títulos, notas por quesito, enredos, elenco histórico e projeção 2027 de ${displayName}.`;
+  } else if (cleanPath.startsWith("/enredo/")) {
+    const slug = cleanPath.slice("/enredo/".length);
+    const m = slug.match(/^(.+?)-(\d{4})(?:-(.+))?$/);
+    if (m) {
+      const schoolName = titleCaseSlug(m[1]);
+      const yr = m[2];
+      const enrTitle = m[3] ? titleCaseSlug(m[3]) : `Enredo ${yr}`;
+      title = `${enrTitle} (${schoolName} ${yr}) · passarela.`;
+      desc = `Dossiê completo, letra anotada, ficha técnica e contexto histórico de ${enrTitle} (${schoolName}, Carnaval ${yr}).`;
+    }
+  }
+
+  const canonical = `${SITE_ORIGIN}${cleanPath === "/" ? "/" : cleanPath}`;
+  const html = `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>${escapeHtml(title)}</title>
+  <link rel="canonical" href="${escapeHtml(canonical)}">
+  <meta name="description" content="${escapeHtml(desc)}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="passarela.">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="${escapeHtml(canonical)}">
+  <meta property="og:title" content="${escapeHtml(title)}">
+  <meta property="og:description" content="${escapeHtml(desc)}">
+  <meta property="og:image" content="${escapeHtml(image)}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${escapeHtml(title)}">
+  <meta name="twitter:description" content="${escapeHtml(desc)}">
+  <meta name="twitter:image" content="${escapeHtml(image)}">
+</head>
+<body>
+  <h1>${escapeHtml(title)}</h1>
+  <p>${escapeHtml(desc)}</p>
+  <p><a href="${escapeHtml(canonical)}">Abrir no passarela.</a></p>
+</body>
+</html>`;
+
+  res.setHeader("Content-Type", "text/html; charset=utf-8");
+  res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
+  res.status(200).send(html);
+};

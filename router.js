@@ -224,6 +224,19 @@
         return true;
       }
 
+      if (rawPath === "/bugs" || rawPath === "/sugestoes") {
+        let robotsMeta = document.querySelector('meta[name="robots"]');
+        if (!robotsMeta) {
+          robotsMeta = document.createElement("meta");
+          robotsMeta.setAttribute("name", "robots");
+          document.head.appendChild(robotsMeta);
+        }
+        robotsMeta.setAttribute("content", "noindex, nofollow");
+        api.switchTab("bugs", { skipUrlSync: true });
+        setMeta("Caixa Privada · passarela.", "Triagem interna de bugs e sugestões.", rawPath);
+        return true;
+      }
+
       // 6. Rotas diretas de abas
       const simpleMap = {
         "/": "inicio",

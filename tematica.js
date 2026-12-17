@@ -942,12 +942,34 @@
     }
   }
 
+  let tematicaLoadPromise = null;
+  function loadTematicaScript() {
+    if (window.ENREDOS_TEMATICA) return Promise.resolve(window.ENREDOS_TEMATICA);
+    if (tematicaLoadPromise) return tematicaLoadPromise;
+    tematicaLoadPromise = new Promise((resolve) => {
+      const s = document.createElement("script");
+      s.src = "/data/enredos_tematica.js?v=20261217c";
+      s.async = true;
+      s.onload = () => resolve(window.ENREDOS_TEMATICA || null);
+      s.onerror = () => {
+        tematicaLoadPromise = null;
+        resolve(null);
+      };
+      document.head.appendChild(s);
+    });
+    return tematicaLoadPromise;
+  }
+
   function renderTab() {
     const container = document.getElementById("tab-enredos");
     if (!container) return;
     const data = getData();
     if (!data) {
-      container.innerHTML = '<div class="data-panel pad-panel"><p class="empty-cell">Dados de classificação temática ainda não carregados.</p></div>';
+      container.innerHTML = '<div class="data-panel pad-panel"><p class="empty-cell">Carregando classificação temática de 2.845 enredos…</p></div>';
+      loadTematicaScript().then((loaded) => {
+        if (loaded) renderTab();
+        else container.innerHTML = '<div class="data-panel pad-panel"><p class="empty-cell">Erro ao carregar classificação temática.</p></div>';
+      });
       return;
     }
 

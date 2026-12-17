@@ -1118,6 +1118,13 @@
 
     const doc = getDoc(rec.id);
     const meta = getMeta(rec.id);
+    if (!api?.isLyricsLoaded?.() && api?.ensureLyricsLoaded) {
+      api.ensureLyricsLoaded().then(() => {
+        if (enrState.activeEnredoId === rec.id && window.SAMBAS_PROFILES?.renderTab) {
+          window.SAMBAS_PROFILES.renderTab();
+        }
+      });
+    }
     const isLoadingChunk = !doc && needsYearLoad(rec.id);
     const autoDoc = !doc && !isLoadingChunk ? buildAutoEnredoDoc(rec) : null;
     const activeDoc = doc || autoDoc;

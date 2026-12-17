@@ -709,7 +709,15 @@
         </article>
       </div>
     </section>
+
+    <!-- TAB OCULTA: CAIXA DE BUGS & SUGESTÕES -->
+    <section id="tab-bugs" class="tab-panel" role="tabpanel"></section>
   </main>
+
+  <footer class="container" style="padding:20px 0 34px;border-top:1px solid var(--border);margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:0.84rem;color:var(--ink-muted);">
+    <span>passarela. · Acervo histórico e análise estatística do carnaval carioca</span>
+    <button type="button" class="btn-secondary btn-sm" onclick="window.SAMBAS_PROFILES?.openReportErrorModal?.({ type: 'Site / Dados', title: document.title, path: window.location.pathname })">Reportar erro ou sugerir melhoria</button>
+  </footer>
 
   <!-- DRAWER DE VERIFICAÇÃO DE PALAVRA -->
   <div id="drawerBackdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
@@ -735,18 +743,18 @@
     </div>
   </aside>
 
-  <script src="data/sambas.js?v=20261217e"></script>
+  <script src="data/sambas.js?v=20261217f"></script>
   <script src="data/forecast_2027.js?v=20261217c"></script>
   <script src="data/school_logos.js"></script>
   <script src="data/person_photos.js?v=20261217c"></script>
   <script src="data/enredos_index.js?v=20261217135157"></script>
-  <script src="data/enredos_tematica.js?v=20261217b"></script>
-  <script src="router.js?v=20261217b"></script>
-  <script src="app.js?v=20261217d"></script>
+  <script src="router.js?v=20261217c"></script>
+  <script src="app.js?v=20261217e"></script>
   <script src="moneyball.js"></script>
-  <script src="enredos.js?v=20261217a"></script>
-  <script src="profiles.js?v=20261217e"></script>
+  <script src="enredos.js?v=20261217b"></script>
+  <script src="profiles.js?v=20261217f"></script>
   <script src="rankings.js?v=20261217c"></script>
-  <script src="tematica.js?v=20261217b"></script>
+  <script src="tematica.js?v=20261217c"></script>
+  <script src="bugs.js?v=20261217a"></script>
 </body>
 </html>

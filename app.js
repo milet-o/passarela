@@ -98,6 +98,8 @@
     drawerWord: null,
     drawerFilter: "",
     drawerLimit: 30,
+    lyricsLoaded: false,
+    lyricsPromise: null,
   };
 
   const $ = (id) => document.getElementById(id);
@@ -243,6 +245,34 @@
     refreshYearSelect();
   }
 
+  function ensureLyricsLoaded() {
+    if (state.lyricsLoaded) return Promise.resolve(true);
+    if (state.lyricsPromise) return state.lyricsPromise;
+    state.lyricsPromise = fetch("/data/sambas_letras.json?v=20261217f")
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((map) => {
+        if (map && typeof map === "object") {
+          for (const s of state.sambas) {
+            if (!s.letra && s.id && map[s.id]) {
+              s.letra = map[s.id];
+            }
+          }
+        }
+        state.lyricsLoaded = true;
+        applyFiltersAndRecompute();
+        return true;
+      })
+      .catch((err) => {
+        state.lyricsPromise = null;
+        console.warn("Falha ao carregar sambas_letras.json:", err);
+        return false;
+      });
+    return state.lyricsPromise;
+  }
+
   function refreshYearSelect() {
     const yrSel = $("filterYear");
     const prev = state.year;
@@ -316,6 +346,18 @@
     $("activeSliceBadge").innerHTML = isOverall
       ? "Recorte ativo: <strong>Overall (1932–2026)</strong>"
       : `Recorte ativo: <strong>${escapeHtml(parts.join(" · "))}</strong>`;
+
+    if (!state.lyricsLoaded) {
+      state.wordsArr = [];
+      state.wordMap = new Map();
+      state.totalTokens = 0;
+      state.hapaxCount = 0;
+      if (state.activeTab === "palavras") {
+        ensureLyricsLoaded();
+      }
+      renderActiveTab();
+      return;
+    }
 
     const map = new Map();
     let totalTokens = 0;
@@ -1284,6 +1326,10 @@
       if (window.SAMBAS_RANKINGS) {
         window.SAMBAS_RANKINGS.renderTab();
       }
+    } else if (state.activeTab === "bugs") {
+      if (window.SAMBAS_BUGS) {
+        window.SAMBAS_BUGS.renderTab();
+      }
     } else if (state.activeTab === "method") {
       renderMethodStats();
     }
@@ -1613,6 +1659,12 @@
   }
 
   function openWordDrawer(word) {
+    if (!state.lyricsLoaded) {
+      ensureLyricsLoaded().then(() => {
+        if (state.lyricsLoaded) openWordDrawer(word);
+      });
+      return;
+    }
     const key = normalizeWordKey(word);
     const entry = state.wordMap.get(key);
     if (!entry) return;
@@ -1796,6 +1848,9 @@
         sub: tab === "palavras" ? state.palavrasSub : undefined,
         replace: opts.replace,
       });
+    }
+    if (tab === "palavras" && !state.lyricsLoaded) {
+      ensureLyricsLoaded();
     }
     renderActiveTab();
   }
@@ -2112,6 +2167,8 @@
     formatDec,
     escapeHtml,
     isSchoolIdentityWord,
+    ensureLyricsLoaded,
+    isLyricsLoaded: () => state.lyricsLoaded,
     BAYES_M,
     setSchoolFilter: (schoolName) => {
       state.school = schoolName;

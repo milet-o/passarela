@@ -2,7 +2,18 @@
   "cleanUrls": false,
   "rewrites": [
     {
-      "source": "/((?!assets/|data/|content/|sitemap\\.xml$|robots\\.txt$|.*\\.[a-zA-Z0-9]+$).*)",
+      "source": "/((?!api/|assets/|data/|content/|sitemap\\.xml$|robots\\.txt$|.*\\.[a-zA-Z0-9]+$).*)",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "(?i).*(WhatsApp|Twitterbot|facebookexternalhit|TelegramBot|Discordbot|Slackbot|LinkedInBot|Googlebot|bingbot).*"
+        }
+      ],
+      "destination": "/api/og?path=/$1"
+    },
+    {
+      "source": "/((?!api/|assets/|data/|content/|sitemap\\.xml$|robots\\.txt$|.*\\.[a-zA-Z0-9]+$).*)",
       "destination": "/index.html"
     }
   ],
@@ -17,7 +28,7 @@
       ]
     },
     {
-      "source": "/data/(.*)\\.js",
+      "source": "/data/(.*)\\.(js|json)",
       "headers": [
         {
           "key": "Cache-Control",

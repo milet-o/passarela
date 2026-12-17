@@ -1732,6 +1732,9 @@
       if (expRow && !e.target.closest("a, button")) {
         const k = expRow.dataset.profExpand;
         profState.expandedRecordId = profState.expandedRecordId === k ? null : k;
+        if (profState.expandedRecordId && !window.SAMBAS_APP?.isLyricsLoaded?.()) {
+          window.SAMBAS_APP?.ensureLyricsLoaded?.().then(() => renderTab());
+        }
         renderTab();
         return;
       }
@@ -1779,7 +1782,7 @@
         <div class="report-modal-head">
           <div>
             <span class="report-modal-kicker">Auditoria Colaborativa</span>
-            <h3>Reportar erro ou sugerir dado</h3>
+            <h3>Reportar erro ou sugerir melhoria</h3>
           </div>
           <button type="button" class="btn-icon-sm" data-report-close aria-label="Fechar">×</button>
         </div>
@@ -1788,39 +1791,58 @@
           <small>${api.escapeHtml(path)}</small>
         </div>
         <div class="report-modal-form">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+            <label>
+              <span>Tipo</span>
+              <select id="reportKind">
+                <option value="Erro de dados">Erro de dados</option>
+                <option value="Bug no site">Bug no site</option>
+                <option value="Sugestão">Sugestão</option>
+              </select>
+            </label>
+            <label>
+              <span>Categoria</span>
+              <select id="reportCategory">
+                <option value="Título ou colocação">Título ou colocação oficial</option>
+                <option value="Presidente ou integrante">Presidente, carnavalesco ou integrante</option>
+                <option value="Letra ou dados do enredo">Letra, sinopse ou dados do enredo</option>
+                <option value="Foto ou fonte">Foto, crédito ou fonte histórica</option>
+                <option value="Layout / Funcionalidade">Layout ou funcionalidade</option>
+                <option value="Outro">Outro</option>
+              </select>
+            </label>
+          </div>
           <label>
-            <span>O que precisa de ajuste?</span>
-            <select id="reportCategory">
-              <option value="Título ou colocação">Título ou colocação oficial</option>
-              <option value="Presidente ou integrante">Presidente, carnavalesco ou integrante</option>
-              <option value="Letra ou dados do enredo">Letra, sinopse ou dados do enredo</option>
-              <option value="Foto ou fonte">Foto, crédito ou fonte histórica</option>
-              <option value="Outro">Outro</option>
-            </select>
+            <span>Descreva o erro ou sugestão</span>
+            <textarea id="reportDetails" rows="4" placeholder="Ex.: Em 1960 a Vila Isabel foi campeã do 2º Grupo, não do Especial. / Seria legal ter..."></textarea>
           </label>
-          <label>
-            <span>Descreva a correção</span>
-            <textarea id="reportDetails" rows="4" placeholder="Ex.: Em 1960 a Vila Isabel foi campeã do 2º Grupo, não do Especial. / O presidente atual é..."></textarea>
-          </label>
-          <label>
-            <span>Fonte ou link de referência (opcional)</span>
-            <input type="url" id="reportSource" placeholder="https://...">
-          </label>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+            <label>
+              <span>Fonte ou link (opcional)</span>
+              <input type="url" id="reportSource" placeholder="https://...">
+            </label>
+            <label>
+              <span>Seu @ ou contato (opcional)</span>
+              <input type="text" id="reportContact" placeholder="@usuario ou WhatsApp">
+            </label>
+          </div>
+          <input type="text" id="reportWebsite" style="display:none;" tabindex="-1" autocomplete="off">
         </div>
         <div id="reportFeedback" class="report-modal-feedback"></div>
         <div class="report-modal-actions">
           <button type="button" class="btn-secondary" id="btnReportCopy">Copiar relato</button>
-          <button type="button" class="btn-primary" id="btnReportGithub">Abrir no GitHub Issues ↗</button>
+          <button type="button" class="btn-primary" id="btnReportSend">Enviar relato</button>
         </div>
       </div>
     `;
 
     const buildBody = () => {
+      const kind = modal.querySelector("#reportKind")?.value || "Erro de dados";
       const cat = modal.querySelector("#reportCategory")?.value || "Outro";
       const det = (modal.querySelector("#reportDetails")?.value || "").trim();
       const src = (modal.querySelector("#reportSource")?.value || "").trim();
       return [
-        `[${cat}] ${type}: ${title}`,
+        `[${kind} · ${cat}] ${type}: ${title}`,
         `URL: ${fullUrl}`,
         "",
         "Descrição:",
@@ -1840,15 +1862,50 @@
         await navigator.clipboard.writeText(txt);
         if (fb) fb.textContent = "Relato copiado! Agora é só colar no WhatsApp ou enviar para a equipe.";
       } catch {
-        if (fb) fb.textContent = "Não foi possível copiar automaticamente. Use o botão do GitHub ou selecione o texto.";
+        if (fb) fb.textContent = "Não foi possível copiar automaticamente. Use o botão Enviar relato.";
       }
     });
 
-    modal.querySelector("#btnReportGithub")?.addEventListener("click", () => {
-      const cat = modal.querySelector("#reportCategory")?.value || "Correção";
-      const issueTitle = `[Dados] ${cat}: ${title}`;
-      const issueUrl = `https://github.com/milet-o/passarela/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(buildBody())}`;
-      window.open(issueUrl, "_blank", "noopener,noreferrer");
+    modal.querySelector("#btnReportSend")?.addEventListener("click", async () => {
+      const btn = modal.querySelector("#btnReportSend");
+      const fb = modal.querySelector("#reportFeedback");
+      const details = (modal.querySelector("#reportDetails")?.value || "").trim();
+      if (details.length < 3) {
+        if (fb) fb.textContent = "Escreva pelo menos 3 caracteres antes de enviar.";
+        return;
+      }
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = "Enviando…";
+      }
+      try {
+        const res = await fetch("/api/reports", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            kind: modal.querySelector("#reportKind")?.value || "Erro de dados",
+            category: modal.querySelector("#reportCategory")?.value || "Outro",
+            page: path,
+            subject: `${type}: ${title}`,
+            details,
+            source: (modal.querySelector("#reportSource")?.value || "").trim(),
+            contact: (modal.querySelector("#reportContact")?.value || "").trim(),
+            website: (modal.querySelector("#reportWebsite")?.value || "").trim(),
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "Erro ao enviar.");
+        if (fb) fb.textContent = "Enviado! Obrigado por ajudar a melhorar o Passarela Dados.";
+        if (modal.querySelector("#reportDetails")) modal.querySelector("#reportDetails").value = "";
+        setTimeout(() => modal.classList.add("hidden"), 1300);
+      } catch (err) {
+        if (fb) fb.textContent = err.message || "Falha ao enviar relato. Tente novamente.";
+      } finally {
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = "Enviar relato";
+        }
+      }
     });
 
     modal.classList.remove("hidden");
@@ -1903,5 +1960,6 @@
     makePersonChipsFromRaw,
     splitPersonNames,
     normPersonKey,
+    openReportErrorModal,
   };
 })();
