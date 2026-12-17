@@ -27,7 +27,7 @@
     inicio: { title: DEFAULT_TITLE, desc: DEFAULT_DESC },
     forecast2027: { title: "Previsão 2027 · passarela.", desc: "Projeções estatísticas de Monte Carlo (Weighted Ridge V2 e Plackett-Luce) para o Grupo Especial de 2027." },
     simulator: { title: "Simulador 2027 · passarela.", desc: "Simule cenários de crítica, ordem de desfile e barracão para o Carnaval de 2027." },
-    enredos: { title: "Enredos (1932–2027) · passarela.", desc: "Classificação temática auditada de 2.845 enredos do carnaval carioca com gráficos por década, filtros e CSV." },
+    enredos: { title: "Enredos (1932–2027) · passarela.", desc: "Classificação temática auditada de 2.845 enredos do carnaval carioca com gráficos por década e filtros." },
     profiles: { title: "Perfis de Escolas & Integrantes · passarela.", desc: "Histórico, notas por quesito, fichas técnicas e elencos de escolas de samba e profissionais do carnaval carioca." },
     palavras: { title: "Palavras & Letras · passarela.", desc: "Frequência lexical, ranking Bayesiano de palavras pé-quente, décadas e acervo completo de letras (1932–2026)." },
     rankings: { title: "Rankings Históricos · passarela.", desc: "Rankings filtráveis de intérpretes, carnavalescos, mestres de bateria, casais e escolas com evolução temporal (1932–2026)." },

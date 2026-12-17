@@ -97,11 +97,6 @@
     return `${Number(v || 0).toFixed(digits).replace(".", ",")}%`;
   }
 
-  function csvCell(val) {
-    const s = String(val ?? "").replace(/\r?\n/g, " ");
-    return `"${s.replace(/"/g, '""')}"`;
-  }
-
   function summarizeRows(rows, categories) {
     const n = rows.length;
     const temaCounts = Object.create(null);
@@ -778,35 +773,6 @@
       .join("");
   }
 
-  function exportFilteredCsv(rows) {
-    const headers = [
-      "year",
-      "decade",
-      "grupo",
-      "school",
-      "enredo",
-      "posicao",
-      "is_campea",
-      "tema_principal",
-      "camada_religiosa",
-      "confianca",
-      "justificativa",
-    ];
-    const lines = [headers.join(",")];
-    for (const r of rows) {
-      lines.push(headers.map((h) => csvCell(r[h])).join(","));
-    }
-    const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `enredos_tematica_recorte_${rows.length}.csv`;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    URL.revokeObjectURL(url);
-  }
-
   function renderPagination(total, page, totalPages) {
     if (total <= PAGE_SIZE) {
       return `<span class="drawer-count-label">Exibindo todos os ${fmtInt(total)} enredos do recorte.</span>`;
@@ -920,7 +886,7 @@
       search: qs,
       replace: true,
       title: "Enredos (1932–2027) · passarela.",
-      desc: "Classificação temática auditada de 2.845 enredos do carnaval carioca com gráficos por década, filtros e CSV.",
+      desc: "Classificação temática auditada de 2.845 enredos do carnaval carioca com gráficos por década e filtros.",
     });
   }
 
@@ -1089,7 +1055,6 @@
           <div class="panel-controls">
             <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="">Copiar link do recorte</button>
             <button type="button" id="btnTemResetFilters" class="btn-secondary btn-sm">Limpar filtros</button>
-            <button type="button" id="btnTemExportCsv" class="btn-primary btn-sm">Exportar CSV do recorte</button>
           </div>
         </header>
 
@@ -1311,13 +1276,6 @@
           expandedRowId: null,
         });
         renderTab();
-      });
-    }
-
-    const exportBtn = container.querySelector("#btnTemExportCsv");
-    if (exportBtn) {
-      exportBtn.addEventListener("click", () => {
-        exportFilteredCsv(getFilteredRows(data));
       });
     }
 

@@ -632,33 +632,6 @@
     return modeDef.label;
   }
 
-  function exportCsv(rows) {
-    const modeDef = getActiveModeDef();
-    const cols = ["Posicao", "Nome", "Escolas", "Periodo", "Desfiles", "Titulos", "Podios", "NotaQuesito", "DeltaWAR", "ScoreMedio"];
-    const lines = [cols.join(",")];
-    rows.forEach((e, i) => {
-      const cells = [
-        i + 1,
-        `"${String(e.name).replace(/"/g, '""')}"`,
-        `"${e.schoolsList.map((s) => s.name).join(" / ").replace(/"/g, '""')}"`,
-        `${e.minYear}-${e.maxYear}`,
-        e.parades,
-        e.titles,
-        e.podiums,
-        e.avgQ != null ? e.avgQ.toFixed(2) : "",
-        e.avgDelta != null ? e.avgDelta.toFixed(2) : "",
-        e.avgScore != null ? e.avgScore.toFixed(2) : "",
-      ];
-      lines.push(cells.join(","));
-    });
-    const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = `ranking_${modeDef.key}_${rkState.yearMin}_${rkState.yearMax}.csv`;
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1500);
-  }
-
   function buildQueryString() {
     const p = new URLSearchParams();
     if (rkState.mode !== "interprete") p.set("tipo", rkState.mode);
@@ -831,7 +804,6 @@
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button type="button" id="btnRkCopyLink" class="btn-secondary btn-sm btn-copy-link" data-copy-link="">Copiar link do ranking</button>
-            <button type="button" id="btnRkCsv" class="btn-primary btn-sm">Exportar CSV</button>
           </div>
         </div>
       </article>
@@ -918,9 +890,6 @@
       rkState.query = e.target.value;
       clearTimeout(qTimer);
       qTimer = setTimeout(() => updateDynamic(container), 110);
-    });
-    container.querySelector("#btnRkCsv")?.addEventListener("click", () => {
-      exportCsv(computeRankings().rows);
     });
 
     if (boundEvents) return;

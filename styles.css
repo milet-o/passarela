@@ -370,6 +370,9 @@ a:hover {
 }
 
 .filter-field select,
+.filter-field input[type="number"],
+.filter-field input[type="search"],
+.filter-field input[type="text"],
 .compact-search,
 .wide-search,
 .panel-search input,
@@ -392,11 +395,23 @@ a:hover {
 }
 
 .filter-field select:hover,
+.filter-field input[type="number"]:hover,
+.filter-field input[type="search"]:hover,
+.filter-field input[type="text"]:hover,
 .compact-search:hover,
 .wide-search:hover,
 .panel-search input:hover,
 .word-audit-bar input:hover {
   border-color: var(--ink-muted);
+}
+
+.filter-field select:focus,
+.filter-field input[type="number"]:focus,
+.filter-field input[type="search"]:focus,
+.filter-field input[type="text"]:focus {
+  outline: none;
+  border-color: var(--accent, #c8102e);
+  box-shadow: 0 0 0 2px rgba(200, 16, 46, 0.12);
 }
 
 .btn-overall {
@@ -6509,6 +6524,12 @@ a:hover {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 10px 12px;
+}
+
+.rk-filters-grid .filter-field input,
+.rk-filters-grid .filter-field select {
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .rk-filters-foot {

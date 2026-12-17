@@ -1550,7 +1550,7 @@
       </div>`;
   }
 
-  // ---------------- TAB: METODOLOGIA & EXPORTAÇÃO ----------------
+  // ---------------- TAB: METODOLOGIA ----------------
   function renderMethodStats() {
     const m = state.meta;
     if (m && $("methodStats")) {
@@ -1573,85 +1573,6 @@
         </ul>
       `;
     }
-  }
-
-  function downloadFile(filename, content, mime) {
-    const blob = new Blob([content], { type: mime });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = filename;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-  }
-
-  function csvEscape(v) {
-    const str = String(v ?? "");
-    if (/[",\n\r]/.test(str)) {
-      return '"' + str.replace(/"/g, '""') + '"';
-    }
-    return str;
-  }
-
-  function exportFreqCsv() {
-    const sorted = state.wordsArr.slice().sort((a, b) => b.count - a.count || a.word.localeCompare(b.word, "pt-BR"));
-    const lines = ["rank,palavra,ocorrencias,sambas_distintos,pct_sambas"];
-    const totalDocs = state.filtered.length || 1;
-    sorted.forEach((item, idx) => {
-      const pct = ((item.docs / totalDocs) * 100).toFixed(2);
-      lines.push([idx + 1, csvEscape(item.word), item.count, item.docs, pct].join(","));
-    });
-    downloadFile("frequencia_palavras_sambas_rj.csv", "\uFEFF" + lines.join("\n"), "text/csv;charset=utf-8");
-  }
-
-  function exportRankCsv() {
-    const crit = state.rankSortCriterion;
-    const sorted = state.rankingEligible.slice().sort((a, b) => getMetricVal(b, crit) - getMetricVal(a, crit));
-    const lines = ["rank,palavra,sambas_ranqueados,score_bayesiano,score_bruto,pos_media,campeas,taxa_campea_pct,podios,taxa_podio_pct,lift_vitoria"];
-    sorted.forEach((it, idx) => {
-      lines.push([
-        idx + 1,
-        csvEscape(it.word),
-        it.docs,
-        it.bayesScore.toFixed(2),
-        it.rawScore.toFixed(2),
-        it.posMedia.toFixed(2),
-        it.wins,
-        (it.rawWin * 100).toFixed(2),
-        it.pods,
-        (it.rawPod * 100).toFixed(2),
-        it.lift.toFixed(3),
-      ].join(","));
-    });
-    downloadFile("ranking_palavras_sambas_rj.csv", "\uFEFF" + lines.join("\n"), "text/csv;charset=utf-8");
-  }
-
-  function exportSambasCsv() {
-    const cols = ["id", "year", "decade", "school", "grupo", "posicao", "total_grupo", "pontos", "rank_score", "is_campea", "enredo", "compositores", "interprete", "source", "source_url", "resultado_source_url", "word_count", "letra"];
-    const lines = [cols.join(",")];
-    for (const s of state.filtered) {
-      lines.push(cols.map((c) => csvEscape(s[c])).join(","));
-    }
-    downloadFile("sambas_rj_filtrados.csv", "\uFEFF" + lines.join("\n"), "text/csv;charset=utf-8");
-  }
-
-  function exportSambasJson() {
-    const payload = {
-      exported_at: new Date().toISOString(),
-      filters: {
-        school: state.school || "ALL",
-        decade: state.decade || "ALL",
-        year: state.year || "ALL",
-        grupo: state.grupo || "ALL",
-        resultado: state.resultado || "ALL",
-        source: state.source || "ALL",
-      },
-      total: state.filtered.length,
-      sambas: state.filtered,
-    };
-    downloadFile("sambas_rj_filtrados.json", JSON.stringify(payload, null, 2), "application/json;charset=utf-8");
   }
 
   // ---------------- DRAWER DE VERIFICAÇÃO DE PALAVRA ----------------
@@ -2148,10 +2069,6 @@
       $("stopwordsFeedback").textContent = `Lista padrão restaurada (${formatNum(state.stopwords.size)} stopwords).`;
       applyFiltersAndRecompute();
     });
-    $("btnExportFreqCsv").addEventListener("click", exportFreqCsv);
-    $("btnExportRankCsv").addEventListener("click", exportRankCsv);
-    $("btnExportSambasCsv").addEventListener("click", exportSambasCsv);
-    $("btnExportSambasJson").addEventListener("click", exportSambasJson);
 
     $("btnCloseDrawer").addEventListener("click", closeWordDrawer);
     $("drawerBackdrop").addEventListener("click", closeWordDrawer);
@@ -2191,8 +2108,6 @@
     formatDec,
     escapeHtml,
     isSchoolIdentityWord,
-    downloadFile,
-    csvEscape,
     BAYES_M,
     setSchoolFilter: (schoolName) => {
       state.school = schoolName;
