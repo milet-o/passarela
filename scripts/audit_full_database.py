@@ -19,9 +19,14 @@ from __future__ import annotations
 import json
 import re
 import sys
+import unicodedata
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
+
+
+def strip_accents(s: str) -> str:
+    return unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode("ascii")
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
@@ -152,6 +157,61 @@ def main() -> int:
         fails.append(f"Nome civil duplicado restante: {civil_paren_left[:5]}")
     else:
         passes.append("Zero duplicidade 'Moacyr da Silva Pinto' vs 'Ciça'")
+
+    # 5b. Zero colisões de acento/pontuação/caixa entre nomes de pessoas
+    sep_re = re.compile(r"(\s*,\s*|\s+e\s+|\s*/\s*)", re.I)
+    by_norm_variants: dict[str, set[str]] = defaultdict(set)
+    legend_ge_titles: dict[str, set[tuple[int, str]]] = defaultdict(set)
+    for rec in sambas + fc:
+        is_ge_c = bool(rec.get("is_campea") and rec.get("grupo") == "Grupo Especial")
+        for f in STAFF_FIELDS:
+            val = str(rec.get(f) or "")
+            if not val:
+                continue
+            for part in sep_re.split(val):
+                p_strip = part.strip()
+                if not p_strip or sep_re.fullmatch(part):
+                    continue
+                nk = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", strip_accents(p_strip).lower())).strip()
+                if nk:
+                    by_norm_variants[nk].add(p_strip)
+                if is_ge_c:
+                    legend_ge_titles[p_strip].add((int(rec.get("year") or 0), str(rec.get("school") or "")))
+
+    acc_dups = [sorted(vs) for vs in by_norm_variants.values() if len(vs) > 1]
+    if acc_dups:
+        fails.append(f"Colisões de acentuação/caixa/pontuação restantes ({len(acc_dups)}): {acc_dups[:6]}")
+    else:
+        passes.append("Zero colisões de acentuação/caixa/pontuação nos elencos")
+
+    expected_legends = {
+        "Neguinho da Beija-Flor": 15,
+        "Jamelão": 11,
+        "Selminha Sorriso": 11,
+        "Claudinho": 11,
+        "Joãosinho Trinta": 9,
+        "Farid Abrahão David": 8,
+        "Wagner Araújo": 4,
+        "Rosa Magalhães": 7,
+        "Rute Alves": 6,
+        "Ghislaine Cavalcanti": 6,
+        "Dominguinhos do Estácio": 5,
+        "Priscila Mota": 5,
+        "Rodrigo Neri": 5,
+        "Wander Pires": 4,
+        "Ciça": 4,
+        "Paulo Barros": 4,
+        "Renato Lage": 4,
+    }
+    legend_mismatches = []
+    for lname, exp_cnt in expected_legends.items():
+        got = len(legend_ge_titles.get(lname, set()))
+        if got != exp_cnt:
+            legend_mismatches.append(f"{lname} (esperado {exp_cnt} GE, obtido {got})")
+    if legend_mismatches:
+        fails.append(f"Títulos GE de lendas divergentes: {legend_mismatches}")
+    else:
+        passes.append(f"Títulos GE conferidos para {len(expected_legends)} lendas-chave (incl. Wander Pires=4, Joãosinho=9, Claudinho=11)")
 
     # 6. Gerar relatório
     lines = [

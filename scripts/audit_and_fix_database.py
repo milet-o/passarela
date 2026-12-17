@@ -175,6 +175,79 @@ def normalize_person_field(raw_val: str, aliases: dict[str, str], field: str = "
     return "".join(out) if changed else val
 
 
+def canon_norm_key(token: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", strip_accents(token).lower())).strip()
+
+
+def pick_canonical_spelling(variants: Counter) -> str:
+    total = sum(variants.values())
+
+    def score(item: tuple[str, int]) -> tuple[int, int, int, int]:
+        v, cnt = item
+        has_acc = 1 if (v != strip_accents(v) and (cnt >= 2 or cnt * 4 >= total)) else 0
+        clean_hyph = 0 if re.search(r"-\s+|\s+-", v) else 1
+        title_ok = 1 if (v and v[0].isupper()) else 0
+        return (has_acc, clean_hyph, cnt, title_ok)
+
+    return max(variants.items(), key=score)[0]
+
+
+def unify_accent_case_in_records(sambas: list[dict], fc_schools: list[dict]) -> int:
+    by_norm: dict[str, Counter] = {}
+    all_records = list(sambas) + list(fc_schools)
+    sep_re = re.compile(r"(\s*,\s*|\s+e\s+|\s*/\s*)", re.I)
+
+    for rec in all_records:
+        for field in STAFF_FIELDS:
+            val = rec.get(field)
+            if not val:
+                continue
+            for part in sep_re.split(str(val)):
+                p_strip = part.strip()
+                if not p_strip or sep_re.fullmatch(part):
+                    continue
+                nk = canon_norm_key(p_strip)
+                if not nk:
+                    continue
+                if nk not in by_norm:
+                    by_norm[nk] = Counter()
+                by_norm[nk][p_strip] += 1
+
+    canon_map: dict[str, str] = {}
+    for nk, variants in by_norm.items():
+        if len(variants) > 1:
+            best = pick_canonical_spelling(variants)
+            for v in variants:
+                if v != best:
+                    canon_map[v] = best
+
+    if not canon_map:
+        return 0
+
+    changed_fields = 0
+    for rec in all_records:
+        for field in STAFF_FIELDS:
+            val = rec.get(field)
+            if not val:
+                continue
+            parts = sep_re.split(str(val))
+            changed = False
+            out: list[str] = []
+            for part in parts:
+                p_strip = part.strip()
+                if not p_strip or sep_re.fullmatch(part):
+                    out.append(part)
+                    continue
+                rep = canon_map.get(p_strip, p_strip)
+                if rep != p_strip:
+                    changed = True
+                out.append(rep)
+            if changed:
+                rec[field] = "".join(out)
+                changed_fields += 1
+    return changed_fields
+
+
 def main() -> int:
     sambas_payload = json.loads(SAMBAS_JSON.read_text(encoding="utf-8"))
     sambas = sambas_payload["sambas"]
@@ -277,6 +350,9 @@ def main() -> int:
                 if new_v != old_v:
                     sc[field] = new_v
                     stats["aliases_2027"] += 1
+
+    # 4b. Unificação automática de acentuação, caixa e pontuação em toda a base
+    stats["auto_accent_case_unified"] = unify_accent_case_in_records(sambas, fc_schools)
 
     # 5. Salvar todos os arquivos mestres (JSON, JS e CSV)
     with SAMBAS_CSV.open("r", encoding="utf-8-sig", newline="") as f:

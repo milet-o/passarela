@@ -1,10 +1,10 @@
 # Relatório de Auditoria da Base — Passarela Dados
 
-Gerado em: `2026-12-17T14:57:05+00:00`
+Gerado em: `2026-12-17T15:01:27+00:00`
 
 - **Registros históricos (`sambas.json`):** 2833
 - **Projeção 2027 (`forecast_2027.json`):** 12 escolas
-- **Checks PASS:** 20 | **WARN:** 29 | **FAIL:** 0
+- **Checks PASS:** 22 | **WARN:** 29 | **FAIL:** 0
 
 ## Títulos no Grupo Especial (Auditados)
 
@@ -36,7 +36,7 @@ Gerado em: `2026-12-17T14:57:05+00:00`
 | Estação Primeira de Mangueira | Guanayra Firmino | Sidnei França | Dowglas Diniz | Taranta Neto e Rodrigo Explosão |
 | Unidos de Vila Isabel | Luiz Guimarães | Gabriel Haddad e Leonardo Bora | Tinga | Macaco Branco |
 | Unidos da Tijuca | Fernando Horta | Lucas Milato | Marquinho Art Samba | Casagrande |
-| Portela | Junior Escafura | Paulo Barros | Bruno Ribas | Vitinho |
+| Portela | Júnior Escafura | Paulo Barros | Bruno Ribas | Vitinho |
 | Paraíso do Tuiuti | Renato Thor | Renato Lage | Pixulé | Marcão |
 | Mocidade Independente de Padre Miguel | Flávio Santos | Jack Vasconcelos | Evandro Malandro | - |
 | União de Maricá | Matheus Santos | Edson Pereira | Zé Paulo Sierra | Paulinho Steves |
