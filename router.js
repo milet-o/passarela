@@ -276,6 +276,19 @@
     });
 
     document.addEventListener("click", (e) => {
+      const hashLink = e.target.closest('a[href^="#"]');
+      if (hashLink) {
+        const targetId = (hashLink.getAttribute("href") || "").slice(1);
+        if (targetId) {
+          e.preventDefault();
+          const targetEl = document.getElementById(targetId);
+          if (targetEl) {
+            targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        }
+        return;
+      }
+
       const copyBtn = e.target.closest("[data-copy-link]");
       if (copyBtn) {
         e.preventDefault();
