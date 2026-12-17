@@ -1,0 +1,164 @@
+{
+  "description": "Preenchimento auditado de fichas técnicas oficiais faltantes do Grupo Especial (2022, 2024, 2025 e 2026).",
+  "records": [
+    {
+      "year": 2022,
+      "school": "Unidos de Vila Isabel",
+      "fields": {
+        "interprete": "Tinga",
+        "carnavalesco": "Edson Pereira",
+        "direcao_bateria": "Macaco Branco",
+        "casal_mspb": "Marcinho Siqueira e Cristiane Caldas"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Unidos do Viradouro",
+      "fields": {
+        "interprete": "Wander Pires"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Imperatriz Leopoldinense",
+      "fields": {
+        "interprete": "Pitty de Menezes"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Acadêmicos do Grande Rio",
+      "fields": {
+        "interprete": "Evandro Malandro"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Acadêmicos do Salgueiro",
+      "fields": {
+        "interprete": "Emerson Dias"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Portela",
+      "fields": {
+        "interprete": "Gilsinho"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Unidos de Vila Isabel",
+      "fields": {
+        "interprete": "Tinga"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Estação Primeira de Mangueira",
+      "fields": {
+        "interprete": "Marquinho Art Samba e Dowglas Diniz"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Beija-Flor de Nilópolis",
+      "fields": {
+        "interprete": "Neguinho da Beija-Flor"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Paraíso do Tuiuti",
+      "fields": {
+        "interprete": "Pixulé"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Mocidade Independente de Padre Miguel",
+      "fields": {
+        "interprete": "Zé Paulo Sierra"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Unidos da Tijuca",
+      "fields": {
+        "interprete": "Ito Melodia"
+      }
+    },
+    {
+      "year": 2024,
+      "school": "Unidos do Porto da Pedra",
+      "fields": {
+        "interprete": "Wantuir"
+      }
+    },
+    {
+      "year": 2025,
+      "school": "Acadêmicos do Grande Rio",
+      "fields": {
+        "interprete": "Evandro Malandro"
+      }
+    },
+    {
+      "year": 2025,
+      "school": "Imperatriz Leopoldinense",
+      "fields": {
+        "interprete": "Pitty de Menezes"
+      }
+    },
+    {
+      "year": 2025,
+      "school": "Unidos do Viradouro",
+      "fields": {
+        "interprete": "Wander Pires"
+      }
+    },
+    {
+      "year": 2025,
+      "school": "Portela",
+      "fields": {
+        "interprete": "Gilsinho"
+      }
+    },
+    {
+      "year": 2025,
+      "school": "Estação Primeira de Mangueira",
+      "fields": {
+        "interprete": "Marquinho Art Samba e Dowglas Diniz"
+      }
+    },
+    {
+      "year": 2025,
+      "school": "Acadêmicos do Salgueiro",
+      "fields": {
+        "interprete": "Igor Sorriso"
+      }
+    },
+    {
+      "year": 2026,
+      "school": "Portela",
+      "fields": {
+        "interprete": "Zé Paulo Sierra"
+      }
+    },
+    {
+      "year": 2026,
+      "school": "Mocidade Independente de Padre Miguel",
+      "fields": {
+        "direcao_bateria": "Dudu"
+      }
+    },
+    {
+      "year": 2026,
+      "school": "Acadêmicos de Niterói",
+      "fields": {
+        "interprete": "Emerson Dias",
+        "direcao_bateria": "Branco Ribeiro",
+        "casal_mspb": "Emanuel Lima e Thainara Matias"
+      }
+    }
+  ]
+}

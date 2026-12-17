@@ -35,6 +35,7 @@ FORECAST_JS = DATA_DIR / "forecast_2027.js"
 
 CHAMPIONS_PATH = DATA_DIR / "audit_champions_ge.json"
 STAFF_PATH = DATA_DIR / "audit_staff_2026_2027.json"
+STAFF_BACKFILL_PATH = DATA_DIR / "audit_staff_2022_2026_ge.json"
 ALIASES_PATH = DATA_DIR / "person_aliases.json"
 
 STAFF_FIELDS = [
@@ -184,6 +185,7 @@ def main() -> int:
     champions_by_year: dict[str, list[str]] = champs_cfg["champions_by_year"]
 
     staff_cfg = json.loads(STAFF_PATH.read_text(encoding="utf-8"))["schools"]
+    backfill_cfg = json.loads(STAFF_BACKFILL_PATH.read_text(encoding="utf-8"))["records"] if STAFF_BACKFILL_PATH.exists() else []
     aliases: dict[str, str] = json.loads(ALIASES_PATH.read_text(encoding="utf-8"))["aliases"]
 
     stats = Counter()
@@ -227,6 +229,16 @@ def main() -> int:
         if new_grupo != old_grupo:
             s["grupo"] = new_grupo
             stats["grupo_changed"] += 1
+
+    # 1b. Preencher fichas técnicas faltantes do Grupo Especial (2022-2026)
+    backfill_map = {(int(r["year"]), r["school"]): r["fields"] for r in backfill_cfg}
+    for s in sambas:
+        key = (int(s["year"]), s.get("school", ""))
+        if key in backfill_map:
+            for field, val in backfill_map[key].items():
+                if val and not str(s.get(field) or "").strip():
+                    s[field] = val
+                    stats["staff_backfilled_2022_2026"] += 1
 
     # 2. Aplicar ficha técnica 2026 em sambas.json
     for s in sambas:

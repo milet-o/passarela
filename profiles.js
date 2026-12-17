@@ -287,6 +287,7 @@
           schoolsMap: new Map(),
           collaboratorsMap: new Map(),
           titles: 0,
+          titlesGE: 0,
           podiums: 0,
           scoreSum: 0,
           scoreCount: 0,
@@ -456,7 +457,10 @@
     for (const { person, rec, roleKeys } of personParadeRoles.values()) {
       person.records.push({ rec, roleKeys });
       if (!rec.is2027) {
-        if (rec.is_campea) person.titles += 1;
+        if (rec.is_campea) {
+          person.titles += 1;
+          if (rec.grupo === "Grupo Especial") person.titlesGE += 1;
+        }
         if (rec.is_podio) person.podiums += 1;
         if (rec.rank_score != null) {
           person.scoreSum += rec.rank_score;
@@ -1300,7 +1304,7 @@
 
           <div class="fm-hero-kpis">
             <div class="fm-kpi-box"><span>Desfiles</span><strong>${p.histCount}${p.latestYear === 2027 ? " <small>+2027</small>" : ""}</strong></div>
-            <div class="fm-kpi-box"><span>Títulos</span><strong>${p.titles}</strong></div>
+            <div class="fm-kpi-box"><span>Títulos (GE)</span><strong>${p.titlesGE}${p.titles > p.titlesGE ? ` <small>+${p.titles - p.titlesGE} Acesso</small>` : ""}</strong></div>
             <div class="fm-kpi-box"><span>Pódios</span><strong>${p.podiums}</strong></div>
             <div class="fm-kpi-box"><span>Score Médio</span><strong>${p.avgScore != null ? api.formatDec(p.avgScore, 1) : "—"}</strong></div>
             <div class="fm-kpi-box"><span>Delta WAR Médio</span><strong>${p.avgDelta != null ? `${p.avgDelta >= 0 ? "+" : ""}${api.formatDec(p.avgDelta, 1)}` : "—"}</strong></div>
