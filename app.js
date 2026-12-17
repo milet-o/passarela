@@ -1828,6 +1828,41 @@
     state.drawerWord = null;
   }
 
+  function updateNavInkBar(immediate = false) {
+    const nav = document.querySelector(".tabs-nav");
+    if (!nav) return;
+    nav.classList.add("has-ink-bar");
+    let bar = nav.querySelector(".nav-ink-bar");
+    if (!bar) {
+      bar = document.createElement("span");
+      bar.className = "nav-ink-bar";
+      bar.setAttribute("aria-hidden", "true");
+      nav.appendChild(bar);
+    }
+    const activeBtn = nav.querySelector(".tab-btn.active");
+    if (!activeBtn) {
+      bar.style.opacity = "0";
+      return;
+    }
+    const left = activeBtn.offsetLeft;
+    const width = activeBtn.offsetWidth;
+    if (immediate) {
+      bar.style.transition = "none";
+      bar.style.transform = `translateX(${left}px)`;
+      bar.style.width = `${width}px`;
+      bar.style.opacity = "1";
+      void bar.offsetWidth;
+      bar.style.transition = "";
+    } else {
+      bar.style.transform = `translateX(${left}px)`;
+      bar.style.width = `${width}px`;
+      bar.style.opacity = "1";
+      if (typeof activeBtn.scrollIntoView === "function") {
+        activeBtn.scrollIntoView({ behavior: "smooth", inline: "nearest", block: "nearest" });
+      }
+    }
+  }
+
   function switchTab(tab, opts = {}) {
     if (!tab) return;
     if (tab === "freq" || tab === "ranking" || tab === "lyrics" || tab === "decades") {
@@ -1840,6 +1875,7 @@
       b.classList.toggle("active", isAct);
       b.setAttribute("aria-selected", String(isAct));
     });
+    updateNavInkBar(false);
     document.querySelectorAll(".tab-panel").forEach((p) => {
       p.classList.toggle("active", p.id === `tab-${tab}`);
     });
@@ -2186,5 +2222,10 @@
     if (window.SAMBAS_ROUTER?.init) {
       window.SAMBAS_ROUTER.init();
     }
+    updateNavInkBar(true);
+    if (document.fonts?.ready) {
+      document.fonts.ready.then(() => updateNavInkBar(true));
+    }
+    window.addEventListener("resize", () => updateNavInkBar(true));
   });
 })();
