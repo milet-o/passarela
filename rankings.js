@@ -754,9 +754,13 @@
           <div class="filter-field">
             <label for="rkFilterGrupo">Divisão</label>
             <select id="rkFilterGrupo">
+              <option value="" ${rkState.grupo === "" ? "selected" : ""}>Todas as divisões</option>
               <option value="Grupo Especial" ${rkState.grupo === "Grupo Especial" ? "selected" : ""}>Grupo Especial</option>
-              <option value="Série Ouro / Acesso" ${rkState.grupo === "Série Ouro / Acesso" ? "selected" : ""}>Série Ouro / Acesso</option>
-              <option value="" ${rkState.grupo === "" ? "selected" : ""}>Todos os Grupos</option>
+              <option value="Série Ouro" ${rkState.grupo === "Série Ouro" ? "selected" : ""}>Série Ouro (2022–2026)</option>
+              <option value="Série A / Acesso" ${rkState.grupo === "Série A / Acesso" ? "selected" : ""}>Série A / Acesso (1952–2020)</option>
+              <option value="Série Prata" ${rkState.grupo === "Série Prata" ? "selected" : ""}>Série Prata</option>
+              <option value="Série Bronze" ${rkState.grupo === "Série Bronze" ? "selected" : ""}>Série Bronze</option>
+              <option value="Grupos D / E / Avaliação" ${rkState.grupo === "Grupos D / E / Avaliação" ? "selected" : ""}>Grupos D / E / Avaliação</option>
             </select>
           </div>
           <div class="filter-field">
@@ -861,6 +865,11 @@
     });
     container.querySelector("#rkFilterGrupo")?.addEventListener("change", (e) => {
       rkState.grupo = e.target.value;
+      if (rkState.grupo === "Série Ouro" && rkState.minParades > 2) {
+        rkState.minParades = 2;
+        const minEl = container.querySelector("#rkMinParades");
+        if (minEl) minEl.value = "2";
+      }
       updateDynamic(container);
     });
     const onYearChange = () => {

@@ -55,66 +55,87 @@ def strip_accents(s: str) -> str:
     return unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode("ascii")
 
 
+RES_LINE_RE = re.compile(r"resultado\s*</span>\s*<br\s*/?>\s*([^<]{3,180})", re.I)
+DESF_LINE_RE = re.compile(r"(?:desfile|ordem\s+de\s+desfile)\s*</span>\s*<br\s*/?>\s*([^<]{3,180})", re.I)
+
+
 def extract_raw_division_from_html(html_text: str) -> str:
-    # A Galeria do Samba coloca a divisão no <title> ou no primeiro cabeçalho (primeiros ~12KB do HTML)
-    head = html_text[:15000]
-    clean = re.sub(r"<[^>]+>", " ", head)
-    clean = html_lib.unescape(clean)
-    clean = re.sub(r"\s+", " ", clean)
-    m = re.search(
-        r"(?:Grupo\s+Especial|S[ée]rie\s+Ouro|S[ée]rie\s+Prata|S[ée]rie\s+Bronze|"
-        r"Grupo\s+de\s+Acesso\s+[A-E]|Acesso\s+[A-E]|S[ée]rie\s+[A-E]|"
-        r"Grupo\s+1\s*-?\s*[AB]?|Grupo\s+2\s*-?\s*[AB]?|Grupo\s+[A-F0-9]+|"
-        r"1[º°o]\s*Grupo|2[º°o]\s*Grupo|3[º°o]\s*Grupo|4[º°o]\s*Grupo|"
-        r"Desfile\s+Oficial|Supercampeonato|Grupo\s+de\s+Avalia[çc][ãa]o|Intendente)",
-        clean,
-        re.I,
-    )
-    return m.group(0).strip() if m else ""
+    # Extrai exatamente o bloco de resultado/desfile da escola (ignorando o menu de navegação no topo)
+    chunk = html_text[:45000]
+    m = RES_LINE_RE.search(chunk) or DESF_LINE_RE.search(chunk)
+    if not m:
+        return ""
+    val = html_lib.unescape(re.sub(r"\s+", " ", m.group(1))).strip()
+    dm = re.search(r"\b(?:no|do|da|na)\s+([^(]+?)(?:\s*\(|\s+com\s+|\s*$)", val, re.I)
+    return dm.group(1).strip() if dm else val[:80]
 
 
 def classify_historical_grupo(raw_div: str, year: int, current_grupo: str) -> str:
     src = strip_accents(raw_div).lower().strip()
     if not src:
+        if current_grupo == "Série Ouro / Acesso":
+            return "Série Ouro" if year >= 2022 else "Série A / Acesso"
+        if current_grupo == "Grupo de Avaliação / Outros":
+            return "Grupos D / E / Avaliação"
         return current_grupo
 
-    if year >= 1990:
-        if "grupo especial" in src or "liesa" in src:
-            return "Grupo Especial"
-        if any(k in src for k in ("serie ouro", "serie a", "grupo a", "acesso a", "grupo 1", "2o grupo", "2º grupo", "grupo 2")):
-            return "Série Ouro / Acesso"
-        if any(k in src for k in ("serie prata", "serie b", "grupo b", "acesso b", "grupo c", "grupo d", "3o grupo", "3º grupo")):
-            return "Série Prata"
-        if any(k in src for k in ("serie bronze", "grupo e", "4o grupo", "4º grupo")):
-            return "Série Bronze"
-        if any(k in src for k in ("avaliacao", "grupo f", "intendente")):
-            return "Grupo de Avaliação / Outros"
-    elif 1979 <= year <= 1989:
-        if any(k in src for k in ("grupo 1a", "grupo 1-a", "grupo especial", "supercampeonato")):
-            return "Grupo Especial"
-        # Entre 1986 e 1989, Grupo 1 era a 1a divisao (Grupo 2 era acesso)
-        if year >= 1986 and re.search(r"\bgrupo\s*1\b", src):
-            return "Grupo Especial"
-        if any(k in src for k in ("grupo 1b", "grupo 1-b", "grupo a", "grupo 2", "2o grupo", "2º grupo")):
-            return "Série Ouro / Acesso"
-        if any(k in src for k in ("grupo 3", "grupo 2a", "grupo 2b", "grupo b", "grupo c", "grupo d")):
-            return "Série Prata"
-        if "grupo 4" in src or "grupo e" in src:
-            return "Série Bronze"
-    elif 1952 <= year <= 1978:
-        if any(k in src for k in ("1o grupo", "1º grupo", "grupo 1", "supercampeonato", "grupo especial")):
-            return "Grupo Especial"
-        if any(k in src for k in ("2o grupo", "2º grupo", "grupo 2", "grupo a")):
-            return "Série Ouro / Acesso"
-        if any(k in src for k in ("3o grupo", "3º grupo", "grupo 3", "grupo b", "grupo c")):
-            return "Série Prata"
-    else:
-        # 1932-1951
-        if any(k in src for k in ("desfile oficial", "1o grupo", "1º grupo", "grupo 1", "grupo especial", "ugesb", "fbes")):
-            return "Grupo Especial"
-        if any(k in src for k in ("2o grupo", "2º grupo", "grupo 2")):
-            return "Série Ouro / Acesso"
+    # 3a Divisão (Intendente Especial / Prata / Grupo B / 2A / 3 / Rio 1) — checar ANTES de "grupo especial"!
+    if (
+        any(k in src for k in (
+            "grupo especial da intendente", "serie prata", "acesso b",
+            "grupo 2a", "grupo 2-a", "grupo rio de janeiro 1", "3o grupo", "3º grupo",
+        ))
+        or re.search(r"\bgrupo\s+b\b", src)
+        or re.search(r"\bgrupo\s*3\b", src)
+    ):
+        return "Série Prata"
 
+    # 4a Divisão (Bronze / Intendente Acesso / Grupo C / 2B / 4 / Rio 2)
+    if (
+        any(k in src for k in (
+            "grupo de acesso da intendente", "serie bronze", "acesso c",
+            "grupo 2b", "grupo 2-b", "grupo rio de janeiro 2", "4o grupo", "4º grupo",
+        ))
+        or re.search(r"\bgrupo\s+c\b", src)
+        or re.search(r"\bgrupo\s*4\b", src)
+    ):
+        return "Série Bronze"
+
+    # 5a+ Divisão / Avaliação / Não oficial (usar \b para não casar "grupo e" dentro de "grupo especial"!)
+    if (
+        any(k in src for k in (
+            "grupo rio de janeiro 3", "grupo rio de janeiro 4",
+            "avaliacao", "desfile nao oficial", "desfile organizado",
+        ))
+        or re.search(r"\bgrupo\s+[def]\b", src)
+    ):
+        return "Grupos D / E / Avaliação"
+
+    # 2a Divisão Moderna (2022+): Série Ouro (LIGARJ)
+    if "serie ouro" in src:
+        return "Série Ouro"
+
+    # 2a Divisão Histórica (1952-2020): Série A / Grupo A / 1B / Grupo 2 / 2º Grupo
+    if (
+        any(k in src for k in (
+            "serie a", "acesso a", "grupo 1b", "grupo 1-b", "2o grupo", "2º grupo",
+        ))
+        or re.search(r"\bgrupo\s+a\b", src)
+        or re.search(r"\bgrupo\s*2\b", src)
+    ):
+        return "Série A / Acesso"
+
+    # 1a Divisão (Grupo Especial / 1A / 1º Grupo / Supercampeonato / Desfile Oficial)
+    if any(k in src for k in (
+        "grupo especial", "liesa", "grupo 1a", "grupo 1-a", "1o grupo", "1º grupo",
+        "supercampeonato", "desfile oficial", "ugesb", "fbes", "campeonato", "o globo",
+    )) or (year <= 1989 and re.search(r"\bgrupo\s*1\b", src)):
+        return "Grupo Especial"
+
+    if current_grupo == "Série Ouro / Acesso":
+        return "Série Ouro" if year >= 2022 else "Série A / Acesso"
+    if current_grupo == "Grupo de Avaliação / Outros":
+        return "Grupos D / E / Avaliação"
     return current_grupo
 
 
@@ -263,7 +284,7 @@ def main() -> int:
 
     stats = Counter()
 
-    # 1. Reconstrução de grupo histórico + ajuste de campeãs GE (leitura paralela dos primeiros 15KB)
+    # 1. Reconstrução de grupo histórico + ajuste de campeãs GE (leitura paralela dos primeiros 45KB)
     def _read_div(item):
         slug = item.get("school_slug", "")
         yr = int(item["year"])
@@ -271,7 +292,7 @@ def main() -> int:
         if not cache_file.exists():
             return ""
         with cache_file.open("r", encoding="utf-8", errors="replace") as fp:
-            return extract_raw_division_from_html(fp.read(15000))
+            return extract_raw_division_from_html(fp.read(45000))
 
     with ThreadPoolExecutor(max_workers=12) as pool:
         raw_divs = list(pool.map(_read_div, sambas))
@@ -283,6 +304,10 @@ def main() -> int:
         old_grupo = s.get("grupo", "")
 
         new_grupo = classify_historical_grupo(raw_div, yr, old_grupo) if raw_div else old_grupo
+        if new_grupo == "Série Ouro / Acesso":
+            new_grupo = "Série Ouro" if yr >= 2022 else "Série A / Acesso"
+        elif new_grupo == "Grupo de Avaliação / Outros":
+            new_grupo = "Grupos D / E / Avaliação"
 
         official_champs = champions_by_year.get(yr_str, [])
         is_official_ge_champ = slug in official_champs
@@ -296,7 +321,7 @@ def main() -> int:
             # Regra de ouro: se é campeã (pos 1 / is_campea) e NÃO está na tabela de campeãs GE,
             # não pode permanecer marcada como Grupo Especial!
             if (s.get("is_campea") or s.get("posicao") == 1) and new_grupo == "Grupo Especial":
-                new_grupo = "Série Ouro / Acesso"
+                new_grupo = "Série Ouro" if yr >= 2022 else "Série A / Acesso"
                 stats["demoted_false_ge_champ"] += 1
 
         if new_grupo != old_grupo:

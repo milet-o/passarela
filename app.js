@@ -223,10 +223,11 @@
     const grpSel = $("filterGrupo");
     const grpOrder = [
       "Grupo Especial",
-      "Série Ouro / Acesso",
+      "Série Ouro",
+      "Série A / Acesso",
       "Série Prata",
       "Série Bronze",
-      "Grupo de Avaliação / Outros",
+      "Grupos D / E / Avaliação",
     ];
     for (const g of grpOrder) {
       if (!grpCounts.has(g)) continue;
