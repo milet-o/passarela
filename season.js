@@ -178,8 +178,8 @@
           </div>
         </header>
 
-        <div class="rk-period-pills" style="margin-bottom:12px;">
-          ${ICONIC_YEARS.map((y) => `<button type="button" class="rk-period-pill ${y === state.year ? "active" : ""}" data-season-yr="${y}">${y}</button>`).join("")}
+        <div class="tem-lens-pills" style="margin-bottom:12px;">
+          ${ICONIC_YEARS.map((y) => `<button type="button" class="tem-lens-btn ${y === state.year ? "active" : ""}" data-season-yr="${y}">${y}</button>`).join("")}
         </div>
 
         <div class="sub-tabs" role="tablist">

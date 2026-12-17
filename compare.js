@@ -13,16 +13,49 @@
     { key: "mspb", label: "MS / PB" },
   ];
 
-  const PRESETS = [
-    { label: "Portela × Mangueira", mode: "school", a: "portela", b: "estacao-primeira-de-mangueira" },
-    { label: "Viradouro × Beija-Flor", mode: "school", a: "unidos-do-viradouro", b: "beija-flor-de-nilopolis" },
-    { label: "Wander Pires × Neguinho", mode: "person", a: "wander-pires", b: "neguinho-da-beija-flor" },
-    { label: "Rosa Magalhães × Joãosinho Trinta", mode: "person", a: "rosa-magalhaes", b: "joaosinho-trinta" },
-    { label: "Ciça × Casagrande", mode: "person", a: "cica", b: "casagrande" },
+  const CATEGORY_DEFS = [
+    { key: "school", label: "Escolas", defaultA: "portela", defaultB: "estacao-primeira-de-mangueira" },
+    { key: "interprete", label: "Intérpretes", defaultA: "neguinho-da-beija-flor", defaultB: "wander-pires" },
+    { key: "carnavalesco", label: "Carnavalescos", defaultA: "joaosinho-trinta", defaultB: "rosa-magalhaes" },
+    { key: "direcao_bateria", label: "Mestres de Bateria", defaultA: "cica", defaultB: "casagrande" },
+    { key: "casal_mspb", label: "1º Casal MS/PB", defaultA: "selminha-sorriso", defaultB: "squel-jorgea" },
+    { key: "presidente", label: "Presidentes", defaultA: "farid-abrahao-david", defaultB: "fernando-horta" },
   ];
 
+  const PRESETS_BY_CAT = {
+    school: [
+      { label: "Portela × Mangueira", a: "portela", b: "estacao-primeira-de-mangueira" },
+      { label: "Viradouro × Beija-Flor", a: "unidos-do-viradouro", b: "beija-flor-de-nilopolis" },
+      { label: "Salgueiro × Imperatriz", a: "academicos-do-salgueiro", b: "imperatriz-leopoldinense" },
+    ],
+    interprete: [
+      { label: "Neguinho × Wander Pires", a: "neguinho-da-beija-flor", b: "wander-pires" },
+      { label: "Jamelão × Dominguinhos", a: "jamelao", b: "dominguinhos-do-estacio" },
+      { label: "Tinga × Ito Melodia", a: "tinga", b: "ito-melodia" },
+    ],
+    carnavalesco: [
+      { label: "Joãosinho Trinta × Rosa Magalhães", a: "joaosinho-trinta", b: "rosa-magalhaes" },
+      { label: "Paulo Barros × Renato Lage", a: "paulo-barros", b: "renato-lage" },
+      { label: "Leandro Vieira × Tarcísio Zanon", a: "leandro-vieira", b: "tarcisio-zanon" },
+    ],
+    direcao_bateria: [
+      { label: "Ciça × Casagrande", a: "cica", b: "casagrande" },
+      { label: "Louro × Paulinho Botelho", a: "louro", b: "paulinho-botelho" },
+      { label: "Fafá × Nilo Sérgio", a: "fafa", b: "nilo-sergio" },
+    ],
+    casal_mspb: [
+      { label: "Selminha Sorriso × Squel Jorgea", a: "selminha-sorriso", b: "squel-jorgea" },
+      { label: "Claudinho × Sidcley Santos", a: "claudinho", b: "sidcley-santos" },
+      { label: "Marcella Alves × Rute Alves", a: "marcella-alves", b: "rute-alves" },
+    ],
+    presidente: [
+      { label: "Farid Abrahão × Fernando Horta", a: "farid-abrahao-david", b: "fernando-horta" },
+      { label: "Anísio Abrahão × Nelson Abrahão", a: "anisio-abrahao-david", b: "nelson-abrahao-david" },
+    ],
+  };
+
   const state = {
-    mode: "school", // school | person
+    category: "school", // school | interprete | carnavalesco | direcao_bateria | casal_mspb | presidente
     a: "portela",
     b: "estacao-primeira-de-mangueira",
   };
@@ -35,28 +68,57 @@
       .replace(/"/g, "&quot;");
   }
 
+  function normSearch(s) {
+    return String(s || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .trim();
+  }
+
   function fmtDec(v, d = 1) {
     return v == null ? "—" : Number(v).toFixed(d).replace(".", ",");
   }
 
-  function openCompare(mode = "school", a = "", b = "", opts = {}) {
-    state.mode = mode === "person" ? "person" : "school";
-    if (a) state.a = a;
-    if (b) state.b = b;
+  function openCompare(modeOrCat = "school", a = "", b = "", opts = {}) {
+    const prof = window.SAMBAS_PROFILES;
+    let cat = modeOrCat;
+    if (cat === "person" || cat === "pessoa") {
+      cat = "interprete";
+      if (a && prof?.buildIndex) {
+        const idx = prof.buildIndex();
+        const findP = (sl) =>
+          idx.peopleMap.get(sl) ||
+          idx.peopleMap.get(sl.replace(/-/g, " ")) ||
+          Array.from(idx.peopleMap.values()).find((p) => prof.personKeyToSlug(p.key) === sl);
+        const pObj = findP(a);
+        if (pObj?.primaryRoleKey && CATEGORY_DEFS.some((c) => c.key === pObj.primaryRoleKey)) {
+          cat = pObj.primaryRoleKey;
+        }
+      }
+    } else if (cat === "escola") {
+      cat = "school";
+    }
+    const catDef = CATEGORY_DEFS.find((c) => c.key === cat) || CATEGORY_DEFS[0];
+    state.category = catDef.key;
+    state.a = a || catDef.defaultA;
+    state.b = b || catDef.defaultB;
+
     window.SAMBAS_RANKINGS?.setMode?.("comparar");
     window.SAMBAS_APP?.switchTab("rankings", { skipUrlSync: true });
     if (!opts.skipUrlSync && window.SAMBAS_ROUTER?.syncPath) {
-      const slug = state.a && state.b ? `/${state.mode}/${encodeURIComponent(state.a)}-vs-${encodeURIComponent(state.b)}` : "";
+      const urlMode = state.category === "school" ? "escola" : "pessoa";
+      const slug = state.a && state.b ? `/${urlMode}/${encodeURIComponent(state.a)}-vs-${encodeURIComponent(state.b)}` : "";
       window.SAMBAS_ROUTER.syncPath(`/comparar${slug}`, {
         replace: Boolean(opts.replace),
         title: "Comparador Cara a Cara · passarela.",
-        desc: "Compare escolas de samba e integrantes lado a lado: títulos, quesitos, médias e confronto direto.",
+        desc: "Compare escolas de samba e integrantes da mesma função lado a lado.",
       });
     }
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  function buildSchoolEntity(sc) {
+  function buildSchoolEntity(sc, prof) {
     if (!sc) return null;
     const hist = sc.records.filter((r) => !r.is2027);
     const qAvg = {};
@@ -73,6 +135,7 @@
       name: sc.name,
       sub: `${sc.minYear}–${sc.maxYear}`,
       color: sc.theme?.primary || "#c8102e",
+      avatarHtml: prof.renderClubCrestSvg(sc.theme, 52, sc.slug, sc.name),
       titlesGE: sc.titlesGE,
       titlesAll: sc.titles,
       podiums: sc.podiums,
@@ -104,6 +167,7 @@
       name: p.name,
       sub: `${p.currentSchoolName} · ${p.latestYear}`,
       color: theme?.primary || "#0f766e",
+      avatarHtml: prof.renderPersonAvatarHtml(p.key, p.name, theme, "md"),
       titlesGE: p.titlesGE,
       titlesAll: p.titles,
       podiums: p.podiums,
@@ -154,25 +218,41 @@
     if (!prof?.buildIndex) return;
     const idx = prof.buildIndex();
 
-    const schoolsList = Array.from(idx.schoolsMap.values()).sort((a, b) => b.titlesGE - a.titlesGE || b.histCount - a.histCount);
-    const peopleList = Array.from(idx.peopleMap.values())
-      .filter((p) => p.histCount >= 2)
-      .sort((a, b) => b.titlesGE - a.titlesGE || b.podiums - a.podiums || b.histCount - a.histCount)
-      .slice(0, 350);
-
+    let candidates = [];
     let entA = null, entB = null;
-    if (state.mode === "school") {
+
+    if (state.category === "school") {
+      const schoolsList = Array.from(idx.schoolsMap.values())
+        .sort((a, b) => b.titlesGE - a.titlesGE || b.podiums - a.podiums || b.histCount - a.histCount);
+      candidates = schoolsList.map((s) => ({
+        id: s.slug,
+        name: s.name,
+        meta: `${s.titlesGE} GE · ${s.histCount} desfiles`,
+        color: s.theme?.primary || "#c8102e",
+        searchHay: normSearch(s.name),
+      }));
       const scA = idx.schoolsMap.get(state.a) || schoolsList[0];
       const scB = idx.schoolsMap.get(state.b) || schoolsList[1];
       if (scA) state.a = scA.slug;
       if (scB) state.b = scB.slug;
-      entA = buildSchoolEntity(scA);
-      entB = buildSchoolEntity(scB);
+      entA = buildSchoolEntity(scA, prof);
+      entB = buildSchoolEntity(scB, prof);
     } else {
+      const peopleList = Array.from(idx.peopleMap.values())
+        .filter((p) => p.histCount >= 1 && (p.rolesCount.has(state.category) || p.primaryRoleKey === state.category))
+        .sort((a, b) => b.titlesGE - a.titlesGE || b.podiums - a.podiums || b.histCount - a.histCount);
+      candidates = peopleList.map((p) => {
+        const th = prof.getSchoolTheme(p.currentSchoolSlug, p.currentSchoolName);
+        return {
+          id: prof.personKeyToSlug(p.key),
+          name: p.name,
+          meta: `${p.titlesGE} GE · ${p.histCount}d · ${p.currentSchoolName}`,
+          color: th?.primary || "#0f766e",
+          searchHay: normSearch(`${p.name} ${p.currentSchoolName}`),
+        };
+      });
       const findPerson = (slugOrKey) =>
-        idx.peopleMap.get(slugOrKey) ||
-        idx.peopleMap.get(slugOrKey.replace(/-/g, " ")) ||
-        peopleList.find((p) => prof.personKeyToSlug(p.key) === slugOrKey);
+        peopleList.find((p) => prof.personKeyToSlug(p.key) === slugOrKey || p.key === slugOrKey.replace(/-/g, " "));
       const pA = findPerson(state.a) || peopleList[0];
       const pB = findPerson(state.b) || peopleList[1];
       if (pA) state.a = prof.personKeyToSlug(pA.key);
@@ -182,13 +262,10 @@
     }
 
     const h2h = entA && entB ? computeHeadToHead(entA, entB) : { winsA: 0, winsB: 0, ties: 0, total: 0, clashes: [] };
-    const optionsHtml = (selectedId) =>
-      state.mode === "school"
-        ? schoolsList.map((s) => `<option value="${esc(s.slug)}" ${s.slug === selectedId ? "selected" : ""}>${esc(s.name)} (${s.titlesGE} GE · ${s.histCount}d)</option>`).join("")
-        : peopleList.map((p) => {
-            const sl = prof.personKeyToSlug(p.key);
-            return `<option value="${esc(sl)}" ${sl === selectedId ? "selected" : ""}>${esc(p.name)} (${p.titlesGE} GE · ${p.histCount}d)</option>`;
-          }).join("");
+    const presets = PRESETS_BY_CAT[state.category] || [];
+    const catLabel = CATEGORY_DEFS.find((c) => c.key === state.category)?.label || "Escolas";
+    const urlMode = state.category === "school" ? "escola" : "pessoa";
+    const sharePath = `/comparar/${urlMode}/${encodeURIComponent(state.a)}-vs-${encodeURIComponent(state.b)}`;
 
     const kpiRows = entA && entB ? [
       { label: "Títulos (Grupo Especial)", va: entA.titlesGE, vb: entB.titlesGE, fmt: (v) => String(v) },
@@ -199,14 +276,12 @@
       { label: "Delta WAR Médio", va: entA.avgDelta, vb: entB.avgDelta, fmt: (v) => v == null ? "—" : `${v >= 0 ? "+" : ""}${fmtDec(v, 1)}` },
     ] : [];
 
-    const sharePath = `/comparar/${state.mode}/${encodeURIComponent(state.a)}-vs-${encodeURIComponent(state.b)}`;
-
     container.innerHTML = `
       <article class="data-panel pad-panel" style="margin-bottom:16px;">
         <header class="panel-header" style="margin-bottom:12px;">
           <div>
-            <h1>Comparador Cara a Cara</h1>
-            <p class="panel-desc">Coloque duas escolas ou dois integrantes lado a lado com confronto direto e médias por quesito.</p>
+            <h2>Comparador Cara a Cara · ${esc(catLabel)}</h2>
+            <p class="panel-desc">Comparação estrita entre ${esc(catLabel.toLowerCase())} da mesma função, com busca instantânea.</p>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="${esc(sharePath)}">Copiar link do duelo</button>
@@ -214,46 +289,59 @@
           </div>
         </header>
 
-        <div class="rk-mode-bar" style="margin-bottom:12px;">
-          <button type="button" class="rk-mode-pill ${state.mode === "school" ? "active" : ""}" data-cmp-mode="school">Escola × Escola</button>
-          <button type="button" class="rk-mode-pill ${state.mode === "person" ? "active" : ""}" data-cmp-mode="person">Integrante × Integrante</button>
+        <div class="sub-tabs" style="margin-bottom:12px;" role="tablist" aria-label="Categoria do comparador">
+          ${CATEGORY_DEFS.map((c) => `<button type="button" class="sub-tab ${state.category === c.key ? "active" : ""}" data-cmp-cat="${c.key}">${esc(c.label)}</button>`).join("")}
         </div>
 
-        <div class="rk-period-pills" style="margin-bottom:14px;">
-          ${PRESETS.map((pr, idx) => `<button type="button" class="rk-period-pill" data-cmp-preset="${idx}">${esc(pr.label)}</button>`).join("")}
-        </div>
-
-        <div style="display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:end;">
-          <div class="filter-field">
-            <label for="cmpSelectA">Lado A</label>
-            <select id="cmpSelectA">${optionsHtml(state.a)}</select>
+        ${presets.length ? `
+          <div class="tem-lens-pills" style="margin-bottom:14px;">
+            ${presets.map((pr, idx) => `<button type="button" class="tem-lens-btn ${state.a === pr.a && state.b === pr.b ? "active" : ""}" data-cmp-preset="${idx}">${esc(pr.label)}</button>`).join("")}
           </div>
-          <div style="font-weight:800;font-size:1.1rem;padding-bottom:8px;color:var(--ink-muted);">×</div>
-          <div class="filter-field">
-            <label for="cmpSelectB">Lado B</label>
-            <select id="cmpSelectB">${optionsHtml(state.b)}</select>
+        ` : ""}
+
+        <div class="cmp-pickers-grid">
+          <div class="filter-field cmp-picker-field">
+            <label for="cmpSearchA">Lado A (${esc(catLabel)})</label>
+            <input type="search" id="cmpSearchA" class="cmp-search-input" value="${esc(entA?.name || "")}" placeholder="Digite para buscar…" autocomplete="off">
+            <div id="cmpDropA" class="cmp-search-dropdown hidden"></div>
+          </div>
+          <div class="cmp-pickers-vs">×</div>
+          <div class="filter-field cmp-picker-field">
+            <label for="cmpSearchB">Lado B (${esc(catLabel)})</label>
+            <input type="search" id="cmpSearchB" class="cmp-search-input" value="${esc(entB?.name || "")}" placeholder="Digite para buscar…" autocomplete="off">
+            <div id="cmpDropB" class="cmp-search-dropdown hidden"></div>
           </div>
         </div>
       </article>
 
       ${entA && entB ? `
         <div class="cmp-duel-banner">
-          <div class="cmp-side" style="border-left:5px solid ${entA.color};">
-            <h2>${esc(entA.name)}</h2>
-            <p>${esc(entA.sub)}</p>
+          <div class="cmp-side" style="border-left:4px solid ${entA.color};">
+            <div class="cmp-side-inner">
+              ${entA.avatarHtml}
+              <div>
+                <h2>${esc(entA.name)}</h2>
+                <p>${esc(entA.sub)}</p>
+              </div>
+            </div>
           </div>
           <div class="cmp-h2h-center">
-            <span class="cmp-h2h-kicker">Confronto Direto (${h2h.total} anos juntos)</span>
+            <span class="cmp-h2h-kicker">Confronto direto · ${h2h.total} anos juntos</span>
             <div class="cmp-h2h-score">
-              <strong>${h2h.winsA}</strong>
-              <span>×</span>
-              <strong>${h2h.winsB}</strong>
+              <strong style="color:${entA.color};">${h2h.winsA}</strong>
+              <span class="cmp-h2h-sep">×</span>
+              <strong style="color:${entB.color};">${h2h.winsB}</strong>
             </div>
-            ${h2h.ties ? `<small>${h2h.ties} empate(s)</small>` : ""}
+            ${h2h.ties ? `<small>${h2h.ties} empate(s)</small>` : "<small>Na mesma divisão e ano</small>"}
           </div>
-          <div class="cmp-side is-right" style="border-right:5px solid ${entB.color};">
-            <h2>${esc(entB.name)}</h2>
-            <p>${esc(entB.sub)}</p>
+          <div class="cmp-side is-right" style="border-right:4px solid ${entB.color};">
+            <div class="cmp-side-inner is-right">
+              <div>
+                <h2>${esc(entB.name)}</h2>
+                <p>${esc(entB.sub)}</p>
+              </div>
+              ${entB.avatarHtml}
+            </div>
           </div>
         </div>
 
@@ -329,24 +417,62 @@
       ` : ""}
     `;
 
-    container.querySelectorAll("[data-cmp-mode]").forEach((btn) => {
+    const bindPicker = (inputId, dropId, side) => {
+      const inp = container.querySelector(inputId);
+      const drop = container.querySelector(dropId);
+      if (!inp || !drop) return;
+
+      const renderDrop = (q) => {
+        const qn = normSearch(q);
+        const list = (qn ? candidates.filter((c) => c.searchHay.includes(qn)) : candidates).slice(0, 12);
+        if (!list.length) {
+          drop.innerHTML = '<div class="cmp-drop-empty">Nenhum resultado encontrado.</div>';
+        } else {
+          drop.innerHTML = list.map((c) => `
+            <button type="button" class="cmp-drop-item" data-cmp-pick="${esc(c.id)}">
+              <span class="cmp-drop-dot" style="background:${c.color};"></span>
+              <span class="cmp-drop-name">${esc(c.name)}</span>
+              <span class="cmp-drop-meta">${esc(c.meta)}</span>
+            </button>
+          `).join("");
+        }
+        drop.classList.remove("hidden");
+      };
+
+      inp.addEventListener("focus", () => {
+        inp.select();
+        renderDrop("");
+      });
+      inp.addEventListener("input", () => renderDrop(inp.value));
+      drop.addEventListener("click", (e) => {
+        const item = e.target.closest("[data-cmp-pick]");
+        if (!item) return;
+        const pickedId = item.dataset.cmpPick;
+        drop.classList.add("hidden");
+        if (side === "a") openCompare(state.category, pickedId, state.b);
+        else openCompare(state.category, state.a, pickedId);
+      });
+      document.addEventListener("click", (e) => {
+        if (!e.target.closest(`#${inp.id}`) && !e.target.closest(`#${drop.id}`)) {
+          drop.classList.add("hidden");
+        }
+      });
+    };
+
+    bindPicker("#cmpSearchA", "#cmpDropA", "a");
+    bindPicker("#cmpSearchB", "#cmpDropB", "b");
+
+    container.querySelectorAll("[data-cmp-cat]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const m = btn.dataset.cmpMode;
-        if (m === "school") openCompare("school", "portela", "estacao-primeira-de-mangueira");
-        else openCompare("person", "wander-pires", "neguinho-da-beija-flor");
+        const cat = CATEGORY_DEFS.find((c) => c.key === btn.dataset.cmpCat);
+        if (cat) openCompare(cat.key, cat.defaultA, cat.defaultB);
       });
     });
     container.querySelectorAll("[data-cmp-preset]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const pr = PRESETS[Number(btn.dataset.cmpPreset)];
-        if (pr) openCompare(pr.mode, pr.a, pr.b);
+        const pr = presets[Number(btn.dataset.cmpPreset)];
+        if (pr) openCompare(state.category, pr.a, pr.b);
       });
-    });
-    container.querySelector("#cmpSelectA")?.addEventListener("change", (e) => {
-      openCompare(state.mode, e.target.value, state.b);
-    });
-    container.querySelector("#cmpSelectB")?.addEventListener("change", (e) => {
-      openCompare(state.mode, state.a, e.target.value);
     });
     container.querySelector("#btnCompareShareCard")?.addEventListener("click", () => {
       if (entA && entB && window.SAMBAS_SHARECARD?.downloadCompareCard) {
