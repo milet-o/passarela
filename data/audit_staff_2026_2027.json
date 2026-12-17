@@ -1,0 +1,206 @@
+{
+  "description": "Ficha técnica auditada das 12 escolas do Grupo Especial para 2026 (sambas.json) e 2027 (forecast_2027.json).",
+  "schools": {
+    "unidos-do-viradouro": {
+      "2026": {
+        "presidente": "Hélio Nunes",
+        "carnavalesco": "Tarcísio Zanon",
+        "interprete": "Wander Pires",
+        "direcao_bateria": "Mestre Ciça",
+        "casal_mspb": "Julinho Nascimento e Rute Alves",
+        "rainha_bateria": "Erika Januza"
+      },
+      "2027": {
+        "presidente": "Marcelinho Calil",
+        "carnavalesco": "Tarcísio Zanon",
+        "interprete": "Wander Pires",
+        "direcao_bateria": "Mestre Ciça",
+        "casal_mspb": "Phelipe Lemos e Marcella Alves",
+        "rainha_bateria": "Bellinha Delfim",
+        "direcao_carnaval": "Alex Fab"
+      }
+    },
+    "portela": {
+      "2026": {
+        "presidente": "Junior Escafura",
+        "direcao_bateria": "Mestre Vitinho",
+        "casal_mspb": "Marlon Lamar e Squel Jorgea",
+        "rainha_bateria": "Bianca Monteiro"
+      },
+      "2027": {
+        "presidente": "Junior Escafura",
+        "carnavalesco": "Paulo Barros",
+        "interprete": "Bruno Ribas",
+        "direcao_bateria": "Mestre Vitinho",
+        "casal_mspb": "Marlon Lamar e Squel Jorgea",
+        "rainha_bateria": "Bianca Monteiro"
+      }
+    },
+    "estacao-primeira-de-mangueira": {
+      "2026": {
+        "presidente": "Guanayra Firmino",
+        "carnavalesco": "Sidnei França",
+        "interprete": "Dowglas Diniz",
+        "direcao_bateria": "Taranta Neto e Rodrigo Explosão",
+        "casal_mspb": "Matheus Olivério e Cintya Santos",
+        "rainha_bateria": "Evelyn Bastos"
+      },
+      "2027": {
+        "presidente": "Guanayra Firmino",
+        "carnavalesco": "Sidnei França",
+        "interprete": "Dowglas Diniz",
+        "direcao_bateria": "Taranta Neto e Rodrigo Explosão",
+        "casal_mspb": "Matheus Olivério e Cintya Santos",
+        "rainha_bateria": "Evelyn Bastos"
+      }
+    },
+    "academicos-do-salgueiro": {
+      "2026": {
+        "presidente": "André Vaz",
+        "carnavalesco": "Jorge Silveira",
+        "interprete": "Igor Sorriso",
+        "direcao_bateria": "Mestres Guilherme e Gustavo",
+        "casal_mspb": "Sidcley Santos e Marcella Alves",
+        "rainha_bateria": "Viviane Araújo"
+      },
+      "2027": {
+        "presidente": "André Vaz",
+        "carnavalesco": "Jorge Silveira",
+        "interprete": "Igor Sorriso",
+        "direcao_bateria": "Mestres Guilherme e Gustavo",
+        "casal_mspb": "Sidcley Santos e Laryssa Victoria",
+        "rainha_bateria": "Viviane Araújo"
+      }
+    },
+    "beija-flor-de-nilopolis": {
+      "2026": {
+        "presidente": "Almir Reis",
+        "carnavalesco": "João Vitor Araújo",
+        "interprete": "Jéssica Martin e Nino do Milênio",
+        "direcao_bateria": "Mestres Rodney e Plínio",
+        "casal_mspb": "Claudinho e Selminha Sorriso",
+        "rainha_bateria": "Lorena Raissa"
+      },
+      "2027": {
+        "presidente": "Almir Reis",
+        "carnavalesco": "João Vitor Araújo",
+        "interprete": "Jéssica Martin e Nino do Milênio",
+        "direcao_bateria": "Mestres Rodney e Plínio",
+        "casal_mspb": "Claudinho e Selminha Sorriso",
+        "rainha_bateria": "Lorena Raissa"
+      }
+    },
+    "imperatriz-leopoldinense": {
+      "2026": {
+        "presidente": "Cátia Drumond",
+        "carnavalesco": "Leandro Vieira",
+        "interprete": "Pitty de Menezes",
+        "direcao_bateria": "Mestre Lolo",
+        "casal_mspb": "Phelipe Lemos e Rafaela Theodoro"
+      },
+      "2027": {
+        "presidente": "Cátia Drumond",
+        "carnavalesco": "Leandro Vieira",
+        "interprete": "Pitty de Menezes",
+        "direcao_bateria": "Mestre Lolo",
+        "casal_mspb": "Matheus Miranda e Bruna Santos"
+      }
+    },
+    "academicos-do-grande-rio": {
+      "2026": {
+        "presidente": "Milton Abreu do Nascimento (Perácio)",
+        "carnavalesco": "Antônio Gonzaga",
+        "interprete": "Ito Melodia",
+        "direcao_bateria": "Mestre Fafá",
+        "casal_mspb": "Daniel Werneck e Taciana Couto"
+      },
+      "2027": {
+        "presidente": "Milton Abreu do Nascimento (Perácio)",
+        "carnavalesco": "Antônio Gonzaga",
+        "interprete": "Ito Melodia",
+        "direcao_bateria": "Mestre Fafá",
+        "casal_mspb": "Daniel Werneck e Taciana Couto"
+      }
+    },
+    "unidos-de-vila-isabel": {
+      "2026": {
+        "presidente": "Luiz Guimarães",
+        "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+        "interprete": "Tinga",
+        "direcao_bateria": "Mestre Macaco Branco",
+        "casal_mspb": "Marcinho Siqueira e Cristiane Caldas"
+      },
+      "2027": {
+        "presidente": "Luiz Guimarães",
+        "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+        "interprete": "Tinga",
+        "direcao_bateria": "Mestre Macaco Branco",
+        "casal_mspb": "Marcinho Siqueira e Cristiane Caldas"
+      }
+    },
+    "unidos-da-tijuca": {
+      "2026": {
+        "presidente": "Fernando Horta",
+        "interprete": "Marquinho Art Samba",
+        "direcao_bateria": "Mestre Casagrande",
+        "rainha_bateria": "Mileide Mihaile"
+      },
+      "2027": {
+        "presidente": "Fernando Horta",
+        "carnavalesco": "Lucas Milato",
+        "interprete": "Marquinho Art Samba",
+        "direcao_bateria": "Mestre Casagrande",
+        "rainha_bateria": "Mileide Mihaile"
+      }
+    },
+    "mocidade-independente-de-padre-miguel": {
+      "2026": {
+        "presidente": "Flávio Santos",
+        "interprete": "Igor Vianna",
+        "casal_mspb": "Diogo Jesus e Bruna Santos"
+      },
+      "2027": {
+        "presidente": "Flávio Santos",
+        "carnavalesco": "Jack Vasconcelos",
+        "interprete": "Evandro Malandro",
+        "casal_mspb": "Diogo Jesus e Rafaela Theodoro"
+      }
+    },
+    "paraiso-do-tuiuti": {
+      "2026": {
+        "presidente": "Renato Thor",
+        "carnavalesco": "Jack Vasconcelos",
+        "interprete": "Pixulé",
+        "direcao_bateria": "Mestre Marcão",
+        "casal_mspb": "Vinícius Antunes e Rebeca Tito",
+        "rainha_bateria": "Mayara Lima"
+      },
+      "2027": {
+        "presidente": "Renato Thor",
+        "carnavalesco": "Renato Lage",
+        "interprete": "Pixulé",
+        "direcao_bateria": "Mestre Marcão",
+        "casal_mspb": "Vinícius Antunes e Rebeca Tito",
+        "rainha_bateria": "Mayara Lima"
+      }
+    },
+    "uniao-de-marica": {
+      "2026": {
+        "presidente": "Juliano Oliveira",
+        "carnavalesco": "Leandro Vieira",
+        "interprete": "Zé Paulo Sierra",
+        "direcao_bateria": "Mestre Paulinho Steves",
+        "casal_mspb": "Fabrício Pires e Giovanna Justo",
+        "rainha_bateria": "Rayane Dumont"
+      },
+      "2027": {
+        "presidente": "Matheus Santos",
+        "carnavalesco": "Edson Pereira",
+        "interprete": "Zé Paulo Sierra",
+        "direcao_bateria": "Mestre Paulinho Steves",
+        "casal_mspb": "Julinho Nascimento e Rute Alves",
+        "rainha_bateria": "Andressa Marinho"
+      }
+    }
+  }
+}

@@ -1123,6 +1123,7 @@
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
           <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="/escola/${encodeURIComponent(sc.slug)}">Copiar link</button>
+          <button type="button" class="btn-secondary btn-sm" data-report-error data-report-type="Escola" data-report-title="${api.escapeHtml(sc.name)}" data-report-path="/escola/${encodeURIComponent(sc.slug)}">Reportar erro</button>
           <button type="button" class="btn-secondary btn-sm" data-filter-this-school="${api.escapeHtml(sc.name)}">Aplicar nos filtros globais</button>
         </div>
       </div>
@@ -1151,7 +1152,7 @@
           </div>
 
           <div class="fm-hero-kpis">
-            <div class="fm-kpi-box"><span>Títulos</span><strong>${sc.titles} <small>(${sc.titlesGE} GE)</small></strong></div>
+            <div class="fm-kpi-box"><span>Títulos (GE)</span><strong>${sc.titlesGE}${sc.titles > sc.titlesGE ? ` <small>+${sc.titles - sc.titlesGE} Acesso</small>` : ""}</strong></div>
             <div class="fm-kpi-box"><span>Pódios (Top 3)</span><strong>${sc.podiums}</strong></div>
             <div class="fm-kpi-box"><span>Estandartes</span><strong>${sc.estandartes}</strong></div>
             <div class="fm-kpi-box"><span>Score Médio</span><strong>${sc.avgScore != null ? api.formatDec(sc.avgScore, 1) : "—"}</strong></div>
@@ -1235,7 +1236,10 @@
           ${profState.navStack.length ? '<button type="button" class="btn-secondary" id="btnProfileBack">← Voltar</button>' : ""}
           <button type="button" class="btn-secondary" id="btnProfileHome">Catálogo de Escolas &amp; Pessoas</button>
         </div>
-        <button type="button" class="btn-secondary btn-copy-link" data-copy-link="/integrante/${encodeURIComponent(personKeyToSlug(p.key))}">Copiar link</button>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="/integrante/${encodeURIComponent(personKeyToSlug(p.key))}">Copiar link</button>
+          <button type="button" class="btn-secondary btn-sm" data-report-error data-report-type="Integrante" data-report-title="${api.escapeHtml(p.name)}" data-report-path="/integrante/${encodeURIComponent(personKeyToSlug(p.key))}">Reportar erro</button>
+        </div>
       </div>
 
       <section class="fm-hero" style="--club-primary:${theme.primary};--club-secondary:${theme.secondary};--club-accent:${theme.accent};">
@@ -1691,6 +1695,16 @@
         return;
       }
 
+      const reportBtn = e.target.closest("[data-report-error]");
+      if (reportBtn) {
+        openReportErrorModal({
+          type: reportBtn.dataset.reportType || "Registro",
+          title: reportBtn.dataset.reportTitle || document.title,
+          path: reportBtn.dataset.reportPath || window.location.pathname,
+        });
+        return;
+      }
+
       const filterSchoolBtn = e.target.closest("[data-filter-this-school]");
       if (filterSchoolBtn) {
         const api = getApi();
@@ -1698,6 +1712,105 @@
         api.switchTab("freq");
       }
     });
+  }
+
+  function openReportErrorModal(info = {}) {
+    const api = getApi();
+    let modal = document.getElementById("reportErrorModal");
+    if (!modal) {
+      modal = document.createElement("div");
+      modal.id = "reportErrorModal";
+      modal.className = "report-modal hidden";
+      modal.setAttribute("role", "dialog");
+      modal.setAttribute("aria-modal", "true");
+      modal.setAttribute("aria-label", "Reportar erro ou sugerir correção");
+      document.body.appendChild(modal);
+    }
+
+    const type = String(info.type || "Registro");
+    const title = String(info.title || "");
+    const path = String(info.path || window.location.pathname);
+    const fullUrl = `${window.location.origin}${path}`;
+
+    modal.innerHTML = `
+      <div class="report-modal-backdrop" data-report-close></div>
+      <div class="report-modal-card">
+        <div class="report-modal-head">
+          <div>
+            <span class="report-modal-kicker">Auditoria Colaborativa</span>
+            <h3>Reportar erro ou sugerir dado</h3>
+          </div>
+          <button type="button" class="btn-icon-sm" data-report-close aria-label="Fechar">×</button>
+        </div>
+        <div class="report-modal-context">
+          <strong>${api.escapeHtml(type)}:</strong> ${api.escapeHtml(title)}<br>
+          <small>${api.escapeHtml(path)}</small>
+        </div>
+        <div class="report-modal-form">
+          <label>
+            <span>O que precisa de ajuste?</span>
+            <select id="reportCategory">
+              <option value="Título ou colocação">Título ou colocação oficial</option>
+              <option value="Presidente ou integrante">Presidente, carnavalesco ou integrante</option>
+              <option value="Letra ou dados do enredo">Letra, sinopse ou dados do enredo</option>
+              <option value="Foto ou fonte">Foto, crédito ou fonte histórica</option>
+              <option value="Outro">Outro</option>
+            </select>
+          </label>
+          <label>
+            <span>Descreva a correção</span>
+            <textarea id="reportDetails" rows="4" placeholder="Ex.: Em 1960 a Vila Isabel foi campeã do 2º Grupo, não do Especial. / O presidente atual é..."></textarea>
+          </label>
+          <label>
+            <span>Fonte ou link de referência (opcional)</span>
+            <input type="url" id="reportSource" placeholder="https://...">
+          </label>
+        </div>
+        <div id="reportFeedback" class="report-modal-feedback"></div>
+        <div class="report-modal-actions">
+          <button type="button" class="btn-secondary" id="btnReportCopy">Copiar relato</button>
+          <button type="button" class="btn-primary" id="btnReportGithub">Abrir no GitHub Issues ↗</button>
+        </div>
+      </div>
+    `;
+
+    const buildBody = () => {
+      const cat = modal.querySelector("#reportCategory")?.value || "Outro";
+      const det = (modal.querySelector("#reportDetails")?.value || "").trim();
+      const src = (modal.querySelector("#reportSource")?.value || "").trim();
+      return [
+        `[${cat}] ${type}: ${title}`,
+        `URL: ${fullUrl}`,
+        "",
+        "Descrição:",
+        det || "(não informada)",
+        src ? `\nFonte: ${src}` : "",
+      ].filter(Boolean).join("\n");
+    };
+
+    modal.querySelectorAll("[data-report-close]").forEach((el) => {
+      el.addEventListener("click", () => modal.classList.add("hidden"));
+    });
+
+    modal.querySelector("#btnReportCopy")?.addEventListener("click", async () => {
+      const fb = modal.querySelector("#reportFeedback");
+      const txt = buildBody();
+      try {
+        await navigator.clipboard.writeText(txt);
+        if (fb) fb.textContent = "Relato copiado! Agora é só colar no WhatsApp ou enviar para a equipe.";
+      } catch {
+        if (fb) fb.textContent = "Não foi possível copiar automaticamente. Use o botão do GitHub ou selecione o texto.";
+      }
+    });
+
+    modal.querySelector("#btnReportGithub")?.addEventListener("click", () => {
+      const cat = modal.querySelector("#reportCategory")?.value || "Correção";
+      const issueTitle = `[Dados] ${cat}: ${title}`;
+      const issueUrl = `https://github.com/milet-o/passarela/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(buildBody())}`;
+      window.open(issueUrl, "_blank", "noopener,noreferrer");
+    });
+
+    modal.classList.remove("hidden");
   }
 
   document.addEventListener("DOMContentLoaded", () => {

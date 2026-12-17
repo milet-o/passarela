@@ -1336,6 +1336,7 @@
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
           <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="${api.escapeHtml(enredoPath)}">Copiar link</button>
+          <button type="button" class="btn-secondary btn-sm" data-report-error data-report-type="Enredo" data-report-title="${api.escapeHtml(`${rec.enredo} (${rec.school}, ${rec.year})`)}" data-report-path="${api.escapeHtml(enredoPath)}">Reportar erro</button>
           ${rec.sinopse_url ? `<a class="btn-secondary btn-sm" style="text-decoration:none;" href="${api.escapeHtml(rec.sinopse_url)}" target="_blank" rel="noopener noreferrer">Sinopse Oficial ↗</a>` : ""}
         </div>
       </div>

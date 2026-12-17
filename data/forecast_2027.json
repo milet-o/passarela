@@ -1876,7 +1876,12 @@
           "impact": -0.42
         }
       ],
-      "rank_projetado": 1
+      "rank_projetado": 1,
+      "presidente": "Marcelinho Calil",
+      "direcao_bateria": "Mestre Ciça",
+      "casal_mspb": "Phelipe Lemos e Marcella Alves",
+      "rainha_bateria": "Bellinha Delfim",
+      "direcao_carnaval": "Alex Fab"
     },
     {
       "id": "beija-flor-de-nilopolis-2027",
@@ -1889,7 +1894,7 @@
       "compositores": "Marquinhos Beija-Flor, Claudio Russo, Chacal do Sax, Rômulo Massacesi, Júlio Alves e Léo Freire",
       "num_compositores": 6,
       "carnavalesco": "João Vitor Araújo",
-      "interprete": "Jessica Martin e Nino do Milênio",
+      "interprete": "Jéssica Martin e Nino do Milênio",
       "dia_desfile": "Domingo",
       "ordem_desfile": 2,
       "sinopse_overlap": 47.9,
@@ -2115,7 +2120,11 @@
           "impact": -0.53
         }
       ],
-      "rank_projetado": 2
+      "rank_projetado": 2,
+      "presidente": "Almir Reis",
+      "direcao_bateria": "Mestres Rodney e Plínio",
+      "casal_mspb": "Claudinho e Selminha Sorriso",
+      "rainha_bateria": "Lorena Raissa"
     },
     {
       "id": "imperatriz-leopoldinense-2027",
@@ -2354,7 +2363,10 @@
           "impact": -0.42
         }
       ],
-      "rank_projetado": 3
+      "rank_projetado": 3,
+      "presidente": "Cátia Drumond",
+      "direcao_bateria": "Mestre Lolo",
+      "casal_mspb": "Matheus Miranda e Bruna Santos"
     },
     {
       "id": "academicos-do-grande-rio-2027",
@@ -2594,7 +2606,10 @@
           "impact": 0.38
         }
       ],
-      "rank_projetado": 4
+      "rank_projetado": 4,
+      "presidente": "Milton Abreu do Nascimento (Perácio)",
+      "direcao_bateria": "Mestre Fafá",
+      "casal_mspb": "Daniel Werneck e Taciana Couto"
     },
     {
       "id": "academicos-do-salgueiro-2027",
@@ -2834,7 +2849,11 @@
           "impact": -0.42
         }
       ],
-      "rank_projetado": 5
+      "rank_projetado": 5,
+      "presidente": "André Vaz",
+      "direcao_bateria": "Mestres Guilherme e Gustavo",
+      "casal_mspb": "Sidcley Santos e Laryssa Victoria",
+      "rainha_bateria": "Viviane Araújo"
     },
     {
       "id": "estacao-primeira-de-mangueira-2027",
@@ -3074,7 +3093,11 @@
           "impact": -0.42
         }
       ],
-      "rank_projetado": 6
+      "rank_projetado": 6,
+      "presidente": "Guanayra Firmino",
+      "direcao_bateria": "Taranta Neto e Rodrigo Explosão",
+      "casal_mspb": "Matheus Olivério e Cintya Santos",
+      "rainha_bateria": "Evelyn Bastos"
     },
     {
       "id": "unidos-de-vila-isabel-2027",
@@ -3313,7 +3336,10 @@
           "impact": -0.6
         }
       ],
-      "rank_projetado": 7
+      "rank_projetado": 7,
+      "presidente": "Luiz Guimarães",
+      "direcao_bateria": "Mestre Macaco Branco",
+      "casal_mspb": "Marcinho Siqueira e Cristiane Caldas"
     },
     {
       "id": "unidos-da-tijuca-2027",
@@ -3548,7 +3574,10 @@
           "impact": -0.42
         }
       ],
-      "rank_projetado": 8
+      "rank_projetado": 8,
+      "presidente": "Fernando Horta",
+      "direcao_bateria": "Mestre Casagrande",
+      "rainha_bateria": "Mileide Mihaile"
     },
     {
       "id": "portela-2027",
@@ -3787,7 +3816,11 @@
           "impact": -0.58
         }
       ],
-      "rank_projetado": 9
+      "rank_projetado": 9,
+      "presidente": "Junior Escafura",
+      "direcao_bateria": "Mestre Vitinho",
+      "casal_mspb": "Marlon Lamar e Squel Jorgea",
+      "rainha_bateria": "Bianca Monteiro"
     },
     {
       "id": "paraiso-do-tuiuti-2027",
@@ -4026,7 +4059,11 @@
           "impact": -0.42
         }
       ],
-      "rank_projetado": 10
+      "rank_projetado": 10,
+      "presidente": "Renato Thor",
+      "direcao_bateria": "Mestre Marcão",
+      "casal_mspb": "Vinícius Antunes e Rebeca Tito",
+      "rainha_bateria": "Mayara Lima"
     },
     {
       "id": "mocidade-independente-de-padre-miguel-2027",
@@ -4265,7 +4302,9 @@
           "impact": -0.42
         }
       ],
-      "rank_projetado": 11
+      "rank_projetado": 11,
+      "presidente": "Flávio Santos",
+      "casal_mspb": "Diogo Jesus e Rafaela Theodoro"
     },
     {
       "id": "uniao-de-marica-2027",
@@ -4504,7 +4543,11 @@
           "impact": -1.6
         }
       ],
-      "rank_projetado": 12
+      "rank_projetado": 12,
+      "presidente": "Matheus Santos",
+      "direcao_bateria": "Mestre Paulinho Steves",
+      "casal_mspb": "Julinho Nascimento e Rute Alves",
+      "rainha_bateria": "Andressa Marinho"
     }
   ],
   "plackett_luce": {

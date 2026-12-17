@@ -1,0 +1,25 @@
+{
+  "description": "Mapa de normalização canônica de nomes de pessoas (presidentes, carnavalescos, intérpretes, mestres e casais).",
+  "aliases": {
+    "Marcelo Caliu Petrus Filho": "Marcelinho Calil",
+    "Marcelo Calil Petrus Filho": "Marcelinho Calil",
+    "Marcelo Calil": "Marcelinho Calil",
+    "José Fernando Horta de Sousa Vieira": "Fernando Horta",
+    "José Fernando Horta": "Fernando Horta",
+    "André Vaz da Silva": "André Vaz",
+    "Flávio da Silva Santos": "Flávio Santos",
+    "Renato Ribeiro Marins (Thor)": "Renato Thor",
+    "Renato Ribeiro Marins": "Renato Thor",
+    "Fabrício Machado (Fafá)": "Mestre Fafá",
+    "Fabrício Machado": "Mestre Fafá",
+    "Joãozinho Trinta": "Joãosinho Trinta",
+    "Luiz Antônio Feliciano Marcondes": "Neguinho da Beija-Flor",
+    "Jessica Martin": "Jéssica Martin",
+    "Marquinhos Art'Samba": "Marquinho Art Samba",
+    "Marquinho Art'Samba": "Marquinho Art Samba",
+    "Marquinhos Art Samba": "Marquinho Art Samba",
+    "Lucas Millato": "Lucas Milato",
+    "Cátia Drummond": "Cátia Drumond",
+    "Fábio Pavão (Interino)": "Fábio Pavão"
+  }
+}

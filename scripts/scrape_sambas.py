@@ -296,11 +296,9 @@ def is_valid_lyric(lyric: str) -> bool:
 
 
 def normalize_grupo(raw_text: str, fallback_group: str = "") -> str:
-    src = strip_accents(f"{raw_text} {fallback_group}").lower()
-    if any(k in src for k in ["grupo especial", "liesa", "1º grupo", "1o grupo", "grupo 1", "supercampeonato", "desfile principal", "grupo a (1"]):
-        # Cuidado: "Grupo A (atual Série Ouro)" após 1995 é acesso, antes de 1995 Grupo 1A era principal
-        if "grupo especial" in src or "liesa" in src:
-            return "Grupo Especial"
+    src = strip_accents(raw_text or "").lower()
+    if any(k in src for k in ["grupo especial", "liesa"]):
+        return "Grupo Especial"
     if any(k in src for k in ["serie ouro", "grupo de acesso a", "serie a", "grupo a", "acesso a", "2º grupo", "2o grupo", "grupo 2"]):
         return "Série Ouro / Acesso"
     if any(k in src for k in ["serie prata", "grupo b", "acesso b", "serie b", "grupo c", "grupo d"]):
@@ -309,7 +307,7 @@ def normalize_grupo(raw_text: str, fallback_group: str = "") -> str:
         return "Série Bronze"
     if any(k in src for k in ["avaliacao", "grupo f", "inativas", "extintas", "intendente"]):
         return "Grupo de Avaliação / Outros"
-    if "grupo 1" in src or "1a" in src or "primeiro grupo" in src:
+    if any(k in src for k in ["1º grupo", "1o grupo", "grupo 1", "supercampeonato", "desfile principal", "1a", "primeiro grupo"]):
         return "Grupo Especial"
     if fallback_group in ("Grupo Especial", "Série Ouro / Acesso", "Série Prata", "Série Bronze"):
         return fallback_group
