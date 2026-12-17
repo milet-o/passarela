@@ -1,58 +1,35 @@
-const BLOB_API = "https://blob.vercel-storage.com";
+const { put, get } = require("@vercel/blob");
+
 const BLOB_PATH = "passarela-reports.json";
 const MAX_REPORTS = 500;
 
-function getToken() {
-  return process.env.BLOB_READ_WRITE_TOKEN || "";
+async function readReports() {
+  try {
+    const result = await get(BLOB_PATH, { access: "private" });
+    if (!result || result.statusCode !== 200 || !result.stream) return [];
+    const raw = await new Response(result.stream).text();
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    if (Array.isArray(parsed)) return parsed;
+    if (parsed && Array.isArray(parsed.reports)) return parsed.reports;
+    return [];
+  } catch (err) {
+    const msg = String(err?.message || err?.name || "");
+    if (msg.includes("BlobNotFound") || msg.includes("404") || msg.includes("not found")) {
+      return [];
+    }
+    throw err;
+  }
 }
 
-async function readReports(token) {
-  const listRes = await fetch(`${BLOB_API}?prefix=${encodeURIComponent(BLOB_PATH)}&limit=5`, {
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "x-api-version": "7",
-    },
-  });
-  if (!listRes.ok) {
-    throw new Error(`Blob list failed: ${listRes.status}`);
-  }
-  const listData = await listRes.json();
-  const hit = (listData.blobs || []).find((b) => b.pathname === BLOB_PATH) || (listData.blobs || [])[0];
-  if (!hit || !hit.url) return [];
-
-  const fileRes = await fetch(hit.downloadUrl || hit.url, {
-    headers: {
-      Authorization: `Bearer ${token}`,
-    },
-  });
-  if (!fileRes.ok) {
-    if (fileRes.status === 404) return [];
-    throw new Error(`Blob read failed: ${fileRes.status}`);
-  }
-  const parsed = await fileRes.json();
-  if (Array.isArray(parsed)) return parsed;
-  if (parsed && Array.isArray(parsed.reports)) return parsed.reports;
-  return [];
-}
-
-async function writeReports(token, reports) {
+async function writeReports(reports) {
   const trimmed = reports.slice(0, MAX_REPORTS);
-  const putRes = await fetch(`${BLOB_API}/${BLOB_PATH}`, {
-    method: "PUT",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "x-api-version": "12",
-      "x-access": "private",
-      "x-add-random-suffix": "0",
-      "x-allow-overwrite": "1",
-      "content-type": "application/json",
-    },
-    body: JSON.stringify({ reports: trimmed }),
+  await put(BLOB_PATH, JSON.stringify({ reports: trimmed }), {
+    access: "private",
+    allowOverwrite: true,
+    addRandomSuffix: false,
+    contentType: "application/json",
   });
-  if (!putRes.ok) {
-    const txt = await putRes.text().catch(() => "");
-    throw new Error(`Blob write failed: ${putRes.status} ${txt}`);
-  }
   return trimmed;
 }
 
@@ -72,14 +49,13 @@ module.exports = async function handler(req, res) {
   res.setHeader("Content-Type", "application/json; charset=utf-8");
   res.setHeader("Cache-Control", "no-store");
 
-  const token = getToken();
-  if (!token) {
+  if (!process.env.BLOB_READ_WRITE_TOKEN) {
     return res.status(500).json({ error: "BLOB_READ_WRITE_TOKEN não configurado." });
   }
 
   try {
     if (req.method === "GET") {
-      const reports = await readReports(token);
+      const reports = await readReports();
       reports.sort((a, b) => String(b.created_at || "").localeCompare(String(a.created_at || "")));
       return res.status(200).json({ reports });
     }
@@ -107,9 +83,9 @@ module.exports = async function handler(req, res) {
         contact: cleanStr(body.contact, 120),
       };
 
-      const reports = await readReports(token);
+      const reports = await readReports();
       reports.unshift(entry);
-      await writeReports(token, reports);
+      await writeReports(reports);
       return res.status(201).json({ ok: true, report: entry });
     }
 
@@ -119,14 +95,14 @@ module.exports = async function handler(req, res) {
       if (!id || !["aberto", "resolvido", "ignorado"].includes(status)) {
         return res.status(400).json({ error: "Parâmetros inválidos." });
       }
-      const reports = await readReports(token);
+      const reports = await readReports();
       const target = reports.find((r) => r.id === id);
       if (!target) {
         return res.status(404).json({ error: "Registro não encontrado." });
       }
       target.status = status;
       target.updated_at = new Date().toISOString();
-      await writeReports(token, reports);
+      await writeReports(reports);
       return res.status(200).json({ ok: true, report: target });
     }
 
@@ -135,9 +111,9 @@ module.exports = async function handler(req, res) {
       if (!id) {
         return res.status(400).json({ error: "ID obrigatório." });
       }
-      const reports = await readReports(token);
+      const reports = await readReports();
       const next = reports.filter((r) => r.id !== id);
-      await writeReports(token, next);
+      await writeReports(reports);
       return res.status(200).json({ ok: true });
     }
 

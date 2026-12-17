@@ -1,0 +1,7 @@
+{
+  "name": "passarela-dados",
+  "private": true,
+  "dependencies": {
+    "@vercel/blob": "^2.3.0"
+  }
+}
