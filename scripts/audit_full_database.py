@@ -130,6 +130,29 @@ def main() -> int:
     else:
         passes.append("Zero letras duplicadas entre anos distintos da mesma escola")
 
+    # 5b. Verificar duplicidade Mestre X vs X e presença de Moacyr da Silva Pinto / Nome Civil (Apelido)
+    bat_names = set()
+    civil_paren_left = []
+    for s in sambas + fc:
+        b = str(s.get("direcao_bateria") or "").strip()
+        if b:
+            for part in re.split(r"\s*(?:,|e|/)\s*", b, flags=re.I):
+                if part.strip():
+                    bat_names.add(part.strip().lower())
+        for f in STAFF_FIELDS:
+            v = str(s.get(f) or "")
+            if "moacyr da silva pinto" in v.lower():
+                civil_paren_left.append(f"{s.get('id')} [{f}]: {v}")
+    mestre_dups = [nm for nm in bat_names if nm.startswith("mestre ") and nm[7:] in bat_names]
+    if mestre_dups:
+        fails.append(f"Duplicidade 'Mestre X' vs 'X' em bateria: {mestre_dups[:10]}")
+    else:
+        passes.append("Zero duplicidade 'Mestre X' vs 'X' em direcao_bateria")
+    if civil_paren_left:
+        fails.append(f"Nome civil duplicado restante: {civil_paren_left[:5]}")
+    else:
+        passes.append("Zero duplicidade 'Moacyr da Silva Pinto' vs 'Ciça'")
+
     # 6. Gerar relatório
     lines = [
         "# Relatório de Auditoria da Base — Passarela Dados",

@@ -117,23 +117,60 @@ def classify_historical_grupo(raw_div: str, year: int, current_grupo: str) -> st
     return current_grupo
 
 
-def normalize_person_field(raw_val: str, aliases: dict[str, str]) -> str:
+NON_ALIAS_PAREN_WORDS = (
+    "interino", "interina", "comiss", "rj", "sp", "falecido", "falecida",
+    "in memoriam", "exercicio", "exercício", "honra", "coorden", "apoio",
+    "substit", "afastado", "licenciado", "diretor", "mestre", "jr", "filho",
+)
+
+
+def extract_paren_nickname(token: str) -> str:
+    # Ex: "Moacyr da Silva Pinto (Ciça)" -> "Ciça"
+    m = re.match(r"^([^()]{3,}?)\s*\(([^()]{2,40})\)\s*$", token.strip())
+    if not m:
+        return token.strip()
+    prefix = m.group(1).strip()
+    nick = m.group(2).strip()
+    low_pref = strip_accents(prefix).lower()
+    low_nick = strip_accents(nick).lower()
+    if "comissao" in low_pref or "comissao" in low_nick:
+        return token.strip()
+    if any(bad in low_nick for bad in NON_ALIAS_PAREN_WORDS):
+        return prefix
+    if "," in nick:
+        return token.strip()
+    return nick
+
+
+def normalize_person_field(raw_val: str, aliases: dict[str, str], field: str = "") -> str:
     if not raw_val:
         return raw_val
     val = re.sub(r"\s+", " ", html_lib.unescape(str(raw_val))).strip()
     if val in aliases:
         return aliases[val]
-    # Tenta substituir nomes individuais se separados por vírgula ou " e "
+    # Extrai apelido se o campo inteiro estiver no formato "Nome Civil (Apelido)"
+    extracted_whole = extract_paren_nickname(val)
+    if extracted_whole != val:
+        val = extracted_whole
+        if val in aliases:
+            return aliases[val]
+
     parts = re.split(r"(\s*,\s*|\s+e\s+|\s*/\s*)", val)
     changed = False
     out: list[str] = []
     for part in parts:
         p_strip = part.strip()
-        if p_strip in aliases:
-            out.append(aliases[p_strip])
-            changed = True
-        else:
+        if not p_strip or re.fullmatch(r"(?:,|e|/)", p_strip, re.I):
             out.append(part)
+            continue
+        cand = extract_paren_nickname(p_strip)
+        if field == "direcao_bateria":
+            cand = re.sub(r"^Mestres?\s+", "", cand, flags=re.I).strip()
+        if cand in aliases:
+            cand = aliases[cand]
+        if cand != p_strip:
+            changed = True
+        out.append(cand)
     return "".join(out) if changed else val
 
 
@@ -215,7 +252,7 @@ def main() -> int:
         for field in STAFF_FIELDS:
             old_v = s.get(field)
             if old_v:
-                new_v = normalize_person_field(old_v, aliases)
+                new_v = normalize_person_field(old_v, aliases, field)
                 if new_v != old_v:
                     s[field] = new_v
                     stats["aliases_sambas"] += 1
@@ -224,7 +261,7 @@ def main() -> int:
         for field in STAFF_FIELDS:
             old_v = sc.get(field)
             if old_v:
-                new_v = normalize_person_field(old_v, aliases)
+                new_v = normalize_person_field(old_v, aliases, field)
                 if new_v != old_v:
                     sc[field] = new_v
                     stats["aliases_2027"] += 1

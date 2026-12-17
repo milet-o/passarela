@@ -1882,6 +1882,7 @@
 
   window.SAMBAS_PROFILES = {
     renderTab,
+    buildIndex,
     openSchool,
     openPerson,
     openPersonBySlug,
@@ -1890,6 +1891,9 @@
     personKeyToSlug,
     searchEntities,
     getSchoolTheme,
+    renderClubCrestSvg,
+    renderPersonAvatarHtml,
+    getPersonPhoto,
     makeSchoolChip,
     makePersonChip,
     makePersonChipsFromRaw,

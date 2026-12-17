@@ -1,10 +1,10 @@
 # Relatório de Auditoria da Base — Passarela Dados
 
-Gerado em: `2026-12-17T13:53:12+00:00`
+Gerado em: `2026-12-17T14:26:34+00:00`
 
 - **Registros históricos (`sambas.json`):** 2833
 - **Projeção 2027 (`forecast_2027.json`):** 12 escolas
-- **Checks PASS:** 18 | **WARN:** 29 | **FAIL:** 0
+- **Checks PASS:** 20 | **WARN:** 29 | **FAIL:** 0
 
 ## Títulos no Grupo Especial (Auditados)
 
@@ -28,18 +28,18 @@ Gerado em: `2026-12-17T13:53:12+00:00`
 
 | Escola | Presidente | Carnavalesco | Intérprete | Mestre de Bateria |
 |---|---|---|---|---|
-| Unidos do Viradouro | Marcelinho Calil | Tarcísio Zanon | Wander Pires | Mestre Ciça |
-| Beija-Flor de Nilópolis | Almir Reis | João Vitor Araújo | Jéssica Martin e Nino do Milênio | Mestres Rodney e Plínio |
-| Imperatriz Leopoldinense | Cátia Drumond | Leandro Vieira | Pitty de Menezes | Mestre Lolo |
-| Acadêmicos do Grande Rio | Milton Abreu do Nascimento (Perácio) | Antônio Gonzaga | Ito Melodia | Mestre Fafá |
-| Acadêmicos do Salgueiro | André Vaz | Jorge Silveira | Igor Sorriso | Mestres Guilherme e Gustavo |
+| Unidos do Viradouro | Marcelinho Calil | Tarcísio Zanon | Wander Pires | Ciça |
+| Beija-Flor de Nilópolis | Almir Reis | João Vitor Araújo | Jéssica Martin e Nino do Milênio | Rodney e Plínio |
+| Imperatriz Leopoldinense | Cátia Drumond | Leandro Vieira | Pitty de Menezes | Lolo |
+| Acadêmicos do Grande Rio | Milton Perácio | Antônio Gonzaga | Ito Melodia | Fafá |
+| Acadêmicos do Salgueiro | André Vaz | Jorge Silveira | Igor Sorriso | Guilherme e Gustavo |
 | Estação Primeira de Mangueira | Guanayra Firmino | Sidnei França | Dowglas Diniz | Taranta Neto e Rodrigo Explosão |
-| Unidos de Vila Isabel | Luiz Guimarães | Gabriel Haddad e Leonardo Bora | Tinga | Mestre Macaco Branco |
-| Unidos da Tijuca | Fernando Horta | Lucas Milato | Marquinho Art Samba | Mestre Casagrande |
-| Portela | Junior Escafura | Paulo Barros | Bruno Ribas | Mestre Vitinho |
-| Paraíso do Tuiuti | Renato Thor | Renato Lage | Pixulé | Mestre Marcão |
+| Unidos de Vila Isabel | Luiz Guimarães | Gabriel Haddad e Leonardo Bora | Tinga | Macaco Branco |
+| Unidos da Tijuca | Fernando Horta | Lucas Milato | Marquinho Art Samba | Casagrande |
+| Portela | Junior Escafura | Paulo Barros | Bruno Ribas | Vitinho |
+| Paraíso do Tuiuti | Renato Thor | Renato Lage | Pixulé | Marcão |
 | Mocidade Independente de Padre Miguel | Flávio Santos | Jack Vasconcelos | Evandro Malandro | - |
-| União de Maricá | Matheus Santos | Edson Pereira | Zé Paulo Sierra | Mestre Paulinho Steves |
+| União de Maricá | Matheus Santos | Edson Pereira | Zé Paulo Sierra | Paulinho Steves |
 
 ## Alertas (WARN)
 

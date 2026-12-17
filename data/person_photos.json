@@ -209,16 +209,6 @@
     "source_url": "https://pt.wikipedia.org/wiki/Rute_Alves",
     "source_title": "Wikipedia PT: Rute Alves"
   },
-  "mestre cica": {
-    "key": "mestre cica",
-    "slug": "mestre-cica",
-    "name": "Mestre Ciça",
-    "wave": 1,
-    "url": "assets/pessoas/mestre-cica.jpg",
-    "size_kb": 21.5,
-    "source_url": "https://pt.wikipedia.org/wiki/Mestre_Ci%C3%A7a",
-    "source_title": "Wikipedia PT: Mestre Ciça"
-  },
   "jorge silveira": {
     "key": "jorge silveira",
     "slug": "jorge-silveira",
@@ -339,16 +329,6 @@
     "source_url": "https://pt.wikipedia.org/wiki/Maria_Helena_(porta-bandeira)",
     "source_title": "Wikipedia PT: Maria Helena (porta-bandeira)"
   },
-  "julinho": {
-    "key": "julinho",
-    "slug": "julinho",
-    "name": "Julinho",
-    "wave": 2,
-    "url": "assets/pessoas/julinho.jpg",
-    "size_kb": 28.0,
-    "source_url": "https://pt.wikipedia.org/wiki/Julinho_Nascimento",
-    "source_title": "Wikipedia PT: Julinho Nascimento"
-  },
   "farid abrahao david": {
     "key": "farid abrahao david",
     "slug": "farid-abrahao-david",
@@ -448,16 +428,6 @@
     "size_kb": 33.2,
     "source_url": "https://pt.wikipedia.org/wiki/Jamel%C3%A3o_(cantor)",
     "source_title": "Wikipedia PT: Jamelão (cantor)"
-  },
-  "rute": {
-    "key": "rute",
-    "slug": "rute",
-    "name": "Rute",
-    "wave": 2,
-    "url": "assets/pessoas/rute.jpg",
-    "size_kb": 41.2,
-    "source_url": "https://pt.wikipedia.org/wiki/Rute_Alves",
-    "source_title": "Wikipedia PT: Rute Alves"
   },
   "maria augusta": {
     "key": "maria augusta",

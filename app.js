@@ -1106,7 +1106,7 @@
           <div class="btn-row">
             <button type="button" class="btn-link" data-goto="enredos">Explorar Enredos →</button>
             <button type="button" class="btn-link" data-goto="simulator">Simulador 2027 →</button>
-            <button type="button" class="btn-link" data-goto="decades">Ver Décadas →</button>
+            <button type="button" class="btn-link" data-goto="rankings">Explorar Rankings →</button>
           </div>
         </div>
       </section>
@@ -1235,6 +1235,7 @@
       freq: $("sub-freq"),
       ranking: $("sub-ranking"),
       lyrics: $("sub-lyrics"),
+      decades: $("sub-decades"),
     };
     Object.entries(panels).forEach(([k, el]) => {
       if (el) el.classList.toggle("active", k === sub);
@@ -1247,13 +1248,15 @@
       renderRankingTab();
     } else if (sub === "lyrics") {
       renderLyricsTable();
+    } else if (sub === "decades") {
+      renderDecadesAndSchools();
     }
   }
 
   function renderActiveTab() {
     const lexBand = $("lexicalControlsBand");
     if (lexBand) {
-      const showLex = state.activeTab === "palavras" || state.activeTab === "decades";
+      const showLex = state.activeTab === "palavras";
       lexBand.classList.toggle("hidden", !showLex);
     }
 
@@ -1273,8 +1276,10 @@
       if (window.SAMBAS_PROFILES) {
         window.SAMBAS_PROFILES.renderTab();
       }
-    } else if (state.activeTab === "decades") {
-      renderDecadesAndSchools();
+    } else if (state.activeTab === "rankings") {
+      if (window.SAMBAS_RANKINGS) {
+        window.SAMBAS_RANKINGS.renderTab();
+      }
     } else if (state.activeTab === "method") {
       renderMethodStats();
     }
@@ -1848,7 +1853,7 @@
 
   function switchTab(tab, opts = {}) {
     if (!tab) return;
-    if (tab === "freq" || tab === "ranking" || tab === "lyrics") {
+    if (tab === "freq" || tab === "ranking" || tab === "lyrics" || tab === "decades") {
       state.palavrasSub = tab;
       tab = "palavras";
     }

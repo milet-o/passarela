@@ -12,7 +12,7 @@
     enredos: "/enredos",
     profiles: "/perfis",
     palavras: "/palavras",
-    decades: "/decadas",
+    rankings: "/rankings",
     method: "/metodologia",
   };
 
@@ -20,6 +20,7 @@
     freq: "/palavras/frequencia",
     ranking: "/palavras/ranking",
     lyrics: "/palavras/letras",
+    decades: "/palavras/decadas",
   };
 
   const TAB_META = {
@@ -28,8 +29,8 @@
     simulator: { title: "Simulador 2027 · passarela.", desc: "Simule cenários de crítica, ordem de desfile e barracão para o Carnaval de 2027." },
     enredos: { title: "Enredos (1932–2027) · passarela.", desc: "Classificação temática auditada de 2.845 enredos do carnaval carioca com gráficos por década, filtros e CSV." },
     profiles: { title: "Perfis de Escolas & Integrantes · passarela.", desc: "Histórico, notas por quesito, fichas técnicas e elencos de escolas de samba e profissionais do carnaval carioca." },
-    palavras: { title: "Palavras & Letras · passarela.", desc: "Frequência lexical, ranking Bayesiano de palavras pé-quente e acervo completo de letras (1932–2026)." },
-    decades: { title: "Décadas (1930s–2020s) · passarela.", desc: "Evolução vocabular e histórica dos sambas-enredo do Rio de Janeiro década a década." },
+    palavras: { title: "Palavras & Letras · passarela.", desc: "Frequência lexical, ranking Bayesiano de palavras pé-quente, décadas e acervo completo de letras (1932–2026)." },
+    rankings: { title: "Rankings Históricos · passarela.", desc: "Rankings filtráveis de intérpretes, carnavalescos, mestres de bateria, casais e escolas com evolução temporal (1932–2026)." },
     method: { title: "Metodologia · passarela.", desc: "Regras de coleta, classificação temática, suavização Bayesiana e validação do modelo de previsão." },
   };
 
@@ -209,6 +210,19 @@
         setMeta(TAB_META.palavras.title, TAB_META.palavras.desc, rawPath);
         return true;
       }
+      if (rawPath === "/palavras/decadas" || rawPath === "/decadas") {
+        api.switchTab("decades", { skipUrlSync: true });
+        setMeta(TAB_META.palavras.title, TAB_META.palavras.desc, "/palavras/decadas");
+        return true;
+      }
+      if (rawPath === "/rankings") {
+        if (window.SAMBAS_RANKINGS?.applyQueryParams) {
+          window.SAMBAS_RANKINGS.applyQueryParams(params);
+        }
+        api.switchTab("rankings", { skipUrlSync: true });
+        setMeta(TAB_META.rankings.title, TAB_META.rankings.desc, "/rankings");
+        return true;
+      }
 
       // 6. Rotas diretas de abas
       const simpleMap = {
@@ -216,7 +230,6 @@
         "/previsao-2027": "forecast2027",
         "/simulador": "simulator",
         "/perfis": "profiles",
-        "/decadas": "decades",
         "/metodologia": "method",
       };
       if (simpleMap[rawPath]) {
