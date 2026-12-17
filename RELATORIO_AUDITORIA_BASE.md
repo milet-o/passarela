@@ -1,6 +1,6 @@
 # Relatório de Auditoria da Base — Passarela Dados
 
-Gerado em: `2026-12-17T15:47:08+00:00`
+Gerado em: `2026-12-17T16:47:42+00:00`
 
 - **Registros históricos (`sambas.json`):** 2833
 - **Projeção 2027 (`forecast_2027.json`):** 12 escolas

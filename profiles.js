@@ -1163,6 +1163,8 @@
           </nav>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button type="button" class="btn-secondary btn-sm" data-compare-school="${api.escapeHtml(sc.slug)}">Comparar</button>
+          <button type="button" class="btn-secondary btn-sm" data-card-school="${api.escapeHtml(sc.slug)}">Gerar card PNG</button>
           <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="/escola/${encodeURIComponent(sc.slug)}">Copiar link</button>
           <button type="button" class="btn-secondary btn-sm" data-report-error data-report-type="Escola" data-report-title="${api.escapeHtml(sc.name)}" data-report-path="/escola/${encodeURIComponent(sc.slug)}">Reportar erro</button>
           <button type="button" class="btn-secondary btn-sm" data-filter-this-school="${api.escapeHtml(sc.name)}">Aplicar nos filtros globais</button>
@@ -1278,6 +1280,8 @@
           <button type="button" class="btn-secondary" id="btnProfileHome">Catálogo de Escolas &amp; Pessoas</button>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button type="button" class="btn-secondary btn-sm" data-compare-person="${api.escapeHtml(personKeyToSlug(p.key))}">Comparar</button>
+          <button type="button" class="btn-secondary btn-sm" data-card-person="${api.escapeHtml(p.key)}">Gerar card PNG</button>
           <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="/integrante/${encodeURIComponent(personKeyToSlug(p.key))}">Copiar link</button>
           <button type="button" class="btn-secondary btn-sm" data-report-error data-report-type="Integrante" data-report-title="${api.escapeHtml(p.name)}" data-report-path="/integrante/${encodeURIComponent(personKeyToSlug(p.key))}">Reportar erro</button>
         </div>
@@ -1367,6 +1371,8 @@
     if (profState.viewMode === "enredo") {
       const rec = profState.recordsById.get(profState.selectedEnredoId);
       const scObj = rec ? profState.schoolsMap.get(rec.school_slug) : null;
+      const eTheme = scObj?.theme || (rec ? getSchoolTheme(rec.school_slug, rec.school) : null);
+      if (eTheme) window.PASSARELA_THEME?.setSchoolOverride?.(eTheme.primary, eTheme.secondary);
       const topHist = profState.navStack[profState.navStack.length - 1];
       const returnTabLabel = topHist && topHist.returnTab && topHist.returnTab !== "profiles"
         ? (TAB_LABELS[topHist.returnTab] || topHist.returnTab)
@@ -1387,10 +1393,14 @@
         container.innerHTML = '<p class="empty-cell">Módulo de enredos indisponível.</p>';
       }
     } else if (profState.viewMode === "school") {
+      const scObj = profState.schoolsMap.get(profState.selectedSchoolSlug);
+      if (scObj?.theme) window.PASSARELA_THEME?.setSchoolOverride?.(scObj.theme.primary, scObj.theme.secondary);
       container.innerHTML = renderSchoolProfile();
     } else if (profState.viewMode === "person") {
+      window.PASSARELA_THEME?.clearSchoolOverride?.();
       container.innerHTML = renderPersonProfile();
     } else {
+      window.PASSARELA_THEME?.clearSchoolOverride?.();
       container.innerHTML = renderDirectoryView();
     }
     bindContainerControls();
@@ -1746,6 +1756,39 @@
           title: reportBtn.dataset.reportTitle || document.title,
           path: reportBtn.dataset.reportPath || window.location.pathname,
         });
+        return;
+      }
+
+      const cmpSc = e.target.closest("[data-compare-school]");
+      if (cmpSc && window.SAMBAS_COMPARE?.openCompare) {
+        const sSlug = cmpSc.dataset.compareSchool;
+        const other = sSlug === "portela" ? "estacao-primeira-de-mangueira" : "portela";
+        window.SAMBAS_COMPARE.openCompare("school", sSlug, other);
+        return;
+      }
+
+      const cmpPp = e.target.closest("[data-compare-person]");
+      if (cmpPp && window.SAMBAS_COMPARE?.openCompare) {
+        const pSlug = cmpPp.dataset.comparePerson;
+        const other = pSlug === "neguinho-da-beija-flor" ? "wander-pires" : "neguinho-da-beija-flor";
+        window.SAMBAS_COMPARE.openCompare("person", pSlug, other);
+        return;
+      }
+
+      const cardSc = e.target.closest("[data-card-school]");
+      if (cardSc && window.SAMBAS_SHARECARD?.downloadSchoolCard) {
+        const scObj = profState.schoolsMap.get(cardSc.dataset.cardSchool);
+        if (scObj) window.SAMBAS_SHARECARD.downloadSchoolCard(scObj);
+        return;
+      }
+
+      const cardPp = e.target.closest("[data-card-person]");
+      if (cardPp && window.SAMBAS_SHARECARD?.downloadPersonCard) {
+        const pObj = profState.peopleMap.get(cardPp.dataset.cardPerson);
+        if (pObj) {
+          const th = getSchoolTheme(pObj.currentSchoolSlug, pObj.currentSchoolName);
+          window.SAMBAS_SHARECARD.downloadPersonCard(pObj, th);
+        }
         return;
       }
 

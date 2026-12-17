@@ -807,6 +807,7 @@
             <span id="rkSummaryLine" class="pct-sub" style="margin-left:0;"></span>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="btnRkCard" class="btn-secondary btn-sm">Gerar card PNG</button>
             <button type="button" id="btnRkCopyLink" class="btn-secondary btn-sm btn-copy-link" data-copy-link="">Copiar link do ranking</button>
           </div>
         </div>
@@ -899,6 +900,14 @@
       rkState.query = e.target.value;
       clearTimeout(qTimer);
       qTimer = setTimeout(() => updateDynamic(container), 110);
+    });
+    container.querySelector("#btnRkCard")?.addEventListener("click", () => {
+      if (window.SAMBAS_SHARECARD?.downloadRankingCard) {
+        const res = computeRankings();
+        const modeDef = getActiveModeDef();
+        const sub = `${rkState.yearMin}–${rkState.yearMax} · ${rkState.grupo || "Todas as divisões"}`;
+        window.SAMBAS_SHARECARD.downloadRankingCard(`Top 5 · ${modeDef.label}`, sub, res.rows);
+      }
     });
 
     if (boundEvents) return;

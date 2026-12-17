@@ -696,12 +696,12 @@ a:hover {
 
 /* ---------------- EDITORIAL INÍCIO (FRONT PAGE) ---------------- */
 .front-mast {
-  padding: 20px 0 22px;
+  padding: 12px 0 16px;
   border-bottom: 2px solid var(--ink);
-  margin-bottom: 24px;
+  margin-bottom: 18px;
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(280px, 1fr);
-  gap: 20px 32px;
+  gap: 16px 28px;
   align-items: end;
 }
 
@@ -7038,4 +7038,288 @@ body[data-active-tab="inicio"] .home-pavilhao-card {
 .footer-mosaic-flag:hover {
   transform: translateY(-2px) scale(1.12);
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------------- RÁDIO PASSARELA (PLAYER PERSISTENTE) ---------------- */
+.radio-player-bar {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 9500;
+  width: min(740px, calc(100vw - 24px));
+  background: #141414;
+  color: #faf7f2;
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.34);
+  padding: 9px 14px;
+}
+
+.radio-player-bar.hidden {
+  display: none;
+}
+
+.radio-player-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.radio-player-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1 1 220px;
+}
+
+.radio-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.radio-title-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+  color: #faf7f2;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.radio-title-btn strong {
+  font-size: 0.86rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.radio-title-btn small {
+  font-size: 0.76rem;
+  color: #d4d4d8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.radio-player-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 240px;
+}
+
+.radio-btn {
+  background: var(--tab-accent, #c8102e);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  width: 32px;
+  height: 32px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.radio-btn-sec {
+  background: #27272a;
+  color: #faf7f2;
+}
+
+.radio-seek {
+  flex: 1;
+  min-width: 80px;
+  accent-color: var(--tab-accent, #c8102e);
+}
+
+.radio-time {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.72rem;
+  color: #d4d4d8;
+  white-space: nowrap;
+}
+
+.radio-close {
+  background: none;
+  border: none;
+  color: #a1a1aa;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.radio-close:hover {
+  color: #fff;
+}
+
+/* ---------------- APURAÇÃO / TEMPORADAS ---------------- */
+.season-quesitos-table .q-max {
+  color: #166534;
+  background: rgba(22, 163, 74, 0.1);
+  font-weight: 700;
+}
+
+.season-quesitos-table .q-low {
+  color: #991b1b;
+  background: rgba(220, 38, 38, 0.08);
+}
+
+/* ---------------- COMPARADOR CARA A CARA ---------------- */
+.cmp-duel-banner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 14px;
+  align-items: stretch;
+}
+
+.cmp-side {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.cmp-side.is-right {
+  text-align: right;
+}
+
+.cmp-side h2 {
+  margin: 0 0 4px;
+  font-family: var(--font-serif, serif);
+  font-size: 1.35rem;
+}
+
+.cmp-side p {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.88rem;
+}
+
+.cmp-h2h-center {
+  background: #141414;
+  color: #faf7f2;
+  border-radius: 10px;
+  padding: 14px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.cmp-h2h-kicker {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #d4d4d8;
+}
+
+.cmp-h2h-score {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-family: var(--font-display, sans-serif);
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: #f2b705;
+  line-height: 1.1;
+  margin-top: 4px;
+}
+
+.cmp-kpi-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.cmp-kpi-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--surface-alt);
+  font-size: 0.9rem;
+}
+
+.cmp-kpi-row strong:last-child {
+  text-align: right;
+}
+
+.cmp-kpi-row span {
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+  text-align: center;
+  padding: 0 10px;
+}
+
+.cmp-kpi-row strong.is-winner {
+  color: #166534;
+}
+
+.cmp-quesitos-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.cmp-q-row {
+  display: grid;
+  grid-template-columns: 44px 1fr 84px 1fr 44px;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+}
+
+.cmp-q-val {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+.cmp-q-label {
+  text-align: center;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.cmp-q-track-left,
+.cmp-q-track-right {
+  height: 10px;
+  background: var(--surface-alt);
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+}
+
+.cmp-q-track-left {
+  justify-content: flex-end;
+}
+
+.cmp-q-track-left div,
+.cmp-q-track-right div {
+  height: 100%;
+  border-radius: 4px;
+}
+
+@media (max-width: 760px) {
+  .cmp-duel-banner {
+    grid-template-columns: 1fr;
+  }
+  .cmp-side.is-right {
+    text-align: left;
+  }
 }

@@ -105,6 +105,13 @@ module.exports = async function handler(req, res) {
     const displayName = fc?.school || titleCaseSlug(slug);
     title = `${displayName} · Perfil & Histórico · passarela.`;
     desc = `Títulos, notas por quesito, enredos, elenco histórico e projeção 2027 de ${displayName}.`;
+  } else if (cleanPath.startsWith("/ano/") || cleanPath.startsWith("/carnaval/")) {
+    const yr = cleanPath.split("/").pop();
+    title = `Carnaval ${yr} · Apuração & Enredos · passarela.`;
+    desc = `Classificação oficial, notas por quesito, enredos e fichas técnicas do Carnaval Carioca de ${yr}.`;
+  } else if (cleanPath.startsWith("/comparar")) {
+    title = "Comparador Cara a Cara · passarela.";
+    desc = "Compare escolas de samba e integrantes lado a lado com confronto direto, títulos e médias por quesito.";
   } else if (cleanPath.startsWith("/enredo/")) {
     const slug = cleanPath.slice("/enredo/".length);
     const m = slug.match(/^(.+?)-(\d{4})(?:-(.+))?$/);

@@ -1081,7 +1081,8 @@
           <div class="front-actions">
             <button type="button" class="btn-primary" data-goto="forecast2027">Ver Previsão Completa →</button>
             <button type="button" class="btn-secondary" data-open-enredo="${escapeHtml(leader.id)}">Ver Enredo</button>
-            <button type="button" class="btn-secondary" data-goto="simulator">Simular Cenários</button>
+            <button type="button" class="btn-secondary" id="btnFrontRandomEnredo">Desfile aleatório</button>
+            <button type="button" class="btn-secondary" id="btnFrontPlayRandom">▶ Samba campeão</button>
           </div>
         </article>
 
@@ -1153,6 +1154,8 @@
             <button type="button" class="btn-link" data-goto="enredos">Explorar Enredos →</button>
             <button type="button" class="btn-link" data-goto="simulator">Simulador 2027 →</button>
             <button type="button" class="btn-link" data-goto="rankings">Explorar Rankings →</button>
+            <button type="button" class="btn-link" data-goto="compare">Cara a Cara →</button>
+            <button type="button" class="btn-link" data-open-season="2026">Apuração 2026 →</button>
           </div>
         </div>
       </section>
@@ -1160,6 +1163,12 @@
 
     container.querySelectorAll("[data-goto]").forEach((btn) => {
       btn.addEventListener("click", () => switchTab(btn.dataset.goto));
+    });
+    container.querySelector("#btnFrontRandomEnredo")?.addEventListener("click", () => {
+      openRandomEnredo();
+    });
+    container.querySelector("#btnFrontPlayRandom")?.addEventListener("click", () => {
+      window.PASSARELA_PLAYER?.playRandomChampion?.();
     });
 
     const inp = $("inicioSearch");
@@ -1325,6 +1334,14 @@
     } else if (state.activeTab === "rankings") {
       if (window.SAMBAS_RANKINGS) {
         window.SAMBAS_RANKINGS.renderTab();
+      }
+    } else if (state.activeTab === "season") {
+      if (window.SAMBAS_SEASON) {
+        window.SAMBAS_SEASON.renderTab();
+      }
+    } else if (state.activeTab === "compare") {
+      if (window.SAMBAS_COMPARE) {
+        window.SAMBAS_COMPARE.renderTab();
       }
     } else if (state.activeTab === "bugs") {
       if (window.SAMBAS_BUGS) {
@@ -2193,9 +2210,20 @@
     });
   }
 
+  function openRandomEnredo() {
+    const pool = state.sambas.filter((s) => s.id && s.enredo && String(s.enredo).trim().length > 2);
+    if (!pool.length) return;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    if (pick && window.SAMBAS_PROFILES?.openEnredo) {
+      window.SAMBAS_PROFILES.openEnredo(pick.id);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }
+
   window.SAMBAS_APP = {
     getState: () => state,
     openWordDrawer,
+    openRandomEnredo,
     tokenizeText,
     normalizeWordKey,
     removeDiacritics,

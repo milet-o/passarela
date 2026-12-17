@@ -13,6 +13,8 @@
     profiles: "/perfis",
     palavras: "/palavras",
     rankings: "/rankings",
+    season: "/ano/2026",
+    compare: "/comparar",
     method: "/metodologia",
   };
 
@@ -31,6 +33,8 @@
     profiles: { title: "Perfis de Escolas & Integrantes · passarela.", desc: "Histórico, notas por quesito, fichas técnicas e elencos de escolas de samba e profissionais do carnaval carioca." },
     palavras: { title: "Palavras & Letras · passarela.", desc: "Frequência lexical, ranking Bayesiano de palavras pé-quente, décadas e acervo completo de letras (1932–2026)." },
     rankings: { title: "Rankings Históricos · passarela.", desc: "Rankings filtráveis de intérpretes, carnavalescos, mestres de bateria, casais e escolas com evolução temporal (1932–2026)." },
+    season: { title: "Apuração & Temporadas · passarela.", desc: "Classificação oficial, notas por quesito e enredos ano a ano do Carnaval Carioca." },
+    compare: { title: "Comparador Cara a Cara · passarela.", desc: "Compare escolas de samba e integrantes lado a lado com confronto direto e quesitos." },
     method: { title: "Metodologia · passarela.", desc: "Regras de coleta, classificação temática, suavização Bayesiana e validação do modelo de previsão." },
   };
 
@@ -189,6 +193,28 @@
         if (tem?.applyQueryParams) tem.applyQueryParams(params);
         api.switchTab("enredos", { skipUrlSync: true });
         setMeta(TAB_META.enredos.title, TAB_META.enredos.desc, "/enredos");
+        return true;
+      }
+
+      // 4b. /ano/<YYYY> ou /carnaval/<YYYY>
+      const mSeason = rawPath.match(/^\/(?:ano|carnaval)\/(\d{4})$/i);
+      if (mSeason && window.SAMBAS_SEASON?.openSeason) {
+        window.SAMBAS_SEASON.openSeason(Number(mSeason[1]), params.get("grupo") || "", { skipUrlSync: true });
+        return true;
+      }
+
+      // 4c. /comparar[/<mode>/<a-vs-b>]
+      const mCmp = rawPath.match(/^\/comparar(?:\/(school|escola|person|pessoa)\/([^/]+))?$/i);
+      if (mCmp && window.SAMBAS_COMPARE?.openCompare) {
+        const rawM = (mCmp[1] || "school").toLowerCase();
+        const mode = (rawM === "person" || rawM === "pessoa") ? "person" : "school";
+        let a = "", b = "";
+        if (mCmp[2] && mCmp[2].includes("-vs-")) {
+          const parts = mCmp[2].split("-vs-");
+          a = decodeURIComponent(parts[0] || "");
+          b = decodeURIComponent(parts.slice(1).join("-vs-") || "");
+        }
+        window.SAMBAS_COMPARE.openCompare(mode, a, b, { skipUrlSync: true });
         return true;
       }
 

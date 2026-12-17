@@ -1338,10 +1338,11 @@
             <span class="enredo-crumb-sep" aria-hidden="true">/</span>
             <button type="button" class="enredo-crumb-link" data-open-school="${api.escapeHtml(rec.school_slug)}">${api.escapeHtml(rec.school)}</button>
             <span class="enredo-crumb-sep" aria-hidden="true">/</span>
-            <span class="enredo-crumb-current">Carnaval ${rec.year}</span>
+            <button type="button" class="enredo-crumb-link" data-open-season="${rec.year}">Carnaval ${rec.year}</button>
           </nav>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          ${rec.audio_url ? `<button type="button" class="btn-primary btn-sm" data-play-samba="${api.escapeHtml(rec.id)}">▶ Ouvir samba</button>` : ""}
           <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="${api.escapeHtml(enredoPath)}">Copiar link</button>
           <button type="button" class="btn-secondary btn-sm" data-report-error data-report-type="Enredo" data-report-title="${api.escapeHtml(`${rec.enredo} (${rec.school}, ${rec.year})`)}" data-report-path="${api.escapeHtml(enredoPath)}">Reportar erro</button>
           ${rec.sinopse_url ? `<a class="btn-secondary btn-sm" style="text-decoration:none;" href="${api.escapeHtml(rec.sinopse_url)}" target="_blank" rel="noopener noreferrer">Sinopse Oficial ↗</a>` : ""}

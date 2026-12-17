@@ -1075,6 +1075,7 @@
             <p class="panel-desc">Recorte ativo: <strong id="temActiveFiltersInfo">Overall (1932–2027)</strong> · <span id="temCatalogCount">—</span></p>
           </div>
           <div class="panel-controls">
+            <button type="button" id="btnTemRandomEnredo" class="btn-secondary btn-sm">Desfile aleatório</button>
             <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="">Copiar link do recorte</button>
             <button type="button" id="btnTemResetFilters" class="btn-secondary btn-sm">Limpar filtros</button>
           </div>
@@ -1272,6 +1273,13 @@
         temState.histQuery = e.target.value;
         clearTimeout(hTimer);
         hTimer = setTimeout(() => updateHistoricShowcase(container, data), 100);
+      });
+    }
+
+    const randBtn = container.querySelector("#btnTemRandomEnredo");
+    if (randBtn) {
+      randBtn.addEventListener("click", () => {
+        window.SAMBAS_APP?.openRandomEnredo?.();
       });
     }
 

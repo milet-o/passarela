@@ -858,5 +858,25 @@
     "size_kb": 34.5,
     "source_url": "https://commons.wikimedia.org/wiki/File:Sambanet_2009_27.jpg",
     "source_title": "Wikimedia Commons: File:Sambanet 2009 27.jpg"
+  },
+  "bruna santos": {
+    "key": "bruna santos",
+    "slug": "bruna-santos",
+    "name": "Bruna Santos",
+    "wave": 1,
+    "url": "assets/pessoas/bruna-santos.jpg",
+    "size_kb": 69.5,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bruna_Santos_Mocidade_2023_(53575583014).jpg",
+    "source_title": "Wikimedia Commons: File:Bruna Santos Mocidade 2023 (53575583014).jpg"
+  },
+  "renato thor": {
+    "key": "renato thor",
+    "slug": "renato-thor",
+    "name": "Renato Thor",
+    "wave": 1,
+    "url": "assets/pessoas/renato-thor.jpg",
+    "size_kb": 17.0,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Renato_Thor_no_sorteio_da_LIERJ_para_o_Carnaval_2017.jpg",
+    "source_title": "Wikimedia Commons: File:Renato Thor no sorteio da LIERJ para o Carnaval 2017.jpg"
   }
 }

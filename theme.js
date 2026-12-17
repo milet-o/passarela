@@ -32,6 +32,7 @@
   ];
 
   let dailyIdx = Math.floor(Math.random() * MOSAIC_SCHOOLS.length);
+  let schoolOverride = null; // { c1, c2 } when viewing a specific school or enredo
 
   function buildSunburstSvg(c1, c2, width, height, cx, cy, radius, wedges, centerCircleR) {
     const step = (Math.PI * 2) / wedges;
@@ -64,6 +65,8 @@
 
     if (tab === "inicio") {
       cfg = { c1: dailySchool.c1, c2: dailySchool.c2, ink: "#FFFFFF" };
+    } else if (tab === "profiles" && schoolOverride) {
+      cfg = { c1: schoolOverride.c1, c2: schoolOverride.c2, ink: "#FFFFFF" };
     }
 
     const root = document.documentElement;
@@ -158,4 +161,20 @@
       obs.observe(nav, { attributes: true, subtree: true, attributeFilter: ["class"] });
     }
   });
+
+  window.PASSARELA_THEME = {
+    setSchoolOverride: (c1, c2) => {
+      if (!c1) {
+        schoolOverride = null;
+      } else {
+        schoolOverride = { c1, c2: c2 || "#FFFFFF" };
+      }
+      applyThemeForTab(getActiveTab());
+    },
+    clearSchoolOverride: () => {
+      if (!schoolOverride) return;
+      schoolOverride = null;
+      applyThemeForTab(getActiveTab());
+    },
+  };
 })();

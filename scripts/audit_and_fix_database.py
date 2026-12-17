@@ -422,9 +422,17 @@ def main() -> int:
     letras_map = {str(s["id"]): s["letra"] for s in sambas if s.get("id") and s.get("letra")}
     SAMBAS_LETRAS_JSON.write_text(json.dumps(letras_map, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
+    unused_frontend_keys = {
+        "campos", "componentes", "defendendo_titulo", "enredo_word_count",
+        "escola_media_hist", "has_sinopse", "is_reedicao", "num_alas",
+        "num_compositores", "ritmistas", "sinopse_words", "subiu_grupo", "letra",
+    }
     sambas_slim = {
         **sambas_payload,
-        "sambas": [{**s, "letra": ""} for s in sambas],
+        "sambas": [
+            {k: v for k, v in s.items() if k not in unused_frontend_keys and v is not None and v != ""}
+            for s in sambas
+        ],
     }
     SAMBAS_JS.write_text(
         f"window.SAMBAS_DB = {json.dumps(sambas_slim, ensure_ascii=False, separators=(',', ':'))};\n",
