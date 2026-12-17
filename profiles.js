@@ -516,7 +516,7 @@
     for (const sc of schoolsMap.values()) {
       sc.records.sort((a, b) => b.year - a.year);
       sc.avgScore = sc.scoreCount ? sc.scoreSum / sc.scoreCount : null;
-      sc.recentForm = sc.records.filter((r) => r.is2027 || r.posicao != null).slice(0, 6);
+      sc.recentForm = sc.records.filter((r) => !r.is2027 && r.posicao != null).slice(0, 6);
       sc.quesitosFm = computeQuesitosFm(sc.records.filter((r) => !r.is2027));
       for (const rDef of ROLE_DEFS) {
         const list = sc.roleRecords.get(rDef.key);
@@ -609,13 +609,12 @@
   }
 
   function renderFormPills(records) {
-    if (!records || !records.length) return '<span class="pct-sub">Sem forma recente</span>';
-    return `<div class="fm-form-strip">${records.map((r) => {
+    const valid = (records || []).filter((r) => !r.is2027 && r.posicao != null);
+    if (!valid.length) return '<span class="pct-sub">Sem forma recente</span>';
+    return `<div class="fm-form-strip">${valid.map((r) => {
       const cls = formPillClass(r);
-      const lbl = r.is2027 ? "27?" : `${r.posicao}º`;
-      const title = r.is2027
-        ? `2027 (Projeção #${r.rank_projetado}): ${r.enredo}`
-        : `${r.year} · ${r.school}: ${r.posicao}º (${r.grupo})`;
+      const lbl = `${r.posicao}º`;
+      const title = `${r.year} · ${r.school}: ${r.posicao}º (${r.grupo})`;
       return `<span class="fm-form-pill ${cls}" title="${getApi().escapeHtml(title)}"><em>${String(r.year).slice(-2)}</em><strong>${lbl}</strong></span>`;
     }).join("")}</div>`;
   }
@@ -1256,7 +1255,7 @@
               <div class="fm-hero-sub">
                 <span>Clube atual/recente:</span>
                 ${makeSchoolChip(p.currentSchoolSlug, `${p.currentSchoolName} (${p.latestYear})`)}
-                ${renderFormPills(p.records.slice(0, 6).map((x) => x.rec))}
+                ${renderFormPills(p.records.filter((x) => !x.rec.is2027 && x.rec.posicao != null).slice(0, 6).map((x) => x.rec))}
               </div>
             </div>
           </div>
