@@ -184,7 +184,10 @@
 
     const rankedTotal = db.meta.ranked_sambas || state.sambas.filter((x) => x.rank_score != null).length;
     state.uniqueSchoolsCount = new Set(state.sambas.map((s) => s.school_slug || s.school)).size || db.meta.total_schools;
-    $("metaCorpusPill").textContent = `${formatNum(db.meta.total_sambas)} sambas (${formatNum(rankedTotal)} ranqueados) · ${formatNum(state.uniqueSchoolsCount)} escolas`;
+    const corpusPill = $("metaCorpusPill");
+    if (corpusPill) {
+      corpusPill.textContent = `${formatNum(db.meta.total_sambas)} sambas (${formatNum(rankedTotal)} ranqueados) · ${formatNum(state.uniqueSchoolsCount)} escolas`;
+    }
 
     populateSelects();
     $("stopwordsEditor").value = Array.from(state.stopwords).sort((a, b) => a.localeCompare(b, "pt-BR")).join(", ");
