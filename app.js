@@ -60,7 +60,6 @@
     year: "",
     grupo: "",
     resultado: "",
-    source: "",
     useStopwords: true,
     stripMarkers: true,
     stripAccents: false,
@@ -77,7 +76,6 @@
     rankTopLimit: 25,
     rankHotSearch: "",
     rankColdSearch: "",
-    rankSchoolsSearch: "",
     rankingEligible: [],
     rankingSummary: null,
     activeTab: "inicio",
@@ -89,7 +87,6 @@
     leastSearch: "",
     leastPage: 1,
     leastPageSize: 50,
-    schoolsRankSearch: "",
     lyricsSearch: "",
     lyricsSort: "year_desc",
     lyricsPage: 1,
@@ -100,6 +97,7 @@
     drawerLimit: 30,
     lyricsLoaded: false,
     lyricsPromise: null,
+    lyricsMap: null,
   };
 
   const $ = (id) => document.getElementById(id);
@@ -192,7 +190,6 @@
     }
 
     populateSelects();
-    $("stopwordsEditor").value = Array.from(state.stopwords).sort((a, b) => a.localeCompare(b, "pt-BR")).join(", ");
     return true;
   }
 
@@ -255,6 +252,7 @@
       })
       .then((map) => {
         if (map && typeof map === "object") {
+          state.lyricsMap = map;
           for (const s of state.sambas) {
             if (!s.letra && s.id && map[s.id]) {
               s.letra = map[s.id];
@@ -321,11 +319,10 @@
       if (yrFilter !== null && s.year !== yrFilter) return false;
       if (state.grupo && s.grupo !== state.grupo) return false;
       if (!matchesResultadoFilter(s, state.resultado)) return false;
-      if (state.source && s.source !== state.source) return false;
       return true;
     });
 
-    const isOverall = !state.school && !state.decade && !state.year && !state.grupo && !state.resultado && !state.source;
+    const isOverall = !state.school && !state.decade && !state.year && !state.grupo && !state.resultado;
     $("btnOverall").classList.toggle("active", isOverall);
 
     const resLabels = {
@@ -342,7 +339,6 @@
     if (state.year) parts.push(`Ano ${state.year}`);
     if (state.grupo) parts.push(state.grupo);
     if (state.resultado) parts.push(resLabels[state.resultado] || state.resultado);
-    if (state.source) parts.push(state.source);
     $("activeSliceBadge").innerHTML = isOverall
       ? "Recorte ativo: <strong>Overall (1932–2026)</strong>"
       : `Recorte ativo: <strong>${escapeHtml(parts.join(" · "))}</strong>`;
@@ -572,7 +568,7 @@
       return;
     }
     if (state.useStopwords && getActiveStopwordSet().has(key)) {
-      outEl.innerHTML = `<code>${escapeHtml(key)}</code> está na lista de stopwords ativa. Desmarque <em>"Ignorar stopwords"</em> para contá-la.`;
+      outEl.innerHTML = `<code>${escapeHtml(key)}</code> é um termo gramatical comum (artigo/preposição) filtrado automaticamente na análise lexical.`;
       return;
     }
     if (key.length < state.minLen) {
@@ -703,7 +699,6 @@
     renderRankingTables(state.rankingEligible);
     renderRankingScatter(state.rankingEligible);
     renderRankingDna(ranked);
-    renderRankingSchools(ranked);
   }
 
   function renderRankingTables(eligible) {
@@ -924,85 +919,6 @@
       : '<span class="pct-sub">Sem palavras com ≥ 2 títulos no recorte.</span>';
   }
 
-  function renderRankingSchools(ranked) {
-    const tbody = $("rankSchoolsBody");
-    if (!tbody) return;
-    if (!ranked.length) {
-      tbody.innerHTML = '<tr><td colspan="8" class="empty-cell">Sem desfiles ranqueados neste recorte.</td></tr>';
-      return;
-    }
-
-    const bySchool = new Map();
-    for (const s of ranked) {
-      let sc = bySchool.get(s.school);
-      if (!sc) {
-        sc = {
-          school: s.school,
-          slug: s.school_slug || s.school,
-          n: 0,
-          wins: 0,
-          pods: 0,
-          sumPos: 0,
-          sumScore: 0,
-          wordStats: new Map(),
-        };
-        bySchool.set(s.school, sc);
-      }
-      sc.n += 1;
-      if (s.is_campea) sc.wins += 1;
-      if (s.is_podio) sc.pods += 1;
-      sc.sumPos += s.posicao || 0;
-      sc.sumScore += s.rank_score || 0;
-
-      const seen = new Set(tokenizeText(s.letra));
-      for (const w of seen) {
-        let ws = sc.wordStats.get(w);
-        if (!ws) {
-          ws = { word: w, d: 0, sum: 0 };
-          sc.wordStats.set(w, ws);
-        }
-        ws.d += 1;
-        ws.sum += s.rank_score || 0;
-      }
-    }
-
-    const q = removeDiacritics(state.rankSchoolsSearch.trim().toLowerCase());
-    let rows = Array.from(bySchool.values()).sort(
-      (a, b) => b.wins - a.wins || b.sumScore / b.n - a.sumScore / a.n || b.n - a.n
-    );
-    if (q) {
-      rows = rows.filter((x) => removeDiacritics(x.school.toLowerCase()).includes(q));
-    }
-
-    tbody.innerHTML = rows.length
-      ? rows
-          .slice(0, 80)
-          .map((sc, i) => {
-            const avgPos = formatDec(sc.sumPos / sc.n, 1);
-            const avgSc = formatDec(sc.sumScore / sc.n, 1);
-            const schoolBase = sc.sumScore / sc.n;
-            const hotWords = Array.from(sc.wordStats.values())
-              .filter((w) => w.d >= 3 && !isSchoolIdentityWord(w.word))
-              .sort((a, b) => (b.sum + 3 * schoolBase) / (b.d + 3) - (a.sum + 3 * schoolBase) / (a.d + 3));
-            const hotHtml = hotWords.length
-              ? `<button type="button" class="word-btn" data-open-word="${escapeHtml(hotWords[0].word)}">${escapeHtml(hotWords[0].word)} (${hotWords[0].d}× · ${formatDec(hotWords[0].sum / hotWords[0].d, 0)})</button>`
-              : '<span class="pct-sub">—</span>';
-
-            return `<tr>
-              <td class="col-rank">${i + 1}</td>
-              <td><button type="button" class="entity-link" data-open-school="${escapeHtml(sc.slug)}">${escapeHtml(sc.school)}</button></td>
-              <td class="col-num">${formatNum(sc.n)}</td>
-              <td class="col-num"><strong>${sc.wins}</strong></td>
-              <td class="col-num">${sc.pods}</td>
-              <td class="col-num">${avgPos}ª</td>
-              <td class="col-num"><strong>${avgSc}</strong></td>
-              <td>${hotHtml}</td>
-            </tr>`;
-          })
-          .join("")
-      : '<tr><td colspan="8" class="empty-cell">Nenhuma escola encontrada.</td></tr>';
-  }
-
   // ---------------- TAB: INÍCIO (EDITORIAL FRONT PAGE) ----------------
   function renderInicioTab() {
     const container = $("tab-inicio");
@@ -1118,14 +1034,6 @@
           <h1 class="front-headline">O arquivo vivo da Sapucaí em dados, letras e probabilidade.</h1>
           <p class="front-deck">De 1932 a 2027: ${formatNum(meta.total_sambas || state.sambas.length)} sambas-enredo, notas oficiais de jurados, fichas técnicas de barracão e previsões causais por quesito.</p>
         </div>
-        <div class="front-search-box">
-          <label for="inicioSearch" class="front-search-label">Busca rápida no acervo</label>
-          <div class="front-search-input-wrap">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-            <input type="search" id="inicioSearch" class="front-search-input" placeholder="Escola, carnavalesco, intérprete ou palavra…" autocomplete="off">
-          </div>
-          <div id="inicioSearchResults" class="global-search-dropdown hidden"></div>
-        </div>
       </section>
 
       ${leadHtml}
@@ -1133,29 +1041,35 @@
       <section class="front-index-grid" aria-label="Editorias do site">
         <div class="front-index-col">
           <div>
-            <h3>Perfis &amp; Elencos</h3>
-            <p>Escolas em estilo vestiário com DNA de quesitos, comissão técnica atual, passagens de carnavalescos, intérpretes e mestres de bateria.</p>
-          </div>
-          <div><button type="button" class="btn-link" data-goto="profiles">Explorar ${formatNum(state.uniqueSchoolsCount || meta.total_schools || 175)} escolas e profissionais →</button></div>
-        </div>
-        <div class="front-index-col">
-          <div>
-            <h3>Palavras &amp; Vitórias</h3>
-            <p>Ranking Bayesiano anti-viés, termos "pé-quente" vs. "zicados", dispersão estatística, DNA de campeãs e acervo completo de letras.</p>
-          </div>
-          <div><button type="button" class="btn-link" data-goto="palavras">Auditar ${formatNum(state.wordsArr.length)} palavras únicas →</button></div>
-        </div>
-        <div class="front-index-col">
-          <div>
-            <h3>Simulador &amp; Enredos</h3>
-            <p>Teste cenários para 2027, explore a classificação temática de 2.845 enredos (1932–2027) ou navegue pelas décadas (1930s–2020s).</p>
+            <h3>Perfis &amp; Mercado</h3>
+            <p>Escolas em estilo vestiário com DNA de quesitos, linha do tempo de carreira e dança das cadeiras do barracão.</p>
           </div>
           <div class="btn-row">
-            <button type="button" class="btn-link" data-goto="enredos">Explorar Enredos →</button>
-            <button type="button" class="btn-link" data-goto="simulator">Simulador 2027 →</button>
-            <button type="button" class="btn-link" data-goto="rankings">Explorar Rankings →</button>
-            <button type="button" class="btn-link" data-goto="compare">Cara a Cara →</button>
+            <button type="button" class="btn-link" data-goto="profiles">Explorar ${formatNum(state.uniqueSchoolsCount || meta.total_schools || 175)} escolas e profissionais →</button>
+            <button type="button" class="btn-link" data-open-mercado>Mercado de Barracão →</button>
+          </div>
+        </div>
+        <div class="front-index-col">
+          <div>
+            <h3>Apurações, Quesitos &amp; Mitos</h3>
+            <p>Leitura dos envelopes ano a ano, onde se ganha o Carnaval nos 9 quesitos e fact-check estatístico dos dogmas da Sapucaí.</p>
+          </div>
+          <div class="btn-row">
             <button type="button" class="btn-link" data-open-season="2026">Apuração 2026 →</button>
+            <button type="button" class="btn-link" data-open-quesitos>Raio-X dos Quesitos →</button>
+            <button type="button" class="btn-link" data-goto="mitos">Mitos da Sapucaí →</button>
+          </div>
+        </div>
+        <div class="front-index-col">
+          <div>
+            <h3>Simulador, Enredos &amp; Rankings</h3>
+            <p>Teste cenários para 2027, explore a classificação temática de 2.845 enredos, compare no Cara a Cara ou audite letras.</p>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn-link" data-goto="enredos">Enredos →</button>
+            <button type="button" class="btn-link" data-goto="simulator">Simulador 2027 →</button>
+            <button type="button" class="btn-link" data-goto="rankings">Rankings &amp; Cara a Cara →</button>
+            <button type="button" class="btn-link" data-goto="palavras">Palavras &amp; Letras →</button>
           </div>
         </div>
       </section>
@@ -1170,98 +1084,6 @@
     container.querySelector("#btnFrontPlayRandom")?.addEventListener("click", () => {
       window.PASSARELA_PLAYER?.playRandomChampion?.();
     });
-
-    const inp = $("inicioSearch");
-    const drop = $("inicioSearchResults");
-    if (inp && drop) {
-      const renderInicioDrop = (raw) => {
-        const q = raw.trim();
-        if (q.length < 2) {
-          drop.classList.add("hidden");
-          drop.innerHTML = "";
-          return;
-        }
-        const qNorm = removeDiacritics(q.toLowerCase());
-        const profHits = window.SAMBAS_PROFILES?.searchEntities
-          ? window.SAMBAS_PROFILES.searchEntities(q)
-          : { schools: [], people: [] };
-
-        const wordHits = [];
-        const wordKey = normalizeWordKey(q.split(/\s+/)[0] || "");
-        if (wordKey && state.wordMap.has(wordKey)) {
-          wordHits.push(state.wordMap.get(wordKey));
-        }
-        for (const w of state.wordsArr) {
-          if (wordHits.length >= 4) break;
-          if (w.word !== wordKey && removeDiacritics(w.word).startsWith(qNorm)) {
-            wordHits.push(w);
-          }
-        }
-
-        if (!profHits.schools.length && !profHits.people.length && !(profHits.enredos && profHits.enredos.length) && !wordHits.length) {
-          drop.innerHTML = '<div class="gs-empty">Nenhum resultado para esta busca.</div>';
-          drop.classList.remove("hidden");
-          return;
-        }
-
-        let dHtml = "";
-        if (profHits.enredos && profHits.enredos.length) {
-          dHtml += `<div class="gs-group-label">Enredos (${profHits.enredos.length})</div>`;
-          dHtml += profHits.enredos
-            .map((r) => `<button type="button" class="gs-item" data-open-enredo="${escapeHtml(r.id)}">
-              <span class="gs-main"><strong>${escapeHtml(r.enredo)}</strong><small>${escapeHtml(r.school)} · ${r.year}</small></span>
-              <span class="badge badge-grupo">${r.year}</span>
-            </button>`)
-            .join("");
-        }
-        if (profHits.schools.length) {
-          dHtml += `<div class="gs-group-label">Escolas (${profHits.schools.length})</div>`;
-          dHtml += profHits.schools
-            .map((sc) => `<button type="button" class="gs-item" data-open-school="${escapeHtml(sc.slug)}">
-              <span class="school-dot" style="background:${sc.theme.primary};border-color:${sc.theme.secondary};"></span>
-              <span class="gs-main"><strong>${escapeHtml(sc.name)}</strong><small>${sc.titlesGE}× GE · ${sc.minYear}–${sc.maxYear}</small></span>
-              <span class="badge badge-grupo">Perfil</span>
-            </button>`)
-            .join("");
-        }
-        if (profHits.people.length) {
-          dHtml += `<div class="gs-group-label">Integrantes (${profHits.people.length})</div>`;
-          dHtml += profHits.people
-            .map((p) => `<button type="button" class="gs-item" data-open-person="${escapeHtml(p.key)}">
-              <span class="gs-main"><strong>${escapeHtml(p.name)}</strong><small>${escapeHtml(p.roleLabel)} · ${escapeHtml(p.currentSchoolName)} (${p.latestYear})</small></span>
-              <span class="badge badge-role">${p.histCount}×</span>
-            </button>`)
-            .join("");
-        }
-        if (wordHits.length) {
-          dHtml += `<div class="gs-group-label">Palavras nos Sambas (${wordHits.length})</div>`;
-          dHtml += wordHits
-            .map((w) => `<button type="button" class="gs-item" data-open-word="${escapeHtml(w.word)}">
-              <span class="gs-main"><strong>"${escapeHtml(w.word)}"</strong><small>${formatNum(w.count)} ocorrências em ${formatNum(w.docs)} sambas</small></span>
-              <span class="badge badge-sambario">Auditar</span>
-            </button>`)
-            .join("");
-        }
-        drop.innerHTML = dHtml;
-        drop.classList.remove("hidden");
-      };
-
-      inp.addEventListener("input", (e) => renderInicioDrop(e.target.value));
-      inp.addEventListener("focus", (e) => {
-        if (e.target.value.trim().length >= 2) renderInicioDrop(e.target.value);
-      });
-      inp.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") {
-          drop.classList.add("hidden");
-        } else if (e.key === "Enter") {
-          const first = drop.querySelector("button.gs-item");
-          if (first) {
-            e.preventDefault();
-            first.click();
-          }
-        }
-      });
-    }
   }
 
   function renderPalavrasTab() {
@@ -1338,6 +1160,10 @@
     } else if (state.activeTab === "season") {
       if (window.SAMBAS_SEASON) {
         window.SAMBAS_SEASON.renderTab();
+      }
+    } else if (state.activeTab === "mitos") {
+      if (window.SAMBAS_MITOS) {
+        window.SAMBAS_MITOS.renderTab();
       }
     } else if (state.activeTab === "compare") {
       if (window.SAMBAS_COMPARE) {
@@ -1434,31 +1260,6 @@
         })
         .join("");
     }
-
-    const sq = removeDiacritics(state.schoolsRankSearch.trim().toLowerCase());
-    let schools = Array.from(schoolMap.values()).sort((a, b) => b.sambas - a.sambas || a.school.localeCompare(b.school, "pt-BR"));
-    if (sq) {
-      schools = schools.filter((x) => removeDiacritics(x.school.toLowerCase()).includes(sq));
-    }
-    const scBody = $("schoolsRankBody");
-    if (!schools.length) {
-      scBody.innerHTML = '<tr><td colspan="6" class="empty-cell">Nenhuma escola encontrada.</td></tr>';
-    } else {
-      scBody.innerHTML = schools
-        .map((sc, i) => {
-          const avg = sc.sambas ? Math.round(sc.totalWords / sc.sambas) : 0;
-          const span = sc.minYear === sc.maxYear ? String(sc.minYear) : `${sc.minYear}–${sc.maxYear}`;
-          return `<tr class="clickable-row" data-open-school="${escapeHtml(sc.slug)}">
-            <td class="col-rank">${i + 1}</td>
-            <td><button type="button" class="entity-link" data-open-school="${escapeHtml(sc.slug)}">${escapeHtml(sc.school)}</button></td>
-            <td class="col-num">${formatNum(sc.sambas)}</td>
-            <td style="font-variant-numeric:tabular-nums">${span}</td>
-            <td class="col-num">${formatNum(sc.totalWords)}</td>
-            <td class="col-num">${formatNum(avg)}</td>
-          </tr>`;
-        })
-        .join("");
-    }
   }
 
   // ---------------- TAB: ACERVO DE LETRAS ----------------
@@ -1506,7 +1307,7 @@
 
     const total = list.length;
     if (!total) {
-      tbody.innerHTML = '<tr><td colspan="7" class="empty-cell">Nenhum samba encontrado para esta busca.</td></tr>';
+      tbody.innerHTML = '<tr><td colspan="6" class="empty-cell">Nenhum samba encontrado para esta busca.</td></tr>';
       pag.innerHTML = "";
       return;
     }
@@ -1518,7 +1319,6 @@
 
     const htmlRows = [];
     for (const s of slice) {
-      const srcClass = s.source === "Sambario" ? "badge-sambario" : "badge-galeria";
       const isExpanded = state.expandedSambaId === s.id;
       htmlRows.push(`<tr class="samba-row" data-samba-id="${escapeHtml(s.id)}">
         <td class="col-num"><strong>${s.year}</strong></td>
@@ -1527,7 +1327,6 @@
         <td><span class="badge badge-grupo">${escapeHtml(s.grupo)}</span></td>
         <td>${formatPosBadge(s)}</td>
         <td class="col-num">${formatNum(s.word_count)}</td>
-        <td><span class="badge ${srcClass}">${escapeHtml(s.source)}</span></td>
       </tr>`);
 
       if (isExpanded) {
@@ -1587,7 +1386,7 @@
           : "";
 
         htmlRows.push(`<tr class="lyric-detail-row">
-          <td colspan="7">
+          <td colspan="6">
             <div class="lyric-meta-header">
               <span>${compText}${intText}${resText}</span>
               <span><a href="${escapeHtml(s.source_url)}" target="_blank" rel="noopener noreferrer">Verificar letra (${escapeHtml(s.source)})</a>${resLink}${notasLink}${altLink}</span>
@@ -1924,12 +1723,10 @@
       state.year = "";
       state.grupo = "";
       state.resultado = "";
-      state.source = "";
       $("filterSchool").value = "";
       $("filterDecade").value = "";
       $("filterGrupo").value = "";
       $("filterResultado").value = "";
-      $("filterSource").value = "";
       refreshYearSelect();
       applyFiltersAndRecompute();
     });
@@ -1962,47 +1759,10 @@
       applyFiltersAndRecompute();
     });
 
-    $("filterSource").addEventListener("change", (e) => {
-      state.source = e.target.value;
-      applyFiltersAndRecompute();
-    });
-
-    $("optStopwords").addEventListener("change", (e) => {
-      state.useStopwords = e.target.checked;
-      if (!state.useStopwords && state.minLen === 2) {
-        state.minLen = 1;
-        $("optMinLen").value = "1";
-      } else if (state.useStopwords && state.minLen === 1) {
-        state.minLen = 2;
-        $("optMinLen").value = "2";
-      }
-      applyFiltersAndRecompute();
-    });
-
-    $("optMarkers").addEventListener("change", (e) => {
-      state.stripMarkers = e.target.checked;
-      applyFiltersAndRecompute();
-    });
-
-    $("optStripAccents").addEventListener("change", (e) => {
-      state.stripAccents = e.target.checked;
-      applyFiltersAndRecompute();
-    });
-
-    $("optMinLen").addEventListener("change", (e) => {
-      state.minLen = Number(e.target.value);
-      applyFiltersAndRecompute();
-    });
-
     document.querySelectorAll(".tab-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         switchTab(btn.dataset.tab);
       });
-    });
-
-    $("btnOpenStopwords").addEventListener("click", () => {
-      switchTab("method");
-      $("stopwordsEditor").focus();
     });
 
     $("mostLimit").addEventListener("change", (e) => {
@@ -2067,10 +1827,6 @@
       state.rankColdSearch = e.target.value;
       renderRankingTables(state.rankingEligible);
     });
-    $("rankSchoolsSearch").addEventListener("input", (e) => {
-      state.rankSchoolsSearch = e.target.value;
-      renderRankingSchools(state.filtered.filter((s) => s.rank_score != null));
-    });
 
     $("rankHotBody").addEventListener("click", (e) => {
       const tr = e.target.closest("tr[data-word]");
@@ -2111,8 +1867,6 @@
     document.body.addEventListener("click", (e) => {
       const wBtn = e.target.closest("[data-open-word]");
       if (wBtn) {
-        const drop = $("inicioSearchResults");
-        if (drop) drop.classList.add("hidden");
         openWordDrawer(wBtn.dataset.openWord);
         return;
       }
@@ -2133,15 +1887,6 @@
         refreshYearSelect();
         applyFiltersAndRecompute();
       }
-      if (!e.target.closest(".front-search-box")) {
-        const drop = $("inicioSearchResults");
-        if (drop) drop.classList.add("hidden");
-      }
-    });
-
-    $("schoolsRankSearch").addEventListener("input", (e) => {
-      state.schoolsRankSearch = e.target.value;
-      renderDecadesAndSchools();
     });
 
     $("lyricsSearch").addEventListener("input", (e) => {
@@ -2167,23 +1912,6 @@
       const id = tr.dataset.sambaId;
       state.expandedSambaId = state.expandedSambaId === id ? null : id;
       renderLyricsTable();
-    });
-
-    $("btnSaveStopwords").addEventListener("click", () => {
-      const raw = $("stopwordsEditor").value;
-      const tokens = raw
-        .split(/[\s,;]+/)
-        .map((x) => x.trim().normalize("NFC").toLowerCase())
-        .filter(Boolean);
-      state.stopwords = new Set(tokens);
-      $("stopwordsFeedback").textContent = `Lista atualizada com ${formatNum(state.stopwords.size)} stopwords e contagem recalculada.`;
-      applyFiltersAndRecompute();
-    });
-    $("btnResetStopwords").addEventListener("click", () => {
-      state.stopwords = new Set(DEFAULT_STOPWORDS);
-      $("stopwordsEditor").value = Array.from(state.stopwords).sort((a, b) => a.localeCompare(b, "pt-BR")).join(", ");
-      $("stopwordsFeedback").textContent = `Lista padrão restaurada (${formatNum(state.stopwords.size)} stopwords).`;
-      applyFiltersAndRecompute();
     });
 
     $("btnCloseDrawer").addEventListener("click", closeWordDrawer);
@@ -2237,6 +1965,7 @@
     isSchoolIdentityWord,
     ensureLyricsLoaded,
     isLyricsLoaded: () => state.lyricsLoaded,
+    getLyricById: (id) => (state.lyricsMap && id ? state.lyricsMap[id] : "") || "",
     BAYES_M,
     setSchoolFilter: (schoolName) => {
       state.school = schoolName;

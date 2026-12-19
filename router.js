@@ -14,6 +14,7 @@
     palavras: "/palavras",
     rankings: "/rankings",
     season: "/ano/2026",
+    mitos: "/mitos",
     compare: "/comparar",
     method: "/metodologia",
   };
@@ -33,7 +34,8 @@
     profiles: { title: "Perfis de Escolas & Integrantes · passarela.", desc: "Histórico, notas por quesito, fichas técnicas e elencos de escolas de samba e profissionais do carnaval carioca." },
     palavras: { title: "Palavras & Letras · passarela.", desc: "Frequência lexical, ranking Bayesiano de palavras pé-quente, décadas e acervo completo de letras (1932–2026)." },
     rankings: { title: "Rankings Históricos · passarela.", desc: "Rankings filtráveis de intérpretes, carnavalescos, mestres de bateria, casais e escolas com evolução temporal (1932–2026)." },
-    season: { title: "Apuração & Temporadas · passarela.", desc: "Classificação oficial, notas por quesito e enredos ano a ano do Carnaval Carioca." },
+    season: { title: "Apuração & Temporadas · passarela.", desc: "Classificação oficial, leitura dos envelopes, raio-X dos quesitos e mercado de barracão." },
+    mitos: { title: "Mitos da Sapucaí · passarela.", desc: "Fact-check estatístico dos maiores dogmas do carnaval carioca com base em dados históricos (1932–2026)." },
     compare: { title: "Comparador Cara a Cara · passarela.", desc: "Compare escolas de samba e integrantes lado a lado com confronto direto e quesitos." },
     method: { title: "Metodologia · passarela.", desc: "Regras de coleta, classificação temática, suavização Bayesiana e validação do modelo de previsão." },
   };
@@ -196,10 +198,29 @@
         return true;
       }
 
-      // 4b. /ano/<YYYY> ou /carnaval/<YYYY>
+      // 4b. /apuracoes, /ano/<YYYY>, /carnaval/<YYYY>, /quesitos, /mercado
+      if (rawPath === "/apuracoes") {
+        if (window.SAMBAS_SEASON?.openSeason) {
+          window.SAMBAS_SEASON.openSeason(2026, params.get("grupo") || "", { skipUrlSync: true, sub: "temporada" });
+          return true;
+        }
+      }
+      if (rawPath === "/quesitos" && window.SAMBAS_SEASON?.openSubTab) {
+        window.SAMBAS_SEASON.openSubTab("quesitos", { skipUrlSync: true });
+        return true;
+      }
+      if (rawPath === "/mercado" && window.SAMBAS_SEASON?.openSubTab) {
+        window.SAMBAS_SEASON.openSubTab("mercado", { skipUrlSync: true });
+        return true;
+      }
       const mSeason = rawPath.match(/^\/(?:ano|carnaval)\/(\d{4})$/i);
       if (mSeason && window.SAMBAS_SEASON?.openSeason) {
-        window.SAMBAS_SEASON.openSeason(Number(mSeason[1]), params.get("grupo") || "", { skipUrlSync: true });
+        window.SAMBAS_SEASON.openSeason(Number(mSeason[1]), params.get("grupo") || "", { skipUrlSync: true, sub: "temporada" });
+        return true;
+      }
+      if (rawPath === "/mitos") {
+        api.switchTab("mitos", { skipUrlSync: true });
+        setMeta(TAB_META.mitos.title, TAB_META.mitos.desc, "/mitos");
         return true;
       }
 

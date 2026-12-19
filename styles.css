@@ -335,14 +335,14 @@ a:hover {
 .tab-btn {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 11px 15px;
+  gap: 6px;
+  padding: 11px 11px;
   border: none;
   border-bottom: 2px solid transparent;
   background: transparent;
   color: var(--ink-muted);
   font-family: var(--font-sans);
-  font-size: 0.9rem;
+  font-size: 0.86rem;
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
@@ -699,10 +699,6 @@ a:hover {
   padding: 12px 0 16px;
   border-bottom: 2px solid var(--ink);
   margin-bottom: 18px;
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 1fr);
-  gap: 16px 28px;
-  align-items: end;
 }
 
 .front-headline {
@@ -4866,6 +4862,18 @@ a:hover {
   gap: 10px;
 }
 
+@media (max-width: 1160px) {
+  .tab-btn {
+    padding: 10px 8px;
+    font-size: 0.81rem;
+    gap: 5px;
+  }
+  .tab-btn svg {
+    width: 13px;
+    height: 13px;
+  }
+}
+
 @media (max-width: 720px) {
   .enredo-prevnext-grid,
   .enredo-related-grid {
@@ -6353,6 +6361,17 @@ a:hover {
   color: #52504b;
 }
 
+.fm-hero .school-chip {
+  background: #f3f1ea;
+  border-color: #d5d0c5;
+  color: #18181b;
+}
+
+.fm-hero .school-chip:hover {
+  background: #eae6dc;
+  color: #18181b;
+}
+
 .fm-hero .fm-kpi-box {
   background: #f3f1ea;
   border: 1px solid #e2ded5;
@@ -7449,5 +7468,594 @@ body[data-active-tab="inicio"] .home-pavilhao-card {
   }
   .cmp-side.is-right {
     text-align: left;
+  }
+}
+
+/* ---------------- GLOBAL SEARCH KBD ---------------- */
+.search-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+/* ---------------- RADIO PASSARELA 2.0 ---------------- */
+.radio-station-sel {
+  max-width: 158px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.08);
+  color: #faf7f2;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.radio-station-sel option {
+  color: #18181b;
+  background: #ffffff;
+}
+
+.radio-btn-text {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.08);
+  color: #faf7f2;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.radio-btn-text:hover,
+.radio-btn-text.active {
+  background: #c8102e;
+  border-color: #c8102e;
+  color: #ffffff;
+}
+
+.radio-lyrics-panel {
+  max-width: 1120px;
+  margin: 0 auto 8px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+  overflow: hidden;
+}
+
+.radio-lyrics-panel.hidden {
+  display: none;
+}
+
+.radio-lyrics-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+
+.radio-lyrics-head strong {
+  display: block;
+  font-size: 0.92rem;
+}
+
+.radio-lyrics-head small {
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+}
+
+.radio-lyrics-head .radio-close {
+  color: var(--ink);
+}
+
+.radio-lyrics-body {
+  margin: 0;
+  padding: 14px 18px;
+  max-height: 240px;
+  overflow-y: auto;
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+/* ---------------- LINHA DO TEMPO DE CARREIRA & ERAS ---------------- */
+.career-timeline-bar {
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.career-seg {
+  position: relative;
+  min-width: 28px;
+  height: 34px;
+  padding: 0 5px;
+  border: none;
+  border-radius: 4px;
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  cursor: pointer;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+  transition: transform 120ms ease, filter 120ms ease;
+}
+
+.career-seg:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.career-seg.is-champ {
+  outline: 2px solid #d4af37;
+  outline-offset: -2px;
+}
+
+.career-star {
+  color: #fde047;
+  font-size: 0.74rem;
+}
+
+.career-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.career-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.career-legend-item:hover {
+  border-color: var(--border-strong);
+}
+
+.career-legend-item i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.5px solid;
+  display: inline-block;
+}
+
+.career-legend-item small {
+  color: var(--ink-muted);
+}
+
+.school-eras-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.school-era-seg {
+  min-width: 120px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--crimson);
+  border-radius: 6px;
+  background: var(--surface-alt);
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-family: var(--font-sans);
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.school-era-seg:hover {
+  background: var(--surface);
+  border-color: var(--border-strong);
+}
+
+.school-era-seg strong {
+  font-size: 0.85rem;
+  color: var(--ink);
+}
+
+.school-era-seg small {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+/* ---------------- APURAÇÕES: ENVELOPES, QUESITOS & MERCADO ---------------- */
+.season-envelopes-svg svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.env-legend-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.env-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+}
+
+.env-legend-item i {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.env-legend-item small {
+  color: var(--ink-muted);
+}
+
+.season-diff-pill {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.season-diff-pill.is-champ {
+  color: #166534;
+  font-weight: 700;
+}
+
+.quesitos-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quesito-bar-row {
+  display: grid;
+  grid-template-columns: minmax(140px, 1.1fr) 1.5fr minmax(120px, 0.9fr);
+  align-items: center;
+  gap: 10px;
+  font-size: 0.84rem;
+}
+
+.quesito-bar-label small,
+.quesito-bar-val small {
+  color: var(--ink-muted);
+  font-weight: 400;
+}
+
+.quesito-bar-track {
+  height: 10px;
+  background: var(--surface-alt);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.quesito-bar-fill {
+  height: 100%;
+  background: #0369a1;
+  border-radius: 4px;
+}
+
+.quesito-bar-val {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.mercado-transfers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.mercado-transfer-card {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-alt);
+}
+
+.mercado-transfer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.mercado-transfer-move {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.82rem;
+}
+
+.mercado-arrow {
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.mercado-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+}
+
+.mercado-school-card {
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--club-primary, var(--crimson));
+  border-radius: 8px;
+  padding: 12px 14px;
+  background: var(--surface);
+}
+
+.mercado-school-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.mercado-roles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mercado-role-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.84rem;
+}
+
+.mercado-role-name {
+  color: var(--ink-muted);
+  font-weight: 600;
+  min-width: 112px;
+}
+
+.mercado-role-val {
+  text-align: right;
+  flex: 1;
+}
+
+.mercado-left {
+  display: block;
+  color: var(--ink-muted);
+  font-size: 0.76rem;
+  margin-top: 2px;
+}
+
+.mercado-status-pill {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  margin-left: 4px;
+}
+
+.mercado-status-pill.is-kept {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.mercado-status-pill.is-changed {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.mercado-status-pill.is-new {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+/* ---------------- LABORATÓRIO DE MITOS ---------------- */
+.mitos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+  gap: 16px;
+}
+
+.mito-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mito-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.mito-verdict {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.mito-verdict.is-true {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.mito-verdict.is-mixed {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.mito-verdict.is-false {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.mito-headline {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.mito-title {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.3;
+}
+
+.mito-summary {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+.mito-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 4px 0;
+}
+
+.mito-bar-row {
+  display: grid;
+  grid-template-columns: minmax(145px, 1.1fr) 1.3fr minmax(120px, 0.95fr);
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+}
+
+.mito-bar-lbl small,
+.mito-bar-num small {
+  color: var(--ink-muted);
+  font-weight: 400;
+}
+
+.mito-bar-track {
+  height: 10px;
+  background: var(--surface-alt);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.mito-bar-fill {
+  height: 100%;
+  background: #475569;
+  border-radius: 4px;
+}
+
+.mito-bar-fill.is-crimson {
+  background: #c8102e;
+}
+
+.mito-bar-fill.is-emerald {
+  background: #0e7c53;
+}
+
+.mito-bar-fill.is-amber {
+  background: #b45309;
+}
+
+.mito-bar-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.mito-examples {
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.mito-card-foot {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.mito-note {
+  color: var(--ink-muted);
+  font-size: 0.77rem;
+  flex: 1;
+}
+
+@media (max-width: 1160px) {
+  .tab-btn {
+    padding: 10px 8px;
+    font-size: 0.81rem;
+    gap: 5px;
+  }
+  .tab-btn svg {
+    width: 13px;
+    height: 13px;
+  }
+}
+
+@media (max-width: 720px) {
+  .mitos-grid {
+    grid-template-columns: 1fr;
+  }
+  .quesito-bar-row,
+  .mito-bar-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .quesito-bar-val,
+  .mito-bar-num {
+    text-align: left;
+  }
+  .radio-station-sel {
+    display: none;
   }
 }

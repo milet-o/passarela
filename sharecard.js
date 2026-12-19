@@ -240,10 +240,64 @@
     triggerDownload(c, "passarela_ranking.png");
   }
 
+  function downloadMythCard(myth) {
+    if (!myth) return;
+    const c = document.createElement("canvas");
+    c.width = 1200;
+    c.height = 675;
+    const ctx = c.getContext("2d");
+
+    const colorMap = {
+      true: "#0e7c53",
+      mixed: "#b45309",
+      false: "#c8102e",
+    };
+    const accent = colorMap[myth.verdictType] || "#9f1239";
+
+    ctx.fillStyle = "#141414";
+    ctx.fillRect(0, 0, c.width, c.height);
+    drawSunburst(ctx, 1060, 260, 1200, 24, accent, "#ffffff", 0.22);
+    drawRibbon(ctx, c.width, accent, "#faf7f2");
+
+    ctx.fillStyle = accent;
+    ctx.fillRect(48, 56, 270, 34);
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "700 16px 'Source Sans 3', sans-serif";
+    ctx.fillText(String(myth.verdictLabel || "FACT-CHECK").toUpperCase(), 62, 79);
+
+    ctx.fillStyle = "#d4d4d8";
+    ctx.font = "600 19px 'Source Sans 3', sans-serif";
+    ctx.fillText(`MITOS DA SAPUCAÍ · ${myth.periodLabel || "ERA SAMBÓDROMO"}`, 338, 79);
+
+    ctx.fillStyle = "#faf7f2";
+    ctx.font = "900 44px 'Playfair Display', serif";
+    ctx.fillText(myth.title || "", 48, 152, 1100);
+
+    ctx.fillStyle = "#d4d4d8";
+    ctx.font = "500 23px 'Source Sans 3', sans-serif";
+    ctx.fillText(myth.summary || "", 48, 198, 1100);
+
+    const kpis = (myth.kpis || []).slice(0, 3);
+    const boxW = kpis.length === 2 ? 536 : 352;
+    const stepX = kpis.length === 2 ? 568 : 376;
+    kpis.forEach(([lbl, val], i) => {
+      drawKpiBox(ctx, 48 + i * stepX, 270, boxW, 134, lbl, val, accent);
+    });
+
+    ctx.fillStyle = "#a1a1aa";
+    ctx.font = "500 18px 'Source Sans 3', sans-serif";
+    ctx.fillText(`Base: ${myth.sampleText || "Grupo Especial"}`, 48, 460);
+
+    drawFooterBrand(ctx, c.width, c.height);
+    const slug = (myth.id || "mito").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    triggerDownload(c, `passarela_mito_${slug}.png`);
+  }
+
   window.SAMBAS_SHARECARD = {
     downloadSchoolCard,
     downloadPersonCard,
     downloadCompareCard,
     downloadRankingCard,
+    downloadMythCard,
   };
 })();

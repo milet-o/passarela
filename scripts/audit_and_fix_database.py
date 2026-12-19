@@ -424,13 +424,20 @@ def main() -> int:
 
     unused_frontend_keys = {
         "campos", "componentes", "defendendo_titulo", "enredo_word_count",
-        "escola_media_hist", "has_sinopse", "is_reedicao", "num_alas",
+        "escola_media_hist", "has_sinopse", "num_alas",
         "num_compositores", "ritmistas", "sinopse_words", "subiu_grupo", "letra",
     }
     sambas_slim = {
         **sambas_payload,
         "sambas": [
-            {k: v for k, v in s.items() if k not in unused_frontend_keys and v is not None and v != ""}
+            {
+                k: v
+                for k, v in s.items()
+                if k not in unused_frontend_keys
+                and v is not None
+                and v != ""
+                and not (k == "is_reedicao" and v is False)
+            }
             for s in sambas
         ],
     }

@@ -990,6 +990,7 @@
             ${renderParadeLogTable(sc.records.slice(0, 10), false, null)}
           </article>
         </div>
+        ${renderSchoolErasHtml(sc)}
       `;
     } else if (activeTab === "desfiles") {
       bodyHtml = `<article class="data-panel pad-panel">
@@ -1164,6 +1165,10 @@
           </nav>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          ${(() => {
+            const audioCnt = sc.records.filter((r) => r.audio_url).length;
+            return audioCnt ? `<button type="button" class="btn-secondary btn-sm" data-play-school-queue="${api.escapeHtml(sc.slug)}">▶ Ouvir sambas (${audioCnt})</button>` : "";
+          })()}
           <button type="button" class="btn-secondary btn-sm" data-compare-school="${api.escapeHtml(sc.slug)}">Comparar</button>
           <button type="button" class="btn-secondary btn-sm" data-card-school="${api.escapeHtml(sc.slug)}">Gerar card PNG</button>
           <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="/escola/${encodeURIComponent(sc.slug)}">Copiar link</button>
@@ -1210,6 +1215,99 @@
       </section>
 
       <div class="fm-profile-body">${bodyHtml}</div>
+    `;
+  }
+
+  function renderSchoolErasHtml(sc) {
+    const api = getApi();
+    const recs = sc.records.filter((r) => !r.is2027 && r.carnavalesco).slice().sort((a, b) => a.year - b.year);
+    if (recs.length < 3) return "";
+    const eras = [];
+    for (const r of recs) {
+      const firstCar = splitPersonNames(r.carnavalesco)[0] || r.carnavalesco;
+      const pk = normPersonKey(firstCar);
+      const prev = eras[eras.length - 1];
+      if (prev && prev.key === pk && r.year - prev.endYear <= 2) {
+        prev.endYear = r.year;
+        prev.count += 1;
+        if (r.is_campea && r.grupo === "Grupo Especial") prev.titles += 1;
+      } else {
+        eras.push({
+          key: pk,
+          name: firstCar,
+          startYear: r.year,
+          endYear: r.year,
+          count: 1,
+          titles: (r.is_campea && r.grupo === "Grupo Especial") ? 1 : 0,
+        });
+      }
+    }
+    const bigEras = eras.filter((e) => e.count >= 3 || e.titles > 0).slice(-10);
+    if (!bigEras.length) return "";
+    const totalSpan = Math.max(1, bigEras.reduce((acc, e) => acc + e.count, 0));
+    return `
+      <article class="data-panel pad-panel mb-section">
+        <header class="panel-header" style="margin-bottom:10px;">
+          <div>
+            <h2>Principais Ciclos de Carnavalescos</h2>
+            <p class="panel-desc">Passagens marcantes (≥ 3 desfiles ou título no Especial). Clique para abrir o perfil.</p>
+          </div>
+        </header>
+        <div class="school-eras-bar">
+          ${bigEras.map((e) => {
+            const pct = Math.max(8, Math.round((e.count / totalSpan) * 100));
+            const spanLbl = e.startYear === e.endYear ? String(e.startYear) : `${e.startYear}–${String(e.endYear).slice(-2)}`;
+            return `<button type="button" class="school-era-seg" style="flex:${pct} 1 0;border-top-color:${sc.theme.primary};" data-open-person="${api.escapeHtml(e.key)}" title="${api.escapeHtml(e.name)} (${spanLbl} · ${e.count} desfiles)">
+              <strong>${api.escapeHtml(e.name)}</strong>
+              <small>${spanLbl} (${e.count}×${e.titles ? ` · ${e.titles}★` : ""})</small>
+            </button>`;
+          }).join("")}
+        </div>
+      </article>
+    `;
+  }
+
+  function renderPersonCareerTimelineHtml(p) {
+    const api = getApi();
+    const asc = p.records.slice().sort((a, b) => a.rec.year - b.rec.year);
+    if (asc.length < 2) return "";
+
+    const bySchool = new Map();
+    const segs = asc.map((item) => {
+      const r = item.rec;
+      const scObj = profState.schoolsMap.get(r.school_slug);
+      const th = scObj ? scObj.theme : getSchoolTheme(r.school_slug, r.school);
+      if (!bySchool.has(r.school_slug)) {
+        bySchool.set(r.school_slug, { slug: r.school_slug, school: r.school, theme: th, count: 0 });
+      }
+      bySchool.get(r.school_slug).count += 1;
+      const isChampGE = r.is_campea && r.grupo === "Grupo Especial";
+      const titleTxt = `${r.year} · ${r.school}${r.enredo ? ` (${r.enredo})` : ""}${r.posicao ? ` · ${r.posicao}º` : ""}`;
+      return `<button type="button" class="career-seg ${isChampGE ? "is-champ" : ""}" style="background:${th.primary};" data-open-enredo="${api.escapeHtml(r.id)}" title="${api.escapeHtml(titleTxt)}">
+        ${isChampGE ? '<span class="career-star" aria-label="Campeã">★</span>' : ""}
+        <span class="career-yr">${String(r.year).slice(-2)}</span>
+      </button>`;
+    }).join("");
+
+    const legend = Array.from(bySchool.values()).map((s) => `
+      <button type="button" class="career-legend-item" data-open-school="${api.escapeHtml(s.slug)}">
+        <i style="background:${s.theme.primary};border-color:${s.theme.secondary};"></i>
+        <span>${api.escapeHtml(s.school)}</span>
+        <small>(${s.count}×)</small>
+      </button>
+    `).join("");
+
+    return `
+      <article class="data-panel pad-panel fm-profile-body">
+        <header class="panel-header" style="margin-bottom:10px;">
+          <div>
+            <h2>Linha do Tempo de Carreira (${p.minYear}–${p.maxYear})</h2>
+            <p class="panel-desc">Cada bloco representa um carnaval nas cores da escola (★ = título no Grupo Especial). Clique para abrir o enredo.</p>
+          </div>
+        </header>
+        <div class="career-timeline-bar">${segs}</div>
+        <div class="career-legend">${legend}</div>
+      </article>
     `;
   }
 
@@ -1281,6 +1379,10 @@
           <button type="button" class="btn-secondary" id="btnProfileHome">Catálogo de Escolas &amp; Pessoas</button>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          ${(() => {
+            const audioCnt = p.records.filter((x) => x.rec.audio_url).length;
+            return audioCnt ? `<button type="button" class="btn-secondary btn-sm" data-play-person-queue="${api.escapeHtml(p.key)}">▶ Ouvir sambas (${audioCnt})</button>` : "";
+          })()}
           <button type="button" class="btn-secondary btn-sm" data-compare-person="${api.escapeHtml(personKeyToSlug(p.key))}">Comparar</button>
           <button type="button" class="btn-secondary btn-sm" data-card-person="${api.escapeHtml(p.key)}">Gerar card PNG</button>
           <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="/integrante/${encodeURIComponent(personKeyToSlug(p.key))}">Copiar link</button>
@@ -1317,6 +1419,8 @@
           </div>
         </div>
       </section>
+
+      ${renderPersonCareerTimelineHtml(p)}
 
       <div class="mb-grid-2 fm-profile-body">
         <div class="stack-panels">
@@ -1604,21 +1708,42 @@
     const input = document.getElementById("globalProfileSearch");
     const drop = document.getElementById("globalSearchResults");
     if (input && drop) {
+      let lastQuery = "";
+      let lyricsRequestStarted = false;
+
       const renderDropdown = (raw) => {
         buildIndex();
         const api = getApi();
-        const q = normPersonKey(raw);
+        const trimmed = String(raw || "").trim();
+        lastQuery = trimmed;
+        const q = normPersonKey(trimmed);
         if (!q || q.length < 2) {
           drop.classList.add("hidden");
           drop.innerHTML = "";
           return;
         }
+
+        // 1. Apurações / Anos (ex: 1989, 2024, 198, ano 1989)
+        const yrMatches = [];
+        const yrDigits = trimmed.replace(/\D/g, "");
+        if (yrDigits.length >= 3 && yrDigits.length <= 4) {
+          const allYears = Array.from(new Set(profState.recordsList.map((r) => Number(r.year)).filter((y) => y >= 1932 && y <= 2026))).sort((a, b) => b - a);
+          for (const y of allYears) {
+            if (String(y).startsWith(yrDigits)) {
+              const cnt = profState.recordsList.filter((r) => Number(r.year) === y).length;
+              const champ = profState.recordsList.find((r) => Number(r.year) === y && r.is_campea && r.grupo === "Grupo Especial");
+              yrMatches.push({ year: y, count: cnt, champ: champ?.school || "" });
+              if (yrMatches.length >= 4) break;
+            }
+          }
+        }
+
         const matchedSchools = profState.schoolsList
           .filter((s) => normPersonKey(s.name).includes(q))
-          .slice(0, 5);
+          .slice(0, 4);
         const matchedPeople = profState.peopleList
           .filter((p) => normPersonKey(p.name).includes(q))
-          .slice(0, 6);
+          .slice(0, 5);
         const enrApi = window.SAMBAS_ENREDOS;
         const matchedEnredos = profState.recordsList
           .filter((r) => normPersonKey(`${r.enredo} ${r.school} ${r.year}`).includes(q))
@@ -1627,15 +1752,49 @@
             const bAnn = enrApi?.isAnnotated(b.id) ? 1 : 0;
             return bAnn - aAnn || (b.year || 0) - (a.year || 0);
           })
-          .slice(0, 6);
+          .slice(0, 5);
 
-        if (!matchedSchools.length && !matchedPeople.length && !matchedEnredos.length) {
+        // 5. Trechos de letras (quando >= 3 caracteres)
+        const matchedLyrics = [];
+        if (trimmed.length >= 3) {
+          if (api?.isLyricsLoaded?.()) {
+            const lCandidates = profState.recordsList
+              .filter((r) => {
+                const lyr = r.letra || api?.getLyricById?.(r.id) || "";
+                return lyr && normPersonKey(lyr).includes(q);
+              })
+              .sort((a, b) => (a.grupo === "Grupo Especial" ? -1 : 1) - (b.grupo === "Grupo Especial" ? -1 : 1) || (b.year || 0) - (a.year || 0))
+              .slice(0, 4);
+            for (const r of lCandidates) {
+              const lyr = r.letra || api?.getLyricById?.(r.id) || "";
+              const lines = String(lyr).split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+              const hitLine = lines.find((l) => normPersonKey(l).includes(q)) || lines[0] || "";
+              matchedLyrics.push({ rec: r, line: hitLine });
+            }
+          } else if (!lyricsRequestStarted && api?.ensureLyricsLoaded) {
+            lyricsRequestStarted = true;
+            api.ensureLyricsLoaded().then(() => {
+              if (input.value.trim() === lastQuery && lastQuery.length >= 3) {
+                renderDropdown(input.value);
+              }
+            });
+          }
+        }
+
+        if (!yrMatches.length && !matchedSchools.length && !matchedPeople.length && !matchedEnredos.length && !matchedLyrics.length) {
           drop.innerHTML = '<div class="gs-empty">Nenhum resultado para esta busca.</div>';
           drop.classList.remove("hidden");
           return;
         }
 
         let html = "";
+        if (yrMatches.length) {
+          html += `<div class="gs-group-label">Apurações &amp; Temporadas (${yrMatches.length})</div>`;
+          html += yrMatches.map((ym) => `<button type="button" class="gs-item" data-open-season="${ym.year}">
+              <span class="gs-main"><strong>Carnaval ${ym.year} · Apuração</strong> <small>${ym.champ ? `Campeã GE: ${api.escapeHtml(ym.champ)} · ` : ""}${ym.count} desfiles</small></span>
+              <span class="badge badge-champea">${ym.year}</span>
+            </button>`).join("");
+        }
         if (matchedEnredos.length) {
           html += `<div class="gs-group-label">Enredos (${matchedEnredos.length})</div>`;
           html += matchedEnredos.map((r) => `<button type="button" class="gs-item" data-open-enredo="${api.escapeHtml(r.id)}">
@@ -1663,6 +1822,13 @@
             </button>`;
           }).join("");
         }
+        if (matchedLyrics.length) {
+          html += `<div class="gs-group-label">Trechos de Letras (${matchedLyrics.length})</div>`;
+          html += matchedLyrics.map(({ rec, line }) => `<button type="button" class="gs-item" data-open-enredo="${api.escapeHtml(rec.id)}">
+              <span class="gs-main"><strong>"${api.escapeHtml(line.slice(0, 72))}${line.length > 72 ? "…" : ""}"</strong> <small>${api.escapeHtml(rec.school)} · ${rec.year}</small></span>
+              <span class="badge badge-sambario">Letra</span>
+            </button>`).join("");
+        }
         drop.innerHTML = html;
         drop.classList.remove("hidden");
       };
@@ -1674,13 +1840,22 @@
       input.addEventListener("keydown", (e) => {
         if (e.key === "Escape") {
           drop.classList.add("hidden");
+          input.blur();
         } else if (e.key === "Enter") {
-          const first = drop.querySelector("[data-open-enredo], [data-open-school], [data-open-person]");
+          const first = drop.querySelector("[data-open-season], [data-open-enredo], [data-open-school], [data-open-person]");
           if (first) {
             e.preventDefault();
             first.click();
           }
         }
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+        const tag = document.activeElement?.tagName;
+        if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || document.activeElement?.isContentEditable) return;
+        e.preventDefault();
+        input.focus();
+        input.select();
       });
       document.addEventListener("click", (e) => {
         if (!e.target.closest(".global-search-wrap")) {
@@ -1757,6 +1932,20 @@
           title: reportBtn.dataset.reportTitle || document.title,
           path: reportBtn.dataset.reportPath || window.location.pathname,
         });
+        return;
+      }
+
+      const playScQueue = e.target.closest("[data-play-school-queue]");
+      if (playScQueue && window.PASSARELA_PLAYER?.playQueue) {
+        const scObj = profState.schoolsMap.get(playScQueue.dataset.playSchoolQueue);
+        if (scObj) window.PASSARELA_PLAYER.playQueue(scObj.records, scObj.name);
+        return;
+      }
+
+      const playPpQueue = e.target.closest("[data-play-person-queue]");
+      if (playPpQueue && window.PASSARELA_PLAYER?.playQueue) {
+        const pObj = profState.peopleMap.get(playPpQueue.dataset.playPersonQueue);
+        if (pObj) window.PASSARELA_PLAYER.playQueue(pObj.records.map((x) => x.rec), pObj.name);
         return;
       }
 

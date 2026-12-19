@@ -35,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261217i">
+  <link rel="stylesheet" href="styles.css?v=20261219a">
 </head>
 <body>
   <header class="site-header">
@@ -50,7 +50,8 @@
       <div class="header-right-tools">
         <div class="global-search-wrap">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <input type="search" id="globalProfileSearch" class="global-search-input" placeholder="Buscar escola, enredo ou integrante (Portela, Torto Arado, Ciça…)" autocomplete="off">
+          <input type="search" id="globalProfileSearch" class="global-search-input" placeholder="Buscar escola, pessoa, enredo, ano ou verso…" autocomplete="off">
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
           <div id="globalSearchResults" class="global-search-dropdown hidden"></div>
         </div>
       </div>
@@ -76,17 +77,25 @@
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8M8 11h6"/></svg>
           Enredos
         </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="season">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>
+          Apurações
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="mitos">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2v.3h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2Z"/></svg>
+          Mitos
+        </button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="profiles">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           Perfis
         </button>
-        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="palavras">
-          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h14"/></svg>
-          Palavras
-        </button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="rankings">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h1M17 6h3a1 1 0 0 1 1 1v2a3 3 0 0 1-3 3h-1"/></svg>
           Rankings
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="palavras">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h14"/></svg>
+          Palavras
         </button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="method">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
@@ -147,42 +156,9 @@
           </select>
         </div>
 
-        <div class="filter-field">
-          <label for="filterSource">Fonte</label>
-          <select id="filterSource">
-            <option value="">Todas as fontes</option>
-            <option value="Galeria do Samba">Galeria do Samba</option>
-            <option value="Sambario">Sambario</option>
-          </select>
-        </div>
       </div>
 
       <div class="options-row">
-        <div class="toggles-group">
-          <label class="toggle-chip">
-            <input type="checkbox" id="optStopwords" checked>
-            <span>Ignorar stopwords (artigos, preposições…)</span>
-          </label>
-          <label class="toggle-chip">
-            <input type="checkbox" id="optMarkers" checked>
-            <span>Ignorar marcações <code>(bis)</code>, <code>(2x)</code>, <code>(refrão)</code></span>
-          </label>
-          <label class="toggle-chip">
-            <input type="checkbox" id="optStripAccents">
-            <span>Agrupar sem acento</span>
-          </label>
-          <label class="minlen-chip">
-            <span>Tam. mín.:</span>
-            <select id="optMinLen" aria-label="Tamanho mínimo de palavra">
-              <option value="1">1+ letra</option>
-              <option value="2" selected>2+ letras</option>
-              <option value="3">3+ letras</option>
-              <option value="4">4+ letras</option>
-            </select>
-          </label>
-          <button type="button" id="btnOpenStopwords" class="btn-link">Ver/editar stopwords</button>
-        </div>
-
         <div class="active-slice-badge" id="activeSliceBadge">
           Recorte ativo: <strong>Overall (1932–2026)</strong>
         </div>
@@ -517,35 +493,6 @@
               <div id="rankLiftChips" class="lift-chips-wrap"></div>
             </div>
           </article>
-
-          <article class="data-panel">
-            <header class="panel-header">
-              <div>
-                <h2>Desempenho Histórico das Escolas no Recorte</h2>
-                <p class="panel-desc">Títulos, pódios, posição média e a palavra mais "pé-quente" (≥ 3 desfiles) de cada agremiação.</p>
-              </div>
-              <div class="panel-controls">
-                <input type="search" id="rankSchoolsSearch" class="compact-search" placeholder="Buscar escola…" autocomplete="off">
-              </div>
-            </header>
-            <div class="table-scroll">
-              <table class="data-table">
-                <thead>
-                  <tr>
-                    <th class="col-rank">#</th>
-                    <th>Escola</th>
-                    <th class="col-num">Ranqueados</th>
-                    <th class="col-num">Títulos (1º)</th>
-                    <th class="col-num">Pódios (Top 3)</th>
-                    <th class="col-num">Pos. Média</th>
-                    <th class="col-num">Score Médio</th>
-                    <th>Palavra mais "pé-quente" da escola</th>
-                  </tr>
-                </thead>
-                <tbody id="rankSchoolsBody"></tbody>
-              </table>
-            </div>
-          </article>
         </div>
       </div>
 
@@ -580,7 +527,6 @@
                   <th>Grupo</th>
                   <th>Posição</th>
                   <th class="col-num">Palavras</th>
-                  <th>Fonte</th>
                 </tr>
               </thead>
               <tbody id="lyricsTableBody"></tbody>
@@ -617,33 +563,6 @@
               </table>
             </div>
           </article>
-
-          <article class="data-panel">
-            <header class="panel-header">
-              <div>
-                <h2>Escolas no Recorte Ativo</h2>
-                <p class="panel-desc">Clique em uma escola para abrir seu perfil completo.</p>
-              </div>
-              <div class="panel-controls">
-                <input type="search" id="schoolsRankSearch" class="compact-search" placeholder="Buscar escola…" autocomplete="off">
-              </div>
-            </header>
-            <div class="table-scroll">
-              <table class="data-table">
-                <thead>
-                  <tr>
-                    <th class="col-rank">#</th>
-                    <th>Escola</th>
-                    <th class="col-num">Sambas</th>
-                    <th>Período</th>
-                    <th class="col-num">Total palavras</th>
-                    <th class="col-num">Média/samba</th>
-                  </tr>
-                </thead>
-                <tbody id="schoolsRankBody"></tbody>
-              </table>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -653,6 +572,9 @@
 
     <!-- TAB: APURAÇÃO & TEMPORADAS -->
     <section id="tab-season" class="tab-panel" role="tabpanel"></section>
+
+    <!-- TAB: LABORATÓRIO DE MITOS -->
+    <section id="tab-mitos" class="tab-panel" role="tabpanel"></section>
 
     <!-- TAB: COMPARADOR CARA A CARA -->
     <section id="tab-compare" class="tab-panel" role="tabpanel"></section>
@@ -702,16 +624,20 @@
         <article class="data-panel pad-panel">
           <header class="panel-header-plain">
             <div>
-              <h2>Lista de Stopwords Ativa</h2>
-              <p class="panel-desc">Edite palavras separadas por espaço ou vírgula e aplique para recalcular na hora.</p>
+              <h2>Classificação Temática, Auditoria &amp; Fontes</h2>
+              <p class="panel-desc">Como organizamos os 2.845 enredos, padronizamos nomes e consolidamos as fontes históricas.</p>
             </div>
           </header>
-          <textarea id="stopwordsEditor" class="stopwords-textarea" rows="12" aria-label="Editor de stopwords"></textarea>
-          <div class="btn-row" style="margin-top: 12px;">
-            <button type="button" id="btnSaveStopwords" class="btn-primary">Aplicar stopwords</button>
-            <button type="button" id="btnResetStopwords" class="btn-secondary">Restaurar padrão</button>
+          <div class="method-prose">
+            <h3>Enredos em duas camadas (estrito e amplo)</h3>
+            <p>Cada enredo recebe um <strong>tema principal</strong> (9 macro-categorias que separam religiosidade de matriz africana, religiosidade cristã/fé popular e outras mitologias de história e cultura afro-brasileira laica) e uma <strong>camada religiosa</strong> separada entre critério <em>estrito</em> (tema central) e <em>amplo</em> (presença religiosa ou sincrética relevante no desfile).</p>
+
+            <h3>Padronização de nomes e divisões</h3>
+            <p>Os elencos históricos passam por unificação de acentuação, remoção de sufixos duplicados e dicionário de aliases canônicos (ex.: apelidos artísticos vs. nome civil). Todas as 6 divisões cariocas (Grupo Especial, Série Ouro, Série A / Acesso, Série Prata, Série Bronze e Grupos D / E / Avaliação) são separadas a partir dos registros oficiais.</p>
+
+            <h3>Fontes consolidadas</h3>
+            <p>O acervo unifica e audita registros públicos da <strong>Galeria do Samba</strong>, <strong>Sambario</strong>, mapas oficiais da <strong>LIESA</strong>, <strong>Estandarte de Ouro</strong> e cobertura de imprensa especializada e hemeroteca para dossiês históricos.</p>
           </div>
-          <p id="stopwordsFeedback" class="inline-feedback" aria-live="polite"></p>
         </article>
       </div>
     </section>
@@ -754,18 +680,19 @@
   <script src="data/school_logos.js"></script>
   <script src="data/person_photos.js?v=20261217d"></script>
   <script src="data/enredos_index.js?v=20261217135157"></script>
-  <script src="router.js?v=20261217e"></script>
-  <script src="app.js?v=20261217h"></script>
-  <script src="moneyball.js"></script>
-  <script src="enredos.js?v=20261217c"></script>
-  <script src="profiles.js?v=20261217h"></script>
-  <script src="rankings.js?v=20261217e"></script>
-  <script src="tematica.js?v=20261217d"></script>
-  <script src="player.js?v=20261217a"></script>
-  <script src="season.js?v=20261217b"></script>
-  <script src="compare.js?v=20261217d"></script>
-  <script src="sharecard.js?v=20261217a"></script>
-  <script src="bugs.js?v=20261217a"></script>
-  <script src="theme.js?v=20261217b"></script>
+  <script src="router.js?v=20261219a"></script>
+  <script src="app.js?v=20261219a"></script>
+  <script src="moneyball.js?v=20261219a"></script>
+  <script src="enredos.js?v=20261219a"></script>
+  <script src="profiles.js?v=20261219a"></script>
+  <script src="rankings.js?v=20261219a"></script>
+  <script src="tematica.js?v=20261219a"></script>
+  <script src="player.js?v=20261219a"></script>
+  <script src="season.js?v=20261219a"></script>
+  <script src="mitos.js?v=20261219a"></script>
+  <script src="compare.js?v=20261219a"></script>
+  <script src="sharecard.js?v=20261219a"></script>
+  <script src="bugs.js?v=20261219a"></script>
+  <script src="theme.js?v=20261219a"></script>
 </body>
 </html>

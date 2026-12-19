@@ -61,6 +61,22 @@ const STATIC_META = {
     title: "Rankings Históricos · passarela.",
     desc: "Rankings filtráveis de intérpretes, carnavalescos, mestres de bateria, casais e escolas com evolução temporal (1932–2026).",
   },
+  "/apuracoes": {
+    title: "Apuração & Temporadas · passarela.",
+    desc: "Classificação oficial, leitura dos envelopes, raio-X dos quesitos e mercado de barracão.",
+  },
+  "/quesitos": {
+    title: "Raio-X dos Quesitos · passarela.",
+    desc: "Quais quesitos mais decidem o Carnaval, evolução das notas por década e mural de gabaritos históricos.",
+  },
+  "/mercado": {
+    title: "Mercado de Barracão · passarela.",
+    desc: "Dança das cadeiras de carnavalescos, intérpretes, mestres de bateria e casais de MS/PB entre temporadas.",
+  },
+  "/mitos": {
+    title: "Mitos da Sapucaí · passarela.",
+    desc: "Fact-check estatístico dos maiores dogmas do carnaval carioca com base em dados históricos (1932–2026).",
+  },
   "/perfis": {
     title: "Perfis de Escolas & Integrantes · passarela.",
     desc: "Histórico, notas por quesito, fichas técnicas e elencos de escolas de samba e profissionais do carnaval carioca.",

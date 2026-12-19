@@ -6,9 +6,12 @@
     forecast2027: { c1: "#1D4ED8", c2: "#FFFFFF", ink: "#FFFFFF" },
     simulator: { c1: "#6D28D9", c2: "#FFFFFF", ink: "#FFFFFF" },
     enredos: { c1: "#B45309", c2: "#F6E7C1", ink: "#FFFFFF" },
+    season: { c1: "#0369A1", c2: "#F0F9FF", ink: "#FFFFFF" },
+    mitos: { c1: "#9F1239", c2: "#FFF1F2", ink: "#FFFFFF" },
     profiles: { c1: "#0F766E", c2: "#FFFFFF", ink: "#FFFFFF" },
     palavras: { c1: "#C2410C", c2: "#FFFFFF", ink: "#FFFFFF" },
     rankings: { c1: "#A16207", c2: "#18181B", ink: "#FFFFFF" },
+    compare: { c1: "#A16207", c2: "#18181B", ink: "#FFFFFF" },
     method: { c1: "#334155", c2: "#FFFFFF", ink: "#FFFFFF" },
   };
 
