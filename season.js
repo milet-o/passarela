@@ -160,19 +160,19 @@
       const y = yAt(val).toFixed(1);
       const lbl = Math.abs(val) < 0.01 ? "Líder" : val.toFixed(1).replace(".", ",");
       return `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(120,113,108,0.18)" stroke-dasharray="3 3"/>
-              <text x="${padL - 8}" y="${Number(y) + 4}" text-anchor="end" font-size="10.5" fill="#78716c">${lbl}</text>`;
+              <text x="${padL - 8}" y="${Number(y) + 4}" text-anchor="end" font-size="10.5" fill="var(--ink-faint)">${lbl}</text>`;
     }).join("");
 
     const xLabels = orderedQs.map((q, i) => {
       const x = xAt(i).toFixed(1);
-      return `<text x="${x}" y="${H - 10}" text-anchor="middle" font-size="10.5" font-weight="600" fill="#57534e">${esc(q.label)}</text>`;
+      return `<text x="${x}" y="${H - 10}" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--ink-muted)">${esc(q.label)}</text>`;
     }).join("");
 
     const paths = diffsBySchool.map((sc) => {
       const dStr = sc.diffs.map((v, i) => `${i === 0 ? "M" : "L"}${xAt(i).toFixed(1)},${yAt(v).toFixed(1)}`).join(" ");
       const dots = sc.diffs.map((v, i) => {
         const title = `${sc.rec.school} · ${orderedQs[i].name}: ${v === 0 ? "Líder" : v.toFixed(2).replace(".", ",") + " pts"}`;
-        return `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(v).toFixed(1)}" r="3.8" fill="${sc.color}" stroke="#ffffff" stroke-width="1.3"><title>${esc(title)}</title></circle>`;
+        return `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(v).toFixed(1)}" r="3.8" fill="${sc.color}" stroke="var(--surface)" stroke-width="1.3"><title>${esc(title)}</title></circle>`;
       }).join("");
       return `<path d="${dStr}" fill="none" stroke="${sc.color}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>${dots}`;
     }).join("");
@@ -493,17 +493,17 @@
       const yTicks = [10, (10 + minV) / 2, minV].map((v) => {
         const y = yAt(v).toFixed(1);
         return `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(120,113,108,0.18)" stroke-dasharray="3 3"/>
-                <text x="${padL - 7}" y="${Number(y) + 4}" text-anchor="end" font-size="10" fill="#78716c">${v.toFixed(1).replace(".", ",")}</text>`;
+                <text x="${padL - 7}" y="${Number(y) + 4}" text-anchor="end" font-size="10" fill="var(--ink-faint)">${v.toFixed(1).replace(".", ",")}</text>`;
       }).join("");
 
       const path = trendYears.map((t, i) => `${i === 0 ? "M" : "L"}${xAt(i).toFixed(1)},${yAt(t.avg).toFixed(1)}`).join(" ");
       const dots = trendYears.map((t, i) => {
         const showLbl = i === 0 || i === trendYears.length - 1 || i % Math.max(1, Math.floor(trendYears.length / 6)) === 0;
-        return `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(t.avg).toFixed(1)}" r="3.2" fill="#0369a1" stroke="#fff" stroke-width="1.1"><title>${t.yr}: ${t.avg.toFixed(2).replace(".", ",")}</title></circle>
-                ${showLbl ? `<text x="${xAt(i).toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="10" fill="#57534e">${t.yr}</text>` : ""}`;
+        return `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(t.avg).toFixed(1)}" r="3.2" fill="var(--cyan)" stroke="var(--surface)" stroke-width="1.1"><title>${t.yr}: ${t.avg.toFixed(2).replace(".", ",")}</title></circle>
+                ${showLbl ? `<text x="${xAt(i).toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="10" fill="var(--ink-muted)">${t.yr}</text>` : ""}`;
       }).join("");
 
-      trendSvg = `<div class="season-envelopes-svg"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet">${yTicks}<path d="${path}" fill="none" stroke="#0369a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>${dots}</svg></div>`;
+      trendSvg = `<div class="season-envelopes-svg"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet">${yTicks}<path d="${path}" fill="none" stroke="var(--cyan)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>${dots}</svg></div>`;
     }
 
     // Mural de gabaritos históricos

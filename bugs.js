@@ -102,7 +102,7 @@
     const cardsHtml = state.loading && !state.loaded
       ? '<p class="empty-cell">Carregando relatos da caixa de entrada…</p>'
       : state.error
-        ? `<p class="empty-cell" style="color:#b42318;">${esc(state.error)}</p>`
+        ? `<p class="empty-cell" style="color:var(--crimson);">${esc(state.error)}</p>`
         : !filtered.length
           ? '<p class="empty-cell">Nenhum relato encontrado neste filtro.</p>'
           : filtered.map((r) => {
@@ -111,7 +111,7 @@
               const badgeCls = isOpen ? "badge-champea" : isDone ? "badge-podio" : "badge-grupo";
               const safeUrl = r.page && r.page.startsWith("/") ? r.page : "/";
               return `
-                <article class="data-panel pad-panel" style="margin-bottom:12px;border-left:4px solid ${isOpen ? "#c8102e" : isDone ? "#1b7a46" : "#888"};">
+                <article class="data-panel pad-panel" style="margin-bottom:12px;border-left:4px solid ${isOpen ? "var(--crimson)" : isDone ? "var(--forest)" : "var(--ink-faint)"};">
                   <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;">
                     <div>
                       <span class="badge ${badgeCls}">${esc(r.status.toUpperCase())}</span>
@@ -132,7 +132,7 @@
                       ${!isDone ? `<button type="button" class="btn-primary btn-sm" data-bug-status="resolvido" data-bug-id="${esc(r.id)}">Marcar resolvido</button>` : ""}
                       ${!isOpen ? `<button type="button" class="btn-secondary btn-sm" data-bug-status="aberto" data-bug-id="${esc(r.id)}">Reabrir</button>` : ""}
                       ${r.status !== "ignorado" ? `<button type="button" class="btn-secondary btn-sm" data-bug-status="ignorado" data-bug-id="${esc(r.id)}">Ignorar</button>` : ""}
-                      <button type="button" class="btn-secondary btn-sm" data-bug-delete="${esc(r.id)}" style="color:#b42318;">Excluir</button>
+                      <button type="button" class="btn-secondary btn-sm" data-bug-delete="${esc(r.id)}" style="color:var(--crimson);">Excluir</button>
                     </div>
                   </div>
                 </article>

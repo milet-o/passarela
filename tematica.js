@@ -281,7 +281,7 @@
 
       for (const p of pts) {
         const tip = `<strong>${esc(p.dk)} · ${esc(scopeLabel)}</strong><br>${esc(ser.label)}: <strong>${fmtPct(p.val, 1)}</strong> (${p.cnt} de ${p.n})`;
-        dotsHtml += `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.5" fill="${ser.color}" stroke="#ffffff" stroke-width="1.5" class="tem-chart-hit" data-tip="${esc(tip)}" data-filter-decade="${esc(p.dk)}"></circle>`;
+        dotsHtml += `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.5" fill="${ser.color}" stroke="var(--surface)" stroke-width="1.5" class="tem-chart-hit" data-tip="${esc(tip)}" data-filter-decade="${esc(p.dk)}"></circle>`;
       }
     }
 
@@ -676,8 +676,8 @@
                     <button type="button" class="tem-enredo-link" data-open-enredo="${esc(r.id)}">${esc(r.enredo)}</button>
                     ${r.has_dossier ? '<span class="tem-badge-dossier">Dossiê</span>' : ""}
                   </td>
-                  <td><span class="tem-pill" style="color:${tm.color};background:${tm.soft};">${esc(tm.short)}</span></td>
-                  <td><span class="tem-pill" style="color:${lm.color};background:${lm.soft};">${esc(lm.short)}</span></td>
+                  <td><span class="tem-pill" style="--pill-c:${tm.color};color:var(--pill-c);background:${tm.soft};">${esc(tm.short)}</span></td>
+                  <td><span class="tem-pill" style="--pill-c:${lm.color};color:var(--pill-c);background:${lm.soft};">${esc(lm.short)}</span></td>
                   <td class="tem-just-cell">${esc(r.justificativa)}</td>
                 </tr>`;
               })
@@ -745,8 +745,8 @@
             </td>
             <td><span class="badge badge-grupo">${esc(r.grupo)}</span></td>
             <td class="col-num">${posLabel}</td>
-            <td><button type="button" class="tem-pill tem-pill-btn" style="color:${tm.color};background:${tm.soft};" data-toggle-tema="${esc(r.tema_principal)}" title="Filtrar por ${esc(r.tema_principal)}">${esc(tm.short)}</button></td>
-            <td><span class="tem-pill" style="color:${lm.color};background:${lm.soft};">${esc(lm.short)}</span></td>
+            <td><button type="button" class="tem-pill tem-pill-btn" style="--pill-c:${tm.color};color:var(--pill-c);background:${tm.soft};" data-toggle-tema="${esc(r.tema_principal)}" title="Filtrar por ${esc(r.tema_principal)}">${esc(tm.short)}</button></td>
+            <td><span class="tem-pill" style="--pill-c:${lm.color};color:var(--pill-c);background:${lm.soft};">${esc(lm.short)}</span></td>
             <td class="tem-just-cell">
               <button type="button" class="tem-just-toggle" data-expand-row="${esc(r.id)}" title="Ver justificativa completa">
                 ${esc((r.justificativa || "").slice(0, 72))}${(r.justificativa || "").length > 72 ? "…" : ""}

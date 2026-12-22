@@ -165,20 +165,20 @@
       const top6H = yAtRank(6.42) - (padT - 12);
       const rebY = yAtRank(11.58);
       const rebH = padT + plotH + 10 - rebY;
-      gridSvg += `<rect x="${padL - 8}" y="${padT - 12}" width="${plotW + 16}" height="${top6H}" fill="#0E7C53" fill-opacity="0.045" rx="4"/>`;
-      gridSvg += `<rect x="${padL - 8}" y="${rebY}" width="${plotW + 16}" height="${rebH}" fill="#C8102E" fill-opacity="0.045" rx="4"/>`;
-      gridSvg += `<text x="${padL}" y="${padT - 2}" fill="#0E7C53" font-size="10" font-weight="700">ZONA DAS CAMPEÃS (1º–6º)</text>`;
+      gridSvg += `<rect x="${padL - 8}" y="${padT - 12}" width="${plotW + 16}" height="${top6H}" fill="var(--forest)" fill-opacity="0.06" rx="4"/>`;
+      gridSvg += `<rect x="${padL - 8}" y="${rebY}" width="${plotW + 16}" height="${rebH}" fill="var(--crimson)" fill-opacity="0.06" rx="4"/>`;
+      gridSvg += `<text x="${padL}" y="${padT - 2}" fill="var(--forest-ink)" font-size="10" font-weight="700">ZONA DAS CAMPEÃS (1º–6º)</text>`;
       for (let rk = 1; rk <= 12; rk++) {
         const y = yAtRank(rk);
-        gridSvg += `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${padL + plotW}" y2="${y.toFixed(1)}" stroke="#E2DED5" stroke-width="1" stroke-dasharray="${rk === 6 || rk === 12 ? "4,3" : "none"}" opacity="${rk === 6 || rk === 12 ? "0.95" : "0.6"}"/>`;
-        gridSvg += `<text x="${padL - 14}" y="${(y + 4).toFixed(1)}" text-anchor="end" fill="#525252" font-family="var(--font-mono)" font-size="11" font-weight="600">${rk}º</text>`;
+        gridSvg += `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${padL + plotW}" y2="${y.toFixed(1)}" stroke="var(--border)" stroke-width="1" stroke-dasharray="${rk === 6 || rk === 12 ? "4,3" : "none"}" opacity="${rk === 6 || rk === 12 ? "0.95" : "0.6"}"/>`;
+        gridSvg += `<text x="${padL - 14}" y="${(y + 4).toFixed(1)}" text-anchor="end" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="11" font-weight="600">${rk}º</text>`;
       }
     } else {
       const step = probCeil > 40 ? 10 : 5;
       for (let p = 0; p <= probCeil; p += step) {
         const y = yAtProb(p);
-        gridSvg += `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${padL + plotW}" y2="${y.toFixed(1)}" stroke="#E2DED5" stroke-width="1" opacity="0.7"/>`;
-        gridSvg += `<text x="${padL - 12}" y="${(y + 4).toFixed(1)}" text-anchor="end" fill="#525252" font-family="var(--font-mono)" font-size="11" font-weight="600">${p}%</text>`;
+        gridSvg += `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${padL + plotW}" y2="${y.toFixed(1)}" stroke="var(--border)" stroke-width="1" opacity="0.7"/>`;
+        gridSvg += `<text x="${padL - 12}" y="${(y + 4).toFixed(1)}" text-anchor="end" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="11" font-weight="600">${p}%</text>`;
       }
     }
 
@@ -193,9 +193,9 @@
     };
     milestones.forEach((ms, i) => {
       const x = xAt(i);
-      gridSvg += `<line x1="${x.toFixed(1)}" y1="${padT - 8}" x2="${x.toFixed(1)}" y2="${padT + plotH + 6}" stroke="#CFC9BD" stroke-width="1"/>`;
-      gridSvg += `<text x="${x.toFixed(1)}" y="${H - 28}" text-anchor="middle" fill="#141414" font-size="11.5" font-weight="700">${esc(ms.label)}</text>`;
-      gridSvg += `<text x="${x.toFixed(1)}" y="${H - 13}" text-anchor="middle" fill="#737373" font-size="10">${esc(shortSub[ms.id] || "")}</text>`;
+      gridSvg += `<line x1="${x.toFixed(1)}" y1="${padT - 8}" x2="${x.toFixed(1)}" y2="${padT + plotH + 6}" stroke="var(--border-strong)" stroke-width="1"/>`;
+      gridSvg += `<text x="${x.toFixed(1)}" y="${H - 28}" text-anchor="middle" fill="var(--ink)" font-size="11.5" font-weight="700">${esc(ms.label)}</text>`;
+      gridSvg += `<text x="${x.toFixed(1)}" y="${H - 13}" text-anchor="middle" fill="var(--ink-faint)" font-size="10">${esc(shortSub[ms.id] || "")}</text>`;
     });
 
     // De-conflict right labels when in prob mode
@@ -257,14 +257,14 @@
         }
 
         const dots = coords
-          .map((c, idx) => `<circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="${isActive ? 4.8 : idx === coords.length - 1 ? 3.8 : 3.0}" fill="${color}" stroke="#ffffff" stroke-width="1.3"><title>${esc(s.school)} · ${esc(milestones[idx]?.label || "")}: #${c.pt.rank} (${fmtDec(c.pt.prob_campea, 1)}%)</title></circle>`)
+          .map((c, idx) => `<circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="${isActive ? 4.8 : idx === coords.length - 1 ? 3.8 : 3.0}" fill="${color}" stroke="var(--surface)" stroke-width="1.3"><title>${esc(s.school)} · ${esc(milestones[idx]?.label || "")}: #${c.pt.rank} (${fmtDec(c.pt.prob_campea, 1)}%)</title></circle>`)
           .join("");
 
         const lastC = coords[coords.length - 1];
         const lblY = labelYMap.get(s.school_slug) ?? lastC.y;
         const delta = Number(s.delta_rank_mai_dez || 0);
         const dTxt = delta > 0 ? `▲${delta}` : delta < 0 ? `▼${Math.abs(delta)}` : "=";
-        const dColor = delta > 0 ? "#0E7C53" : delta < 0 ? "#C8102E" : "#737373";
+        const dColor = delta > 0 ? "var(--forest-ink)" : delta < 0 ? "var(--crimson)" : "var(--ink-faint)";
         const leader =
           Math.abs(lblY - lastC.y) > 2
             ? `<line x1="${(lastC.x + 4).toFixed(1)}" y1="${lastC.y.toFixed(1)}" x2="${(lastC.x + 13).toFixed(1)}" y2="${lblY.toFixed(1)}" stroke="${color}" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>`
@@ -277,7 +277,7 @@
           <path d="${d}" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"/>
           ${dots}
           ${leader}
-          <text x="${(lastC.x + 16).toFixed(1)}" y="${(lblY + 4).toFixed(1)}" fill="${isActive ? "#141414" : "#262626"}" font-size="11.5" font-weight="${isActive ? "700" : "600"}">
+          <text x="${(lastC.x + 16).toFixed(1)}" y="${(lblY + 4).toFixed(1)}" fill="${isActive ? "var(--ink)" : "var(--ink-muted)"}" font-size="11.5" font-weight="${isActive ? "700" : "600"}">
             <tspan font-family="var(--font-mono)" fill="${color}">${esc(endValTxt)}</tspan> ${esc(getShortName(s.school_slug, s.school))} <tspan font-family="var(--font-mono)" font-size="10" fill="${dColor}">${esc(dTxt)}</tspan>
           </text>
         </g>`;

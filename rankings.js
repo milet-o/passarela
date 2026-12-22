@@ -440,7 +440,7 @@
 
         const formatted = metric.isCum ? Math.round(p.val) : fmtDec(p.val, rkState.sortBy === "quesito" ? 2 : 1);
         const tip = `<strong>${esc(ser.ent.name)}</strong> (${esc(p.b.label)})<br>${esc(metric.label)}: <strong>${formatted}</strong>${p.bPar ? ` · ${p.bPar} desfile(s)` : ""}`;
-        dotsHtml += `<circle cx="${cx}" cy="${cy}" r="3.8" fill="${ser.color}" stroke="#ffffff" stroke-width="1.3" class="rk-chart-hit" data-rk-tip="${esc(tip)}"></circle>`;
+        dotsHtml += `<circle cx="${cx}" cy="${cy}" r="3.8" fill="${ser.color}" stroke="var(--surface)" stroke-width="1.3" class="rk-chart-hit" data-rk-tip="${esc(tip)}"></circle>`;
       });
       if (pathD) {
         pathsHtml += `<path d="${pathD}" fill="none" stroke="${ser.color}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"></path>`;

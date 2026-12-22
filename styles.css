@@ -6,6 +6,7 @@
   --border: #e2ded5;
   --border-strong: #c9c4b8;
   --ink: #141414;
+  --ink-inv: #ffffff;
   --ink-muted: #52504b;
   --ink-faint: #6f6c65;
   --crimson: #c8102e;
@@ -160,11 +161,49 @@ a:hover {
 
 .header-right-tools {
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
   gap: 8px;
   flex: 1;
   min-width: 280px;
+}
+
+.theme-toggle-btn {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-alt);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 120ms ease;
+}
+
+.theme-toggle-btn:hover {
+  background: var(--surface-hover);
+  border-color: var(--ink-muted);
+}
+
+.theme-toggle-btn:active {
+  transform: scale(0.95);
+}
+
+.theme-toggle-btn .icon-sun {
+  display: none;
+}
+
+html[data-theme="dark"] .theme-toggle-btn .icon-moon {
+  display: none;
+}
+
+html[data-theme="dark"] .theme-toggle-btn .icon-sun {
+  display: block;
+  color: #fbbf24;
 }
 
 .global-search-wrap {
@@ -461,7 +500,7 @@ a:hover {
 .btn-overall.active {
   background: var(--ink);
   border-color: var(--ink);
-  color: #ffffff;
+  color: var(--ink-inv);
 }
 
 .options-row {
@@ -634,7 +673,7 @@ a:hover {
 
 .sub-tab.active {
   background: var(--ink);
-  color: #ffffff;
+  color: var(--ink-inv);
   border-color: var(--ink);
 }
 
@@ -1695,7 +1734,7 @@ a:hover {
   pointer-events: none;
   z-index: 80;
   background: var(--ink);
-  color: #ffffff;
+  color: var(--ink-inv);
   border: 1px solid var(--border-strong);
   padding: 8px 11px;
   border-radius: 6px;
@@ -1842,7 +1881,7 @@ a:hover {
 
 .fc-mode-btn.active {
   background: var(--ink);
-  color: #ffffff;
+  color: var(--ink-inv);
 }
 
 .fc-main-grid {
@@ -1965,7 +2004,7 @@ a:hover {
 
 .fc-tl-pill.is-active {
   background: var(--ink);
-  color: #ffffff;
+  color: var(--ink-inv);
   border-color: var(--ink);
 }
 
@@ -3051,7 +3090,13 @@ a:hover {
 
 @media (max-width: 760px) {
   .header-right-tools {
-    align-items: stretch;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+  }
+  .global-search-wrap {
+    flex: 1;
+    width: auto;
   }
   .filters-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -4200,7 +4245,7 @@ a:hover {
 
 .tem-seg-btn.active {
   background: var(--ink);
-  color: #ffffff;
+  color: var(--ink-inv);
 }
 
 .tem-chart-body {
@@ -6154,6 +6199,7 @@ a:hover {
 /* ---------------- HERO DE ENREDO EDITORIAL PLANO (SEM DEGRADÊ / SEM NEON) ---------------- */
 .fm-hero.enredo-hero {
   --ink: #141414;
+  --ink-inv: #ffffff;
   --ink-muted: #52504b;
   --ink-faint: #6f6c65;
   --surface: #ffffff;
@@ -6294,6 +6340,7 @@ a:hover {
 /* ---------------- PADRONIZAÇÃO EDITORIAL CLARA DE ESCOLAS & PESSOAS ---------------- */
 .fm-hero {
   --ink: #141414;
+  --ink-inv: #ffffff;
   --ink-muted: #52504b;
   --ink-faint: #6f6c65;
   --surface: #ffffff;
@@ -8058,4 +8105,467 @@ body[data-active-tab="inicio"] .home-pavilhao-card {
   .radio-station-sel {
     display: none;
   }
+}
+
+/* ---------------- DARK MODE (MODO NOTURNO) ---------------- */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111113;
+  --surface: #18181b;
+  --surface-alt: #222226;
+  --surface-hover: #2b2b30;
+  --border: #2e2e34;
+  --border-strong: #44444e;
+  --ink: #f2efe8;
+  --ink-inv: #111113;
+  --ink-muted: #b5b0a6;
+  --ink-faint: #8e8980;
+  --crimson: #f43f5e;
+  --crimson-hover: #fb7185;
+  --crimson-soft: rgba(244, 63, 94, 0.16);
+  --forest: #10b981;
+  --forest-ink: #34d399;
+  --forest-soft: rgba(16, 185, 129, 0.16);
+  --ochre: #f59e0b;
+  --ochre-ink: #fbbf24;
+  --ochre-soft: rgba(245, 158, 11, 0.16);
+  --cyan: #60a5fa;
+  --cyan-soft: rgba(96, 165, 250, 0.16);
+  --mark-bg: rgba(245, 158, 11, 0.28);
+  --mark-ink: #fde68a;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.36), 0 4px 12px rgba(0, 0, 0, 0.26);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.56);
+  --shadow-drawer: -12px 0 36px rgba(0, 0, 0, 0.62);
+}
+
+/* Sticky nav & tab accents */
+html[data-theme="dark"] .nav-bar {
+  background: rgba(17, 17, 19, 0.94);
+}
+
+html[data-theme="dark"] .site-top-ribbon {
+  border-bottom-color: rgba(255, 255, 255, 0.14);
+}
+
+html[data-theme="dark"] body[data-active-tab] .tab-btn.active {
+  color: color-mix(in srgb, var(--tab-accent) 62%, #ffffff);
+}
+
+html[data-theme="dark"] body[data-active-tab] .nav-ink-bar {
+  background: color-mix(in srgb, var(--tab-accent) 74%, #ffffff);
+}
+
+html[data-theme="dark"] body[data-active-tab] .brand-dot {
+  color: color-mix(in srgb, var(--tab-accent) 68%, #ffffff);
+}
+
+html[data-theme="dark"] body[data-active-tab] .data-panel,
+html[data-theme="dark"] body[data-active-tab] .front-card {
+  border-top-color: color-mix(in srgb, var(--tab-accent) 78%, #ffffff);
+}
+
+html[data-theme="dark"] .meta-pill {
+  border-color: rgba(244, 63, 94, 0.35);
+}
+
+html[data-theme="dark"] .error-banner {
+  border-color: rgba(244, 63, 94, 0.45);
+}
+
+/* Editorial Hero Cards (Escolas, Pessoas & Enredos) */
+html[data-theme="dark"] .fm-hero,
+html[data-theme="dark"] .fm-hero.enredo-hero {
+  --ink: #f2efe8;
+  --ink-muted: #b5b0a6;
+  --ink-faint: #8e8980;
+  --surface: #18181b;
+  --surface-alt: #222226;
+  --surface-hover: #2b2b30;
+  --border: #2e2e34;
+  --border-strong: #44444e;
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+
+html[data-theme="dark"] .fm-hero.fm-hero-school .fm-hero-top {
+  background: linear-gradient(180deg, rgba(34, 34, 38, 0.85) 0%, var(--surface) 100%);
+  background-color: color-mix(in srgb, var(--club-primary, #f43f5e) 8%, var(--surface));
+}
+
+html[data-theme="dark"] .fm-hero .enredo-school-parent-bar,
+html[data-theme="dark"] .enredo-hero .enredo-school-parent-bar {
+  background: color-mix(in srgb, var(--club-primary, #f43f5e) 10%, var(--surface-alt));
+  border-bottom-color: var(--border);
+}
+
+html[data-theme="dark"] .fm-hero.enredo-hero.is-historic {
+  border-color: #b4821a;
+  border-left-color: #f59e0b;
+}
+
+html[data-theme="dark"] .fm-hero.enredo-hero.is-historic .enredo-school-parent-bar {
+  background: rgba(245, 158, 11, 0.1);
+  border-bottom-color: rgba(245, 158, 11, 0.25);
+}
+
+html[data-theme="dark"] .fm-hero.enredo-hero.is-historic .enredo-subarea-kicker::before {
+  color: #fbbf24;
+}
+
+html[data-theme="dark"] .school-logo-frame,
+html[data-theme="dark"] .fm-hero .fm-hero-crest,
+html[data-theme="dark"] .enredo-hero .enredo-school-parent-crest {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: var(--border-strong);
+}
+
+html[data-theme="dark"] .fm-hero .fm-hero-title,
+html[data-theme="dark"] .enredo-hero .enredo-school-parent-name,
+html[data-theme="dark"] .enredo-hero .enredo-subarea-body .enredo-hero-title,
+html[data-theme="dark"] .enredo-hero .enredo-credit-row dd,
+html[data-theme="dark"] .enredo-hero .enredo-credits-list .person-chip,
+html[data-theme="dark"] .fm-hero .fm-kpi-box > strong {
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .fm-hero .hero-meta-line,
+html[data-theme="dark"] .fm-hero .fm-color-inline,
+html[data-theme="dark"] .fm-hero .fm-hero-sub,
+html[data-theme="dark"] .enredo-hero .enredo-school-parent-meta,
+html[data-theme="dark"] .enredo-hero .enredo-subarea-body .enredo-hero-subtitle,
+html[data-theme="dark"] .fm-hero .fm-subtab-btn,
+html[data-theme="dark"] .enredo-hero .enredo-subtabs .fm-subtab-btn {
+  color: var(--ink-muted);
+}
+
+html[data-theme="dark"] .enredo-hero .enredo-subarea-kicker,
+html[data-theme="dark"] .enredo-hero .enredo-credit-row dt,
+html[data-theme="dark"] .enredo-hero .enredo-credits-list .person-chip:not(:last-child)::after,
+html[data-theme="dark"] .fm-hero .fm-kpi-box > span,
+html[data-theme="dark"] .fm-hero .fm-kpi-box > strong small {
+  color: var(--ink-faint);
+}
+
+html[data-theme="dark"] .fm-hero .school-chip,
+html[data-theme="dark"] .fm-hero .fm-kpi-box,
+html[data-theme="dark"] .enredo-hero .enredo-era-pill,
+html[data-theme="dark"] .enredo-hero .enredo-tem-pill.is-layer,
+html[data-theme="dark"] .fm-hero .fm-subtabs,
+html[data-theme="dark"] .enredo-hero .enredo-subtabs {
+  background: var(--surface-alt);
+  border-color: var(--border);
+  color: var(--ink-muted);
+}
+
+html[data-theme="dark"] .fm-hero .school-chip {
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .fm-hero .school-chip:hover {
+  background: var(--surface-hover);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .enredo-hero .enredo-school-parent-link,
+html[data-theme="dark"] .enredo-hero .enredo-tem-pill {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+
+html[data-theme="dark"] .enredo-hero .enredo-school-parent-link:hover,
+html[data-theme="dark"] .enredo-hero .enredo-tem-pill:hover {
+  background: var(--surface-hover);
+  color: var(--crimson);
+  border-color: var(--crimson);
+}
+
+html[data-theme="dark"] .enredo-hero .enredo-credits-list {
+  border-top-color: var(--border);
+}
+
+html[data-theme="dark"] .enredo-hero .enredo-credits-list .person-chip:hover {
+  color: var(--crimson);
+}
+
+html[data-theme="dark"] .fm-hero .fm-subtab-btn:hover,
+html[data-theme="dark"] .enredo-hero .enredo-subtabs .fm-subtab-btn:hover {
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+html[data-theme="dark"] .fm-hero .fm-subtab-btn.active,
+html[data-theme="dark"] .enredo-hero .enredo-subtabs .fm-subtab-btn.active {
+  color: var(--ink);
+  background: var(--surface);
+  border-bottom-color: var(--crimson);
+}
+
+html[data-theme="dark"] .fm-hero .fm-subtab-count,
+html[data-theme="dark"] .enredo-hero .enredo-subtabs .fm-subtab-count {
+  background: var(--border);
+  color: var(--ink-muted);
+}
+
+html[data-theme="dark"] .enredo-cover-card {
+  background: var(--surface-alt);
+  border-color: var(--border-strong);
+}
+
+html[data-theme="dark"] .enredo-cover-meta {
+  border-top-color: var(--border);
+}
+
+html[data-theme="dark"] .enredo-cover-year {
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .enredo-cover-school {
+  color: var(--ink-muted);
+}
+
+html[data-theme="dark"] .fm-person-avatar.has-photo {
+  background: var(--surface-alt) !important;
+}
+
+/* Badges, Form Pills, Verdicts, Status Pills & Category Pills */
+html[data-theme="dark"] .badge-champea,
+html[data-theme="dark"] .form-win,
+html[data-theme="dark"] .fm-hero .form-win {
+  background: rgba(245, 158, 11, 0.2);
+  border-color: rgba(245, 158, 11, 0.45);
+  color: #fde68a;
+}
+
+html[data-theme="dark"] .badge-podio,
+html[data-theme="dark"] .form-pod,
+html[data-theme="dark"] .fm-hero .form-pod {
+  background: rgba(16, 185, 129, 0.18);
+  border-color: rgba(16, 185, 129, 0.42);
+  color: #6ee7b7;
+}
+
+html[data-theme="dark"] .badge-2027,
+html[data-theme="dark"] .form-top6,
+html[data-theme="dark"] .fm-hero .form-top6 {
+  background: rgba(96, 165, 250, 0.18);
+  border-color: rgba(96, 165, 250, 0.42);
+  color: #93c5fd;
+}
+
+html[data-theme="dark"] .fm-hero .form-mid {
+  background: var(--surface-alt);
+  border-color: var(--border-strong);
+  color: var(--ink-muted);
+}
+
+html[data-theme="dark"] .form-low,
+html[data-theme="dark"] .fm-hero .form-low {
+  background: rgba(244, 63, 94, 0.18);
+  border-color: rgba(244, 63, 94, 0.42);
+  color: #fda4af;
+}
+
+html[data-theme="dark"] .form-2027,
+html[data-theme="dark"] .fm-hero .form-2027 {
+  background: rgba(168, 85, 247, 0.2);
+  border-color: rgba(168, 85, 247, 0.45);
+  color: #d8b4fe;
+}
+
+html[data-theme="dark"] .fm-attr-score.attr-avg,
+html[data-theme="dark"] .attr-avg,
+html[data-theme="dark"] .fm-fill-attr-avg {
+  color: #93c5fd;
+}
+
+html[data-theme="dark"] .fm-fill-attr-avg {
+  background: #60a5fa;
+}
+
+html[data-theme="dark"] .ann-cat-pill.cat-historia {
+  color: #93c5fd;
+  border-color: rgba(96, 165, 250, 0.35);
+}
+
+html[data-theme="dark"] .ann-cat-pill.cat-religiosidade {
+  color: #d8b4fe;
+  border-color: rgba(168, 85, 247, 0.35);
+}
+
+html[data-theme="dark"] .season-quesitos-table .q-max {
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.16);
+}
+
+html[data-theme="dark"] .season-quesitos-table .q-low {
+  color: #fda4af;
+  background: rgba(244, 63, 94, 0.16);
+}
+
+html[data-theme="dark"] .cmp-kpi-row strong.is-winner,
+html[data-theme="dark"] .season-diff-pill.is-champ {
+  color: #34d399;
+}
+
+html[data-theme="dark"] .mercado-status-pill.is-kept,
+html[data-theme="dark"] .mito-verdict.is-true {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+}
+
+html[data-theme="dark"] .mercado-status-pill.is-changed,
+html[data-theme="dark"] .mito-verdict.is-mixed {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fde68a;
+}
+
+html[data-theme="dark"] .mercado-status-pill.is-new {
+  background: rgba(56, 189, 248, 0.2);
+  color: #7dd3fc;
+}
+
+html[data-theme="dark"] .mito-verdict.is-false {
+  background: rgba(244, 63, 94, 0.2);
+  color: #fda4af;
+}
+
+html[data-theme="dark"] .tem-kpi-afro .kpi-val {
+  color: #fbbf24;
+}
+
+html[data-theme="dark"] .tem-kpi-crista .kpi-val {
+  color: #a5b4fc;
+}
+
+html[data-theme="dark"] .tem-pill {
+  color: color-mix(in srgb, var(--pill-c, #94a3b8) 60%, #ffffff) !important;
+  background: color-mix(in srgb, var(--pill-c, #94a3b8) 22%, transparent) !important;
+}
+
+/* Lyrics, Highlights, Timeline, Historic Showcase, Podium & Vintage Clippings */
+html[data-theme="dark"] .enredo-lyric-line {
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .lyric-ann-mark {
+  background: rgba(245, 158, 11, 0.18);
+  border-bottom-color: #d97706;
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .lyric-ann-mark:hover {
+  background: rgba(245, 158, 11, 0.3);
+}
+
+html[data-theme="dark"] .enredo-tl-item.is-highlight .enredo-tl-card {
+  background: rgba(244, 63, 94, 0.1);
+  border-color: rgba(244, 63, 94, 0.38);
+}
+
+html[data-theme="dark"] .tem-historic-showcase {
+  border-top-color: #d97706;
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.12) 0%, var(--surface) 140px);
+}
+
+html[data-theme="dark"] .tem-hist-card.is-flagship {
+  background: rgba(245, 158, 11, 0.1);
+  border-color: #d97706;
+}
+
+html[data-theme="dark"] .tem-hist-pill:hover {
+  border-color: #f59e0b;
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .tem-hist-pill.active {
+  background: #fde68a;
+  border-color: #fde68a;
+  color: #1c1917;
+}
+
+html[data-theme="dark"] .rk-podium-card.is-pos-1 {
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.14) 0%, var(--surface) 70px);
+}
+
+html[data-theme="dark"] .enredo-clipping-card {
+  background: #1f1c18;
+  border-color: #3d362c;
+  border-top-color: #b5a68e;
+}
+
+html[data-theme="dark"] .enredo-clipping-masthead {
+  border-bottom-color: #3d362c;
+}
+
+html[data-theme="dark"] .enredo-clipping-paper,
+html[data-theme="dark"] .enredo-clipping-headline {
+  color: #f0e8da;
+}
+
+html[data-theme="dark"] .enredo-clipping-date,
+html[data-theme="dark"] .enredo-clipping-foot {
+  color: #b0a492;
+}
+
+html[data-theme="dark"] .enredo-clipping-summary {
+  color: #d6ccb8;
+}
+
+html[data-theme="dark"] .enredo-clipping-badge {
+  background: #d6ccb8;
+  color: #1f1c18;
+}
+
+html[data-theme="dark"] .enredo-clipping-thumb-btn {
+  border-color: #3d362c;
+  background: #2b2620;
+}
+
+html[data-theme="dark"] .enredo-clipping-quote {
+  border-left-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.1);
+  color: #ece4d6;
+}
+
+html[data-theme="dark"] .enredo-clipping-foot {
+  border-top-color: #3d362c;
+}
+
+/* Already-dark surfaces separation in dark mode */
+html[data-theme="dark"] .home-pavilhao-card {
+  border-color: var(--border-strong);
+}
+
+html[data-theme="dark"] .footer-pavilhoes-mosaic {
+  border-top-color: var(--border);
+  border-bottom-color: var(--border);
+}
+
+html[data-theme="dark"] .tem-tooltip {
+  background: #27272a;
+  color: #f2efe8;
+  border: 1px solid var(--border-strong);
+}
+
+html[data-theme="dark"] .radio-station-sel option {
+  background: #18181b;
+  color: #f2efe8;
+}
+
+html[data-theme="dark"] .tem-stack-bar {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+html[data-theme="dark"] .tem-stack-seg {
+  border-right-color: rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="dark"] .mito-bar-fill {
+  background: #94a3b8;
+}
+
+html[data-theme="dark"] .quesito-bar-fill {
+  background: #38bdf8;
 }

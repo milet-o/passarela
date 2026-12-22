@@ -154,9 +154,47 @@
     }
   }
 
+  function getColorMode() {
+    return document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+  }
+
+  function applyColorMode(mode, persist) {
+    const isDark = mode === "dark";
+    if (isDark) {
+      document.documentElement.dataset.theme = "dark";
+    } else {
+      delete document.documentElement.dataset.theme;
+    }
+
+    if (persist) {
+      try {
+        localStorage.setItem("passarela-theme", isDark ? "dark" : "light");
+      } catch (e) {}
+    }
+
+    const btn = document.getElementById("themeToggleBtn");
+    if (btn) {
+      btn.setAttribute("aria-pressed", isDark ? "true" : "false");
+      btn.setAttribute("aria-label", isDark ? "Ativar modo claro" : "Ativar modo noturno");
+      btn.setAttribute("title", isDark ? "Modo claro" : "Modo noturno");
+    }
+
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) {
+      metaTheme.setAttribute("content", isDark ? "#111113" : "#c8102e");
+    }
+  }
+
+  function toggleColorMode() {
+    applyColorMode(getColorMode() === "dark" ? "light" : "dark", true);
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     injectChrome();
     applyThemeForTab(getActiveTab());
+    applyColorMode(getColorMode(), false);
+
+    document.getElementById("themeToggleBtn")?.addEventListener("click", toggleColorMode);
 
     const nav = document.querySelector(".tabs-nav");
     if (nav) {
@@ -166,6 +204,9 @@
   });
 
   window.PASSARELA_THEME = {
+    getColorMode,
+    setColorMode: (mode) => applyColorMode(mode, true),
+    toggleColorMode,
     setSchoolOverride: (c1, c2) => {
       if (!c1) {
         schoolOverride = null;
