@@ -105,10 +105,26 @@ module.exports = async function handler(req, res) {
   if (STATIC_META[cleanPath]) {
     title = STATIC_META[cleanPath].title;
     desc = STATIC_META[cleanPath].desc;
-  } else if (cleanPath.startsWith("/pessoa/")) {
-    const slug = cleanPath.slice("/pessoa/".length);
-    const key = slug.replace(/-/g, " ");
-    const pInfo = photos[key];
+  } else if (cleanPath.startsWith("/integrante/") || cleanPath.startsWith("/pessoa/")) {
+    const slug = cleanPath.replace(/^\/(?:integrante|pessoa)\//, "").split("/")[0];
+    const key = slug.replace(/-/g, " ").toLowerCase().trim();
+    const norm = (s) =>
+      String(s || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim();
+    const keyNorm = norm(key);
+    let pInfo = photos[key];
+    if (!pInfo) {
+      for (const [k, v] of Object.entries(photos)) {
+        if (norm(k) === keyNorm) {
+          pInfo = v;
+          break;
+        }
+      }
+    }
     const displayName = pInfo?.name || titleCaseSlug(slug);
     title = `${displayName} · Perfil no passarela.`;
     desc = `Histórico de desfiles, títulos no Grupo Especial, passagens por escolas e desempenho por quesito de ${displayName}.`;
@@ -116,7 +132,7 @@ module.exports = async function handler(req, res) {
       image = `${SITE_ORIGIN}/${pInfo.url}`;
     }
   } else if (cleanPath.startsWith("/escola/")) {
-    const slug = cleanPath.slice("/escola/".length);
+    const slug = cleanPath.slice("/escola/".length).split("/")[0];
     const fc = forecastSchools[slug];
     const displayName = fc?.school || titleCaseSlug(slug);
     title = `${displayName} · Perfil & Histórico · passarela.`;
@@ -129,12 +145,14 @@ module.exports = async function handler(req, res) {
     title = "Comparador Cara a Cara · passarela.";
     desc = "Compare escolas de samba e integrantes lado a lado com confronto direto, títulos e médias por quesito.";
   } else if (cleanPath.startsWith("/enredo/")) {
-    const slug = cleanPath.slice("/enredo/".length);
+    const slug = cleanPath.slice("/enredo/".length).split("/")[0];
     const m = slug.match(/^(.+?)-(\d{4})(?:-(.+))?$/);
     if (m) {
-      const schoolName = titleCaseSlug(m[1]);
+      const schoolSlug = m[1];
       const yr = m[2];
-      const enrTitle = m[3] ? titleCaseSlug(m[3]) : `Enredo ${yr}`;
+      const fc = yr === "2027" ? forecastSchools[schoolSlug] : null;
+      const schoolName = fc?.school || titleCaseSlug(schoolSlug);
+      const enrTitle = (fc?.enredo) || (m[3] ? titleCaseSlug(m[3]) : `Enredo ${yr}`);
       title = `${enrTitle} (${schoolName} ${yr}) · passarela.`;
       desc = `Dossiê completo, letra anotada, ficha técnica e contexto histórico de ${enrTitle} (${schoolName}, Carnaval ${yr}).`;
     }

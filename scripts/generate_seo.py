@@ -9,6 +9,8 @@ Gera robots.txt e sitemap.xml na raiz do projeto com todas as URLs limpas:
 from __future__ import annotations
 
 import json
+import re
+import unicodedata
 from datetime import date
 from pathlib import Path
 from urllib.parse import quote
@@ -17,6 +19,7 @@ from xml.sax.saxutils import escape
 BASE_DIR = Path(__file__).resolve().parent.parent
 ORIGIN = "https://passareladados.vercel.app"
 TEMATICA_JSON = BASE_DIR / "data" / "enredos_tematica.json"
+PERSON_PHOTOS_JSON = BASE_DIR / "data" / "person_photos.json"
 SITEMAP_PATH = BASE_DIR / "sitemap.xml"
 ROBOTS_PATH = BASE_DIR / "robots.txt"
 
@@ -25,14 +28,25 @@ STATIC_ROUTES = [
     ("/previsao-2027", "0.9", "weekly"),
     ("/simulador", "0.8", "weekly"),
     ("/enredos", "0.9", "weekly"),
+    ("/apuracoes", "0.9", "weekly"),
+    ("/quesitos", "0.8", "monthly"),
+    ("/mercado", "0.8", "monthly"),
+    ("/mitos", "0.8", "monthly"),
     ("/perfis", "0.8", "weekly"),
+    ("/rankings", "0.9", "weekly"),
+    ("/comparar", "0.7", "monthly"),
     ("/palavras", "0.8", "monthly"),
     ("/palavras/frequencia", "0.7", "monthly"),
     ("/palavras/ranking", "0.7", "monthly"),
     ("/palavras/letras", "0.7", "monthly"),
-    ("/decadas", "0.7", "monthly"),
+    ("/palavras/decadas", "0.7", "monthly"),
     ("/metodologia", "0.6", "monthly"),
 ]
+
+
+def slugify_person(name: str) -> str:
+    txt = unicodedata.normalize("NFKD", str(name or "")).encode("ascii", "ignore").decode("ascii").lower()
+    return re.sub(r"[^a-z0-9]+", "-", txt).strip("-")
 
 
 def main() -> None:
@@ -41,6 +55,7 @@ def main() -> None:
     enredos = data.get("enredos", [])
 
     school_slugs = sorted({r["school_slug"] for r in enredos if r.get("school_slug")})
+    years = sorted({int(r["year"]) for r in enredos if r.get("year") and 1932 <= int(r["year"]) <= 2026}, reverse=True)
     enredo_ids = [r["id"] for r in enredos if r.get("id")]
     # Deduplica preservando ordem
     seen = set()
@@ -49,6 +64,16 @@ def main() -> None:
         if eid not in seen:
             seen.add(eid)
             uniq_enredos.append(eid)
+
+    person_slugs = []
+    if PERSON_PHOTOS_JSON.exists():
+        photos = json.loads(PERSON_PHOTOS_JSON.read_text(encoding="utf-8"))
+        seen_p = set()
+        for k in sorted(photos.keys()):
+            sl = slugify_person(k)
+            if sl and sl not in seen_p:
+                seen_p.add(sl)
+                person_slugs.append(sl)
 
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -59,8 +84,17 @@ def main() -> None:
         loc = escape(f"{ORIGIN}{path}")
         lines.append(f"  <url><loc>{loc}</loc><lastmod>{today}</lastmod><changefreq>{freq}</changefreq><priority>{prio}</priority></url>")
 
+    for yr in years:
+        loc = escape(f"{ORIGIN}/ano/{yr}")
+        prio = "0.8" if yr >= 2015 else "0.6"
+        lines.append(f"  <url><loc>{loc}</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>{prio}</priority></url>")
+
     for slug in school_slugs:
         loc = escape(f"{ORIGIN}/escola/{quote(slug, safe='')}")
+        lines.append(f"  <url><loc>{loc}</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>")
+
+    for sl in person_slugs:
+        loc = escape(f"{ORIGIN}/integrante/{quote(sl, safe='')}")
         lines.append(f"  <url><loc>{loc}</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>")
 
     for eid in uniq_enredos:
@@ -79,10 +113,10 @@ def main() -> None:
     ])
     ROBOTS_PATH.write_text(robots, encoding="utf-8")
 
-    total_urls = len(STATIC_ROUTES) + len(school_slugs) + len(uniq_enredos)
+    total_urls = len(STATIC_ROUTES) + len(years) + len(school_slugs) + len(person_slugs) + len(uniq_enredos)
     print(
         f"Gerados: sitemap.xml ({total_urls} URLs: {len(STATIC_ROUTES)} fixas, "
-        f"{len(school_slugs)} escolas, {len(uniq_enredos)} enredos) e robots.txt"
+        f"{len(years)} anos, {len(school_slugs)} escolas, {len(person_slugs)} integrantes, {len(uniq_enredos)} enredos) e robots.txt"
     )
 
 

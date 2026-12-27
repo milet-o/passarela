@@ -163,6 +163,32 @@
     const rawPath = (window.location.pathname || "/").replace(/\/+$/, "") || "/";
     const params = new URLSearchParams(window.location.search || "");
 
+    const needsDbTab = (() => {
+      if (/^\/(?:enredo|escola|integrante)\//i.test(rawPath)) return rawPath.startsWith("/enredo/") ? "profiles" : "profiles";
+      if (/^\/(?:ano|carnaval)\/\d{4}$/i.test(rawPath) || rawPath === "/apuracoes" || rawPath === "/quesitos" || rawPath === "/mercado") return "season";
+      if (rawPath === "/mitos") return "mitos";
+      if (rawPath.startsWith("/comparar")) return "rankings";
+      if (rawPath === "/rankings") return "rankings";
+      if (rawPath === "/enredos") return "enredos";
+      if (rawPath === "/perfis") return "profiles";
+      if (rawPath.startsWith("/palavras") || rawPath === "/decadas") return "palavras";
+      return null;
+    })();
+
+    if (needsDbTab && api.isMainDbLoaded && !api.isMainDbLoaded()) {
+      resolvingPop = true;
+      try {
+        api.switchTab(needsDbTab, { skipUrlSync: true });
+        if (api.showDbLoading) api.showDbLoading(needsDbTab);
+        api.ensureMainDbLoaded().then((ok) => {
+          if (ok) resolveCurrentUrl(true);
+        });
+      } finally {
+        resolvingPop = false;
+      }
+      return true;
+    }
+
     resolvingPop = true;
     try {
       // 1. /enredo/<id>

@@ -98,6 +98,8 @@
     lyricsLoaded: false,
     lyricsPromise: null,
     lyricsMap: null,
+    dbLoaded: false,
+    dbPromise: null,
   };
 
   const $ = (id) => document.getElementById(id);
@@ -166,30 +168,92 @@
     return out;
   }
 
-  function initData() {
+  function loadScriptAsync(src) {
+    return new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = src;
+      s.async = true;
+      s.onload = () => resolve(true);
+      s.onerror = () => reject(new Error(`Falha ao carregar ${src}`));
+      document.head.appendChild(s);
+    });
+  }
+
+  function hydrateMainDb() {
     const db = window.SAMBAS_DB;
-    if (!db || !Array.isArray(db.sambas)) {
-      const banner = $("loadErrorBanner");
-      banner.textContent =
-        "Erro: não foi possível carregar data/sambas.js. Execute scripts/scrape_sambas.py ou verifique se a pasta data/ está junto ao index.html.";
-      banner.classList.remove("hidden");
-      return false;
-    }
+    if (!db || !Array.isArray(db.sambas)) return false;
     state.meta = db.meta;
     state.sambas = db.sambas;
-
     for (const s of state.sambas) {
-      s._schoolTokens = getSchoolIdentityTokens(s.school);
+      if (!s._schoolTokens) s._schoolTokens = getSchoolIdentityTokens(s.school);
     }
-
-    const rankedTotal = db.meta.ranked_sambas || state.sambas.filter((x) => x.rank_score != null).length;
-    state.uniqueSchoolsCount = new Set(state.sambas.map((s) => s.school_slug || s.school)).size || db.meta.total_schools;
-    const corpusPill = $("metaCorpusPill");
-    if (corpusPill) {
-      corpusPill.textContent = `${formatNum(db.meta.total_sambas)} sambas (${formatNum(rankedTotal)} ranqueados) · ${formatNum(state.uniqueSchoolsCount)} escolas`;
-    }
-
+    state.uniqueSchoolsCount =
+      new Set(state.sambas.map((s) => s.school_slug || s.school)).size || db.meta?.total_schools || 175;
+    state.dbLoaded = true;
     populateSelects();
+    applyFiltersAndRecompute();
+    return true;
+  }
+
+  function ensureMainDbLoaded() {
+    if (state.dbLoaded) return Promise.resolve(true);
+    if (window.SAMBAS_DB?.sambas && window.ENREDOS_EDITORIAL?.index) {
+      hydrateMainDb();
+      return Promise.resolve(true);
+    }
+    if (state.dbPromise) return state.dbPromise;
+    const tasks = [];
+    if (!window.SAMBAS_DB?.sambas) {
+      tasks.push(loadScriptAsync("/data/sambas.js?v=20261227a"));
+    }
+    if (!window.ENREDOS_EDITORIAL?.index) {
+      tasks.push(loadScriptAsync("/data/enredos_index.js?v=20261227a"));
+    }
+    state.dbPromise = Promise.all(tasks)
+      .then(() => {
+        const ok = hydrateMainDb();
+        if (!ok) {
+          const banner = $("loadErrorBanner");
+          if (banner) {
+            banner.textContent = "Erro: não foi possível carregar data/sambas.js.";
+            banner.classList.remove("hidden");
+          }
+        }
+        return ok;
+      })
+      .catch((err) => {
+        state.dbPromise = null;
+        console.warn("Falha ao carregar acervo principal:", err);
+        return false;
+      });
+    return state.dbPromise;
+  }
+
+  function showDbLoading(tabId) {
+    const el = $(`tab-${tabId}`);
+    if (!el) return;
+    el.innerHTML = `<div class="data-panel pad-panel db-loading-card" role="status" aria-live="polite">
+      <span class="db-spinner" aria-hidden="true"></span>
+      <div>
+        <strong>Carregando acervo histórico (1932–2026)…</strong>
+        <p class="panel-desc" style="margin:2px 0 0;">2.833 sambas, notas por quesito e fichas técnicas.</p>
+      </div>
+    </div>`;
+  }
+
+  function initData() {
+    if (window.SAMBAS_DB?.sambas) {
+      hydrateMainDb();
+      return true;
+    }
+    state.meta = {
+      total_sambas: 2833,
+      total_schools: 175,
+      min_year: 1932,
+      max_year: 2026,
+      ranked_sambas: 2753,
+    };
+    state.uniqueSchoolsCount = 175;
     return true;
   }
 
@@ -1137,6 +1201,15 @@
       lexBand.classList.toggle("hidden", !showLex);
     }
 
+    const dbDependentTabs = new Set(["palavras", "enredos", "profiles", "rankings", "season", "mitos", "compare"]);
+    if (dbDependentTabs.has(state.activeTab) && !state.dbLoaded) {
+      showDbLoading(state.activeTab);
+      ensureMainDbLoaded().then((ok) => {
+        if (ok) renderActiveTab();
+      });
+      return;
+    }
+
     if (state.activeTab === "inicio") {
       renderInicioTab();
     } else if (state.activeTab === "palavras") {
@@ -1943,6 +2016,10 @@
   }
 
   function openRandomEnredo() {
+    if (!state.dbLoaded) {
+      ensureMainDbLoaded().then(() => openRandomEnredo());
+      return;
+    }
     const pool = state.sambas.filter((s) => s.id && s.enredo && String(s.enredo).trim().length > 2);
     if (!pool.length) return;
     const pick = pool[Math.floor(Math.random() * pool.length)];
@@ -1966,6 +2043,9 @@
     ensureLyricsLoaded,
     isLyricsLoaded: () => state.lyricsLoaded,
     getLyricById: (id) => (state.lyricsMap && id ? state.lyricsMap[id] : "") || "",
+    ensureMainDbLoaded,
+    isMainDbLoaded: () => state.dbLoaded,
+    showDbLoading,
     BAYES_M,
     setSchoolFilter: (schoolName) => {
       state.school = schoolName;
@@ -1979,9 +2059,17 @@
   document.addEventListener("DOMContentLoaded", () => {
     if (!initData()) return;
     bindEvents();
-    applyFiltersAndRecompute();
     if (window.SAMBAS_ROUTER?.init) {
       window.SAMBAS_ROUTER.init();
+    } else {
+      applyFiltersAndRecompute();
+    }
+    if (!state.dbLoaded) {
+      if (typeof window.requestIdleCallback === "function") {
+        window.requestIdleCallback(() => ensureMainDbLoaded(), { timeout: 600 });
+      } else {
+        setTimeout(() => ensureMainDbLoaded(), 80);
+      }
     }
     updateNavInkBar(true);
     if (document.fonts?.ready) {

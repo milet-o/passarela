@@ -1712,7 +1712,6 @@
       let lyricsRequestStarted = false;
 
       const renderDropdown = (raw) => {
-        buildIndex();
         const api = getApi();
         const trimmed = String(raw || "").trim();
         lastQuery = trimmed;
@@ -1722,6 +1721,17 @@
           drop.innerHTML = "";
           return;
         }
+        if (api?.isMainDbLoaded && !api.isMainDbLoaded()) {
+          drop.innerHTML = '<div class="gs-empty">Carregando acervo completo…</div>';
+          drop.classList.remove("hidden");
+          api.ensureMainDbLoaded?.().then((ok) => {
+            if (ok && input.value.trim() === lastQuery) {
+              renderDropdown(input.value);
+            }
+          });
+          return;
+        }
+        buildIndex();
 
         // 1. Apurações / Anos (ex: 1989, 2024, 198, ano 1989)
         const yrMatches = [];

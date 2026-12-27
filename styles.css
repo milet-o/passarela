@@ -8569,3 +8569,171 @@ html[data-theme="dark"] .mito-bar-fill {
 html[data-theme="dark"] .quesito-bar-fill {
   background: #38bdf8;
 }
+
+/* ---------------- LOADING ASSÍNCRONO DO ACERVO ---------------- */
+.db-loading-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 18px 0;
+  padding: 20px 22px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.db-spinner {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  border: 2.5px solid var(--border-strong);
+  border-top-color: var(--tab-accent, var(--crimson));
+  border-radius: 50%;
+  animation: passarela-spin 0.75s linear infinite;
+}
+
+@keyframes passarela-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------------- POLIMENTO MOBILE ---------------- */
+body {
+  overflow-x: clip;
+}
+
+@media (max-width: 760px) {
+  .search-kbd {
+    display: none;
+  }
+
+  .tabs-nav {
+    padding-right: 28px;
+    -webkit-overflow-scrolling: touch;
+    mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+  }
+
+  .tab-btn {
+    min-height: 40px;
+    padding: 8px 11px;
+    font-size: 0.84rem;
+  }
+
+  .table-scroll {
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 640px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .header-right-tools {
+    width: 100%;
+    flex-wrap: nowrap;
+  }
+
+  .global-search-wrap {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+  }
+
+  .global-search-dropdown {
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .table-scroll table th,
+  .table-scroll table td {
+    padding: 7px 8px;
+    font-size: 0.8rem;
+  }
+
+  .mercado-grid,
+  .mercado-transfers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mercado-role-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .mercado-role-val {
+    text-align: left;
+    width: 100%;
+  }
+
+  .radio-player-bar {
+    bottom: 10px;
+    width: calc(100vw - 16px);
+    padding: 8px 10px;
+  }
+
+  .radio-player-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 0;
+  }
+
+  .radio-player-meta {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+
+  .radio-player-controls {
+    flex: 0 0 auto;
+    width: 100%;
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+
+  .radio-seek {
+    flex: 1;
+    min-width: 60px;
+  }
+
+  .radio-lyrics-body {
+    max-height: 42vh;
+    padding: 12px 14px;
+    font-size: 0.88rem;
+  }
+
+  .home-pavilhao-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .home-pavilhao-actions {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 540px) {
+  .front-spotlight-metrics,
+  .fm-hero-kpis,
+  .kpi-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .fm-hero-top {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+}
