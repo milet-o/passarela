@@ -1096,7 +1096,7 @@
       <section class="front-mast">
         <div>
           <h1 class="front-headline">O arquivo vivo da Sapucaí em dados, letras e probabilidade.</h1>
-          <p class="front-deck">De 1932 a 2027: ${formatNum(meta.total_sambas || state.sambas.length)} sambas-enredo, notas oficiais de jurados, fichas técnicas de barracão e previsões causais por quesito.</p>
+          <p class="front-deck">De 1932 a 2027: ${formatNum(state.meta?.total_sambas || meta.total_sambas || state.sambas.length || 2833)} sambas-enredo, notas oficiais de jurados, fichas técnicas de barracão e previsões causais por quesito.</p>
         </div>
       </section>
 
@@ -1132,6 +1132,8 @@
           <div class="btn-row">
             <button type="button" class="btn-link" data-goto="enredos">Enredos →</button>
             <button type="button" class="btn-link" data-goto="simulator">Simulador 2027 →</button>
+            <button type="button" class="btn-link" data-open-guia-2027>Guia 3 Noites →</button>
+            <button type="button" class="btn-link" data-open-palpite-2027>Monte seu Palpite →</button>
             <button type="button" class="btn-link" data-goto="rankings">Rankings &amp; Cara a Cara →</button>
             <button type="button" class="btn-link" data-goto="palavras">Palavras &amp; Letras →</button>
           </div>
@@ -1141,6 +1143,12 @@
 
     container.querySelectorAll("[data-goto]").forEach((btn) => {
       btn.addEventListener("click", () => switchTab(btn.dataset.goto));
+    });
+    container.querySelector("[data-open-guia-2027]")?.addEventListener("click", () => {
+      window.SAMBAS_MONEYBALL?.openForecastSub?.("guia");
+    });
+    container.querySelector("[data-open-palpite-2027]")?.addEventListener("click", () => {
+      window.SAMBAS_MONEYBALL?.openForecastSub?.("palpite");
     });
     container.querySelector("#btnFrontRandomEnredo")?.addEventListener("click", () => {
       openRandomEnredo();

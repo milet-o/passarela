@@ -8737,3 +8737,317 @@ body {
     gap: 14px;
   }
 }
+
+/* ---------------- GUIA DAS 3 NOITES 2027 ---------------- */
+.guia-agenda-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.guia-agenda-item {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.guia-agenda-item.is-done {
+  background: #dcfce7;
+  border-color: #86efac;
+  color: #166534;
+}
+
+html[data-theme="dark"] .guia-agenda-item.is-done {
+  background: rgba(22, 101, 52, 0.25);
+  border-color: rgba(134, 239, 172, 0.35);
+  color: #86efac;
+}
+
+.guia-nights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.guia-night-head {
+  padding: 10px 14px;
+  border-bottom: 2px solid var(--tab-accent, var(--crimson));
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.guia-night-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+
+.guia-night-head small {
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+}
+
+.guia-night-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.guia-school-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--club-primary, var(--crimson));
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.guia-school-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.guia-order-badge {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 2px 7px;
+}
+
+.guia-school-id {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.guia-school-id h3 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+.guia-enredo-link {
+  margin: 2px 0 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.guia-staff-mini {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.guia-staff-mini span {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.guia-card-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+/* ---------------- MONTE SEU PALPITE 2027 ---------------- */
+.palpite-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(290px, 0.85fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.palpite-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.palpite-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  cursor: grab;
+  transition: transform 120ms ease, border-color 140ms ease, background-color 140ms ease;
+}
+
+.palpite-row:active {
+  cursor: grabbing;
+}
+
+.palpite-row.is-dragging {
+  opacity: 0.5;
+  border-color: var(--tab-accent, var(--crimson));
+}
+
+.palpite-row.is-champ {
+  border-left: 4px solid #d4af37;
+}
+
+.palpite-row.is-top6 {
+  border-left: 4px solid #0e7c53;
+}
+
+.palpite-row.is-reb {
+  border-left: 4px solid #c8102e;
+}
+
+.palpite-pos {
+  width: 32px;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-align: center;
+  color: var(--ink);
+}
+
+.palpite-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.palpite-info strong {
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+
+.palpite-info small {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.palpite-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.palpite-compare-card {
+  position: sticky;
+  top: 76px;
+}
+
+/* ---------------- ENREDOS RELACIONADOS ---------------- */
+.related-enredos-section {
+  margin-top: 22px;
+}
+
+.related-enredos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.related-enredo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--crimson);
+  border-radius: 8px;
+  background: var(--surface-alt);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: transform 120ms ease, border-color 140ms ease, background-color 140ms ease;
+}
+
+.related-enredo-card:hover {
+  transform: translateY(-1px);
+  border-color: var(--border-strong);
+  background: var(--surface);
+}
+
+.related-enredo-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.related-enredo-top small {
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.related-enredo-title {
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.related-enredo-school {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin-top: auto;
+}
+
+.related-enredo-school i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1px solid;
+  display: inline-block;
+}
+
+@media (max-width: 1024px) {
+  .guia-nights-grid {
+    grid-template-columns: 1fr;
+  }
+  .palpite-layout {
+    grid-template-columns: 1fr;
+  }
+  .palpite-compare-card {
+    position: static;
+  }
+  .related-enredos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .related-enredos-grid {
+    grid-template-columns: 1fr;
+  }
+}

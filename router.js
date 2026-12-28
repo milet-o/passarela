@@ -249,6 +249,16 @@
         setMeta(TAB_META.mitos.title, TAB_META.mitos.desc, "/mitos");
         return true;
       }
+      if (rawPath === "/guia-2027" && window.SAMBAS_MONEYBALL?.openForecastSub) {
+        window.SAMBAS_MONEYBALL.openForecastSub("guia", { skipUrlSync: true });
+        setMeta("Guia das 3 Noites 2027 · passarela.", "Ordem oficial, enredos, fichas técnicas e previsão das 12 escolas do Grupo Especial 2027.", "/guia-2027");
+        return true;
+      }
+      if (rawPath === "/palpite-2027" && window.SAMBAS_MONEYBALL?.openForecastSub) {
+        window.SAMBAS_MONEYBALL.openForecastSub("palpite", { skipUrlSync: true });
+        setMeta("Monte seu Palpite 2027 · passarela.", "Ordene as 12 escolas do Grupo Especial 2027, compare com o modelo e baixe seu card PNG.", "/palpite-2027");
+        return true;
+      }
 
       // 4c. /comparar[/<mode>/<a-vs-b>]
       const mCmp = rawPath.match(/^\/comparar(?:\/(school|escola|person|pessoa)\/([^/]+))?$/i);

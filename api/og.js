@@ -77,6 +77,14 @@ const STATIC_META = {
     title: "Mitos da Sapucaí · passarela.",
     desc: "Fact-check estatístico dos maiores dogmas do carnaval carioca com base em dados históricos (1932–2026).",
   },
+  "/guia-2027": {
+    title: "Guia das 3 Noites 2027 · passarela.",
+    desc: "Ordem oficial, enredos, fichas técnicas e previsão das 12 escolas do Grupo Especial 2027.",
+  },
+  "/palpite-2027": {
+    title: "Monte seu Palpite 2027 · passarela.",
+    desc: "Ordene as 12 escolas do Grupo Especial 2027, compare com o modelo e baixe seu card PNG.",
+  },
   "/perfis": {
     title: "Perfis de Escolas & Integrantes · passarela.",
     desc: "Histórico, notas por quesito, fichas técnicas e elencos de escolas de samba e profissionais do carnaval carioca.",

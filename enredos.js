@@ -1107,6 +1107,83 @@
     </section>`;
   }
 
+  function renderRelatedEnredosHtml(rec, helpers) {
+    const api = getApi();
+    const sambas = window.SAMBAS_DB?.sambas || [];
+    if (!rec || !sambas.length) return "";
+    const temList = window.ENREDOS_TEMATICA?.enredos || [];
+    const temMap = new Map(temList.map((t) => [t.id, t]));
+    const curTem = temMap.get(rec.id);
+    const curCat = curTem?.categoria_principal || rec.tema_enredo || "";
+    const stopSet = new Set(["para", "como", "mais", "entre", "sobre", "tudo", "todo", "toda", "todos", "todas", "pelo", "pela", "seus", "suas", "nosso", "nossa", "onde", "quando", "muito", "sempre", "vida", "terra", "brasil", "carnaval", "samba", "festa", "grande", "escola", "noite", "amor", "povo", "reino", "historia"]);
+    const norm = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const curWords = new Set(norm(rec.enredo).match(/[a-z]{4,}/g)?.filter((w) => !stopSet.has(w)) || []);
+
+    const scored = [];
+    for (const s of sambas) {
+      if (!s || !s.id || s.id === rec.id || !s.enredo) continue;
+      let score = 0;
+      let reason = "";
+      const sTem = temMap.get(s.id);
+      const sCat = sTem?.categoria_principal || s.tema_enredo || "";
+      if (curCat && sCat && curCat === sCat) {
+        score += 5;
+        reason = "Mesmo tema";
+      }
+      let shared = 0;
+      if (curWords.size) {
+        const sWords = norm(s.enredo).match(/[a-z]{4,}/g) || [];
+        for (const w of sWords) {
+          if (curWords.has(w)) shared += 1;
+        }
+        if (shared > 0) {
+          score += Math.min(6, shared * 3);
+          if (!reason) reason = "Enredo afim";
+        }
+      }
+      if (s.school_slug === rec.school_slug && Math.abs((s.year || 0) - (rec.year || 0)) <= 12) {
+        score += 3;
+        if (!reason) reason = "Mesma escola";
+      }
+      if (score <= 0) continue;
+      if (isAnnotated(s.id)) score += 2;
+      if (s.grupo === "Grupo Especial") score += 1;
+      if (s.is_campea) score += 0.5;
+      scored.push({ s, score, reason: reason || "Universo afim" });
+    }
+
+    scored.sort((a, b) => b.score - a.score || (b.s.year || 0) - (a.s.year || 0));
+    const picks = scored.slice(0, 6);
+    if (!picks.length) return "";
+
+    const cards = picks.map(({ s, reason }) => {
+      const th = helpers.getSchoolTheme ? helpers.getSchoolTheme(s.school_slug, s.school) : { primary: "#c8102e", secondary: "#fff" };
+      const posLbl = s.is_campea ? "Campeã ★" : (s.posicao != null ? `${s.posicao}º lugar` : s.grupo || "");
+      return `
+        <button type="button" class="related-enredo-card" style="border-top-color:${th.primary};" data-open-enredo="${api.escapeHtml(s.id)}">
+          <div class="related-enredo-top">
+            <span class="badge badge-grupo">${s.year} · ${api.escapeHtml(reason)}</span>
+            <small>${api.escapeHtml(posLbl)}</small>
+          </div>
+          <strong class="related-enredo-title">${api.escapeHtml(s.enredo)}</strong>
+          <span class="related-enredo-school"><i style="background:${th.primary};border-color:${th.secondary};"></i>${api.escapeHtml(s.school)}</span>
+        </button>
+      `;
+    }).join("");
+
+    return `
+      <section class="data-panel pad-panel related-enredos-section">
+        <header class="panel-header" style="margin-bottom:12px;">
+          <div>
+            <h2>Outros desfiles do mesmo universo</h2>
+            <p class="panel-desc">Enredos conectados por tema, vocabulário ou era histórica.</p>
+          </div>
+        </header>
+        <div class="related-enredos-grid">${cards}</div>
+      </section>
+    `;
+  }
+
   function renderEnredoView(rec, schoolObj, navInfo, helpers) {
     const api = getApi();
     if (!rec) {
@@ -1343,6 +1420,7 @@
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
           ${rec.audio_url ? `<button type="button" class="btn-primary btn-sm" data-play-samba="${api.escapeHtml(rec.id)}">▶ Ouvir samba</button>` : ""}
+          <button type="button" class="btn-secondary btn-sm" data-card-enredo="${api.escapeHtml(rec.id)}">Gerar card PNG</button>
           <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="${api.escapeHtml(enredoPath)}">Copiar link</button>
           <button type="button" class="btn-secondary btn-sm" data-report-error data-report-type="Enredo" data-report-title="${api.escapeHtml(`${rec.enredo} (${rec.school}, ${rec.year})`)}" data-report-path="${api.escapeHtml(enredoPath)}">Reportar erro</button>
           ${rec.sinopse_url ? `<a class="btn-secondary btn-sm" style="text-decoration:none;" href="${api.escapeHtml(rec.sinopse_url)}" target="_blank" rel="noopener noreferrer">Sinopse Oficial ↗</a>` : ""}
@@ -1382,6 +1460,8 @@
       </section>
 
       ${mainWorkspaceHtml}
+
+      ${renderRelatedEnredosHtml(rec, helpers)}
 
       <div id="enredoMobileBackdrop" class="enredo-mobile-backdrop hidden" aria-hidden="true"></div>
       <div id="enredoMobileSheet" class="enredo-mobile-sheet hidden" role="dialog" aria-modal="true" aria-label="Anotação do verso">
@@ -1612,6 +1692,19 @@
           }
           getApi()?.switchTab("enredos");
           window.scrollTo({ top: 0, behavior: "smooth" });
+          return;
+        }
+
+        const cardEnrBtn = e.target.closest("[data-card-enredo]");
+        if (cardEnrBtn && window.SAMBAS_SHARECARD?.downloadEnredoCard) {
+          const eid = cardEnrBtn.dataset.cardEnredo;
+          const rec = (window.SAMBAS_DB?.sambas || []).find((x) => x.id === eid)
+            || (window.FORECAST_2027?.schools || []).find((x) => x.id === eid);
+          if (rec) {
+            const doc = enrState.cache.get(eid) || getIndexMeta(eid) || null;
+            const th = window.SAMBAS_PROFILES?.getSchoolTheme?.(rec.school_slug, rec.school);
+            window.SAMBAS_SHARECARD.downloadEnredoCard(rec, doc, th);
+          }
           return;
         }
 

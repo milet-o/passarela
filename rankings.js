@@ -11,7 +11,15 @@
     { key: "casal_mspb", label: "1º Casal MS/PB", short: "Casais", roleKey: "casal_mspb", quesitos: ["mspb"], quesitoLabel: "Nota MS/PB" },
     { key: "escolas", label: "Escolas de Samba", short: "Escolas", roleKey: null, quesitos: ["samba", "bateria", "enredo", "harmonia", "evolucao"], quesitoLabel: "Média Quesitos" },
     { key: "outros", label: "Dirigentes & Outros", short: "Outros Cargos", roleKey: "presidente", quesitos: [], quesitoLabel: "Nota Média" },
+    { key: "parcerias", label: "Parcerias Lendárias", short: "Parcerias", roleKey: null, quesitos: [], quesitoLabel: "" },
     { key: "comparar", label: "Cara a Cara", short: "Cara a Cara", roleKey: null, quesitos: [], quesitoLabel: "" },
+  ];
+
+  const PAIR_TYPES = [
+    { key: "car_escola", label: "Carnavalesco + Escola" },
+    { key: "int_escola", label: "Intérprete + Escola" },
+    { key: "bat_escola", label: "Mestre de Bateria + Escola" },
+    { key: "car_int", label: "Carnavalesco + Intérprete" },
   ];
 
   const EXTRA_ROLES = [
@@ -35,6 +43,7 @@
 
   const rkState = {
     mode: "interprete",
+    pairType: "car_escola",
     extraRole: "presidente",
     grupo: "Grupo Especial",
     period: "ultima_decada",
@@ -741,7 +750,7 @@
       <div class="sub-tabs rk-mode-tabs" role="tablist" aria-label="Categoria do ranking">
         ${modeTabs}
       </div>
-      ${rkState.mode === "comparar" ? '<div id="rkCompareWrap"></div>' : `
+      ${rkState.mode === "comparar" ? '<div id="rkCompareWrap"></div>' : rkState.mode === "parcerias" ? '<div id="rkParceriasWrap"></div>' : `
       <article class="data-panel rk-filters-panel">
         <div class="rk-filters-grid">
           ${rkState.mode === "outros" ? `
@@ -843,10 +852,180 @@
 
     if (rkState.mode === "comparar") {
       window.SAMBAS_COMPARE?.renderInto?.(container.querySelector("#rkCompareWrap"));
+    } else if (rkState.mode === "parcerias") {
+      renderParceriasSection(container.querySelector("#rkParceriasWrap"));
     } else {
       updateDynamic(container);
     }
     bindControls(container);
+  }
+
+  function renderParceriasSection(wrap) {
+    if (!wrap) return;
+    const sambas = window.SAMBAS_DB?.sambas || [];
+    const prof = getProf();
+    const splitNames = prof?.splitPersonNames || ((v) => (v ? [String(v)] : []));
+    const normKey = prof?.normPersonKey || ((v) => String(v || "").toLowerCase().trim());
+    const yMin = Number(rkState.yearMin) || 1932;
+    const yMax = Number(rkState.yearMax) || 2026;
+    const grupo = rkState.grupo || "Grupo Especial";
+
+    const pairMap = new Map();
+    const addPair = (key, leftName, leftType, leftId, rightName, rightType, rightId, r) => {
+      let obj = pairMap.get(key);
+      if (!obj) {
+        obj = {
+          key,
+          leftName,
+          leftType,
+          leftId,
+          rightName,
+          rightType,
+          rightId,
+          parades: 0,
+          titles: 0,
+          podiums: 0,
+          scoreSum: 0,
+          scoreCnt: 0,
+          minYear: r.year,
+          maxYear: r.year,
+        };
+        pairMap.set(key, obj);
+      }
+      obj.parades += 1;
+      if (r.is_campea) obj.titles += 1;
+      if (r.is_podio) obj.podiums += 1;
+      if (r.rank_score != null) {
+        obj.scoreSum += Number(r.rank_score);
+        obj.scoreCnt += 1;
+      }
+      if (r.year < obj.minYear) obj.minYear = r.year;
+      if (r.year > obj.maxYear) obj.maxYear = r.year;
+    };
+
+    for (const r of sambas) {
+      if (grupo && r.grupo !== grupo) continue;
+      if (r.year < yMin || r.year > yMax) continue;
+      if (rkState.pairType === "car_escola" && r.carnavalesco) {
+        for (const nm of splitNames(r.carnavalesco)) {
+          const pk = normKey(nm);
+          if (pk) addPair(`${pk}::${r.school_slug}`, nm, "person", pk, r.school, "school", r.school_slug, r);
+        }
+      } else if (rkState.pairType === "int_escola" && r.interprete) {
+        for (const nm of splitNames(r.interprete)) {
+          const pk = normKey(nm);
+          if (pk) addPair(`${pk}::${r.school_slug}`, nm, "person", pk, r.school, "school", r.school_slug, r);
+        }
+      } else if (rkState.pairType === "bat_escola" && r.direcao_bateria) {
+        for (const nm of splitNames(r.direcao_bateria)) {
+          const pk = normKey(nm);
+          if (pk) addPair(`${pk}::${r.school_slug}`, nm, "person", pk, r.school, "school", r.school_slug, r);
+        }
+      } else if (rkState.pairType === "car_int" && r.carnavalesco && r.interprete) {
+        const cars = splitNames(r.carnavalesco);
+        const ints = splitNames(r.interprete);
+        for (const cn of cars) {
+          const ck = normKey(cn);
+          if (!ck) continue;
+          for (const iname of ints) {
+            const ik = normKey(iname);
+            if (!ik) continue;
+            addPair(`${ck}::${ik}`, cn, "person", ck, iname, "person", ik, r);
+          }
+        }
+      }
+    }
+
+    const rows = Array.from(pairMap.values())
+      .filter((p) => p.parades >= 2)
+      .sort((a, b) => b.titles - a.titles || b.podiums - a.podiums || b.parades - a.parades || (b.scoreSum / Math.max(1, b.scoreCnt)) - (a.scoreSum / Math.max(1, a.scoreCnt)))
+      .slice(0, 60);
+
+    const makeEntityLink = (name, type, id) =>
+      type === "school"
+        ? (prof?.makeSchoolChip ? prof.makeSchoolChip(id, name) : `<button type="button" class="entity-link" data-open-school="${esc(id)}">${esc(name)}</button>`)
+        : `<button type="button" class="entity-link" data-open-person="${esc(id)}"><strong>${esc(name)}</strong></button>`;
+
+    const top3 = rows.slice(0, 3);
+    const podiumHtml = top3.length
+      ? `<div class="rk-podium-grid">
+          ${top3.map((p, idx) => `
+            <article class="rk-podium-card ${idx === 0 ? "is-gold" : ""}">
+              <div class="rk-podium-top">
+                <span class="badge ${idx === 0 ? "badge-champea" : "badge-podio"}">${idx + 1}º lugar</span>
+                <small>${p.minYear}–${p.maxYear}</small>
+              </div>
+              <div class="rk-podium-name" style="margin:6px 0 8px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
+                ${makeEntityLink(p.leftName, p.leftType, p.leftId)}
+                <span class="pct-sub">+</span>
+                ${makeEntityLink(p.rightName, p.rightType, p.rightId)}
+              </div>
+              <div class="rk-podium-stats">
+                <span><strong>${p.titles}</strong> título(s)</span>
+                <span><strong>${p.podiums}</strong> pódio(s)</span>
+                <span><strong>${p.parades}</strong> desfile(s)</span>
+              </div>
+            </article>
+          `).join("")}
+        </div>`
+      : "";
+
+    const pills = PAIR_TYPES.map(
+      (pt) => `<button type="button" class="tem-lens-btn ${rkState.pairType === pt.key ? "active" : ""}" data-pair-type="${pt.key}">${esc(pt.label)}</button>`
+    ).join("");
+
+    wrap.innerHTML = `
+      <article class="data-panel pad-panel" style="margin-bottom:14px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+          <div class="tem-lens-pills parcerias-pills">${pills}</div>
+          <span class="pct-sub">Recorte: ${esc(grupo || "Todas as divisões")} (${yMin}–${yMax}) · mín. 2 desfiles juntos</span>
+        </div>
+      </article>
+      ${podiumHtml}
+      <article class="data-panel" style="margin-top:14px;">
+        <header class="panel-header">
+          <div>
+            <h2>Ranking de Parcerias Lendárias</h2>
+            <p class="panel-desc">Duplas históricas ordenadas por títulos, pódios e desfiles juntos no recorte ativo.</p>
+          </div>
+        </header>
+        <div class="table-scroll">
+          <table class="freq-table">
+            <thead>
+              <tr>
+                <th class="col-rank">#</th>
+                <th>Parceria</th>
+                <th class="col-num">Período</th>
+                <th class="col-num">Desfiles</th>
+                <th class="col-num">Títulos</th>
+                <th class="col-num">Pódios</th>
+                <th class="col-num">Score Médio</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${rows.length ? rows.map((p, idx) => `
+                <tr>
+                  <td class="col-rank">${idx + 1}</td>
+                  <td><div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">${makeEntityLink(p.leftName, p.leftType, p.leftId)} <span class="pct-sub">+</span> ${makeEntityLink(p.rightName, p.rightType, p.rightId)}</div></td>
+                  <td class="col-num">${p.minYear === p.maxYear ? p.minYear : `${p.minYear}–${p.maxYear}`}</td>
+                  <td class="col-num">${p.parades}</td>
+                  <td class="col-num"><strong>${p.titles}</strong></td>
+                  <td class="col-num">${p.podiums}</td>
+                  <td class="col-num">${p.scoreCnt ? fmtDec(p.scoreSum / p.scoreCnt, 1) : "—"}</td>
+                </tr>
+              `).join("") : '<tr><td colspan="7" class="empty-cell">Nenhuma parceria com 2+ desfiles neste recorte.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+      </article>
+    `;
+
+    wrap.querySelectorAll("[data-pair-type]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        rkState.pairType = btn.dataset.pairType;
+        renderParceriasSection(wrap);
+      });
+    });
   }
 
   function showTip(html, ev) {

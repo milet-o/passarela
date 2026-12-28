@@ -24,6 +24,8 @@
 
   const mbState = {
     method: "ridge", // "ridge" | "plackett"
+    forecastSub: "projecao", // "projecao" | "guia" | "palpite"
+    palpiteOrder: null,
     useCritic: true,
     selectedSlug: null,
     timelineMode: "rank", // "rank" | "prob"
@@ -497,6 +499,278 @@
     `;
   }
 
+  const PALPITE_KEY = "passarela_palpite_2027";
+
+  function renderForecastSubNav() {
+    return `
+      <div class="sub-tabs" role="tablist" aria-label="Visões de 2027" style="margin-bottom:14px;">
+        <button type="button" class="sub-tab ${mbState.forecastSub === "projecao" ? "active" : ""}" data-fc-sub="projecao">Projeção 2027</button>
+        <button type="button" class="sub-tab ${mbState.forecastSub === "guia" ? "active" : ""}" data-fc-sub="guia">Guia das 3 Noites</button>
+        <button type="button" class="sub-tab ${mbState.forecastSub === "palpite" ? "active" : ""}" data-fc-sub="palpite">Monte seu Palpite</button>
+      </div>
+    `;
+  }
+
+  function bindForecastSubNav(container) {
+    container.querySelectorAll("[data-fc-sub]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        openForecastSub(btn.dataset.fcSub);
+      });
+    });
+  }
+
+  function openForecastSub(sub, opts = {}) {
+    mbState.forecastSub = sub === "guia" || sub === "palpite" ? sub : "projecao";
+    window.SAMBAS_APP?.switchTab("forecast2027", { skipUrlSync: true });
+    if (!opts.skipUrlSync && window.SAMBAS_ROUTER?.syncPath) {
+      const pathMap = { projecao: "/previsao-2027", guia: "/guia-2027", palpite: "/palpite-2027" };
+      const titleMap = {
+        projecao: "Previsão 2027 · passarela.",
+        guia: "Guia das 3 Noites 2027 · passarela.",
+        palpite: "Monte seu Palpite 2027 · passarela.",
+      };
+      window.SAMBAS_ROUTER.syncPath(pathMap[mbState.forecastSub], {
+        replace: Boolean(opts.replace),
+        title: titleMap[mbState.forecastSub],
+      });
+    }
+    renderForecast2027Tab();
+  }
+
+  function getPalpiteOrder(schools) {
+    const validSlugs = schools.map((s) => s.school_slug);
+    if (!mbState.palpiteOrder) {
+      try {
+        const saved = JSON.parse(localStorage.getItem(PALPITE_KEY) || "null");
+        if (Array.isArray(saved) && saved.length === validSlugs.length && saved.every((x) => validSlugs.includes(x))) {
+          mbState.palpiteOrder = saved;
+        }
+      } catch (_) {}
+    }
+    if (!mbState.palpiteOrder || mbState.palpiteOrder.length !== validSlugs.length) {
+      mbState.palpiteOrder = schools.slice().sort((a, b) => a.rank_projetado - b.rank_projetado).map((s) => s.school_slug);
+    }
+    return mbState.palpiteOrder;
+  }
+
+  function savePalpiteOrder(arr) {
+    mbState.palpiteOrder = arr;
+    try {
+      localStorage.setItem(PALPITE_KEY, JSON.stringify(arr));
+    } catch (_) {}
+  }
+
+  function computePalpiteStats(ordered) {
+    const n = ordered.length || 12;
+    let d2Sum = 0;
+    let mostOpt = null;
+    let mostPess = null;
+    ordered.forEach((s, idx) => {
+      const userRank = idx + 1;
+      const modelRank = s.rank_projetado || userRank;
+      const diff = modelRank - userRank; // positivo = usuário mais otimista que o modelo
+      d2Sum += diff * diff;
+      if (!mostOpt || diff > mostOpt.diff) mostOpt = { school: s.school, slug: s.school_slug, diff };
+      if (!mostPess || diff < mostPess.diff) mostPess = { school: s.school, slug: s.school_slug, diff };
+    });
+    const rho = 1 - (6 * d2Sum) / (n * (n * n - 1));
+    const affinityPct = Math.max(0, Math.min(100, Math.round(((rho + 1) / 2) * 100)));
+    return { affinityPct, rho, mostOpt, mostPess };
+  }
+
+  function renderGuia2027Tab(container, fc) {
+    const prof = window.SAMBAS_PROFILES;
+    const days = ["Domingo", "Segunda", "Terça"];
+    const colsHtml = days.map((day) => {
+      const list = fc.schools
+        .filter((s) => s.dia_desfile === day)
+        .sort((a, b) => (a.ordem_desfile || 99) - (b.ordem_desfile || 99));
+      const cardsHtml = list.map((s) => {
+        const th = prof?.getSchoolTheme ? prof.getSchoolTheme(s.school_slug, s.school) : { primary: "#1d4ed8", secondary: "#fff" };
+        const logo = window.SCHOOL_LOGOS?.[s.school_slug] || "";
+        return `
+          <article class="guia-school-card" style="--club-primary:${th.primary};--club-secondary:${th.secondary};">
+            <div class="guia-school-head">
+              <span class="guia-order-badge">${s.ordem_desfile || "?"}ª da noite</span>
+              <span class="badge badge-grupo">#${s.rank_projetado} modelo · ${fmtDec(s.prob_campea, 1)}%</span>
+            </div>
+            <div class="guia-school-id">
+              ${logo ? `<span class="school-logo-frame" style="width:44px;height:44px;flex-shrink:0;"><img class="school-logo-img" src="${esc(logo)}" alt="${esc(s.school)}" loading="lazy"></span>` : ""}
+              <div>
+                <h3><button type="button" class="entity-link" data-open-school="${esc(s.school_slug)}">${esc(s.school)}</button></h3>
+                <p class="guia-enredo-link"><button type="button" class="entity-link enredo-link" data-open-enredo="${esc(s.id)}">${esc(s.enredo || "Enredo 2027")}</button></p>
+              </div>
+            </div>
+            <div class="guia-staff-mini">
+              ${s.carnavalesco ? `<div><span>Carnavalesco:</span> ${prof?.makePersonChipsFromRaw ? prof.makePersonChipsFromRaw(s.carnavalesco) : esc(s.carnavalesco)}</div>` : ""}
+              ${s.interprete ? `<div><span>Intérprete:</span> ${prof?.makePersonChipsFromRaw ? prof.makePersonChipsFromRaw(s.interprete) : esc(s.interprete)}</div>` : ""}
+              ${s.direcao_bateria ? `<div><span>Bateria:</span> ${prof?.makePersonChipsFromRaw ? prof.makePersonChipsFromRaw(s.direcao_bateria) : esc(s.direcao_bateria)}</div>` : ""}
+              ${s.casal_mspb ? `<div><span>1º Casal:</span> ${prof?.makePersonChipsFromRaw ? prof.makePersonChipsFromRaw(s.casal_mspb) : esc(s.casal_mspb)}</div>` : ""}
+            </div>
+            <div class="guia-card-foot">
+              <span class="pct-sub">IC 80%: ${s.ic80_min}º–${s.ic80_max}º</span>
+              <div style="display:flex;gap:6px;">
+                <button type="button" class="btn-secondary btn-sm" data-open-enredo="${esc(s.id)}">Dossiê</button>
+                <button type="button" class="btn-secondary btn-sm" data-guia-card="${esc(s.school_slug)}">Card PNG</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+      return `
+        <section class="guia-night-col">
+          <div class="guia-night-head">
+            <h2>${day} de Carnaval</h2>
+            <small>${list.length} escolas na Sapucaí</small>
+          </div>
+          <div class="guia-night-cards">${cardsHtml}</div>
+        </section>
+      `;
+    }).join("");
+
+    container.innerHTML = `
+      ${renderForecastSubNav()}
+      <article class="data-panel pad-panel" style="margin-bottom:16px;">
+        <header class="panel-header" style="margin-bottom:10px;">
+          <div>
+            <h1>Guia das 3 Noites · Carnaval 2027 (Grupo Especial)</h1>
+            <p class="panel-desc">Ordem oficial de desfile com enredos, fichas técnicas, projeção estatística e cards prontos para compartilhar.</p>
+          </div>
+          <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="/guia-2027">Copiar link</button>
+        </header>
+        <div class="guia-agenda-strip">
+          <span class="guia-agenda-item is-done">✓ Minidesfiles (Nov/2026)</span>
+          <span class="guia-agenda-item">⏳ Ensaios Técnicos (Jan/2027)</span>
+          <span class="guia-agenda-item">⏳ Abre-Alas Oficial (Fev/2027)</span>
+          <span class="guia-agenda-item">⏳ Livro dos Jurados (Pós-Carnaval)</span>
+        </div>
+      </article>
+      <div class="guia-nights-grid">${colsHtml}</div>
+    `;
+
+    bindForecastSubNav(container);
+    container.querySelectorAll("[data-guia-card]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const sc = fc.schools.find((x) => x.school_slug === btn.dataset.guiaCard);
+        if (sc && window.SAMBAS_SHARECARD?.downloadEnredoCard) {
+          const th = prof?.getSchoolTheme?.(sc.school_slug, sc.school);
+          window.SAMBAS_SHARECARD.downloadEnredoCard(sc, { subtitulo_editorial: `${sc.ordem_desfile || "?"}ª escola de ${sc.dia_desfile} · Previsão #${sc.rank_projetado} (${fmtDec(sc.prob_campea, 1)}% título)` }, th);
+        }
+      });
+    });
+  }
+
+  function renderPalpite2027Tab(container, fc) {
+    const schools = fc.schools || [];
+    const bySlug = new Map(schools.map((s) => [s.school_slug, s]));
+    const order = getPalpiteOrder(schools);
+    const ordered = order.map((sl) => bySlug.get(sl)).filter(Boolean);
+    const stats = computePalpiteStats(ordered);
+
+    const listHtml = ordered.map((s, idx) => {
+      const logo = window.SCHOOL_LOGOS?.[s.school_slug] || "";
+      const diff = (s.rank_projetado || (idx + 1)) - (idx + 1);
+      const diffLbl = diff === 0 ? "igual" : diff > 0 ? `+${diff} vs. modelo` : `${diff} vs. modelo`;
+      const diffCls = diff > 0 ? "delta-pos" : diff < 0 ? "delta-neg" : "pct-sub";
+      const zoneCls = idx === 0 ? "is-champ" : idx < 6 ? "is-top6" : idx === 11 ? "is-reb" : "";
+      return `
+        <div class="palpite-row ${zoneCls}" draggable="true" data-palpite-slug="${esc(s.school_slug)}" data-palpite-idx="${idx}">
+          <div class="palpite-pos">${idx + 1}º</div>
+          ${logo ? `<span class="school-logo-frame" style="width:34px;height:34px;flex-shrink:0;"><img class="school-logo-img" src="${esc(logo)}" alt="${esc(s.school)}"></span>` : ""}
+          <div class="palpite-info">
+            <strong>${esc(s.school)}</strong>
+            <small>${esc(s.dia_desfile || "")} (${s.ordem_desfile || "?"}ª) · Modelo: #${s.rank_projetado} · <span class="${diffCls}">${diffLbl}</span></small>
+          </div>
+          <div class="palpite-actions">
+            <button type="button" class="btn-secondary btn-sm" data-move-up="${idx}" ${idx === 0 ? "disabled" : ""} aria-label="Subir posição">↑</button>
+            <button type="button" class="btn-secondary btn-sm" data-move-down="${idx}" ${idx === ordered.length - 1 ? "disabled" : ""} aria-label="Descer posição">↓</button>
+          </div>
+        </div>
+      `;
+    }).join("");
+
+    container.innerHTML = `
+      ${renderForecastSubNav()}
+      <article class="data-panel pad-panel" style="margin-bottom:16px;">
+        <header class="panel-header" style="margin-bottom:6px;">
+          <div>
+            <h1>Monte seu Palpite · Carnaval 2027</h1>
+            <p class="panel-desc">Arraste as escolas ou use as setas para montar sua classificação do 1º ao 12º e gerar seu card PNG pronto para compartilhar.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn-secondary btn-sm" id="btnResetPalpite">Restaurar modelo</button>
+            <button type="button" class="btn-primary btn-sm" id="btnDownloadPalpiteCard">Baixar card PNG do meu palpite</button>
+          </div>
+        </header>
+      </article>
+
+      <div class="palpite-layout">
+        <div class="palpite-list" id="palpiteList">${listHtml}</div>
+        <aside class="data-panel pad-panel palpite-compare-card">
+          <h2>Seu Palpite vs. Modelo Passarela</h2>
+          <p class="panel-desc" style="margin-bottom:12px;">Atualiza automaticamente enquanto você ordena as 12 escolas.</p>
+          <div class="kpi-strip" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:14px;">
+            <div class="kpi-item"><span class="kpi-label">Afinidade</span><strong class="kpi-val">${stats.affinityPct}%</strong></div>
+            <div class="kpi-item"><span class="kpi-label">Campeã</span><strong class="kpi-val" style="font-size:1rem;">${esc(ordered[0]?.school || "—")}</strong></div>
+            <div class="kpi-item"><span class="kpi-label">Mais otimista</span><strong class="kpi-val" style="font-size:0.95rem;">${esc(stats.mostOpt?.school || "—")}${stats.mostOpt?.diff > 0 ? ` (+${stats.mostOpt.diff})` : ""}</strong></div>
+            <div class="kpi-item"><span class="kpi-label">Mais cético</span><strong class="kpi-val" style="font-size:0.95rem;">${esc(stats.mostPess?.school || "—")}${stats.mostPess?.diff < 0 ? ` (${stats.mostPess.diff})` : ""}</strong></div>
+          </div>
+          <p class="panel-desc" style="margin-bottom:14px;"><strong>Rebaixada no seu palpite:</strong> ${esc(ordered[11]?.school || "—")} (12ª posição).</p>
+          <button type="button" class="btn-primary" style="width:100%;" id="btnDownloadPalpiteCard2">Gerar card PNG (1200×675)</button>
+          <button type="button" class="btn-secondary btn-sm btn-copy-link" style="width:100%;margin-top:8px;" data-copy-link="/palpite-2027">Copiar link do Palpite</button>
+        </aside>
+      </div>
+    `;
+
+    bindForecastSubNav(container);
+
+    const move = (from, to) => {
+      if (to < 0 || to >= order.length || from === to) return;
+      const next = order.slice();
+      const [item] = next.splice(from, 1);
+      next.splice(to, 0, item);
+      savePalpiteOrder(next);
+      renderPalpite2027Tab(container, fc);
+    };
+
+    container.querySelectorAll("[data-move-up]").forEach((b) => {
+      b.addEventListener("click", () => move(Number(b.dataset.moveUp), Number(b.dataset.moveUp) - 1));
+    });
+    container.querySelectorAll("[data-move-down]").forEach((b) => {
+      b.addEventListener("click", () => move(Number(b.dataset.moveDown), Number(b.dataset.moveDown) + 1));
+    });
+
+    let dragFrom = -1;
+    container.querySelectorAll(".palpite-row[draggable]").forEach((row) => {
+      row.addEventListener("dragstart", () => {
+        dragFrom = Number(row.dataset.palpiteIdx);
+        row.classList.add("is-dragging");
+      });
+      row.addEventListener("dragend", () => {
+        row.classList.remove("is-dragging");
+        dragFrom = -1;
+      });
+      row.addEventListener("dragover", (e) => e.preventDefault());
+      row.addEventListener("drop", (e) => {
+        e.preventDefault();
+        const to = Number(row.dataset.palpiteIdx);
+        if (dragFrom >= 0 && to >= 0 && dragFrom !== to) {
+          move(dragFrom, to);
+        }
+      });
+    });
+
+    container.querySelector("#btnResetPalpite")?.addEventListener("click", () => {
+      const def = schools.slice().sort((a, b) => a.rank_projetado - b.rank_projetado).map((s) => s.school_slug);
+      savePalpiteOrder(def);
+      renderPalpite2027Tab(container, fc);
+    });
+
+    const dl = () => window.SAMBAS_SHARECARD?.downloadPalpiteCard?.(ordered, stats);
+    container.querySelector("#btnDownloadPalpiteCard")?.addEventListener("click", dl);
+    container.querySelector("#btnDownloadPalpiteCard2")?.addEventListener("click", dl);
+  }
+
   // ---------------- PREVISÃO 2027 ----------------
   function renderForecast2027Tab() {
     const container = document.getElementById("tab-forecast2027");
@@ -504,6 +778,15 @@
     const fc = window.FORECAST_2027;
     if (!fc || !Array.isArray(fc.schools)) {
       container.innerHTML = '<div class="data-panel pad-panel"><p class="empty-cell">Dados de previsão 2027 não encontrados. Execute scripts/train_forecast_2027.py.</p></div>';
+      return;
+    }
+
+    if (mbState.forecastSub === "guia") {
+      renderGuia2027Tab(container, fc);
+      return;
+    }
+    if (mbState.forecastSub === "palpite") {
+      renderPalpite2027Tab(container, fc);
       return;
     }
 
@@ -679,6 +962,7 @@
       : "";
 
     let html = `
+      ${renderForecastSubNav()}
       <div class="fc-toolbar">
         <div>
           <h2 style="margin:0;font-family:var(--font-display);font-size:1.65rem;">Previsão Carnaval 2027 — Grupo Especial (LIESA)</h2>
@@ -718,6 +1002,9 @@
             <div>
               <h2>Classificação Projetada — ${esc(methodLbl)} (${useCritic ? "Com Crítica + Minidesfiles" : "Estrutural"})</h2>
               <p class="panel-desc">Clique em qualquer linha para abrir o Raio-X da escola abaixo; clique no nome para abrir o Perfil completo.</p>
+            </div>
+            <div class="panel-controls">
+              <button type="button" class="btn-secondary btn-sm" id="btnForecastCardPng">Gerar card PNG (Top 6)</button>
             </div>
           </header>
           <div class="table-scroll">
@@ -834,6 +1121,11 @@
         mbState.method = btn.dataset.fcMethod === "plackett" ? "plackett" : "ridge";
         renderForecast2027Tab();
       });
+    });
+
+    bindForecastSubNav(container);
+    container.querySelector("#btnForecastCardPng")?.addEventListener("click", () => {
+      window.SAMBAS_SHARECARD?.downloadForecastCard?.(mapped, methodLbl);
     });
 
     container.querySelectorAll("[data-fc-mode]").forEach((btn) => {
@@ -1516,6 +1808,7 @@
         renderSimulatorTab();
       }
     },
+    openForecastSub,
     computeSimulation,
   };
 })();

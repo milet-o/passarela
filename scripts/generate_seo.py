@@ -26,6 +26,8 @@ ROBOTS_PATH = BASE_DIR / "robots.txt"
 STATIC_ROUTES = [
     ("/", "1.0", "weekly"),
     ("/previsao-2027", "0.9", "weekly"),
+    ("/guia-2027", "0.9", "weekly"),
+    ("/palpite-2027", "0.8", "weekly"),
     ("/simulador", "0.8", "weekly"),
     ("/enredos", "0.9", "weekly"),
     ("/apuracoes", "0.9", "weekly"),
