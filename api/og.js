@@ -2,7 +2,7 @@ const fs = require("fs");
 const path = require("path");
 
 const SITE_ORIGIN = "https://passareladados.vercel.app";
-const DEFAULT_IMAGE = `${SITE_ORIGIN}/assets/og-passarela.jpg`;
+const DEFAULT_IMAGE = `${SITE_ORIGIN}/assets/og-passarela.jpg?v=20261229`;
 
 let cache = null;
 function loadData() {
