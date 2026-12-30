@@ -45,23 +45,30 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261227b">
+  <link rel="stylesheet" href="styles.css?v=20261230d">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <div class="brand-block">
-        <button type="button" id="brandHomeBtn" class="brand-name-btn" aria-label="Voltar para a página inicial">
-          <span class="brand-name">passarela<span class="brand-dot">.</span></span>
-        </button>
-        <p class="subtitle">O carnaval carioca em números, palavras e previsão.</p>
+        <div class="brand-top-row">
+          <button type="button" id="brandHomeBtn" class="brand-name-btn" aria-label="Voltar para a página inicial">
+            <span class="brand-name">passarela<span class="brand-dot">.</span></span>
+          </button>
+          <div id="circuitSwitcher" class="circuit-switcher" role="tablist" aria-label="Selecionar circuito" data-active="rj">
+            <span class="circuit-pill" aria-hidden="true"></span>
+            <button type="button" class="circuit-opt active" role="tab" aria-selected="true" data-circuit="rj">RJ</button>
+            <button type="button" class="circuit-opt" role="tab" aria-selected="false" data-circuit="sp">SP</button>
+            <button type="button" class="circuit-opt" role="tab" aria-selected="false" data-circuit="parintins">PARINTINS</button>
+          </div>
+        </div>
+        <p id="siteSubtitle" class="subtitle">O carnaval carioca em números, palavras e previsão.</p>
       </div>
 
       <div class="header-right-tools">
         <div class="global-search-wrap">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           <input type="search" id="globalProfileSearch" class="global-search-input" placeholder="Buscar escola, pessoa, enredo, ano ou verso…" autocomplete="off">
-          <kbd class="search-kbd" aria-hidden="true">/</kbd>
           <div id="globalSearchResults" class="global-search-dropdown hidden"></div>
         </div>
         <button type="button" id="themeToggleBtn" class="theme-toggle-btn" aria-label="Ativar modo noturno" aria-pressed="false" title="Alternar modo noturno">
@@ -74,7 +81,7 @@
 
   <nav class="nav-bar" aria-label="Seções principais">
     <div class="container">
-      <div class="tabs-nav" role="tablist">
+      <div id="rjSpTabsNav" class="tabs-nav" role="tablist">
         <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="inicio">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5Z"/><path d="M9 21V12h6v9"/></svg>
           Início
@@ -112,6 +119,36 @@
           Palavras
         </button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="method">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+          Metodologia
+        </button>
+      </div>
+      <div id="parintinsTabsNav" class="tabs-nav hidden" role="tablist" aria-label="Seções de Parintins">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-par-tab="inicio">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5Z"/><path d="M9 21V12h6v9"/></svg>
+          Início
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-par-tab="apuracoes">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>
+          Apurações &amp; 21 Itens
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-par-tab="elenco">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Elenco &amp; Itens
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-par-tab="toadas">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h14"/></svg>
+          Toadas &amp; Palavras
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-par-tab="temas">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8M8 11h6"/></svg>
+          Temas
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-par-tab="mitos">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2v.3h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2Z"/></svg>
+          Mitos
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-par-tab="metodologia">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
           Metodologia
         </button>
@@ -658,10 +695,13 @@
 
     <!-- TAB OCULTA: CAIXA DE BUGS & SUGESTÕES -->
     <section id="tab-bugs" class="tab-panel" role="tabpanel"></section>
+
+    <!-- ROOT DEDICADO: FESTIVAL FOLCLÓRICO DE PARINTINS -->
+    <div id="parintinsRoot" class="hidden" aria-live="polite"></div>
   </main>
 
   <footer class="container" style="padding:20px 0 34px;border-top:1px solid var(--border);margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:0.84rem;color:var(--ink-muted);">
-    <span>passarela. · Acervo histórico e análise estatística do carnaval carioca</span>
+    <span id="siteFooterCopy">passarela. · Acervo histórico e análise estatística do carnaval carioca</span>
     <button type="button" class="btn-secondary btn-sm" onclick="window.SAMBAS_PROFILES?.openReportErrorModal?.({ type: 'Site / Dados', title: document.title, path: window.location.pathname })">Reportar erro ou sugerir melhoria</button>
   </footer>
 
@@ -692,19 +732,21 @@
   <script src="data/forecast_2027.js?v=20261217c"></script>
   <script src="data/school_logos.js"></script>
   <script src="data/person_photos.js?v=20261227b"></script>
-  <script src="router.js?v=20261227b"></script>
-  <script src="app.js?v=20261227b"></script>
+  <script src="router.js?v=20261230a"></script>
+  <script src="app.js?v=20261230d"></script>
   <script src="moneyball.js?v=20261227b"></script>
   <script src="enredos.js?v=20261227b"></script>
-  <script src="profiles.js?v=20261227b"></script>
-  <script src="rankings.js?v=20261227b"></script>
-  <script src="tematica.js?v=20261221a"></script>
+  <script src="profiles.js?v=20261230c"></script>
+  <script src="rankings.js?v=20261230d"></script>
+  <script src="tematica.js?v=20261230d"></script>
   <script src="player.js?v=20261219a"></script>
-  <script src="season.js?v=20261221a"></script>
-  <script src="mitos.js?v=20261219a"></script>
+  <script src="season.js?v=20261230c"></script>
+  <script src="mitos.js?v=20261230b"></script>
   <script src="compare.js?v=20261219a"></script>
   <script src="sharecard.js?v=20261227b"></script>
   <script src="bugs.js?v=20261221a"></script>
-  <script src="theme.js?v=20261221a"></script>
+  <script src="parintins.js?v=20261230c"></script>
+  <script src="circuits.js?v=20261230c"></script>
+  <script src="theme.js?v=20261230b"></script>
 </body>
 </html>

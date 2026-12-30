@@ -1,0 +1,5581 @@
+{
+  "meta": {
+    "circuit": "parintins",
+    "generated_at": "2026-12-30T18:50:51.123840+00:00",
+    "total_edicoes": 60,
+    "min_year": 1966,
+    "max_year": 2026,
+    "placar_historico": {
+      "sem_disputa": 2,
+      "controverso": 2,
+      "garantido": 29,
+      "caprichoso": 26,
+      "empate": 1
+    },
+    "granularidade_notas": {
+      "sem_disputa": 2,
+      "apenas_campeao": 49,
+      "apenas_noites": 6,
+      "apenas_total": 2,
+      "21_itens_3_noites": 1
+    },
+    "catalogo_21_itens": [
+      {
+        "num": 1,
+        "key": "apresentador",
+        "label": "Apresentador",
+        "bloco": "A"
+      },
+      {
+        "num": 2,
+        "key": "levantador",
+        "label": "Levantador de Toadas",
+        "bloco": "A"
+      },
+      {
+        "num": 3,
+        "key": "batucada_marujada",
+        "label": "Batucada / Marujada",
+        "bloco": "A"
+      },
+      {
+        "num": 6,
+        "key": "amo_do_boi",
+        "label": "Amo do Boi",
+        "bloco": "A"
+      },
+      {
+        "num": 11,
+        "key": "toada_letra_musica",
+        "label": "Toada (Letra e Música)",
+        "bloco": "A"
+      },
+      {
+        "num": 19,
+        "key": "galera",
+        "label": "Galera",
+        "bloco": "A"
+      },
+      {
+        "num": 21,
+        "key": "organizacao_conjunto",
+        "label": "Organização do Conjunto Folclórico",
+        "bloco": "A"
+      },
+      {
+        "num": 5,
+        "key": "porta_estandarte",
+        "label": "Porta-Estandarte",
+        "bloco": "B"
+      },
+      {
+        "num": 7,
+        "key": "sinhazinha",
+        "label": "Sinhazinha da Fazenda",
+        "bloco": "B"
+      },
+      {
+        "num": 8,
+        "key": "rainha_folclore",
+        "label": "Rainha do Folclore",
+        "bloco": "B"
+      },
+      {
+        "num": 9,
+        "key": "cunha_poranga",
+        "label": "Cunhã-Poranga",
+        "bloco": "B"
+      },
+      {
+        "num": 10,
+        "key": "evolucao_boi",
+        "label": "Boi-Bumbá (Evolução)",
+        "bloco": "B"
+      },
+      {
+        "num": 12,
+        "key": "paje",
+        "label": "Pajé",
+        "bloco": "B"
+      },
+      {
+        "num": 20,
+        "key": "coreografia",
+        "label": "Coreografia",
+        "bloco": "B"
+      },
+      {
+        "num": 4,
+        "key": "ritual_indigena",
+        "label": "Ritual Indígena",
+        "bloco": "C"
+      },
+      {
+        "num": 13,
+        "key": "tribos_indigenas",
+        "label": "Tribos Indígenas",
+        "bloco": "C"
+      },
+      {
+        "num": 14,
+        "key": "tuxauas",
+        "label": "Tuxauas",
+        "bloco": "C"
+      },
+      {
+        "num": 15,
+        "key": "figura_tipica",
+        "label": "Figura Típica Regional",
+        "bloco": "C"
+      },
+      {
+        "num": 16,
+        "key": "alegorias",
+        "label": "Alegoria",
+        "bloco": "C"
+      },
+      {
+        "num": 17,
+        "key": "lenda_amazonica",
+        "label": "Lenda Amazônica",
+        "bloco": "C"
+      },
+      {
+        "num": 18,
+        "key": "vaqueirada",
+        "label": "Vaqueirada",
+        "bloco": "C"
+      }
+    ]
+  },
+  "edicoes": [
+    {
+      "edicao": 1,
+      "ano": 1966,
+      "campeao": "sem_disputa",
+      "vice": null,
+      "empate": false,
+      "sem_disputa": true,
+      "controversia": false,
+      "observacao": "O Caprichoso diz que não houve disputa entre os bois. A CNN Brasil atribui o título ao Garantido.",
+      "granularidade_notas": "sem_disputa",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 2,
+      "ano": 1967,
+      "campeao": "controverso",
+      "vice": null,
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": true,
+      "observacao": "O Caprichoso conta o título em seu histórico, e a CNN Brasil o atribui ao Garantido.",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 3,
+      "ano": 1968,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 4,
+      "ano": 1969,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 5,
+      "ano": 1970,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 6,
+      "ano": 1971,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 7,
+      "ano": 1972,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 8,
+      "ano": 1973,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 9,
+      "ano": 1974,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 10,
+      "ano": 1975,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 11,
+      "ano": 1976,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 12,
+      "ano": 1977,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 13,
+      "ano": 1978,
+      "campeao": "controverso",
+      "vice": null,
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": true,
+      "observacao": "A CNN Brasil atribui o título ao Garantido, e o Caprichoso o inclui em seu histórico.",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 14,
+      "ano": 1979,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "Lindolfo Monteverde",
+              "João Batista Monteverde"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 15,
+      "ano": 1980,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 16,
+      "ano": 1981,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 17,
+      "ano": 1982,
+      "campeao": "garantido",
+      "vice": null,
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 18,
+      "ano": 1983,
+      "campeao": "garantido",
+      "vice": null,
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {}
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 19,
+      "ano": 1984,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "O Infinito",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "rainha_folclore": [
+              "Inah Lopes"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 20,
+      "ano": 1985,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Negrão Maravilha",
+          "subtemas": [
+            "Negrão Maravilha",
+            "Waldemar Queiroz"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "rainha_folclore": [
+              "Inah Lopes"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 21,
+      "ano": 1986,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Garantido e Você, uma Amizade que Ninguém Destrói",
+          "subtemas": [
+            "Garantido e você, uma Amizade que Ninguém Destrói"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "levantador": [
+              "Emerson Maia, primeiro levantador oficial"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Arte, Amor e Paz",
+          "subtemas": [
+            "Arte, Amor e Paz",
+            "João Andrade"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "rainha_folclore": [
+              "Inah Lopes"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 22,
+      "ano": 1987,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "",
+          "subtemas": [],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "levantador": [
+              "Emerson Maia, primeiro levantador oficial"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Revolução da Arte no Mundo",
+          "subtemas": [
+            "Revolução da Arte no Mundo",
+            "João Andrade"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Marcos Santos"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 23,
+      "ano": 1988,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Brinquedo de São João",
+          "subtemas": [
+            "Brinquedo de São João"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "levantador": [
+              "Emerson Maia, primeiro levantador oficial"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Rei Negro, Tributo a Liberdade",
+          "subtemas": [
+            "Rei Negro, Tributo a Liberdade",
+            "Irineu Teixeira"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Marcos Santos"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "rainha_folclore": [
+              "Karina Cid"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 24,
+      "ano": 1989,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "O Eterno Campeão",
+          "subtemas": [
+            "O Eterno Campeão"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "levantador": [
+              "Emerson Maia, primeiro levantador oficial"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ],
+            "cunha_poranga": [
+              "Tammy Pereira"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "A Força da Natureza",
+          "subtemas": [
+            "A Força da Natureza",
+            "Rubens dos Santos"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Marcos Santos"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Rosames Suely"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "rainha_folclore": [
+              "Karina Cid"
+            ],
+            "cunha_poranga": [
+              "Luisiana Medeiros"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 25,
+      "ano": 1990,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Garantido, Amor, Magia da Ilha",
+          "subtemas": [
+            "Garantido, Amor, Magia da Ilha"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "levantador": [
+              "Emerson Maia, primeiro levantador oficial",
+              "Paulinho Faria",
+              "David Assayag"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ],
+            "cunha_poranga": [
+              "Marisol Drummond"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Raízes de um Povo",
+          "subtemas": [
+            "Raízes de um Povo",
+            "Junta Governativa"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Gil Gonçalves"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Wanderlane"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "rainha_folclore": [
+              "Karina Cid"
+            ],
+            "cunha_poranga": [
+              "Maria Cecília Monteiro"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 26,
+      "ano": 1991,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Uma Origem Cabocla",
+          "subtemas": [
+            "Uma Origem Cabocla"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ],
+            "cunha_poranga": [
+              "Moza Santana"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Cultura Cabocla",
+          "subtemas": [
+            "Cultura Cabocla",
+            "Geraldo Medeiros"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Gil Gonçalves"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Marcela Pessoa"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "rainha_folclore": [
+              "Karina Cid"
+            ],
+            "cunha_poranga": [
+              "Daniela Assayag"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 27,
+      "ano": 1992,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Folguedo de São João",
+          "subtemas": [
+            "Folguedo de São João",
+            "Fred Góes"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ],
+            "cunha_poranga": [
+              "Jacqueline Marques"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "A Arte de Folclorear",
+          "subtemas": [
+            "A Arte de Folclorear",
+            "Ray Viana"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Gil Gonçalves"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Inah Lopes"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "rainha_folclore": [
+              "Karina Cid"
+            ],
+            "cunha_poranga": [
+              "Daniela Assayag"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 28,
+      "ano": 1993,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Rio Amazonas, Esse Rio é Minha Vida",
+          "subtemas": [
+            "Rio Amazonas, Esse Rio é Minha Vida",
+            "Jair Mendes"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ],
+            "sinhazinha": [
+              "Tame Nôvo"
+            ],
+            "cunha_poranga": [
+              "Jacqueline Marques"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "No Silêncio da Mata",
+          "subtemas": [
+            "No Silêncio da Mata",
+            "João Andrade"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Gil Gonçalves"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Moza Santana e Marcela Pessoa"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "sinhazinha": [
+              "Karina Cid"
+            ],
+            "rainha_folclore": [
+              "Dunya Assayag"
+            ],
+            "cunha_poranga": [
+              "Daniela Assayag"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 29,
+      "ano": 1994,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Templo das Eternas Lendas",
+          "subtemas": [
+            "Templo das Eternas Lendas",
+            "Aimé Faria"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ],
+            "sinhazinha": [
+              "Tame Nôvo"
+            ],
+            "rainha_folclore": [
+              "Valéria da Carbrás"
+            ],
+            "cunha_poranga": [
+              "Jacqueline Marques",
+              "Valéria da Carbrás"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Capricho dos Deuses",
+          "subtemas": [
+            "Capricho dos Deuses",
+            "Ray Viana"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Gil Gonçalves"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Marlessandra Barbosa Fernandes"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "sinhazinha": [
+              "Karina Cid"
+            ],
+            "rainha_folclore": [
+              "Dunya Assayag"
+            ],
+            "cunha_poranga": [
+              "Daniela Assayag"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 30,
+      "ano": 1995,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Uma Viagem à Amazônia",
+          "subtemas": [
+            "Uma Viagem à Amazônia",
+            "Ronildo Monteverde"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "João Batista Monteverde"
+            ],
+            "sinhazinha": [
+              "Tame Nôvo"
+            ],
+            "cunha_poranga": [
+              "Valéria da Carbrás"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Luz e Mistérios da Floresta",
+          "subtemas": [
+            "Luz e Mistérios da Floresta",
+            "Ray Viana"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Gil Gonçalves"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Marlessandra Barbosa Fernandes"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "sinhazinha": [
+              "Karina Cid"
+            ],
+            "rainha_folclore": [
+              "Dunya Assayag"
+            ],
+            "cunha_poranga": [
+              "Daniela Assayag"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 31,
+      "ano": 1996,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Lendas, Rituais e Sonhos",
+          "subtemas": [
+            "Lendas, Rituais e Sonhos",
+            "Ronildo Monteverde"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Albia Neves"
+            ],
+            "cunha_poranga": [
+              "Valéria da Carbrás"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Criação Cabocla",
+          "subtemas": [
+            "Criação Cabocla",
+            "Ray Viana"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Gil Gonçalves"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Marlessandra Nascimento Santana"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "sinhazinha": [
+              "Karina Cid"
+            ],
+            "rainha_folclore": [
+              "Dunya Assayag"
+            ],
+            "cunha_poranga": [
+              "Marlessandra Barbosa Fernandes"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 32,
+      "ano": 1997,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Parintins Para o Mundo Ver",
+          "subtemas": [
+            "Parintins para o Mundo Ver",
+            "José Walmir de Lima"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Albia Neves"
+            ],
+            "rainha_folclore": [
+              "Polly Anna Azevedo"
+            ],
+            "cunha_poranga": [
+              "Valéria da Carbrás"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ],
+            "paje": [
+              "Herlane Ribeiro"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "O Boi de Parintins",
+          "subtemas": [
+            "O Boi de Parintins",
+            "Joilto Azêdo"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Gil Gonçalves"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Marlessandra Nascimento Santana"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "sinhazinha": [
+              "Karina Cid"
+            ],
+            "rainha_folclore": [
+              "Camila Assayag"
+            ],
+            "cunha_poranga": [
+              "Marlessandra Barbosa Fernandes"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 33,
+      "ano": 1998,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "500 Anos do Passado Para Construir o Futuro",
+          "subtemas": [
+            "500 Anos do Passado Para Construir o Futuro",
+            "José Walmir de Lima"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "porta_estandarte": [
+              "Diana Sanclér"
+            ],
+            "amo_do_boi": [
+              "Emerson Maia"
+            ],
+            "sinhazinha": [
+              "Albia Neves"
+            ],
+            "rainha_folclore": [
+              "Polly Anna Azevedo"
+            ],
+            "cunha_poranga": [
+              "Alessandra Brasileiro"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "85 Anos de Cultura",
+          "subtemas": [
+            "85 Anos de Cultura",
+            "Joilto Azêdo"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Arlindo Júnior"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Marlessandra Nascimento Santana"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "sinhazinha": [
+              "Karina Cid"
+            ],
+            "rainha_folclore": [
+              "Camila Assayag"
+            ],
+            "cunha_poranga": [
+              "Marlessandra Barbosa Fernandes"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 34,
+      "ano": 1999,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Mito, Cultura e Arte",
+          "subtemas": [
+            "Mito, Cultura e Arte",
+            "Raul Góes Filho"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "porta_estandarte": [
+              "Diana Sanclér"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Albia Neves"
+            ],
+            "rainha_folclore": [
+              "Polly Anna Azevedo"
+            ],
+            "cunha_poranga": [
+              "Alessandra Brasileiro"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Faz da Arte Sua História",
+          "subtemas": [
+            "Faz da Arte Sua História",
+            "Joilto Azêdo"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Arlindo Júnior"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Lucenize Moura"
+            ],
+            "amo_do_boi": [
+              "Benedito Siqueira"
+            ],
+            "sinhazinha": [
+              "Jeane Benoliel"
+            ],
+            "rainha_folclore": [
+              "Camila Assayag"
+            ],
+            "cunha_poranga": [
+              "Marlessandra Nascimento Santana"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 35,
+      "ano": 2000,
+      "campeao": "empate",
+      "vice": null,
+      "empate": true,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "Empate oficial entre Garantido e Caprichoso.",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Meu Brinquedo de São João",
+          "subtemas": [
+            "Meu Brinquedo de São João",
+            "Raul Góes Filho"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "porta_estandarte": [
+              "Diana Sanclér"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Albia Neves"
+            ],
+            "rainha_folclore": [
+              "Polly Anna Azevedo"
+            ],
+            "cunha_poranga": [
+              "Alessandra Brasileiro"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Empate",
+          "subtemas": [
+            "A Terra é Azul",
+            "Joilto Azêdo"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Arlindo Júnior"
+            ],
+            "levantador": [
+              "Renato Freitas"
+            ],
+            "porta_estandarte": [
+              "Lucenize Moura"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "sinhazinha": [
+              "Jeane Benoliel"
+            ],
+            "rainha_folclore": [
+              "Daniela Monteiro Alencar"
+            ],
+            "cunha_poranga": [
+              "Marlessandra Nascimento Santana"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 36,
+      "ano": 2001,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Amazônia Viva",
+          "subtemas": [
+            "Amazônia Viva",
+            "Antônio Andrade"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Paulinho Faria"
+            ],
+            "porta_estandarte": [
+              "Lilian Linhares"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Vanessa Gonçalves"
+            ],
+            "rainha_folclore": [
+              "Polly Anna Azevedo"
+            ],
+            "cunha_poranga": [
+              "Alessandra Brasileiro"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Amor e Paixão",
+          "subtemas": [
+            "Amor e Paixão",
+            "Dodózinho Carvalho"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Arlindo Júnior"
+            ],
+            "levantador": [
+              "Renato Freitas"
+            ],
+            "porta_estandarte": [
+              "Lucenize Moura"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "sinhazinha": [
+              "Adriane Viana"
+            ],
+            "rainha_folclore": [
+              "Daniela Monteiro Alencar"
+            ],
+            "cunha_poranga": [
+              "Jeane Benoliel"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 37,
+      "ano": 2002,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "O Boi da Amazônia",
+          "subtemas": [
+            "O Boi da Amazônia",
+            "Antônio Andrade"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Israel Paulain"
+            ],
+            "porta_estandarte": [
+              "Tatiane Barros"
+            ],
+            "amo_do_boi": [
+              "Edilson Santana"
+            ],
+            "sinhazinha": [
+              "Vanessa Gonçalves"
+            ],
+            "rainha_folclore": [
+              "Polly Anna Azevedo"
+            ],
+            "cunha_poranga": [
+              "Lilian Linhares"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Amazônia Cabocla de Alma Indígena",
+          "subtemas": [
+            "Amazônia Cabocla de Alma Indígena",
+            "Dodózinho Carvalho"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Arlindo Júnior"
+            ],
+            "levantador": [
+              "Robson Júnior"
+            ],
+            "porta_estandarte": [
+              "Lucenize Moura"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "sinhazinha": [
+              "Adriane Viana"
+            ],
+            "rainha_folclore": [
+              "Daniela Monteiro Alencar"
+            ],
+            "cunha_poranga": [
+              "Jeane Benoliel"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 38,
+      "ano": 2003,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Amazônia, Santuário Esmeralda",
+          "subtemas": [
+            "Amazônia, Santuário Esmeralda",
+            "José Walmir de Lima"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "porta_estandarte": [
+              "Tatiane Barros"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Vanessa Gonçalves"
+            ],
+            "rainha_folclore": [
+              "Polly Anna Azevedo"
+            ],
+            "cunha_poranga": [
+              "Lilian Linhares"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "90 Anos de Raízes e Tradições na Amazônia",
+          "subtemas": [
+            "90 Anos de Raízes e Tradições na Amazônia",
+            "César Oliveira"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Arlindo Júnior"
+            ],
+            "levantador": [
+              "Robson Júnior"
+            ],
+            "porta_estandarte": [
+              "Lucenize Moura"
+            ],
+            "amo_do_boi": [
+              "Rey Azevêdo"
+            ],
+            "sinhazinha": [
+              "Adriane Viana"
+            ],
+            "rainha_folclore": [
+              "Daniela Monteiro Alencar"
+            ],
+            "cunha_poranga": [
+              "Jeane Benoliel"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 39,
+      "ano": 2004,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Amazônia, Coração Brasileiro",
+          "subtemas": [
+            "Amazônia, Coração Brasileiro",
+            "José Walmir de Lima"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "porta_estandarte": [
+              "Tatiane Barros"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Vanessa Gonçalves"
+            ],
+            "rainha_folclore": [
+              "Polly Anna Azevedo",
+              "Patrícia de Góes"
+            ],
+            "cunha_poranga": [
+              "Lilian Linhares"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Amazonas: Terra do Folclore, Fonte de Vida",
+          "subtemas": [
+            "Amazonas: Terra do Folclore, Fonte de Vida",
+            "César Oliveira"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Arlindo Júnior"
+            ],
+            "levantador": [
+              "Robson Júnior"
+            ],
+            "porta_estandarte": [
+              "Lucenize Moura"
+            ],
+            "amo_do_boi": [
+              "Renato Freitas"
+            ],
+            "sinhazinha": [
+              "Adriane Viana"
+            ],
+            "rainha_folclore": [
+              "Daniela Monteiro Alencar"
+            ],
+            "cunha_poranga": [
+              "Jeane Benoliel"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 40,
+      "ano": 2005,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Festa da Natureza",
+          "subtemas": [
+            "Festa da Natureza",
+            "Vicente Matos"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "porta_estandarte": [
+              "Myrrana Matos"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Vanessa Gonçalves"
+            ],
+            "rainha_folclore": [
+              "Patrícia de Góes"
+            ],
+            "cunha_poranga": [
+              "Tatiane Barros"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "A Estrela do Brasil",
+          "subtemas": [
+            "A Estrela do Brasil",
+            "César Oliveira"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Júnior Paulain"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Analú Vieira"
+            ],
+            "amo_do_boi": [
+              "Edilson Santana"
+            ],
+            "sinhazinha": [
+              "Adriane Viana"
+            ],
+            "rainha_folclore": [
+              "Karla Thainá"
+            ],
+            "cunha_poranga": [
+              "Isabel de Souza da Silva"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 41,
+      "ano": 2006,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Terra, a Grande Maloca",
+          "subtemas": [
+            "Terra, a Grande Maloca",
+            "Vicente Matos"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "porta_estandarte": [
+              "Myrrana Matos"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Vanessa Gonçalves"
+            ],
+            "rainha_folclore": [
+              "Patrícia de Góes"
+            ],
+            "cunha_poranga": [
+              "Tatiane Barros"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Amazônia Solo Sagrado",
+          "subtemas": [
+            "Amazônia Solo Sagrado",
+            "Carmona Oliveira"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Júnior Paulain"
+            ],
+            "levantador": [
+              "Arlindo Júnior"
+            ],
+            "porta_estandarte": [
+              "Analú Vieira"
+            ],
+            "amo_do_boi": [
+              "Edilson Santana"
+            ],
+            "sinhazinha": [
+              "Adriane Viana"
+            ],
+            "rainha_folclore": [
+              "Karla Thainá"
+            ],
+            "cunha_poranga": [
+              "Isabel de Souza da Silva"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 42,
+      "ano": 2007,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Guardiões da Amazônia",
+          "subtemas": [
+            "Guardiões da Amazônia",
+            "Vicente Matos"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "porta_estandarte": [
+              "Myrrana Matos"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Vanessa Gonçalves"
+            ],
+            "rainha_folclore": [
+              "Patrícia de Góes"
+            ],
+            "cunha_poranga": [
+              "Tatiane Barros"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "O Eldorado é Aqui",
+          "subtemas": [
+            "O Eldorado é Aqui",
+            "Carmona Oliveira"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Júnior Paulain"
+            ],
+            "levantador": [
+              "Edilson Santana"
+            ],
+            "porta_estandarte": [
+              "Karyne Medeiros"
+            ],
+            "amo_do_boi": [
+              "Herland Pena"
+            ],
+            "sinhazinha": [
+              "Thainá Valente"
+            ],
+            "rainha_folclore": [
+              "Karla Thainá"
+            ],
+            "cunha_poranga": [
+              "Maria Azêdo"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 43,
+      "ano": 2008,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "O Boi da Preservação",
+          "subtemas": [
+            "O Boi da Preservação",
+            "Vicente Matos"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "porta_estandarte": [
+              "Myrrana Matos"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Ana Paula Iannuzzi"
+            ],
+            "rainha_folclore": [
+              "Patrícia de Góes"
+            ],
+            "cunha_poranga": [
+              "Tatiane Barros"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "O Futuro é Agora",
+          "subtemas": [
+            "O Futuro é Agora",
+            "Carmona Oliveira"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Júnior Paulain"
+            ],
+            "levantador": [
+              "Edilson Santana"
+            ],
+            "amo_do_boi": [
+              "Herland Pena"
+            ],
+            "sinhazinha": [
+              "Thainá Valente"
+            ],
+            "rainha_folclore": [
+              "Karla Thainá",
+              "Brena Dianná"
+            ],
+            "cunha_poranga": [
+              "Maria Azêdo"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 44,
+      "ano": 2009,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Emoção",
+          "subtemas": [
+            "Emoção",
+            "Vicente Matos"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "levantador": [
+              "David Assayag"
+            ],
+            "porta_estandarte": [
+              "Raíssa Barros"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Ana Paula Iannuzzi"
+            ],
+            "rainha_folclore": [
+              "Patrícia de Góes"
+            ],
+            "cunha_poranga": [
+              "Tatiane Barros"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Amazonas, Onde o Verde Encontra o Azul",
+          "subtemas": [
+            "Amazonas, Onde o Verde Encontra o Azul",
+            "Carmona Oliveira"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Júnior Paulain"
+            ],
+            "levantador": [
+              "Edilson Santana"
+            ],
+            "amo_do_boi": [
+              "Herland Pena"
+            ],
+            "sinhazinha": [
+              "Thainá Valente"
+            ],
+            "rainha_folclore": [
+              "Brena Dianná"
+            ],
+            "cunha_poranga": [
+              "Maria Azêdo"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 45,
+      "ano": 2010,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Paixão",
+          "subtemas": [
+            "Paixão",
+            "Telo Pinto"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "porta_estandarte": [
+              "Raíssa Barros"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Ana Paula Iannuzzi"
+            ],
+            "rainha_folclore": [
+              "Patrícia de Góes"
+            ],
+            "cunha_poranga": [
+              "Tatiane Barros"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "O Canto da Floresta",
+          "subtemas": [
+            "O Canto da Floresta",
+            "Carmona Oliveira"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Júnior Paulain"
+            ],
+            "levantador": [
+              "David Assayag"
+            ],
+            "amo_do_boi": [
+              "Edilson Santana"
+            ],
+            "sinhazinha": [
+              "Thainá Valente"
+            ],
+            "cunha_poranga": [
+              "Maria Azêdo"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 46,
+      "ano": 2011,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Miscigenação",
+          "subtemas": [
+            "Miscigenação",
+            "Telo Pinto"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "porta_estandarte": [
+              "Raíssa Barros"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Ana Luiza Faria"
+            ],
+            "rainha_folclore": [
+              "Patrícia de Góes"
+            ],
+            "cunha_poranga": [
+              "Tatiane Barros"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "A Magia Que Encanta",
+          "subtemas": [
+            "A Magia Que Encanta",
+            "Márcia Baranda"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Júnior Paulain"
+            ],
+            "levantador": [
+              "David Assayag"
+            ],
+            "amo_do_boi": [
+              "Edilson Santana"
+            ],
+            "sinhazinha": [
+              "Thainá Valente"
+            ],
+            "cunha_poranga": [
+              "Maria Azêdo"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 47,
+      "ano": 2012,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Tradição",
+          "subtemas": [
+            "Tradição | (Subtemas: \"Tradição em Parintins\", \"Tradição do Brasil\", \"Tradição da Amazônia\")",
+            "Telo Pinto"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "porta_estandarte": [
+              "Raíssa Barros"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Ana Luiza Faria"
+            ],
+            "rainha_folclore": [
+              "Patrícia de Góes"
+            ],
+            "cunha_poranga": [
+              "Tatiane Barros"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Viva a Cultura Popular!",
+          "subtemas": [
+            "Viva a Cultura Popular!",
+            "Márcia Baranda"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Júnior Paulain"
+            ],
+            "levantador": [
+              "David Assayag"
+            ],
+            "porta_estandarte": [
+              "Karyne Medeiros",
+              "Jeane Benoliel"
+            ],
+            "amo_do_boi": [
+              "Edilson Santana"
+            ],
+            "sinhazinha": [
+              "Thainá Valente"
+            ],
+            "cunha_poranga": [
+              "Maria Azêdo"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": [
+        "https://g1.globo.com/am/amazonas/noticia/2012/07/caprichoso-e-o-campeao-do-47-festival-folclorico-de-parintins.html"
+      ]
+    },
+    {
+      "edicao": 48,
+      "ano": 2013,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "O Boi do Centenário",
+          "subtemas": [
+            "O Boi do Centenário | (Subtemas: \"Nascedouro e Tradição\", \"Resistência e Fé\", \"Resistência e Consagração\")",
+            "Telo Pinto"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "porta_estandarte": [
+              "Verena Ferreira"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Ana Luiza Faria"
+            ],
+            "rainha_folclore": [
+              "Patrícia de Góes"
+            ],
+            "cunha_poranga": [
+              "Tatiane Barros"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "O Centenário de uma Paixão",
+          "subtemas": [
+            "O Centenário de uma Paixão",
+            "Márcia Baranda"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Júnior Paulain"
+            ],
+            "levantador": [
+              "David Assayag"
+            ],
+            "porta_estandarte": [
+              "Rayssa Tupinambá"
+            ],
+            "amo_do_boi": [
+              "Edilson Santana"
+            ],
+            "sinhazinha": [
+              "Thainá Valente"
+            ],
+            "cunha_poranga": [
+              "Maria Azêdo"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 49,
+      "ano": 2014,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Fé",
+          "subtemas": [
+            "Fé | (Subtemas: \"Amazônia: a Fé de um Povo\", \"Parintins da Fé Cabocla\", \"Brasil de muita Fé\")",
+            "Telo Pinto"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Adelson Albuquerque"
+            ],
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "porta_estandarte": [
+              "Verena Ferreira"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Ana Luiza Faria"
+            ],
+            "rainha_folclore": [
+              "Patrícia de Góes"
+            ],
+            "cunha_poranga": [
+              "Tatiane Barros"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Amazônia Táwapayêra",
+          "subtemas": [
+            "Amazônia Táwapayêra",
+            "Joilto Azêdo"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Arlindo Júnior"
+            ],
+            "levantador": [
+              "David Assayag"
+            ],
+            "porta_estandarte": [
+              "Rayssa Tupinambá"
+            ],
+            "amo_do_boi": [
+              "Júnior Paulain"
+            ],
+            "sinhazinha": [
+              "Karyne Medeiros"
+            ],
+            "cunha_poranga": [
+              "Maria Azêdo"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 50,
+      "ano": 2015,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_noites",
+      "notas_completas": false,
+      "margem_pontos": 12.5,
+      "bois": {
+        "garantido": {
+          "tema": "Vida",
+          "subtemas": [
+            "Vida | (Subtemas: \"Criação e Celebração da Vida na Amazônia\", \"Promessa de Vida\", \"Vida e Renascimento\")",
+            "Adelson Albuquerque"
+          ],
+          "pontos_total": 1241.8,
+          "pontos_noites": [
+            413.9,
+            416.5,
+            null
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Adelson Albuquerque"
+            ],
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "porta_estandarte": [
+              "Daniela Tapajós"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Ana Luiza Faria"
+            ],
+            "rainha_folclore": [
+              "Isabelle Nogueira"
+            ],
+            "cunha_poranga": [
+              "Verena Ferreira"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Amazônia",
+          "subtemas": [
+            "Amazônia",
+            "Joilto Azêdo"
+          ],
+          "pontos_total": 1254.3,
+          "pontos_noites": [
+            417.4,
+            418.3,
+            null
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "apresentador": [
+              "Júnior Paulain"
+            ],
+            "levantador": [
+              "David Assayag"
+            ],
+            "porta_estandarte": [
+              "Jessica Tavares"
+            ],
+            "amo_do_boi": [
+              "Edmundo Oran"
+            ],
+            "sinhazinha": [
+              "Karyne Medeiros"
+            ],
+            "cunha_poranga": [
+              "Maria Azêdo"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": [
+        "https://g1.globo.com/am/amazonas/sao-joao/2015/noticia/2015/06/boi-bumba-caprichoso-vence-o-50-festival-folclorico-de-parintins-no-am.html"
+      ]
+    },
+    {
+      "edicao": 51,
+      "ano": 2016,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_campeao",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Celebração",
+          "subtemas": [
+            "Celebração | (Subtemas: \"Ancestralidade\", \"Tradição e Fé\", \"Folclore Amazônico\")",
+            "Adelson Albuquerque"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Adelson Albuquerque"
+            ],
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "porta_estandarte": [
+              "Daniela Tapajós"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "sinhazinha": [
+              "Djidja Cardoso"
+            ],
+            "rainha_folclore": [
+              "Isabelle Nogueira"
+            ],
+            "cunha_poranga": [
+              "Verena Ferreira"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Viva Parintins!",
+          "subtemas": [
+            "Viva Parintins!",
+            "Joilto Azêdo"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Babá Tupinambá"
+            ],
+            "apresentador": [
+              "Fabiano Neves",
+              "Edmundo Oran"
+            ],
+            "levantador": [
+              "David Assayag"
+            ],
+            "porta_estandarte": [
+              "Thaisa Brasil",
+              "Taynessa Brasil"
+            ],
+            "amo_do_boi": [
+              "Edmundo Oran"
+            ],
+            "sinhazinha": [
+              "Adriane Viana"
+            ],
+            "cunha_poranga": [
+              "Maria Azêdo"
+            ],
+            "evolucao_boi": [
+              "Marcos Azevedo"
+            ],
+            "paje": [
+              "Waldir Santana"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 52,
+      "ano": 2017,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_noites",
+      "notas_completas": false,
+      "margem_pontos": 2.4,
+      "bois": {
+        "garantido": {
+          "tema": "Magia e Fascínio no Coração da Amazônia",
+          "subtemas": [
+            "Magia e Fascínio no Coração da Amazônia | (Subtemas: \"Amazônia magia e fascinante\", \"Folclore e resistência cultural\", \"Amazônia, fé e esperança\")",
+            "Adelson Albuquerque"
+          ],
+          "pontos_total": 1255.5,
+          "pontos_noites": [
+            417.6,
+            419.0,
+            418.9
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Adelson Albuquerque",
+              "Fábio Cardoso"
+            ],
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "porta_estandarte": [
+              "Daniela Tapajós",
+              "Nábila Barbosa",
+              "Edilene Tavares"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "rainha_folclore": [
+              "Isabelle Nogueira"
+            ],
+            "cunha_poranga": [
+              "Rayssa Bandeira"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "A Poética do Imaginário Caboclo",
+          "subtemas": [
+            "A Poética do Imaginário Caboclo | (Subtemas: \"Tecedura - Gênese da Cultura Cabocla\", \"Encantaria - O Imaginário Caboclo\", \"Arte - Criação Cabocla\")",
+            "Babá Tupinambá"
+          ],
+          "pontos_total": 1257.9,
+          "pontos_noites": [
+            419.1,
+            419.1,
+            419.7
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Babá Tupinambá"
+            ],
+            "apresentador": [
+              "Edmundo Oran"
+            ],
+            "levantador": [
+              "David Assayag"
+            ],
+            "porta_estandarte": [
+              "Taynessa Brasil",
+              "Marcela Marialva"
+            ],
+            "amo_do_boi": [
+              "Herland Pena"
+            ],
+            "sinhazinha": [
+              "Valentina Cid"
+            ],
+            "cunha_poranga": [
+              "Marciele Albuquerque"
+            ],
+            "evolucao_boi": [
+              "Alexandre Azevedo"
+            ],
+            "paje": [
+              "Neto Simões"
+            ]
+          }
+        }
+      },
+      "source_urls": [
+        "http://g1.globo.com/am/amazonas/noticia/com-exaltacao-do-imaginario-caboclo-caprichoso-vence-52-festival-folclorico-de-parintins-no-am.ghtml"
+      ]
+    },
+    {
+      "edicao": 53,
+      "ano": 2018,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_total",
+      "notas_completas": false,
+      "margem_pontos": 3.7,
+      "bois": {
+        "garantido": {
+          "tema": "Auto da Resistência Cultural",
+          "subtemas": [
+            "Auto da Resistência Cultural | (Subtemas: \"Identidade e Resistência\", \"Diversidade e Resistência\", \"Consciência e Resistência\")",
+            "Fábio Cardoso"
+          ],
+          "pontos_total": 1255.4,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Fábio Cardoso"
+            ],
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "amo_do_boi": [
+              "Tony Medeiros"
+            ],
+            "rainha_folclore": [
+              "Brenda Beltrão"
+            ],
+            "cunha_poranga": [
+              "Isabelle Nogueira"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ],
+            "paje": [
+              "André Nascimento"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Sabedoria Popular: Uma revolução ancestral",
+          "subtemas": [
+            "Sabedoria Popular: Uma revolução ancestral | (Subtemas: \"Ancestralidade - O Ethos do Saber Popular\", \"Encontros - Um Mosaico de Saberes\", \"Arte - A Revolução pelo Saber Popular\")",
+            "Babá Tupinambá"
+          ],
+          "pontos_total": 1259.1,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Babá Tupinambá"
+            ],
+            "levantador": [
+              "David Assayag"
+            ],
+            "amo_do_boi": [
+              "Herland Pena"
+            ],
+            "rainha_folclore": [
+              "Brena Dianná",
+              "Cleise Simas"
+            ],
+            "paje": [
+              "Neto Simões"
+            ]
+          }
+        }
+      },
+      "source_urls": [
+        "https://g1.globo.com/am/amazonas/noticia/boi-caprichoso-ressalta-sabedoria-popular-e-vence-festival-folclorico-de-parintins-2018.ghtml"
+      ]
+    },
+    {
+      "edicao": 54,
+      "ano": 2019,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_total",
+      "notas_completas": false,
+      "margem_pontos": 0.8,
+      "bois": {
+        "garantido": {
+          "tema": "Nós, o Povo!",
+          "subtemas": [
+            "Nós, o Povo! | (Subtemas: \"O Boi das Lutas do Povo\", \"Garantido, o boi da alegria do povo\", \"O Boi da Liberdade do Povo\")",
+            "Fábio Cardoso"
+          ],
+          "pontos_total": 1258.4,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Fábio Cardoso"
+            ],
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "amo_do_boi": [
+              "Gaspar Medeiros"
+            ],
+            "sinhazinha": [
+              "Djidja Cardoso"
+            ],
+            "rainha_folclore": [
+              "Brenda Beltrão"
+            ],
+            "cunha_poranga": [
+              "Isabelle Nogueira"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ],
+            "paje": [
+              "Adriano Paketá"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Um Canto de Esperança para Mátria Brasilis",
+          "subtemas": [
+            "Um Canto de Esperança para Mátria Brasilis | (Subtemas: \"Mátria Brasilis: do Caos à Utopia\", \"No Braseiro da Fé, Esperança é Minha Luz\", \"O Brasil que a Gente Quer Reinventar\")",
+            "Babá Tupinambá"
+          ],
+          "pontos_total": 1257.6,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Babá Tupinambá",
+              "Jender Lobato"
+            ],
+            "levantador": [
+              "David Assayag"
+            ],
+            "amo_do_boi": [
+              "Herland Pena"
+            ],
+            "rainha_folclore": [
+              "Cleise Simas"
+            ],
+            "paje": [
+              "Neto Simões"
+            ]
+          }
+        }
+      },
+      "source_urls": [
+        "https://g1.globo.com/am/amazonas/noticia/2019/07/01/boi-garantido-vence-festival-folclorico-de-parintins-2019.ghtml"
+      ]
+    },
+    {
+      "edicao": null,
+      "ano": 2020,
+      "campeao": "sem_disputa",
+      "vice": null,
+      "empate": false,
+      "sem_disputa": true,
+      "controversia": false,
+      "observacao": "Em 2020 e 2021, houve apresentações transmitidas ao vivo, sem disputa pelo título, devido à pandemia de COVID-19.",
+      "granularidade_notas": "sem_disputa",
+      "notas_completas": false,
+      "margem_pontos": null,
+      "bois": {
+        "garantido": {
+          "tema": "Sem disputa pelo título",
+          "subtemas": [
+            "Somos o Povo da Floresta",
+            "Antônio Andrade"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Fábio Cardoso",
+              "Antônio Andrade"
+            ],
+            "levantador": [
+              "Sebastião Júnior",
+              "Edilson Santana e Márcia Siqueira",
+              "David Assayag"
+            ],
+            "porta_estandarte": [
+              "Edilene Tavares",
+              "Daniela Tapajós"
+            ],
+            "amo_do_boi": [
+              "Gaspar Medeiros",
+              "João Paulo Faria"
+            ],
+            "sinhazinha": [
+              "Djidja Cardoso",
+              "Valentina Coimbra"
+            ],
+            "rainha_folclore": [
+              "Brenda Beltrão",
+              "Edilene Tavares"
+            ],
+            "cunha_poranga": [
+              "Isabelle Nogueira"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Sem disputa pelo título",
+          "subtemas": [
+            "Terra: Nosso Corpo, Nosso Espírito",
+            "Jender Lobato"
+          ],
+          "pontos_total": null,
+          "pontos_noites": null,
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Jender Lobato"
+            ],
+            "levantador": [
+              "Patrick Araújo"
+            ],
+            "amo_do_boi": [
+              "Herland Pena"
+            ],
+            "paje": [
+              "Erick Beltrão"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 55,
+      "ano": 2022,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_noites",
+      "notas_completas": false,
+      "margem_pontos": 0.8,
+      "bois": {
+        "garantido": {
+          "tema": "Amazônia do Povo Vermelho",
+          "subtemas": [
+            "Amazônia do Povo Vermelho | (Subtemas: \"Povo Vermelho como Brasa\", \"Lutas, Resistência e Revolução\", \"Utopia Vermelha\")",
+            "Antônio Andrade"
+          ],
+          "pontos_total": 1258.5,
+          "pontos_noites": [
+            419.2,
+            419.3,
+            420.0
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Antônio Andrade"
+            ],
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "porta_estandarte": [
+              "Daniela Tapajós"
+            ],
+            "amo_do_boi": [
+              "João Paulo Faria"
+            ],
+            "sinhazinha": [
+              "Valentina Coimbra"
+            ],
+            "rainha_folclore": [
+              "Edilene Tavares"
+            ],
+            "cunha_poranga": [
+              "Isabelle Nogueira"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Amazônia Nossa Luta em Poesia",
+          "subtemas": [
+            "Amazônia: Nossa Luta em Poesia | (Subtemas: \"Amazônia-Floresta: O Grito da Vida\", \"Amazônia-Aldeia: O Brado do Povo\", \"Amazônia-Festeira: O Clamor da Cura\")",
+            "Jender Lobato"
+          ],
+          "pontos_total": 1259.3,
+          "pontos_noites": [
+            419.7,
+            419.7,
+            419.9
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Jender Lobato"
+            ],
+            "levantador": [
+              "Patrick Araújo"
+            ],
+            "amo_do_boi": [
+              "Herland Pena"
+            ],
+            "paje": [
+              "Erick Beltrão"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 56,
+      "ano": 2023,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_noites",
+      "notas_completas": false,
+      "margem_pontos": 0.2,
+      "bois": {
+        "garantido": {
+          "tema": "Garantido Por Toda Vida",
+          "subtemas": [
+            "Garantido por toda Vida | (Subtemas: \"A Vida Depende da Vida\", \"Eu Sou Porque Nós Somos\", \"Amor Por toda Vida\")",
+            "Adson Silveira"
+          ],
+          "pontos_total": 1258.8,
+          "pontos_noites": [
+            419.5,
+            419.8,
+            419.5
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Antônio Andrade",
+              "Adson Silveira",
+              "Fred Góes"
+            ],
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "porta_estandarte": [
+              "Lívia Christina"
+            ],
+            "cunha_poranga": [
+              "Isabelle Nogueira"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "O Brado do Povo Guerreiro",
+          "subtemas": [
+            "O Brado do Povo Guerreiro | (Subtemas: \"Ancestralidade: A Semente das Nossas Lutas\", \"Resistência: A Força da Nossa Existência\", \"Revolução: A Consagração pelo Saber Popular\")",
+            "Jender Lobato"
+          ],
+          "pontos_total": 1259.0,
+          "pontos_noites": [
+            419.8,
+            419.5,
+            419.7
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Jender Lobato",
+              "Rossy Amoedo"
+            ],
+            "amo_do_boi": [
+              "Herland Pena"
+            ]
+          }
+        }
+      },
+      "source_urls": []
+    },
+    {
+      "edicao": 57,
+      "ano": 2024,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_noites",
+      "notas_completas": false,
+      "margem_pontos": 0.1,
+      "bois": {
+        "garantido": {
+          "tema": "Segredos do Coração",
+          "subtemas": [
+            "Segredos do Coração | (Subtemas: \"A Menina dos Olhos do Mundo\", \"A Cidade de Lindolfo\", \"O Futuro é Ancestral)",
+            "Fred Góes"
+          ],
+          "pontos_total": 1259.2,
+          "pontos_noites": [
+            419.7,
+            419.8,
+            419.7
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Fred Góes"
+            ],
+            "levantador": [
+              "Sebastião Júnior"
+            ],
+            "batucada_marujada": [
+              "Marcelo Bilela e Ivoney Sôpa"
+            ],
+            "porta_estandarte": [
+              "Lívia Christina"
+            ],
+            "rainha_folclore": [
+              "Edilene Tavares"
+            ],
+            "cunha_poranga": [
+              "Isabelle Nogueira"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Cultura - O Triunfo do Povo",
+          "subtemas": [
+            "Cultura - O Triunfo do Povo | (Subtemas: \"Raízes: O Entrelaçar de Gentes e Lutas\", \"Tradições: o flamejar da resistência popular\", \"Saberes, o Reflorestar das Consciências\")",
+            "Rossy Amoedo"
+          ],
+          "pontos_total": 1259.3,
+          "pontos_noites": [
+            419.8,
+            419.8,
+            419.7
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Rossy Amoedo"
+            ],
+            "amo_do_boi": [
+              "Herland Pena"
+            ]
+          }
+        }
+      },
+      "source_urls": [
+        "https://g1.globo.com/am/amazonas/festival-de-parintins/noticia/2024/07/01/boi-caprichoso-e-campeao-do-57o-festival-folclorico-de-parintins.ghtml"
+      ]
+    },
+    {
+      "edicao": 58,
+      "ano": 2025,
+      "campeao": "garantido",
+      "vice": "caprichoso",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "apenas_noites",
+      "notas_completas": false,
+      "margem_pontos": 1.1,
+      "bois": {
+        "garantido": {
+          "tema": "Boi do Povo, Boi do Povão",
+          "subtemas": [
+            "Boi do Povo, Boi do Povão | (Subtemas: \"Somos os Povos da Floresta\", \"Terra Brasileira\", \"Boi do Brasil\")",
+            "Fred Góes"
+          ],
+          "pontos_total": 1259.0,
+          "pontos_noites": [
+            419.8,
+            419.5,
+            419.7
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Fred Góes"
+            ],
+            "porta_estandarte": [
+              "Jeveny Mendonça"
+            ],
+            "sinhazinha": [
+              "Valentina Coimbra"
+            ],
+            "rainha_folclore": [
+              "Lívia Christina"
+            ],
+            "cunha_poranga": [
+              "Isabelle Nogueira"
+            ],
+            "evolucao_boi": [
+              "Denildo Piçanã",
+              "Denison Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "É Tempo de Retomada",
+          "subtemas": [
+            "É Tempo de Retomada | (Subtemas: \"Amyipaguana: Retomada pelas Lutas\", \"Kizomba: Retomada pela Tradição\", \"Kaá-eté: Retomada pela Vida\")",
+            "Rossy Amoedo"
+          ],
+          "pontos_total": 1257.9,
+          "pontos_noites": [
+            419.6,
+            419.3,
+            419.0
+          ],
+          "blocos": null,
+          "notas_itens": null,
+          "soma_itens_calculada": null,
+          "elenco": {
+            "presidente": [
+              "Rossy Amoedo"
+            ],
+            "amo_do_boi": [
+              "Caetano Medeiros"
+            ],
+            "evolucao_boi": [
+              "Édson Azevedo Jr."
+            ]
+          }
+        }
+      },
+      "source_urls": [
+        "https://g1.globo.com/am/amazonas/festival-de-parintins/2025/noticia/2025/06/30/boi-garantido-e-campeao-do-58o-festival-folclorico-de-parintins-e-conquista-o-33o-titulo.ghtml"
+      ]
+    },
+    {
+      "edicao": 59,
+      "ano": 2026,
+      "campeao": "caprichoso",
+      "vice": "garantido",
+      "empate": false,
+      "sem_disputa": false,
+      "controversia": false,
+      "observacao": "",
+      "granularidade_notas": "21_itens_3_noites",
+      "notas_completas": true,
+      "margem_pontos": 0.7,
+      "bois": {
+        "garantido": {
+          "tema": "Parintins: Portal do Encantamento",
+          "subtemas": [
+            "Parintins: Portal do Encantamento | (Subtemas: \"Parintins: Portal do Encantamento\", \"Parintins: Portal da Diversidade\", \"Parintins: Terra Encantada\")",
+            "Fred Góes"
+          ],
+          "pontos_total": 1258.3,
+          "pontos_noites": [
+            419.6,
+            419.4,
+            419.4
+          ],
+          "blocos": {
+            "A": 419.0,
+            "B": 419.7,
+            "C": 419.7
+          },
+          "notas_itens": {
+            "apresentador": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.8
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    9.8
+                  ],
+                  "soma_valida": 19.9
+                }
+              },
+              "soma_valida": 59.9
+            },
+            "levantador": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 19.9
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    9.8
+                  ],
+                  "soma_valida": 19.9
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    9.8
+                  ],
+                  "soma_valida": 19.9
+                }
+              },
+              "soma_valida": 59.7
+            },
+            "batucada_marujada": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    9.9,
+                    9.9
+                  ],
+                  "soma_valida": 19.8
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.8,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 59.8
+            },
+            "amo_do_boi": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.8,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    9.9,
+                    9.9,
+                    9.9
+                  ],
+                  "soma_valida": 19.8
+                }
+              },
+              "soma_valida": 59.8
+            },
+            "toada_letra_musica": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 19.9
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    9.8
+                  ],
+                  "soma_valida": 19.9
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 59.8
+            },
+            "galera": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.8,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "organizacao_conjunto": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.8
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "porta_estandarte": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "sinhazinha": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.8,
+                    9.9
+                  ],
+                  "soma_valida": 19.9
+                }
+              },
+              "soma_valida": 59.9
+            },
+            "rainha_folclore": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    9.8,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "cunha_poranga": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "evolucao_boi": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "paje": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "coreografia": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 19.9
+                },
+                "2": {
+                  "notas": [
+                    9.8,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    9.9,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 19.9
+                }
+              },
+              "soma_valida": 59.8
+            },
+            "ritual_indigena": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "tribos_indigenas": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "tuxauas": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "figura_tipica": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "alegorias": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    9.8,
+                    9.9
+                  ],
+                  "soma_valida": 19.9
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    9.9,
+                    9.8
+                  ],
+                  "soma_valida": 19.8
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 59.7
+            },
+            "lenda_amazonica": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "vaqueirada": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            }
+          },
+          "soma_itens_calculada": 1258.4,
+          "elenco": {
+            "presidente": [
+              "Fred Góes",
+              "Marialvo Brandão"
+            ],
+            "sinhazinha": [
+              "Raíra Lins"
+            ],
+            "rainha_folclore": [
+              "Lívia Christina"
+            ],
+            "cunha_poranga": [
+              "Isabelle Nogueira"
+            ],
+            "evolucao_boi": [
+              "Denison Piçanã"
+            ]
+          }
+        },
+        "caprichoso": {
+          "tema": "Brinquedo Que Canta Seu Chão",
+          "subtemas": [
+            "Caprichoso - Brinquedo que Canta seu Chão | (Subtemas: \"O Brinquedo do Povo Canta: Parintins - O Chão de Origem\", \"O Brinquedo Ancestral Canta: Amazônia - O Chão da Vida\", \"O Brinquedo da Resistência Canta: Norte Brasil - Chão de Bravos\")",
+            "Rossy Amoedo"
+          ],
+          "pontos_total": 1259.0,
+          "pontos_noites": [
+            419.8,
+            419.7,
+            419.7
+          ],
+          "blocos": {
+            "A": 419.7,
+            "B": 419.6,
+            "C": 419.9
+          },
+          "notas_itens": {
+            "apresentador": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "levantador": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "batucada_marujada": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 19.9
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.8,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 59.9
+            },
+            "amo_do_boi": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.8
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 19.9
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.8,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 59.9
+            },
+            "toada_letra_musica": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    9.9,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 19.9
+                }
+              },
+              "soma_valida": 59.9
+            },
+            "galera": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "organizacao_conjunto": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "porta_estandarte": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "sinhazinha": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "rainha_folclore": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "cunha_poranga": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.8,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "evolucao_boi": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "paje": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 19.9
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 59.9
+            },
+            "coreografia": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    9.8
+                  ],
+                  "soma_valida": 19.9
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    9.8,
+                    9.9,
+                    9.9
+                  ],
+                  "soma_valida": 19.8
+                }
+              },
+              "soma_valida": 59.7
+            },
+            "ritual_indigena": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "tribos_indigenas": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "tuxauas": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.8,
+                    9.9,
+                    10.0
+                  ],
+                  "soma_valida": 19.9
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 59.9
+            },
+            "figura_tipica": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    9.9
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "alegorias": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "lenda_amazonica": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            },
+            "vaqueirada": {
+              "noites": {
+                "1": {
+                  "notas": [
+                    9.8,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "2": {
+                  "notas": [
+                    9.9,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                },
+                "3": {
+                  "notas": [
+                    10.0,
+                    10.0,
+                    10.0
+                  ],
+                  "soma_valida": 20.0
+                }
+              },
+              "soma_valida": 60.0
+            }
+          },
+          "soma_itens_calculada": 1259.2,
+          "elenco": {
+            "presidente": [
+              "Rossy Amoedo",
+              "Diego Mascarenhas"
+            ]
+          }
+        }
+      },
+      "source_urls": [
+        "https://g1.globo.com/am/amazonas/noticia/2026/06/29/resultado-do-festival-de-parintins-2026.ghtml",
+        "https://g1.globo.com/am/amazonas/festival-de-parintins/2026/noticia/2026/06/29/boi-caprichoso-e-campeao-do-59o-festival-folclorico-de-parintins.ghtml"
+      ]
+    }
+  ]
+}

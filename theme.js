@@ -13,9 +13,14 @@
     rankings: { c1: "#A16207", c2: "#18181B", ink: "#FFFFFF" },
     compare: { c1: "#A16207", c2: "#18181B", ink: "#FFFFFF" },
     method: { c1: "#334155", c2: "#FFFFFF", ink: "#FFFFFF" },
+    apuracoes: { c1: "#0369A1", c2: "#F0F9FF", ink: "#FFFFFF" },
+    elenco: { c1: "#0F766E", c2: "#FFFFFF", ink: "#FFFFFF" },
+    toadas: { c1: "#C2410C", c2: "#FFFFFF", ink: "#FFFFFF" },
+    temas: { c1: "#B45309", c2: "#F6E7C1", ink: "#FFFFFF" },
+    metodologia: { c1: "#334155", c2: "#FFFFFF", ink: "#FFFFFF" },
   };
 
-  const MOSAIC_SCHOOLS = [
+  const MOSAIC_SCHOOLS_RJ = [
     { name: "Portela", slug: "portela", founded: 1923, titlesGE: 22, c1: "#0B4EA2", c2: "#FFFFFF" },
     { name: "Estação Primeira de Mangueira", slug: "estacao-primeira-de-mangueira", founded: 1928, titlesGE: 20, c1: "#007A3D", c2: "#D81B60" },
     { name: "Beija-Flor de Nilópolis", slug: "beija-flor-de-nilopolis", founded: 1948, titlesGE: 15, c1: "#0B4EA2", c2: "#FFFFFF" },
@@ -34,8 +39,49 @@
     { name: "Unidos do Porto da Pedra", slug: "unidos-do-porto-da-pedra", founded: 1978, titlesGE: 0, c1: "#C8102E", c2: "#FFFFFF" },
   ];
 
-  let dailyIdx = Math.floor(Math.random() * MOSAIC_SCHOOLS.length);
+  const MOSAIC_SCHOOLS_SP = [
+    { name: "Vai-Vai", slug: "vai-vai", founded: 1930, titlesGE: 15, c1: "#18181B", c2: "#FFFFFF" },
+    { name: "Mocidade Alegre", slug: "mocidade-alegre", founded: 1967, titlesGE: 13, c1: "#960000", c2: "#007A3D" },
+    { name: "Camisa Verde e Branco", slug: "camisa-verde-e-branco", founded: 1953, titlesGE: 9, c1: "#007A3D", c2: "#FFFFFF" },
+    { name: "Rosas de Ouro", slug: "rosas-de-ouro", founded: 1971, titlesGE: 8, c1: "#2F75B5", c2: "#FF99CC" },
+    { name: "Nenê de Vila Matilde", slug: "nene-de-vila-matilde", founded: 1949, titlesGE: 5, c1: "#00589A", c2: "#FFFFFF" },
+    { name: "Gaviões da Fiel", slug: "gavioes-da-fiel", founded: 1969, titlesGE: 4, c1: "#18181B", c2: "#FFFFFF" },
+    { name: "Império de Casa Verde", slug: "imperio-de-casa-verde", founded: 1994, titlesGE: 3, c1: "#0077B6", c2: "#FFFFFF" },
+    { name: "Acadêmicos do Tatuapé", slug: "academicos-do-tatuape", founded: 1952, titlesGE: 2, c1: "#002774", c2: "#FFFFFF" },
+    { name: "Mancha Verde", slug: "mancha-verde", founded: 1995, titlesGE: 2, c1: "#1B5E20", c2: "#FFFFFF" },
+    { name: "X-9 Paulistana", slug: "x-9-paulistana", founded: 1975, titlesGE: 2, c1: "#C8102E", c2: "#15803D" },
+    { name: "Águia de Ouro", slug: "aguia-de-ouro", founded: 1976, titlesGE: 1, c1: "#0077B6", c2: "#F2B705" },
+    { name: "Dragões da Real", slug: "dragoes-da-real", founded: 2000, titlesGE: 0, c1: "#C8102E", c2: "#18181B" },
+    { name: "Tom Maior", slug: "tom-maior", founded: 1973, titlesGE: 0, c1: "#C8102E", c2: "#F2B705" },
+    { name: "Unidos de Vila Maria", slug: "unidos-de-vila-maria", founded: 1954, titlesGE: 0, c1: "#0B4EA2", c2: "#007A3D" },
+    { name: "Barroca Zona Sul", slug: "barroca-zona-sul", founded: 1974, titlesGE: 0, c1: "#15803D", c2: "#E11D48" },
+    { name: "Acadêmicos do Tucuruvi", slug: "academicos-do-tucuruvi", founded: 1976, titlesGE: 0, c1: "#0B4EA2", c2: "#F2B705" },
+  ];
+
+  const MOSAIC_PARINTINS = [
+    { name: "Boi Garantido", slug: "garantido", founded: 1913, meta: "Fundado em 1913 · 29 vitórias incontestes + 1 empate (2000)", c1: "#C8102E", c2: "#FFFFFF" },
+    { name: "Boi Caprichoso", slug: "caprichoso", founded: 1913, meta: "Fundado em 1913 · 26 vitórias incontestes + 1 empate (2000)", c1: "#0B4EA2", c2: "#18181B" },
+  ];
+
+  let currentCircuit = "rj";
+  const dailyIdxByCircuit = {
+    rj: Math.floor(Math.random() * MOSAIC_SCHOOLS_RJ.length),
+    sp: Math.floor(Math.random() * MOSAIC_SCHOOLS_SP.length),
+    parintins: Math.floor(Math.random() * MOSAIC_PARINTINS.length),
+  };
   let schoolOverride = null; // { c1, c2 } when viewing a specific school or enredo
+
+  function getActivePool() {
+    if (currentCircuit === "sp") return MOSAIC_SCHOOLS_SP;
+    if (currentCircuit === "parintins") return MOSAIC_PARINTINS;
+    return MOSAIC_SCHOOLS_RJ;
+  }
+
+  function getDailyEntity() {
+    const pool = getActivePool();
+    const idx = (dailyIdxByCircuit[currentCircuit] || 0) % pool.length;
+    return pool[idx];
+  }
 
   function buildSunburstSvg(c1, c2, width, height, cx, cy, radius, wedges, centerCircleR) {
     const step = (Math.PI * 2) / wedges;
@@ -57,19 +103,30 @@
   }
 
   function getActiveTab() {
-    const activeBtn = document.querySelector(".tabs-nav .tab-btn.active");
-    return activeBtn?.dataset.tab || "inicio";
+    if (currentCircuit === "parintins") {
+      const actPar = document.querySelector("#parintinsTabsNav .tab-btn.active");
+      return actPar?.dataset.parTab || "inicio";
+    }
+    const actRjSp = document.querySelector("#rjSpTabsNav .tab-btn.active");
+    return actRjSp?.dataset.tab || "inicio";
   }
 
   function applyThemeForTab(tab) {
-    document.body.dataset.activeTab = tab;
-    let cfg = TAB_PALETTE[tab] || TAB_PALETTE.inicio;
-    const dailySchool = MOSAIC_SCHOOLS[dailyIdx % MOSAIC_SCHOOLS.length];
+    const activeTab = tab || getActiveTab();
+    document.body.dataset.activeTab = activeTab;
+    const daily = getDailyEntity();
+    let cfg = TAB_PALETTE[activeTab] || TAB_PALETTE.inicio;
 
-    if (tab === "inicio") {
-      cfg = { c1: dailySchool.c1, c2: dailySchool.c2, ink: "#FFFFFF" };
-    } else if (tab === "profiles" && schoolOverride) {
+    if (currentCircuit === "parintins") {
+      // Whole Parintins experience wears the active Boi colors (Garantido red or Caprichoso blue)
+      cfg = { c1: daily.c1, c2: daily.c2, ink: "#FFFFFF" };
+    } else if (activeTab === "inicio") {
+      cfg = { c1: daily.c1, c2: daily.c2, ink: "#FFFFFF" };
+    } else if (activeTab === "profiles" && schoolOverride) {
       cfg = { c1: schoolOverride.c1, c2: schoolOverride.c2, ink: "#FFFFFF" };
+    } else if (currentCircuit === "sp" && activeTab !== "profiles") {
+      // Keep top ribbon & accent tinted with SP daily school colors on SP views
+      cfg = { c1: daily.c1, c2: daily.c2, ink: "#FFFFFF" };
     }
 
     const root = document.documentElement;
@@ -79,16 +136,62 @@
 
     const homePav = document.getElementById("homePavilhaoCard");
     if (homePav) {
-      homePav.querySelector(".home-pavilhao-title").textContent = dailySchool.name;
-      homePav.querySelector(".home-pavilhao-meta").textContent =
-        `Fundada em ${dailySchool.founded} · ${dailySchool.titlesGE} título(s) no Grupo Especial`;
+      const badge = homePav.querySelector(".home-pavilhao-badge");
+      const title = homePav.querySelector(".home-pavilhao-title");
+      const meta = homePav.querySelector(".home-pavilhao-meta");
+      const shuffleBtn = homePav.querySelector("#hpavShuffleBtn");
       const openBtn = homePav.querySelector("[data-hpav-open]");
-      if (openBtn) openBtn.dataset.hpavOpen = dailySchool.slug;
       const svgWrap = homePav.querySelector(".home-pavilhao-svg");
+
+      if (currentCircuit === "parintins") {
+        if (badge) badge.textContent = "Boi do Dia · Festival de Parintins";
+        if (title) title.textContent = daily.name;
+        if (meta) meta.textContent = daily.meta;
+        if (shuffleBtn) shuffleBtn.textContent = "Trocar boi";
+        if (openBtn) {
+          openBtn.textContent = "Ver apuração 2026";
+          openBtn.dataset.hpavOpen = daily.slug;
+        }
+      } else if (currentCircuit === "sp") {
+        if (badge) badge.textContent = "Pavilhão do Dia · Carnaval de São Paulo";
+        if (title) title.textContent = daily.name;
+        if (meta) meta.textContent = `Fundada em ${daily.founded} · ${daily.titlesGE} título(s) no Grupo Especial SP`;
+        if (shuffleBtn) shuffleBtn.textContent = "Trocar escola";
+        if (openBtn) {
+          openBtn.textContent = "Ver perfil";
+          openBtn.dataset.hpavOpen = daily.slug;
+        }
+      } else {
+        if (badge) badge.textContent = "Pavilhão do Dia · muda a cada visita";
+        if (title) title.textContent = daily.name;
+        if (meta) meta.textContent = `Fundada em ${daily.founded} · ${daily.titlesGE} título(s) no Grupo Especial`;
+        if (shuffleBtn) shuffleBtn.textContent = "Trocar escola";
+        if (openBtn) {
+          openBtn.textContent = "Ver perfil";
+          openBtn.dataset.hpavOpen = daily.slug;
+        }
+      }
+
       if (svgWrap) {
-        svgWrap.innerHTML = buildSunburstSvg(dailySchool.c1, dailySchool.c2, 1200, 220, 1020, 110, 1300, 24, 0);
+        svgWrap.innerHTML = buildSunburstSvg(daily.c1, daily.c2, 1200, 220, 1020, 110, 1300, 24, 0);
       }
     }
+  }
+
+  function rebuildFooterMosaic() {
+    const mosaic = document.getElementById("footerPavilhoesMosaic");
+    if (!mosaic) return;
+    const pool = getActivePool();
+    mosaic.innerHTML = `
+      <div class="footer-mosaic-track">
+        ${pool
+          .map(
+            (s, i) =>
+              `<button type="button" class="footer-mosaic-flag" title="${s.name}" aria-label="${s.name}" data-mosaic-idx="${i}" data-mosaic-school="${s.slug}">${buildSunburstSvg(s.c1, s.c2, 32, 32, 16, 16, 26, 16, 7)}</button>`
+          )
+          .join("")}
+      </div>
+    `;
   }
 
   function injectChrome() {
@@ -119,10 +222,16 @@
       mainEl.insertBefore(hp, mainEl.firstChild);
 
       hp.querySelector("#hpavShuffleBtn")?.addEventListener("click", () => {
-        dailyIdx = (dailyIdx + 1) % MOSAIC_SCHOOLS.length;
+        const pool = getActivePool();
+        dailyIdxByCircuit[currentCircuit] = ((dailyIdxByCircuit[currentCircuit] || 0) + 1) % pool.length;
         applyThemeForTab(getActiveTab());
       });
       hp.querySelector("[data-hpav-open]")?.addEventListener("click", (e) => {
+        if (currentCircuit === "parintins") {
+          window.PASSARELA_PARINTINS?.switchTab?.("apuracoes");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          return;
+        }
         const slug = e.currentTarget.dataset.hpavOpen;
         if (slug && window.SAMBAS_PROFILES?.openSchool) {
           window.SAMBAS_PROFILES.openSchool(slug);
@@ -135,18 +244,17 @@
       const mosaic = document.createElement("div");
       mosaic.id = "footerPavilhoesMosaic";
       mosaic.className = "footer-pavilhoes-mosaic";
-      mosaic.innerHTML = `
-        <div class="footer-mosaic-track">
-          ${MOSAIC_SCHOOLS.map(
-            (s) =>
-              `<button type="button" class="footer-mosaic-flag" title="${s.name} (abrir perfil)" aria-label="${s.name}" data-mosaic-school="${s.slug}">${buildSunburstSvg(s.c1, s.c2, 32, 32, 16, 16, 26, 16, 7)}</button>`
-          ).join("")}
-        </div>
-      `;
       footerEl.parentNode.insertBefore(mosaic, footerEl);
+      rebuildFooterMosaic();
       mosaic.addEventListener("click", (e) => {
         const btn = e.target.closest("[data-mosaic-school]");
-        if (btn && window.SAMBAS_PROFILES?.openSchool) {
+        if (!btn) return;
+        if (currentCircuit === "parintins") {
+          dailyIdxByCircuit.parintins = Number(btn.dataset.mosaicIdx) || 0;
+          applyThemeForTab(getActiveTab());
+          return;
+        }
+        if (window.SAMBAS_PROFILES?.openSchool) {
           window.SAMBAS_PROFILES.openSchool(btn.dataset.mosaicSchool);
           window.scrollTo({ top: 0, behavior: "smooth" });
         }
@@ -189,6 +297,14 @@
     applyColorMode(getColorMode() === "dark" ? "light" : "dark", true);
   }
 
+  function setCircuit(circuit) {
+    if (!circuit || !dailyIdxByCircuit.hasOwnProperty(circuit)) return;
+    currentCircuit = circuit;
+    schoolOverride = null;
+    rebuildFooterMosaic();
+    applyThemeForTab(getActiveTab());
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     injectChrome();
     applyThemeForTab(getActiveTab());
@@ -196,17 +312,18 @@
 
     document.getElementById("themeToggleBtn")?.addEventListener("click", toggleColorMode);
 
-    const nav = document.querySelector(".tabs-nav");
-    if (nav) {
-      const obs = new MutationObserver(() => applyThemeForTab(getActiveTab()));
-      obs.observe(nav, { attributes: true, subtree: true, attributeFilter: ["class"] });
-    }
+    const obs = new MutationObserver(() => applyThemeForTab(getActiveTab()));
+    const nav1 = document.getElementById("rjSpTabsNav");
+    const nav2 = document.getElementById("parintinsTabsNav");
+    if (nav1) obs.observe(nav1, { attributes: true, subtree: true, attributeFilter: ["class"] });
+    if (nav2) obs.observe(nav2, { attributes: true, subtree: true, attributeFilter: ["class"] });
   });
 
   window.PASSARELA_THEME = {
     getColorMode,
     setColorMode: (mode) => applyColorMode(mode, true),
     toggleColorMode,
+    setCircuit,
     setSchoolOverride: (c1, c2) => {
       if (!c1) {
         schoolOverride = null;

@@ -42,6 +42,27 @@
     "unidos-do-cabucu": { primary: "#0057b8", secondary: "#ffffff", accent: "#4da3ff", textOnPrimary: "#ffffff", colorsLabel: "Azul e Branco", abbr: "CAB", bairro: "Lins (Cabuçu)", founded: 1945 },
     "vigario-geral": { primary: "#0057b8", secondary: "#c8102e", accent: "#4da3ff", textOnPrimary: "#ffffff", colorsLabel: "Azul, Vermelho e Branco", abbr: "VIG", bairro: "Vigário Geral", founded: 1991 },
     "academicos-de-vigario-geral": { primary: "#0057b8", secondary: "#c8102e", accent: "#4da3ff", textOnPrimary: "#ffffff", colorsLabel: "Azul, Vermelho e Branco", abbr: "AVG", bairro: "Vigário Geral", founded: 1991 },
+    // --- São Paulo (Grupo Especial / Tradicionais) ---
+    "mocidade-alegre": { primary: "#007a3d", secondary: "#c8102e", accent: "#007a3d", textOnPrimary: "#ffffff", colorsLabel: "Verde, Vermelho e Branco", abbr: "MAL", bairro: "Limão", founded: 1967 },
+    "gavioes-da-fiel": { primary: "#18181b", secondary: "#ffffff", accent: "#52525b", textOnPrimary: "#ffffff", colorsLabel: "Preto e Branco", abbr: "GAV", bairro: "Bom Retiro", founded: 1969 },
+    "dragoes-da-real": { primary: "#b91c1c", secondary: "#18181b", accent: "#b91c1c", textOnPrimary: "#ffffff", colorsLabel: "Vermelho, Preto e Branco", abbr: "DDR", bairro: "Vila Anastácio", founded: 2000 },
+    "academicos-do-tatuape": { primary: "#004b87", secondary: "#ffffff", accent: "#004b87", textOnPrimary: "#ffffff", colorsLabel: "Azul e Branco", abbr: "TAT", bairro: "Tatuapé", founded: 1952 },
+    "barroca-zona-sul": { primary: "#14532d", secondary: "#db2777", accent: "#14532d", textOnPrimary: "#ffffff", colorsLabel: "Verde e Rosa", abbr: "BZS", bairro: "Vila Guarani", founded: 1974 },
+    "tom-maior": { primary: "#c8102e", secondary: "#e0b000", accent: "#c8102e", textOnPrimary: "#ffffff", colorsLabel: "Vermelho, Amarelo e Branco", abbr: "TOM", bairro: "Sumaré", founded: 1973 },
+    "estrela-do-terceiro-milenio": { primary: "#1d4ed8", secondary: "#e0b000", accent: "#1d4ed8", textOnPrimary: "#ffffff", colorsLabel: "Azul, Amarelo e Branco", abbr: "ETM", bairro: "Grajaú", founded: 1998 },
+    "mocidade-unida-da-mooca": { primary: "#15803d", secondary: "#c8102e", accent: "#15803d", textOnPrimary: "#ffffff", colorsLabel: "Verde, Vermelho e Branco", abbr: "MUM", bairro: "Mooca", founded: 1987 },
+    "imperio-de-casa-verde": { primary: "#0057b8", secondary: "#ffffff", accent: "#0057b8", textOnPrimary: "#ffffff", colorsLabel: "Azul e Branco", abbr: "ICV", bairro: "Casa Verde", founded: 1994 },
+    "camisa-verde-e-branco": { primary: "#007a3d", secondary: "#ffffff", accent: "#007a3d", textOnPrimary: "#ffffff", colorsLabel: "Verde e Branco", abbr: "CVB", bairro: "Barra Funda", founded: 1953 },
+    "colorado-do-bras": { primary: "#c8102e", secondary: "#ffffff", accent: "#c8102e", textOnPrimary: "#ffffff", colorsLabel: "Vermelho e Branco", abbr: "COL", bairro: "Brás", founded: 1975 },
+    "vai-vai": { primary: "#18181b", secondary: "#ffffff", accent: "#52525b", textOnPrimary: "#ffffff", colorsLabel: "Preto e Branco", abbr: "VAI", bairro: "Bela Vista / Bixiga", founded: 1930 },
+    "rosas-de-ouro": { primary: "#0057b8", secondary: "#db2777", accent: "#0057b8", textOnPrimary: "#ffffff", colorsLabel: "Azul, Rosa e Branco", abbr: "ROS", bairro: "Freguesia do Ó", founded: 1971 },
+    "aguia-de-ouro": { primary: "#004b87", secondary: "#d4af37", accent: "#004b87", textOnPrimary: "#ffffff", colorsLabel: "Azul, Branco e Ouro", abbr: "AGO", bairro: "Pompeia", founded: 1976 },
+    "academicos-do-tucuruvi": { primary: "#e0b000", secondary: "#004b87", accent: "#004b87", textOnPrimary: "#111622", colorsLabel: "Amarelo, Azul e Branco", abbr: "TUC", bairro: "Tucuruvi", founded: 1976 },
+    "perola-negra": { primary: "#b91c1c", secondary: "#004b87", accent: "#b91c1c", textOnPrimary: "#ffffff", colorsLabel: "Vermelho, Azul e Branco", abbr: "PNE", bairro: "Vila Madalena", founded: 1973 },
+    "mancha-verde": { primary: "#006b3f", secondary: "#ffffff", accent: "#006b3f", textOnPrimary: "#ffffff", colorsLabel: "Verde e Branco", abbr: "MVE", bairro: "Água Branca", founded: 1995 },
+    "nene-de-vila-matilde": { primary: "#0057b8", secondary: "#ffffff", accent: "#0057b8", textOnPrimary: "#ffffff", colorsLabel: "Azul e Branco", abbr: "NVM", bairro: "Vila Matilde", founded: 1949 },
+    "x-9-paulistana": { primary: "#007a3d", secondary: "#c8102e", accent: "#007a3d", textOnPrimary: "#ffffff", colorsLabel: "Verde, Vermelho e Branco", abbr: "X9P", bairro: "Parada Inglesa", founded: 1975 },
+    "unidos-de-vila-maria": { primary: "#007a3d", secondary: "#0057b8", accent: "#0057b8", textOnPrimary: "#ffffff", colorsLabel: "Verde, Azul e Branco", abbr: "UVM", bairro: "Vila Maria", founded: 1954 },
   };
 
   const FALLBACK_PALETTES = [
@@ -137,10 +158,11 @@
   function getSchoolTheme(slug, name) {
     if (SCHOOL_THEMES[slug]) return SCHOOL_THEMES[slug];
     const pal = FALLBACK_PALETTES[hashStr(slug || name || "rj") % FALLBACK_PALETTES.length];
+    const isSp = window.PASSARELA_CIRCUITS?.getActive?.() === "sp";
     return {
       ...pal,
       abbr: makeAbbr(name || slug),
-      bairro: "Rio de Janeiro",
+      bairro: isSp ? "São Paulo" : "Rio de Janeiro",
       founded: null,
     };
   }
@@ -367,7 +389,7 @@
           if (rec.grupo === "Grupo Especial") sc.titlesGE += 1;
         }
         if (rec.is_podio) sc.podiums += 1;
-        sc.estandartes += rec.estandarte_total || 0;
+        sc.estandartes += (rec.estandarte_total || rec.premios_total || 0);
         if (rec.rank_score != null) {
           sc.scoreSum += rec.rank_score;
           sc.scoreCount += 1;
@@ -682,7 +704,7 @@
     }).join("");
     return `<article class="data-panel pad-panel">
       <h2>${title}</h2>
-      <p class="panel-desc" style="margin-bottom:12px;">Escala Football Manager (1–20) ponderada por notas oficiais dos jurados nos desfiles recentes.</p>
+      <p class="panel-desc" style="margin-bottom:12px;">Escala editorial (1–20) ponderada por notas oficiais dos jurados nos desfiles recentes.</p>
       <div class="fm-attr-grid">${itemsHtml}</div>
     </article>`;
   }
@@ -767,31 +789,60 @@
   // ---------------- VIEW 1: DIRECTORY (ESCOLAS + PESSOAS) ----------------
   function renderDirectoryView() {
     const api = getApi();
+    const isSp = window.PASSARELA_CIRCUITS?.getActive?.() === "sp";
     const qNorm = normPersonKey(profState.dirQuery);
     const ge2027 = profState.schoolsList.filter((s) => s.forecast2027);
 
-    const geCards = ge2027.map((sc) => {
+    let featuredSchools = ge2027;
+    if (!featuredSchools.length && isSp) {
+      featuredSchools = profState.schoolsList
+        .filter((s) => s.records?.some((r) => (r.year === 2026 || r.year === 2027) && r.grupo === "Grupo Especial"))
+        .sort((a, b) => {
+          const r26a = a.records.find((r) => r.year === 2026 && r.grupo === "Grupo Especial");
+          const r26b = b.records.find((r) => r.year === 2026 && r.grupo === "Grupo Especial");
+          const pa = r26a?.posicao ?? 99;
+          const pb = r26b?.posicao ?? 99;
+          return pa - pb || a.name.localeCompare(b.name, "pt-BR");
+        })
+        .slice(0, 14);
+    }
+
+    const geCards = featuredSchools.map((sc) => {
       const f27 = sc.forecast2027;
+      const r27 = sc.records?.find((r) => r.year === 2027);
+      const r26 = sc.records?.find((r) => r.year === 2026 && r.grupo === "Grupo Especial") || sc.records?.find((r) => r.year === 2026);
+      const latestRec = f27 || r27 || r26 || sc.records?.[0];
+      const badgeHtml = f27
+        ? `<span class="badge badge-2027">2027 #${f27.rank_projetado} · ${api.formatDec(f27.prob_campea, 1)}% título</span>`
+        : r26?.posicao != null
+          ? `<span class="badge badge-2027">2026: ${r26.posicao}º lugar${r26.pontos != null ? ` · ${api.formatDec(r26.pontos, 1)} pts` : ""}</span>`
+          : `<span class="badge badge-2027">${sc.titlesGE}× Grupo Especial</span>`;
+      const subMeta = f27
+        ? (f27.carnavalesco || "—")
+        : (latestRec?.carnavalesco || (sc.theme.bairro ? sc.theme.bairro : "Grupo Especial SP"));
+      const enredoLinkHtml = latestRec?.id && latestRec?.enredo
+        ? `<div style="padding:8px 14px 10px;border-top:1px solid var(--border);margin-top:-2px;">
+            <button type="button" class="enredo-inline-link" data-open-enredo="${api.escapeHtml(latestRec.id)}">
+              <span>${latestRec.year}: ${api.escapeHtml(latestRec.enredo)}</span>
+            </button>
+          </div>`
+        : "";
       return `<article class="fm-club-card" style="--club-primary:${sc.theme.primary};--club-secondary:${sc.theme.secondary};--club-accent:${sc.theme.accent};">
         <button type="button" class="fm-club-card-btn" data-open-school="${api.escapeHtml(sc.slug)}">
           <div class="fm-club-top">
-            ${renderClubCrestSvg(sc.theme, 46, sc.slug, sc.name)}
+            ${renderClubCrestSvg(sc.theme, 44, sc.slug, sc.name)}
             <div>
               <h3>${api.escapeHtml(sc.name)}</h3>
               <span class="pct-sub" style="margin-left:0;">${api.escapeHtml(sc.theme.colorsLabel)} · ${sc.titlesGE}× GE (${sc.titles} total)</span>
             </div>
           </div>
           <div class="fm-club-meta">
-            <span class="badge badge-2027">2027 #${f27.rank_projetado} · ${api.formatDec(f27.prob_campea, 1)}% título</span>
-            <span class="pct-sub" style="margin-left:0;">${api.escapeHtml(f27.carnavalesco || "—")}</span>
+            ${badgeHtml}
+            <span class="pct-sub" style="margin-left:0;">${api.escapeHtml(subMeta)}</span>
           </div>
           ${renderFormPills(sc.recentForm.slice(0, 5))}
         </button>
-        <div style="padding:0 12px 10px;border-top:1px solid var(--border);margin-top:-2px;padding-top:8px;">
-          <button type="button" class="enredo-inline-link" data-open-enredo="${api.escapeHtml(f27.id)}">
-            <span>2027: ${api.escapeHtml(f27.enredo)}</span>
-          </button>
-        </div>
+        ${enredoLinkHtml}
       </article>`;
     }).join("");
 
@@ -823,7 +874,7 @@
         <header class="panel-header">
           <div>
             <h2>Catálogo Completo de Escolas (${api.formatNum(scFiltered.length)})</h2>
-            <p class="panel-desc">Clique em qualquer escola para abrir seu perfil Football Manager com cores, comissão atual e todos os integrantes por ano.</p>
+            <p class="panel-desc">Clique em qualquer escola para abrir seu perfil completo com cores, ficha técnica e histórico por ano.</p>
           </div>
         </header>
         <div class="table-scroll">
@@ -870,7 +921,7 @@
         <header class="panel-header">
           <div>
             <h2>Banco de Profissionais &amp; Integrantes (${api.formatNum(pplFiltered.length)})</h2>
-            <p class="panel-desc">Todo carnavalesco, intérprete, mestre de bateria, casal de MS/PB, coreógrafo, diretor e compositor da base (1932–2027).</p>
+            <p class="panel-desc">Todo carnavalesco, intérprete, mestre de bateria, casal de MS/PB, coreógrafo, diretor e compositor da base (${isSp ? "1949–2027" : "1932–2027"}).</p>
           </div>
           <div class="panel-controls">
             <select id="profDirRoleSelect" aria-label="Filtrar função">
@@ -895,14 +946,14 @@
             <button type="button" class="btn-secondary ${profState.dirMode === "schools" ? "btn-primary" : ""}" id="btnDirSchools">Escolas (${api.formatNum(profState.schoolsList.length)})</button>
             <button type="button" class="btn-secondary ${profState.dirMode === "people" ? "btn-primary" : ""}" id="btnDirPeople">Pessoas &amp; Elencos (${api.formatNum(profState.peopleList.length)})</button>
           </div>
-          <input type="search" id="profDirSearch" class="wide-search" value="${api.escapeHtml(profState.dirQuery)}" placeholder="Buscar escola ou pessoa (ex.: Portela, Antônio Gonzaga, Mestre Ciça)…" autocomplete="off">
+          <input type="search" id="profDirSearch" class="wide-search" value="${api.escapeHtml(profState.dirQuery)}" placeholder="${isSp ? "Buscar escola ou pessoa (ex.: Mocidade Alegre, Vai-Vai, Gaviões)…" : "Buscar escola ou pessoa (ex.: Portela, Antônio Gonzaga, Mestre Ciça)…"}" autocomplete="off">
         </div>
       </div>
 
       <section class="mb-section">
         <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;gap:12px;flex-wrap:wrap;">
-          <h2 style="margin:0;font-family:var(--font-display);font-size:1.35rem;letter-spacing:0.02em;text-transform:uppercase;">Clubes do Grupo Especial — Temporada 2027</h2>
-          <span class="pct-sub">Clique em qualquer card para abrir o vestiário e histórico completo da escola</span>
+          <h2 style="margin:0;font-family:var(--font-display);font-size:1.35rem;letter-spacing:0.02em;text-transform:uppercase;">${isSp ? "Escolas do Grupo Especial — São Paulo" : "Escolas do Grupo Especial — Temporada 2027"}</h2>
+          <span class="pct-sub">Clique em qualquer card para abrir o perfil e histórico completo da escola</span>
         </div>
         <div class="fm-clubs-grid">${geCards}</div>
       </section>
@@ -977,7 +1028,7 @@
         <article class="data-panel pad-panel mb-section">
           <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
             <h2 style="margin:0;">Comissão Técnica &amp; Segmentos Atuais</h2>
-            <span class="pct-sub">Clique em qualquer integrante para abrir o perfil individual estilo Football Manager</span>
+            <span class="pct-sub">Clique em qualquer integrante para abrir o perfil individual</span>
           </div>
           <div class="fm-staff-grid">${staffCardsHtml}</div>
         </article>
@@ -1203,7 +1254,7 @@
           <div class="fm-hero-kpis">
             <div class="fm-kpi-box"><span>Títulos (GE)</span><strong>${sc.titlesGE}${sc.titles > sc.titlesGE ? ` <small>+${sc.titles - sc.titlesGE} Acesso</small>` : ""}</strong></div>
             <div class="fm-kpi-box"><span>Pódios (Top 3)</span><strong>${sc.podiums}</strong></div>
-            <div class="fm-kpi-box"><span>Estandartes</span><strong>${sc.estandartes}</strong></div>
+            <div class="fm-kpi-box"><span>${window.PASSARELA_CIRCUITS?.getActive?.() === "sp" ? "Prêmios" : "Estandartes"}</span><strong>${sc.estandartes}</strong></div>
             <div class="fm-kpi-box"><span>Score Médio</span><strong>${sc.avgScore != null ? api.formatDec(sc.avgScore, 1) : "—"}</strong></div>
             <div class="fm-kpi-box"><span>Carnavais</span><strong>${sc.histCount} <small>(${sc.minYear}–${sc.maxYear})</small></strong></div>
           </div>
@@ -2184,9 +2235,25 @@
     return { schools, people, enredos };
   }
 
+  function resetIndex() {
+    profState.built = false;
+    profState.schoolsMap = new Map();
+    profState.schoolsList = [];
+    profState.schoolByName = new Map();
+    profState.peopleMap = new Map();
+    profState.peopleList = [];
+    profState.recordsById = new Map();
+    profState.recordsList = [];
+    profState.viewMode = "home";
+    profState.selectedSchoolSlug = window.PASSARELA_CIRCUITS?.getActive?.() === "sp" ? "vai-vai" : "portela";
+    profState.selectedPersonKey = "";
+    profState.selectedEnredoId = "";
+  }
+
   window.SAMBAS_PROFILES = {
     renderTab,
     buildIndex,
+    resetIndex,
     openSchool,
     openPerson,
     openPersonBySlug,

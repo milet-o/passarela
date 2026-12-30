@@ -95,12 +95,28 @@
     return `${window.location.origin}${path}`;
   }
 
+  function getCircuitPrefix() {
+    const c = window.PASSARELA_CIRCUITS?.getActive?.() || "rj";
+    if (c === "sp") return "/sp";
+    if (c === "parintins") return "/parintins";
+    return "";
+  }
+
+  function applyCircuitPrefix(path) {
+    const pref = getCircuitPrefix();
+    if (!pref) return path;
+    if (path === pref || path.startsWith(`${pref}/`)) return path;
+    if (path === "/") return pref;
+    return `${pref}${path.startsWith("/") ? path : `/${path}`}`;
+  }
+
   function syncTab(tab, opts = {}) {
     const mode = opts.replace ? "replace" : "push";
     let path = TAB_TO_PATH[tab] || "/";
     if (tab === "palavras" && opts.sub && PALAVRAS_SUB_TO_PATH[opts.sub]) {
       path = PALAVRAS_SUB_TO_PATH[opts.sub];
     }
+    path = applyCircuitPrefix(path);
     const qs = opts.search || "";
     const targetUrl = path + qs;
     if (!opts.skipHistory) pushOrReplace(targetUrl, mode);
@@ -111,7 +127,7 @@
   function syncPath(path, opts = {}) {
     const mode = opts.replace ? "replace" : "push";
     const qs = opts.search || "";
-    const cleanPath = path.startsWith("/") ? path : `/${path}`;
+    const cleanPath = applyCircuitPrefix(path.startsWith("/") ? path : `/${path}`);
     const targetUrl = cleanPath + qs;
     if (!opts.skipHistory) pushOrReplace(targetUrl, mode);
     setMeta(opts.title, opts.desc, cleanPath);
@@ -160,8 +176,32 @@
     const tem = window.SAMBAS_TEMATICA;
     if (!api) return false;
 
-    const rawPath = (window.location.pathname || "/").replace(/\/+$/, "") || "/";
+    let rawPath = (window.location.pathname || "/").replace(/\/+$/, "") || "/";
     const params = new URLSearchParams(window.location.search || "");
+
+    // Multi-circuit prefix handling (/parintins/... and /sp/...)
+    if (rawPath === "/parintins" || rawPath.startsWith("/parintins/")) {
+      const subPath = rawPath.slice("/parintins".length).replace(/^\/+/, "") || "inicio";
+      const validPar = new Set(["inicio", "apuracoes", "elenco", "toadas", "temas", "mitos", "metodologia"]);
+      const parTab = validPar.has(subPath.split("/")[0]) ? subPath.split("/")[0] : "inicio";
+      if (window.PASSARELA_CIRCUITS?.switchCircuit) {
+        window.PASSARELA_CIRCUITS.switchCircuit("parintins", { skipUrlSync: true, parTab });
+      }
+      return true;
+    }
+
+    if (rawPath === "/sp" || rawPath.startsWith("/sp/")) {
+      rawPath = rawPath.slice("/sp".length) || "/";
+      if (window.PASSARELA_CIRCUITS?.getActive?.() !== "sp" && window.PASSARELA_CIRCUITS?.switchCircuit) {
+        window.PASSARELA_CIRCUITS.switchCircuit("sp", { skipUrlSync: true, resolveAfter: true });
+        return true;
+      }
+    } else if (window.PASSARELA_CIRCUITS?.getActive?.() && window.PASSARELA_CIRCUITS.getActive() !== "rj") {
+      if (window.PASSARELA_CIRCUITS?.switchCircuit) {
+        window.PASSARELA_CIRCUITS.switchCircuit("rj", { skipUrlSync: true, resolveAfter: true });
+        return true;
+      }
+    }
 
     const needsDbTab = (() => {
       if (/^\/(?:enredo|escola|integrante)\//i.test(rawPath)) return rawPath.startsWith("/enredo/") ? "profiles" : "profiles";

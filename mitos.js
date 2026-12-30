@@ -105,9 +105,11 @@
       note: "Taxa calculada sobre escolas com colocação oficial e posição de rebaixamento/último lugar no Grupo Especial.",
     };
 
-    // 2. Quem ganha o Estandarte de Ouro leva o campeonato?
-    const estEsc = ranked.filter((r) => Boolean(r.estandarte_escola));
-    const estSmb = ranked.filter((r) => Boolean(r.estandarte_samba));
+    // 2. Quem ganha o Estandarte de Ouro / Prêmio da Crítica leva o campeonato?
+    const isSp = window.PASSARELA_CIRCUITS?.getActive?.() === "sp";
+    const awardName = isSp ? "Prêmio da Crítica SP" : "Estandarte de Ouro";
+    const estEsc = ranked.filter((r) => Boolean(isSp ? r.premio_escola : r.estandarte_escola));
+    const estSmb = ranked.filter((r) => Boolean(isSp ? r.premio_samba : r.estandarte_samba));
     const estEscWin = estEsc.length ? (100 * estEsc.filter((r) => r.is_campea).length) / estEsc.length : 0;
     const estSmbWin = estSmb.length ? (100 * estSmb.filter((r) => r.is_campea).length) / estSmb.length : 0;
     const estEscPod = estEsc.length ? (100 * estEsc.filter((r) => r.is_podio).length) / estEsc.length : 0;
@@ -120,13 +122,13 @@
         : { type: "false", label: "Mito derrubado" };
 
     const myth2 = {
-      id: "estandarte-de-ouro",
-      title: "Quem ganha o Estandarte de Ouro leva o campeonato?",
+      id: isSp ? "premio-critica-sp" : "estandarte-de-ouro",
+      title: isSp ? "Prêmio da Crítica SP garante título no Anhembi?" : "Quem ganha o Estandarte de Ouro leva o campeonato?",
       verdictType: v2.type,
       verdictLabel: v2.label,
       periodLabel: periodDef.label,
       headline: `${fmtDec(estEscWin, 1)}% campeãs`,
-      summary: `O Estandarte de Melhor Escola virou título oficial em ${fmtDec(estEscWin, 1)}% dos anos (mas foi pódio em ${fmtDec(estEscPod, 1)}%).`,
+      summary: `O ${awardName} de Melhor Escola virou título oficial em ${fmtDec(estEscWin, 1)}% dos anos (mas foi pódio em ${fmtDec(estEscPod, 1)}%).`,
       sampleText: `${estEsc.length} prêmios de Melhor Escola e ${estSmb.length} de Melhor Samba`,
       kpis: [
         ["Melhor Escola -> Título", `${fmtDec(estEscWin, 1)}%`],
@@ -134,11 +136,13 @@
         ["Melhor Escola -> Top 3", `${fmtDec(estEscPod, 1)}%`],
       ],
       chartHtml: buildHBarChart([
-        { label: "Estandarte Melhor Escola", n: estEsc.length, value: estEscWin, cls: "is-emerald", sub: `${fmtDec(estEscPod, 0)}% pódio` },
-        { label: "Estandarte Melhor Samba", n: estSmb.length, value: estSmbWin, cls: "is-amber", sub: "título oficial" },
+        { label: `${awardName} Escola`, n: estEsc.length, value: estEscWin, cls: "is-emerald", sub: `${fmtDec(estEscPod, 0)}% pódio` },
+        { label: `${awardName} Samba`, n: estSmb.length, value: estSmbWin, cls: "is-amber", sub: "título oficial" },
         { label: "Média geral do GE", n: ranked.length, value: baseWin, cls: "", sub: "taxa base" },
       ], Math.max(50, estEscWin, estSmbWin), "% título"),
-      note: "Compara a conversão em título oficial da LIESA entre premiados pelo júri do Estandarte e a média do Grupo Especial.",
+      note: isSp
+        ? "Compara a conversão em título oficial da Liga-SP entre premiados (Nota 10, SRzd SP e Estrela do Carnaval SP) e a média do GE."
+        : "Compara a conversão em título oficial da LIESA entre premiados pelo júri do Estandarte e a média do Grupo Especial.",
     };
 
     // 3. Reedição de enredo dá título ou perde força?
@@ -283,11 +287,25 @@
     return [myth1, myth2, myth3, myth4, myth5];
   }
 
+  function getPeriods() {
+    if (window.PASSARELA_CIRCUITS?.getActive?.() === "sp") {
+      return [
+        { key: "sambodromo", label: "Era Anhembi (1991–2026)", yMin: 1991, yMax: 2026 },
+        { key: "seculo21", label: "Século XXI (2000–2026)", yMin: 2000, yMax: 2026 },
+        { key: "decada", label: "Última Década (2016–2026)", yMin: 2016, yMax: 2026 },
+        { key: "all", label: "História Completa (1949–2026)", yMin: 1949, yMax: 2026 },
+      ];
+    }
+    return PERIODS;
+  }
+
   function renderTab() {
     const container = document.getElementById("tab-mitos");
     if (!container) return;
 
-    const pDef = PERIODS.find((p) => p.key === state.period) || PERIODS[0];
+    const isSp = window.PASSARELA_CIRCUITS?.getActive?.() === "sp";
+    const activePeriods = getPeriods();
+    const pDef = activePeriods.find((p) => p.key === state.period) || activePeriods[0];
     const sambas = window.SAMBAS_DB?.sambas || [];
     const pool = sambas.filter(
       (s) => s.grupo === "Grupo Especial" && s.year >= pDef.yMin && s.year <= pDef.yMax
@@ -317,15 +335,15 @@
       <article class="data-panel pad-panel" style="margin-bottom:16px;">
         <header class="panel-header" style="margin-bottom:12px;">
           <div>
-            <h1>Laboratório de Mitos da Sapucaí</h1>
-            <p class="panel-desc">Fact-check estatístico dos maiores dogmas do carnaval carioca com base em ${pool.length} desfiles do Grupo Especial (${esc(pDef.label)}).</p>
+            <h1>${isSp ? "Laboratório de Mitos do Anhembi" : "Laboratório de Mitos da Sapucaí"}</h1>
+            <p class="panel-desc">Fact-check estatístico dos maiores dogmas do ${isSp ? "carnaval paulistano" : "carnaval carioca"} com base em ${pool.length} desfiles do Grupo Especial (${esc(pDef.label)}).</p>
           </div>
           <div style="display:flex;gap:8px;align-items:center;">
-            <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="/mitos">Copiar link</button>
+            <button type="button" class="btn-secondary btn-sm btn-copy-link" data-copy-link="${isSp ? "/sp/mitos" : "/mitos"}">Copiar link</button>
           </div>
         </header>
         <div class="tem-lens-pills">
-          ${PERIODS.map((p) => `<button type="button" class="tem-lens-btn ${p.key === state.period ? "active" : ""}" data-mito-period="${p.key}">${esc(p.label)}</button>`).join("")}
+          ${activePeriods.map((p) => `<button type="button" class="tem-lens-btn ${p.key === state.period ? "active" : ""}" data-mito-period="${p.key}">${esc(p.label)}</button>`).join("")}
         </div>
       </article>
 

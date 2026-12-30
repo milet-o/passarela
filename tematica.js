@@ -31,7 +31,7 @@
     [LAYER_LAICO]: { short: "Laico", color: "#0e7c53", soft: "rgba(14, 124, 83, 0.11)" },
   };
 
-  const LENS_DEFS = [
+  const LENS_DEFS_RJ = [
     { key: "geral_1932_2027", label: "Geral 1932–2027", short: "Geral 1932–2027", grupo: "", yearMin: 1932, yearMax: 2027 },
     { key: "grupo_especial_1932_2027", label: "Grupo Especial 1932–2027", short: "GE 1932–2027", grupo: "Grupo Especial", yearMin: 1932, yearMax: 2027 },
     { key: "grupo_especial_1984_2027", label: "Era Sambódromo 1984–2027", short: "Era Sambódromo (84–27)", grupo: "Grupo Especial", yearMin: 1984, yearMax: 2027 },
@@ -39,6 +39,20 @@
     { key: "grupo_especial_2020_2027", label: "GE 2020–2027", short: "GE 2020–2027", grupo: "Grupo Especial", yearMin: 2020, yearMax: 2027 },
     { key: "grupo_especial_2027", label: "Carnaval 2027", short: "Carnaval 2027", grupo: "Grupo Especial", yearMin: 2027, yearMax: 2027 },
   ];
+
+  const LENS_DEFS_SP = [
+    { key: "geral_1949_2027", label: "Geral 1949–2027", short: "Geral 1949–2027", grupo: "", yearMin: 1949, yearMax: 2027 },
+    { key: "grupo_especial_1949_2027", label: "Grupo Especial 1949–2027", short: "GE 1949–2027", grupo: "Grupo Especial", yearMin: 1949, yearMax: 2027 },
+    { key: "grupo_especial_1991_2027", label: "Era Anhembi 1991–2027", short: "Era Anhembi (91–27)", grupo: "Grupo Especial", yearMin: 1991, yearMax: 2027 },
+    { key: "grupo_especial_2015_2027", label: "GE 2015–2027", short: "GE 2015–2027", grupo: "Grupo Especial", yearMin: 2015, yearMax: 2027 },
+    { key: "grupo_especial_2020_2027", label: "GE 2020–2027", short: "GE 2020–2027", grupo: "Grupo Especial", yearMin: 2020, yearMax: 2027 },
+    { key: "grupo_especial_2027", label: "Carnaval 2027", short: "Carnaval 2027", grupo: "Grupo Especial", yearMin: 2027, yearMax: 2027 },
+  ];
+
+  const isSpCircuit = () => window.PASSARELA_CIRCUITS?.getActive?.() === "sp";
+  const getLensDefs = () => (isSpCircuit() ? LENS_DEFS_SP : LENS_DEFS_RJ);
+  const getDefaultLensKey = () => (isSpCircuit() ? "geral_1949_2027" : "geral_1932_2027");
+  const getMinYear = () => (isSpCircuit() ? 1949 : 1932);
 
   const temState = {
     presetLens: "geral_1932_2027",
@@ -237,11 +251,11 @@
     const yOf = (pct) => m.top + ih - (Math.max(0, Math.min(100, pct)) / 100) * ih;
 
     const series = [
-      { key: "laico", label: "Laico (sem eixo religioso)", color: "#0e7c53", dash: "", width: 2.6, get: (s) => s.laico.pct, cnt: (s) => s.laico.count, area: true },
-      { key: "afro_amp", label: "Matriz Africana (amplo)", color: "#d97706", dash: "", width: 2.4, get: (s) => s.afro_amplo.pct, cnt: (s) => s.afro_amplo.count },
-      { key: "afro_est", label: "Matriz Africana (estrito)", color: "#92400e", dash: "5 4", width: 2.1, get: (s) => s.afro_estrito.pct, cnt: (s) => s.afro_estrito.count },
-      { key: "crista_amp", label: "Cristã / Católica (amplo)", color: "#4f46e5", dash: "", width: 2.0, get: (s) => s.crista_amplo.pct, cnt: (s) => s.crista_amplo.count },
-      { key: "outras", label: "Outras espiritualidades", color: "#7c3aed", dash: "2 3", width: 1.8, get: (s) => s.outras_esp.pct, cnt: (s) => s.outras_esp.count },
+      { key: "laico", label: "Laico (sem eixo religioso)", color: "#0e7c53", dash: "", width: 2.6, get: (s) => s.laico?.pct ?? 0, cnt: (s) => s.laico?.count ?? 0, area: true },
+      { key: "afro_amp", label: "Matriz Africana (amplo)", color: "#d97706", dash: "", width: 2.4, get: (s) => s.afro_amplo?.pct ?? 0, cnt: (s) => s.afro_amplo?.count ?? 0 },
+      { key: "afro_est", label: "Matriz Africana (estrito)", color: "#92400e", dash: "5 4", width: 2.1, get: (s) => s.afro_estrito?.pct ?? 0, cnt: (s) => s.afro_estrito?.count ?? 0 },
+      { key: "crista_amp", label: "Cristã / Católica (amplo)", color: "#4f46e5", dash: "", width: 2.0, get: (s) => s.crista_amplo?.pct ?? 0, cnt: (s) => s.crista_amplo?.count ?? 0 },
+      { key: "outras", label: "Outras espiritualidades", color: "#7c3aed", dash: "2 3", width: 1.8, get: (s) => s.outras_esp?.pct ?? 0, cnt: (s) => s.outras_esp?.count ?? 0 },
     ];
 
     const yTicks = [0, 25, 50, 75, 100];
@@ -280,6 +294,7 @@
       linesHtml += `<path d="${pathD}" fill="none" stroke="${ser.color}" stroke-width="${ser.width}" ${ser.dash ? `stroke-dasharray="${ser.dash}"` : ""} stroke-linejoin="round" stroke-linecap="round"></path>`;
 
       for (const p of pts) {
+        if (!p) continue;
         const tip = `<strong>${esc(p.dk)} · ${esc(scopeLabel)}</strong><br>${esc(ser.label)}: <strong>${fmtPct(p.val, 1)}</strong> (${p.cnt} de ${p.n})`;
         dotsHtml += `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.5" fill="${ser.color}" stroke="var(--surface)" stroke-width="1.5" class="tem-chart-hit" data-tip="${esc(tip)}" data-filter-decade="${esc(p.dk)}"></circle>`;
       }
@@ -527,9 +542,9 @@
 
   function buildLensesComparisonHtml(data) {
     return `<div class="tem-lens-compare">
-      ${LENS_DEFS.map((ld) => {
-        const s = data.lentes[ld.key];
-        if (!s) return "";
+      ${getLensDefs().map((ld) => {
+        const s = data.lentes?.[ld.key];
+        if (!s || !s.camadas) return "";
         const afroEst = s.camadas[LAYER_AFRO_CENTRAL]?.pct || 0;
         const afroSec = s.camadas[LAYER_AFRO_SEC]?.pct || 0;
         const crisEst = s.camadas[LAYER_CRISTA_CENTRAL]?.pct || 0;
@@ -595,15 +610,16 @@
             ${keys
               .map((dk) => {
                 const s = decObj[dk];
+                if (!s || !s.afro_estrito) return "";
                 return `<tr>
                   <td><button type="button" class="btn-link" data-filter-decade-btn="${esc(dk)}"><strong>${esc(dk)}</strong></button></td>
                   <td class="col-num">${fmtInt(s.n)}</td>
-                  <td class="col-num">${fmtInt(s.afro_estrito.count)} <small class="muted-pct">(${fmtPct(s.afro_estrito.pct, 1)})</small></td>
-                  <td class="col-num"><strong>${fmtInt(s.afro_amplo.count)}</strong> <small class="muted-pct">(${fmtPct(s.afro_amplo.pct, 1)})</small></td>
-                  <td class="col-num">${fmtInt(s.crista_estrito.count)} <small class="muted-pct">(${fmtPct(s.crista_estrito.pct, 1)})</small></td>
-                  <td class="col-num">${fmtInt(s.crista_amplo.count)} <small class="muted-pct">(${fmtPct(s.crista_amplo.pct, 1)})</small></td>
-                  <td class="col-num">${fmtInt(s.outras_esp.count)} <small class="muted-pct">(${fmtPct(s.outras_esp.pct, 1)})</small></td>
-                  <td class="col-num"><strong style="color:var(--forest-ink);">${fmtInt(s.laico.count)}</strong> <small class="muted-pct">(${fmtPct(s.laico.pct, 1)})</small></td>
+                  <td class="col-num">${fmtInt(s.afro_estrito?.count)} <small class="muted-pct">(${fmtPct(s.afro_estrito?.pct, 1)})</small></td>
+                  <td class="col-num"><strong>${fmtInt(s.afro_amplo?.count)}</strong> <small class="muted-pct">(${fmtPct(s.afro_amplo?.pct, 1)})</small></td>
+                  <td class="col-num">${fmtInt(s.crista_estrito?.count)} <small class="muted-pct">(${fmtPct(s.crista_estrito?.pct, 1)})</small></td>
+                  <td class="col-num">${fmtInt(s.crista_amplo?.count)} <small class="muted-pct">(${fmtPct(s.crista_amplo?.pct, 1)})</small></td>
+                  <td class="col-num">${fmtInt(s.outras_esp?.count)} <small class="muted-pct">(${fmtPct(s.outras_esp?.pct, 1)})</small></td>
+                  <td class="col-num"><strong style="color:var(--forest-ink);">${fmtInt(s.laico?.count)}</strong> <small class="muted-pct">(${fmtPct(s.laico?.pct, 1)})</small></td>
                 </tr>`;
               })
               .join("")}
@@ -613,14 +629,16 @@
     }
 
     if (temState.tableTab === "campeas") {
-      const perf = data.desempenho_ge_1984_2026 || {};
+      const sp = isSpCircuit();
+      const perf = data.desempenho_ge_anhembi_1991_2026 || data.desempenho_ge_1984_2026 || {};
+      const periodLbl = sp ? "1991–2026" : "1984–2026";
       const rows = Object.entries(perf).sort((a, b) => b[1].taxa_campea_pct - a[1].taxa_campea_pct);
       const maxRate = Math.max(10, ...rows.map((r) => r[1].taxa_campea_pct));
       return `<div class="table-scroll">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Categoria (Grupo Especial, 1984–2026)</th>
+              <th>Categoria (Grupo Especial, ${periodLbl})</th>
               <th class="col-num">Desfiles</th>
               <th class="col-num">Campeãs</th>
               <th class="col-num">Pódios (Top 3)</th>
@@ -703,9 +721,9 @@
           </tr>
         </thead>
         <tbody>
-          ${LENS_DEFS.map((ld) => {
-            const s = data.lentes[ld.key];
-            if (!s) return "";
+          ${getLensDefs().map((ld) => {
+            const s = data.lentes?.[ld.key];
+            if (!s || !s.afro_estrito) return "";
             const isAct = temState.presetLens === ld.key;
             return `<tr class="${isAct ? "tem-row-active" : ""}">
               <td><button type="button" class="btn-link" data-preset-lens="${esc(ld.key)}"><strong>${esc(ld.label)}</strong></button></td>
@@ -845,7 +863,7 @@
     if (activeFilterPill) {
       const parts = [];
       if (temState.grupo) parts.push(temState.grupo);
-      if (temState.yearMin || temState.yearMax) parts.push(`${temState.yearMin || 1932}–${temState.yearMax || 2027}`);
+      if (temState.yearMin || temState.yearMax) parts.push(`${temState.yearMin || getMinYear()}–${temState.yearMax || 2027}`);
       if (temState.decade) parts.push(temState.decade);
       if (temState.year) parts.push(`Ano ${temState.year}`);
       if (temState.tema) parts.push(CATEGORY_META[temState.tema]?.short || temState.tema);
@@ -854,7 +872,7 @@
       if (temState.onlyChamps) parts.push("Campeãs");
       if (temState.onlyManual) parts.push("Auditados");
       if (temState.onlyHistoric) parts.push("Dossiês históricos");
-      activeFilterPill.textContent = parts.length ? parts.join(" · ") : "Overall (1932–2027)";
+      activeFilterPill.textContent = parts.length ? parts.join(" · ") : `Overall (${getMinYear()}–2027)`;
     }
 
     syncUrlQuery();
@@ -862,7 +880,7 @@
 
   function buildQueryString() {
     const p = new URLSearchParams();
-    if (temState.presetLens && temState.presetLens !== "geral_1932_2027") p.set("lente", temState.presetLens);
+    if (temState.presetLens && temState.presetLens !== getDefaultLensKey()) p.set("lente", temState.presetLens);
     if (temState.grupo && !temState.presetLens) p.set("grupo", temState.grupo);
     if (temState.tema) p.set("tema", temState.tema);
     if (temState.camada) p.set("camada", temState.camada);
@@ -882,21 +900,27 @@
     if (getApi()?.getState()?.activeTab !== "enredos") return;
     if (!window.SAMBAS_ROUTER?.syncPath) return;
     const qs = buildQueryString();
-    window.SAMBAS_ROUTER.syncPath("/enredos", {
+    const sp = isSpCircuit();
+    const basePath = sp ? "/sp/enredos" : "/enredos";
+    window.SAMBAS_ROUTER.syncPath(basePath, {
       search: qs,
       replace: true,
-      title: "Enredos (1932–2027) · passarela.",
-      desc: "Classificação temática auditada de 2.845 enredos do carnaval carioca com gráficos por década e filtros.",
+      title: `Enredos (${getMinYear()}–2027) · passarela.`,
+      desc: sp
+        ? "Classificação temática dos enredos do carnaval paulistano com gráficos por década e filtros."
+        : "Classificação temática auditada de 2.845 enredos do carnaval carioca com gráficos por década e filtros.",
     });
   }
 
   function applyQueryParams(params) {
     if (!params) return;
+    const defs = getLensDefs();
+    const minY = getMinYear();
     const lens = params.get("lente");
-    const ld = lens ? LENS_DEFS.find((x) => x.key === lens) : null;
+    const ld = lens ? defs.find((x) => x.key === lens) : null;
     temState.presetLens = ld ? ld.key : "";
     temState.grupo = ld ? ld.grupo : (params.get("grupo") || "");
-    temState.yearMin = ld ? (ld.yearMin === 1932 ? "" : String(ld.yearMin)) : "";
+    temState.yearMin = ld ? (ld.yearMin === minY ? "" : String(ld.yearMin)) : "";
     temState.yearMax = ld ? (ld.yearMax === 2027 ? "" : String(ld.yearMax)) : "";
     temState.tema = params.get("tema") || "";
     temState.camada = params.get("camada") || "";
@@ -910,13 +934,15 @@
     temState.onlyHistoric = params.get("historico") === "1";
     temState.page = 1;
     if (!lens && !params.get("grupo") && !params.get("decada") && !params.get("ano")) {
-      temState.presetLens = "geral_1932_2027";
+      temState.presetLens = getDefaultLensKey();
     }
   }
 
   function applyFiltersFromExternal(opts = {}) {
+    const defs = getLensDefs();
+    const minY = getMinYear();
     Object.assign(temState, {
-      presetLens: opts.lens || "geral_1932_2027",
+      presetLens: opts.lens || getDefaultLensKey(),
       grupo: "",
       yearMin: "",
       yearMax: "",
@@ -933,13 +959,38 @@
       expandedRowId: null,
     });
     if (opts.lens) {
-      const ld = LENS_DEFS.find((x) => x.key === opts.lens);
+      const ld = defs.find((x) => x.key === opts.lens);
       if (ld) {
         temState.grupo = ld.grupo;
-        temState.yearMin = ld.yearMin === 1932 ? "" : String(ld.yearMin);
+        temState.yearMin = ld.yearMin === minY ? "" : String(ld.yearMin);
         temState.yearMax = ld.yearMax === 2027 ? "" : String(ld.yearMax);
       }
     }
+  }
+
+  function resetForCircuit() {
+    Object.assign(temState, {
+      presetLens: getDefaultLensKey(),
+      grupo: "",
+      yearMin: "",
+      yearMax: "",
+      tema: "",
+      camada: "",
+      decade: "",
+      year: "",
+      school: "",
+      query: "",
+      onlyDossier: false,
+      onlyChamps: false,
+      onlyManual: false,
+      onlyHistoric: false,
+      histDecade: "",
+      histQuery: "",
+      histShowAll: false,
+      sort: "year_desc",
+      page: 1,
+      expandedRowId: null,
+    });
   }
 
   let tematicaLoadPromise = null;
@@ -965,14 +1016,21 @@
     if (!container) return;
     const data = getData();
     if (!data) {
-      container.innerHTML = '<div class="data-panel pad-panel"><p class="empty-cell">Carregando classificação temática de 2.845 enredos…</p></div>';
-      loadTematicaScript().then((loaded) => {
-        if (loaded) renderTab();
-        else container.innerHTML = '<div class="data-panel pad-panel"><p class="empty-cell">Erro ao carregar classificação temática.</p></div>';
-      });
+      container.innerHTML = `<div class="data-panel pad-panel"><p class="empty-cell">Carregando classificação temática${isSpCircuit() ? " de São Paulo" : " de 2.845 enredos"}…</p></div>`;
+      if (!isSpCircuit()) {
+        loadTematicaScript().then((loaded) => {
+          if (loaded) renderTab();
+          else container.innerHTML = '<div class="data-panel pad-panel"><p class="empty-cell">Erro ao carregar classificação temática.</p></div>';
+        });
+      }
       return;
     }
 
+    const sp = isSpCircuit();
+    const defs = getLensDefs();
+    const minY = getMinYear();
+    const totalAuditados = Number(data.meta.total_auditados_manual || 0);
+    const totalDossies = Number(data.meta.total_dossies_usados || 0);
     const categories = data.meta.categorias || Object.keys(CATEGORY_META);
     const grupos = Array.from(new Set(data.enredos.map((r) => r.grupo))).sort((a, b) => a.localeCompare(b, "pt-BR"));
     const decades = Array.from(new Set(data.enredos.map((r) => r.decade))).sort();
@@ -985,27 +1043,28 @@
 
     const decObj = temState.chartScope === "geral" ? data.por_decada_geral : data.por_decada_ge;
     const scopeLabel = temState.chartScope === "geral" ? "Todos os Grupos" : "Grupo Especial";
+    const histEntriesCount = sp ? 0 : getHistoricEntries(data).length;
 
     container.innerHTML = `
       <header class="tem-hero">
         <div class="tem-hero-text">
-          <span class="tem-kicker">Estudo Temático Auditado · 1932–2027</span>
-          <h2>Todos os Enredos do Carnaval Carioca</h2>
-          <p>Classificação de <strong>${fmtInt(data.meta.total_desfiles)}</strong> desfiles em 9 categorias e dupla camada religiosa (critério estrito × amplo), com evolução por década e auditoria manual de <strong>${fmtInt(data.meta.total_auditados_manual)}</strong> enredos.</p>
+          <span class="tem-kicker">Estudo Temático · ${minY}–2027</span>
+          <h2>${sp ? "Todos os Enredos do Carnaval Paulistano" : "Todos os Enredos do Carnaval Carioca"}</h2>
+          <p>Classificação de <strong>${fmtInt(data.meta.total_desfiles)}</strong> desfiles em 9 categorias e dupla camada religiosa (critério estrito × amplo), com evolução por década${totalAuditados > 0 ? ` e auditoria manual de <strong>${fmtInt(totalAuditados)}</strong> enredos` : ""}.</p>
         </div>
         <div class="tem-lens-pills" role="group" aria-label="Lentes rápidas">
-          ${LENS_DEFS.map((ld) => `<button type="button" class="tem-lens-btn ${temState.presetLens === ld.key ? "active" : ""}" data-preset-lens="${esc(ld.key)}">${esc(ld.short)}</button>`).join("")}
+          ${defs.map((ld) => `<button type="button" class="tem-lens-btn ${temState.presetLens === ld.key ? "active" : ""}" data-preset-lens="${esc(ld.key)}">${esc(ld.short)}</button>`).join("")}
         </div>
       </header>
 
       <section id="temKpiStrip" class="kpi-strip tem-kpi-strip" aria-label="Resumo do recorte temático"></section>
 
-      ${buildHistoricShowcaseHtml(data)}
+      ${sp ? "" : buildHistoricShowcaseHtml(data)}
 
       <article class="data-panel tem-panel-gap">
         <header class="panel-header">
           <div>
-            <h2>Evolução e Mudanças por Década (1930s–2020s)</h2>
+            <h2>Evolução e Mudanças por Década (${sp ? "1940s–2020s" : "1930s–2020s"})</h2>
             <p class="panel-desc">Compare o eixo religioso × laico ao longo da história ou veja as ondas das 9 categorias temáticas em barras 100% empilhadas.</p>
           </div>
           <div class="panel-controls tem-controls-wrap">
@@ -1072,7 +1131,7 @@
         <header class="panel-header">
           <div>
             <h2>Catálogo Completo de Enredos</h2>
-            <p class="panel-desc">Recorte ativo: <strong id="temActiveFiltersInfo">Overall (1932–2027)</strong> · <span id="temCatalogCount">—</span></p>
+            <p class="panel-desc">Recorte ativo: <strong id="temActiveFiltersInfo">Overall (${minY}–2027)</strong> · <span id="temCatalogCount">—</span></p>
           </div>
           <div class="panel-controls">
             <button type="button" id="btnTemRandomEnredo" class="btn-secondary btn-sm">Desfile aleatório</button>
@@ -1085,7 +1144,7 @@
           <div class="tem-filters-grid">
             <div class="filter-field tem-filter-search">
               <label for="temSearchInput">Buscar enredo, escola ou justificativa</label>
-              <input type="search" id="temSearchInput" value="${esc(temState.query)}" placeholder="Ex.: Exu, Torto Arado, Portela, Zumbi, Círio…" autocomplete="off">
+              <input type="search" id="temSearchInput" value="${esc(temState.query)}" placeholder="${sp ? "Ex.: Vai-Vai, Mocidade, Samba, África, Amazônia…" : "Ex.: Exu, Torto Arado, Portela, Zumbi, Círio…"}" autocomplete="off">
             </div>
             <div class="filter-field">
               <label for="temFilterTema">Tema Principal</label>
@@ -1148,21 +1207,21 @@
           <div class="options-row tem-options-row">
             <div class="toggles-group">
               <label class="toggle-chip">
-                <input type="checkbox" id="temOptDossier" ${temState.onlyDossier ? "checked" : ""}>
-                <span>Somente com dossiê verso a verso</span>
-              </label>
-              <label class="toggle-chip">
                 <input type="checkbox" id="temOptChamps" ${temState.onlyChamps ? "checked" : ""}>
                 <span>Apenas campeãs</span>
               </label>
-              <label class="toggle-chip">
+              ${totalDossies > 0 ? `<label class="toggle-chip">
+                <input type="checkbox" id="temOptDossier" ${temState.onlyDossier ? "checked" : ""}>
+                <span>Somente com dossiê verso a verso</span>
+              </label>` : ""}
+              ${totalAuditados > 0 ? `<label class="toggle-chip">
                 <input type="checkbox" id="temOptManual" ${temState.onlyManual ? "checked" : ""}>
-                <span>Auditados manualmente (${fmtInt(data.meta.total_auditados_manual)})</span>
-              </label>
-              <label class="toggle-chip">
+                <span>Auditados manualmente (${fmtInt(totalAuditados)})</span>
+              </label>` : ""}
+              ${histEntriesCount > 0 ? `<label class="toggle-chip">
                 <input type="checkbox" id="temOptHistoric" ${temState.onlyHistoric ? "checked" : ""}>
-                <span>Dossiês históricos (${getHistoricEntries(data).length})</span>
-              </label>
+                <span>Dossiês históricos (${histEntriesCount})</span>
+              </label>` : ""}
             </div>
           </div>
         </div>
@@ -1189,7 +1248,7 @@
 
       <article class="data-panel pad-panel tem-panel-gap tem-method-box">
         <h3>Metodologia resumida</h3>
-        <p>Cada um dos <strong>${fmtInt(data.meta.total_desfiles)}</strong> desfiles (1932–2027) recebe exatamente <strong>1 Tema Principal</strong> entre 9 categorias mutuamente exclusivas e <strong>1 Camada Religiosa</strong> independente, permitindo comparar o critério <strong>estrito</strong> (tema central) e o critério <strong>amplo</strong> (tema central + elemento secundário/sincretismo). A classificação prioriza título do enredo e os ${fmtInt(data.meta.total_dossies_usados)} dossiês editoriais (2017–2027), usando a letra apenas como desempate com teto anti-viés e excluindo nomes de escolas/topônimos que geram falsos positivos.</p>
+        <p>Cada um dos <strong>${fmtInt(data.meta.total_desfiles)}</strong> desfiles (${minY}–2027) recebe exatamente <strong>1 Tema Principal</strong> entre 9 categorias mutuamente exclusivas e <strong>1 Camada Religiosa</strong> independente, permitindo comparar o critério <strong>estrito</strong> (tema central) e o critério <strong>amplo</strong> (tema central + elemento secundário/sincretismo). ${sp ? "A classificação reutiliza o motor lexical do Passarela sobre título do enredo, sinopse SASP e letra do samba-enredo." : `A classificação prioriza título do enredo e os ${fmtInt(totalDossies)} dossiês editoriais (2017–2027), usando a letra apenas como desempate com teto anti-viés e excluindo nomes de escolas/topônimos que geram falsos positivos.`}</p>
       </article>
     `;
 
@@ -1198,11 +1257,12 @@
   }
 
   function applyPresetLens(lensKey) {
-    const ld = LENS_DEFS.find((x) => x.key === lensKey);
+    const ld = getLensDefs().find((x) => x.key === lensKey);
     if (!ld) return;
+    const minY = getMinYear();
     temState.presetLens = ld.key;
     temState.grupo = ld.grupo;
-    temState.yearMin = ld.yearMin === 1932 ? "" : String(ld.yearMin);
+    temState.yearMin = ld.yearMin === minY ? "" : String(ld.yearMin);
     temState.yearMax = ld.yearMax === 2027 ? "" : String(ld.yearMax);
     temState.decade = "";
     temState.year = ld.yearMin === ld.yearMax ? String(ld.yearMin) : "";
@@ -1287,7 +1347,7 @@
     if (resetBtn) {
       resetBtn.addEventListener("click", () => {
         Object.assign(temState, {
-          presetLens: "geral_1932_2027",
+          presetLens: getDefaultLensKey(),
           grupo: "",
           yearMin: "",
           yearMax: "",
@@ -1456,5 +1516,6 @@
     renderTab,
     applyQueryParams,
     applyFiltersFromExternal,
+    resetForCircuit,
   };
 })();

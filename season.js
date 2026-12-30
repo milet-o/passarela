@@ -14,14 +14,20 @@
   ];
 
   const ICONIC_YEARS = [2026, 2025, 2024, 2020, 2019, 2017, 2010, 2009, 1998, 1989, 1984];
+  const ICONIC_YEARS_SP = [2026, 2025, 2024, 2023, 2022, 2020, 2019, 2017, 2014, 2010, 2005];
 
   const GROUP_ORDER = [
     "Grupo Especial",
     "Série Ouro",
     "Série A / Acesso",
+    "Acesso 1",
+    "Acesso 2",
     "Série Prata",
     "Série Bronze",
+    "Especial de Bairros",
     "Grupos D / E / Avaliação",
+    "Acesso de Bairros / Outros",
+    "Blocos",
   ];
 
   const Q_PERIODS = [
@@ -30,6 +36,16 @@
     { key: "decada", label: "Última Década (2016–2026)", yMin: 2016, yMax: 2026 },
     { key: "pos_pandemia", label: "Pós-Pandemia (2022–2026)", yMin: 2022, yMax: 2026 },
   ];
+
+  const Q_PERIODS_SP = [
+    { key: "sambodromo", label: "Era Anhembi (1991–2026)", yMin: 1991, yMax: 2026 },
+    { key: "seculo21", label: "Século XXI (2000–2026)", yMin: 2000, yMax: 2026 },
+    { key: "decada", label: "Última Década (2016–2026)", yMin: 2016, yMax: 2026 },
+    { key: "pos_pandemia", label: "Pós-Pandemia (2022–2026)", yMin: 2022, yMax: 2026 },
+  ];
+
+  const getIconicYears = () => (window.PASSARELA_CIRCUITS?.getActive?.() === "sp" ? ICONIC_YEARS_SP : ICONIC_YEARS);
+  const getQPeriods = () => (window.PASSARELA_CIRCUITS?.getActive?.() === "sp" ? Q_PERIODS_SP : Q_PERIODS);
 
   const MERCADO_ROLES = [
     { key: "carnavalesco", label: "Carnavalesco" },
@@ -65,16 +81,17 @@
   }
 
   function openSeason(year, grupo = "", opts = {}) {
+    const sp = window.PASSARELA_CIRCUITS?.getActive?.() === "sp";
     const y = Number(year) || 2026;
     state.sub = opts.sub || "temporada";
-    state.year = Math.max(1932, Math.min(2026, y));
+    state.year = Math.max(sp ? 1949 : 1932, Math.min(2026, y));
     state.grupo = grupo || "";
     window.SAMBAS_APP?.switchTab("season", { skipUrlSync: true });
     if (!opts.skipUrlSync && window.SAMBAS_ROUTER?.syncPath) {
-      window.SAMBAS_ROUTER.syncPath(`/ano/${state.year}`, {
+      window.SAMBAS_ROUTER.syncPath(sp ? `/sp/ano/${state.year}` : `/ano/${state.year}`, {
         replace: Boolean(opts.replace),
         title: `Carnaval ${state.year} · Apuração & Enredos · passarela.`,
-        desc: `Classificação completa, leitura dos envelopes, notas por quesito e enredos do Carnaval Carioca de ${state.year}.`,
+        desc: `Classificação completa, leitura dos envelopes, notas por quesito e enredos do Carnaval ${sp ? "Paulistano" : "Carioca"} de ${state.year}.`,
       });
     }
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -252,7 +269,7 @@
                 <th>Enredo</th>
                 <th class="col-num">Pontos</th>
                 <th class="col-num">Dif.</th>
-                <th>Estandarte</th>
+                <th>${window.PASSARELA_CIRCUITS?.getActive?.() === "sp" ? "Crítica SP" : "Estandarte"}</th>
                 <th>Carnavalesco</th>
                 <th>Intérprete</th>
                 <th class="col-num">Áudio</th>
@@ -272,10 +289,10 @@
                   diffHtml = `<span class="season-diff-pill">${d.toFixed(1).replace(".", ",")}</span>`;
                 }
                 const estBadges = [];
-                if (r.estandarte_escola) estBadges.push('<span class="badge badge-champea">Escola</span>');
-                if (r.estandarte_samba) estBadges.push('<span class="badge badge-podio">Samba</span>');
-                if (!estBadges.length && r.estandarte_total) {
-                  estBadges.push(`<span class="badge badge-grupo">${r.estandarte_total}×</span>`);
+                if (r.estandarte_escola || r.premio_escola) estBadges.push('<span class="badge badge-champea">Escola</span>');
+                if (r.estandarte_samba || r.premio_samba) estBadges.push('<span class="badge badge-podio">Samba</span>');
+                if (!estBadges.length && (r.estandarte_total || r.premios_total)) {
+                  estBadges.push(`<span class="badge badge-grupo">${r.estandarte_total || r.premios_total}×</span>`);
                 }
                 return `<tr>
                   <td class="col-rank">${posLbl}</td>
@@ -354,7 +371,7 @@
         </header>
 
         <div class="tem-lens-pills" style="margin-bottom:12px;">
-          ${ICONIC_YEARS.map((y) => `<button type="button" class="tem-lens-btn ${y === state.year ? "active" : ""}" data-season-yr="${y}">${y}</button>`).join("")}
+          ${getIconicYears().map((y) => `<button type="button" class="tem-lens-btn ${y === state.year ? "active" : ""}" data-season-yr="${y}">${y}</button>`).join("")}
         </div>
 
         <div class="sub-tabs" role="tablist">
@@ -401,7 +418,8 @@
   function renderQuesitosSub(container) {
     const sambas = window.SAMBAS_DB?.sambas || [];
     const prof = window.SAMBAS_PROFILES;
-    const pDef = Q_PERIODS.find((p) => p.key === state.qPeriod) || Q_PERIODS[0];
+    const qPeriods = getQPeriods();
+    const pDef = qPeriods.find((p) => p.key === state.qPeriod) || qPeriods[0];
 
     const pool = sambas.filter((s) =>
       s.year >= pDef.yMin &&
@@ -532,7 +550,7 @@
           </div>
         </header>
         <div class="tem-lens-pills">
-          ${Q_PERIODS.map((p) => `<button type="button" class="tem-lens-btn ${p.key === state.qPeriod ? "active" : ""}" data-q-period="${p.key}">${esc(p.label)}</button>`).join("")}
+          ${getQPeriods().map((p) => `<button type="button" class="tem-lens-btn ${p.key === state.qPeriod ? "active" : ""}" data-q-period="${p.key}">${esc(p.label)}</button>`).join("")}
         </div>
       </article>
 
@@ -671,7 +689,7 @@
       if (y === 2021) continue;
       yearsAvailable.push(y);
     }
-    const yCur = state.mercadoYear;
+    const yCur = (!window.FORECAST_2027 && state.mercadoYear === 2027) ? 2026 : state.mercadoYear;
     const yPrev = yCur === 2022 ? 2020 : yCur - 1;
 
     const curList = getSeasonRosterForMercado(yCur);
@@ -908,9 +926,16 @@
     }
   });
 
+  function resetForCircuit() {
+    state.year = 2026;
+    state.grupo = "Grupo Especial";
+    state.sub = "temporada";
+  }
+
   window.SAMBAS_SEASON = {
     openSeason,
     openSubTab,
     renderTab,
+    resetForCircuit,
   };
 })();

@@ -3,6 +3,7 @@
 
   const getApi = () => window.SAMBAS_APP;
   const getProf = () => window.SAMBAS_PROFILES;
+  const isSpCircuit = () => window.PASSARELA_CIRCUITS?.getActive?.() === "sp";
 
   const MODE_DEFS = [
     { key: "interprete", label: "Intérpretes", short: "Intérpretes", roleKey: "interprete", quesitos: ["samba"], quesitoLabel: "Nota Samba-Enredo" },
@@ -40,6 +41,19 @@
   ];
 
   const LINE_COLORS = ["#c8102e", "#1d4ed8", "#0e7c53", "#b45309", "#7c3aed"];
+
+  function getPeriodPresets() {
+    if (window.PASSARELA_CIRCUITS?.getActive?.() === "sp") {
+      return [
+        { key: "all", label: "História (1949–2026)", yMin: 1949, yMax: 2026 },
+        { key: "sambodromo", label: "Era Anhembi (1991–2026)", yMin: 1991, yMax: 2026 },
+        { key: "seculo21", label: "Século XXI (2000–2026)", yMin: 2000, yMax: 2026 },
+        { key: "ultima_decada", label: "Última Década (2016–2026)", yMin: 2016, yMax: 2026 },
+        { key: "pos_pandemia", label: "Pós-Pandemia (2022–2026)", yMin: 2022, yMax: 2026 },
+      ];
+    }
+    return PERIOD_PRESETS;
+  }
 
   const rkState = {
     mode: "interprete",
@@ -204,6 +218,7 @@
         if (r.is_campea) ent.titles += 1;
         if (r.is_podio || (r.posicao != null && r.posicao <= 3)) ent.podiums += 1;
         if (r.estandarte_total) ent.estandartes += Number(r.estandarte_total) || 0;
+        else if (r.premios_total) ent.estandartes += Number(r.premios_total) || 0;
         if (r.rank_score != null) {
           ent.scoreSum += Number(r.rank_score);
           ent.scoreCnt += 1;
@@ -239,6 +254,7 @@
         if (r.is_campea) yBucket.titles += 1;
         if (r.is_podio || (r.posicao != null && r.posicao <= 3)) yBucket.podiums += 1;
         if (r.estandarte_total) yBucket.estandartes += Number(r.estandarte_total) || 0;
+        else if (r.premios_total) yBucket.estandartes += Number(r.premios_total) || 0;
         if (r.rank_score != null) {
           yBucket.scoreSum += Number(r.rank_score);
           yBucket.scoreCnt += 1;
@@ -314,8 +330,10 @@
         return { label: "Impacto (Delta WAR)", short: "Delta WAR", isCum: false, getVal: (e) => e.avgDelta, fmt: (v) => (v == null ? "—" : `${v >= 0 ? "+" : ""}${fmtDec(v, 1)}`) };
       case "score":
         return { label: "Score Médio", short: "Score Médio", isCum: false, getVal: (e) => e.avgScore, fmt: (v) => fmtDec(v, 1) };
-      case "estandartes":
-        return { label: "Estandartes de Ouro", short: "Estandartes", isCum: true, getVal: (e) => e.estandartes, fmt: (v) => String(v) };
+      case "estandartes": {
+        const sp = isSpCircuit();
+        return { label: sp ? "Prêmios da Crítica SP" : "Estandartes de Ouro", short: sp ? "Prêmios" : "Estandartes", isCum: true, getVal: (e) => e.estandartes, fmt: (v) => String(v) };
+      }
       case "titles":
       default:
         return { label: "Títulos", short: "Títulos", isCum: true, getVal: (e) => e.titles, fmt: (v) => String(v) };
@@ -732,14 +750,34 @@
       return;
     }
 
+    const sp = isSpCircuit();
+    const minY = sp ? 1949 : 1932;
     const modeTabs = MODE_DEFS.map((m) => `<button type="button" class="sub-tab ${rkState.mode === m.key ? "active" : ""}" data-rk-mode="${m.key}">${esc(m.label)}</button>`).join("");
-    const periodPills = PERIOD_PRESETS.map((pr) => `<button type="button" class="tem-lens-btn ${rkState.period === pr.key ? "active" : ""}" data-rk-period="${pr.key}">${esc(pr.label)}</button>`).join("");
+    const periodPills = getPeriodPresets().map((pr) => `<button type="button" class="tem-lens-btn ${rkState.period === pr.key ? "active" : ""}" data-rk-period="${pr.key}">${esc(pr.label)}</button>`).join("");
+    const grupoOptions = sp
+      ? [
+          ["", "Todas as divisões"],
+          ["Grupo Especial", "Grupo Especial"],
+          ["Grupo de Acesso 1", "Grupo de Acesso 1"],
+          ["Grupo de Acesso 2", "Grupo de Acesso 2"],
+          ["UESP / Bairros", "UESP / Bairros"],
+          ["Blocos Especiais / Fantasia", "Blocos Especiais / Fantasia"],
+        ]
+      : [
+          ["", "Todas as divisões"],
+          ["Grupo Especial", "Grupo Especial"],
+          ["Série Ouro", "Série Ouro (2022–2026)"],
+          ["Série A / Acesso", "Série A / Acesso (1952–2020)"],
+          ["Série Prata", "Série Prata"],
+          ["Série Bronze", "Série Bronze"],
+          ["Grupos D / E / Avaliação", "Grupos D / E / Avaliação"],
+        ];
 
     container.innerHTML = `
       <header class="tem-hero rk-hero">
         <div class="tem-hero-text">
-          <span class="tem-kicker">Central de Desempenho · 1932–2026</span>
-          <h2>Rankings Históricos do Carnaval</h2>
+          <span class="tem-kicker">Central de Desempenho · ${minY}–2026</span>
+          <h2>Rankings Históricos do Carnaval${sp ? " Paulistano" : ""}</h2>
           <p>Compare intérpretes, carnavalescos, mestres de bateria, casais e escolas em qualquer recorte de tempo, com curvas de evolução e notas oficiais por quesito.</p>
         </div>
         <div class="tem-lens-pills" role="group" aria-label="Períodos rápidos">
@@ -764,22 +802,16 @@
           <div class="filter-field">
             <label for="rkFilterGrupo">Divisão</label>
             <select id="rkFilterGrupo">
-              <option value="" ${rkState.grupo === "" ? "selected" : ""}>Todas as divisões</option>
-              <option value="Grupo Especial" ${rkState.grupo === "Grupo Especial" ? "selected" : ""}>Grupo Especial</option>
-              <option value="Série Ouro" ${rkState.grupo === "Série Ouro" ? "selected" : ""}>Série Ouro (2022–2026)</option>
-              <option value="Série A / Acesso" ${rkState.grupo === "Série A / Acesso" ? "selected" : ""}>Série A / Acesso (1952–2020)</option>
-              <option value="Série Prata" ${rkState.grupo === "Série Prata" ? "selected" : ""}>Série Prata</option>
-              <option value="Série Bronze" ${rkState.grupo === "Série Bronze" ? "selected" : ""}>Série Bronze</option>
-              <option value="Grupos D / E / Avaliação" ${rkState.grupo === "Grupos D / E / Avaliação" ? "selected" : ""}>Grupos D / E / Avaliação</option>
+              ${grupoOptions.map(([val, lbl]) => `<option value="${esc(val)}" ${rkState.grupo === val ? "selected" : ""}>${esc(lbl)}</option>`).join("")}
             </select>
           </div>
           <div class="filter-field">
             <label for="rkYearMin">De (ano)</label>
-            <input type="number" id="rkYearMin" min="1932" max="2026" value="${rkState.yearMin}">
+            <input type="number" id="rkYearMin" min="${minY}" max="2026" value="${rkState.yearMin}">
           </div>
           <div class="filter-field">
             <label for="rkYearMax">Até (ano)</label>
-            <input type="number" id="rkYearMax" min="1932" max="2026" value="${rkState.yearMax}">
+            <input type="number" id="rkYearMax" min="${minY}" max="2026" value="${rkState.yearMax}">
           </div>
           <div class="filter-field">
             <label for="rkSortBy">Ordenar ranking por</label>
@@ -790,7 +822,7 @@
               <option value="quesito" ${rkState.sortBy === "quesito" ? "selected" : ""}>Melhor Nota no Quesito</option>
               <option value="delta" ${rkState.sortBy === "delta" ? "selected" : ""}>Maior Impacto (Delta WAR)</option>
               <option value="score" ${rkState.sortBy === "score" ? "selected" : ""}>Score Médio Geral</option>
-              <option value="estandartes" ${rkState.sortBy === "estandartes" ? "selected" : ""}>Mais Estandartes de Ouro</option>
+              <option value="estandartes" ${rkState.sortBy === "estandartes" ? "selected" : ""}>${sp ? "Mais Prêmios da Crítica SP" : "Mais Estandartes de Ouro"}</option>
             </select>
           </div>
           <div class="filter-field">
@@ -810,10 +842,10 @@
         </div>
         <div class="rk-filters-foot">
           <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
-            <label class="toggle-chip">
+            ${sp ? "" : `<label class="toggle-chip">
               <input type="checkbox" id="rkOnly2027" ${rkState.only2027 ? "checked" : ""}>
               <span>Somente em atividade em 2027</span>
-            </label>
+            </label>`}
             <span id="rkSummaryLine" class="pct-sub" style="margin-left:0;"></span>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -1118,7 +1150,7 @@
 
       const periodBtn = e.target.closest("[data-rk-period]");
       if (periodBtn) {
-        const pr = PERIOD_PRESETS.find((x) => x.key === periodBtn.dataset.rkPeriod);
+        const pr = getPeriodPresets().find((x) => x.key === periodBtn.dataset.rkPeriod);
         if (pr) {
           rkState.period = pr.key;
           rkState.yearMin = pr.yMin;
@@ -1141,9 +1173,22 @@
     });
   }
 
+  function resetForCircuit() {
+    const sp = isSpCircuit();
+    Object.assign(rkState, {
+      period: "tudo",
+      grupo: "Grupo Especial",
+      yearMin: sp ? 1949 : 1932,
+      yearMax: 2026,
+      only2027: false,
+      query: "",
+    });
+  }
+
   window.SAMBAS_RANKINGS = {
     renderTab,
     applyQueryParams,
+    resetForCircuit,
     setMode: (mode) => {
       rkState.mode = mode || "interprete";
     },

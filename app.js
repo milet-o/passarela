@@ -98,6 +98,8 @@
     lyricsLoaded: false,
     lyricsPromise: null,
     lyricsMap: null,
+    lyricsUrl: "/data/sambas_letras.json?v=20261217f",
+    circuit: "rj",
     dbLoaded: false,
     dbPromise: null,
   };
@@ -232,11 +234,12 @@
   function showDbLoading(tabId) {
     const el = $(`tab-${tabId}`);
     if (!el) return;
+    const isSp = window.PASSARELA_CIRCUITS?.getActive?.() === "sp";
     el.innerHTML = `<div class="data-panel pad-panel db-loading-card" role="status" aria-live="polite">
       <span class="db-spinner" aria-hidden="true"></span>
       <div>
-        <strong>Carregando acervo histórico (1932–2026)…</strong>
-        <p class="panel-desc" style="margin:2px 0 0;">2.833 sambas, notas por quesito e fichas técnicas.</p>
+        <strong>Carregando acervo histórico (${isSp ? "1949–2027" : "1932–2026"})…</strong>
+        <p class="panel-desc" style="margin:2px 0 0;">${isSp ? "5.101 desfiles, notas por quesito e letras." : "2.833 sambas, notas por quesito e fichas técnicas."}</p>
       </div>
     </div>`;
   }
@@ -269,6 +272,7 @@
     }
 
     const schoolSel = $("filterSchool");
+    schoolSel.innerHTML = '<option value="">Todas as escolas</option>';
     const schools = Array.from(schoolCounts.keys()).sort((a, b) => a.localeCompare(b, "pt-BR"));
     for (const sc of schools) {
       const opt = document.createElement("option");
@@ -278,6 +282,7 @@
     }
 
     const decSel = $("filterDecade");
+    decSel.innerHTML = '<option value="">Todas</option>';
     const decades = Array.from(decCounts.keys()).sort((a, b) => a - b);
     for (const d of decades) {
       const opt = document.createElement("option");
@@ -287,16 +292,31 @@
     }
 
     const grpSel = $("filterGrupo");
+    grpSel.innerHTML = '<option value="">Todos os grupos</option>';
     const grpOrder = [
       "Grupo Especial",
       "Série Ouro",
       "Série A / Acesso",
+      "Acesso 1",
+      "Acesso 2",
       "Série Prata",
       "Série Bronze",
+      "Especial de Bairros",
       "Grupos D / E / Avaliação",
+      "Acesso de Bairros / Outros",
+      "Blocos",
     ];
+    const usedGrps = new Set();
     for (const g of grpOrder) {
       if (!grpCounts.has(g)) continue;
+      usedGrps.add(g);
+      const opt = document.createElement("option");
+      opt.value = g;
+      opt.textContent = `${g} (${grpCounts.get(g)})`;
+      grpSel.appendChild(opt);
+    }
+    for (const g of Array.from(grpCounts.keys()).sort((a, b) => a.localeCompare(b, "pt-BR"))) {
+      if (usedGrps.has(g)) continue;
       const opt = document.createElement("option");
       opt.value = g;
       opt.textContent = `${g} (${grpCounts.get(g)})`;
@@ -309,7 +329,8 @@
   function ensureLyricsLoaded() {
     if (state.lyricsLoaded) return Promise.resolve(true);
     if (state.lyricsPromise) return state.lyricsPromise;
-    state.lyricsPromise = fetch("/data/sambas_letras.json?v=20261217f")
+    const url = state.lyricsUrl || "/data/sambas_letras.json?v=20261217f";
+    state.lyricsPromise = fetch(url)
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
@@ -329,10 +350,46 @@
       })
       .catch((err) => {
         state.lyricsPromise = null;
-        console.warn("Falha ao carregar sambas_letras.json:", err);
+        console.warn("Falha ao carregar letras:", url, err);
         return false;
       });
     return state.lyricsPromise;
+  }
+
+  function rehydrateForCircuit(opts = {}) {
+    state.circuit = opts.circuit || "rj";
+    state.lyricsUrl = opts.lyricsUrl || "/data/sambas_letras.json?v=20261217f";
+    state.school = "";
+    state.decade = "";
+    state.year = "";
+    state.grupo = "";
+    state.resultado = "";
+    state.expandedSambaId = null;
+    state.drawerWord = null;
+    if ($("wordDrawer") && !$("wordDrawer").classList.contains("hidden")) {
+      closeWordDrawer();
+    }
+    if (opts.lyricsMap) {
+      state.lyricsMap = opts.lyricsMap;
+      state.lyricsLoaded = true;
+      state.lyricsPromise = null;
+    } else {
+      state.lyricsMap = null;
+      state.lyricsLoaded = false;
+      state.lyricsPromise = null;
+    }
+    if (opts.db && Array.isArray(opts.db.sambas)) {
+      state.dbLoaded = true;
+      hydrateMainDb();
+      if (state.lyricsMap) {
+        for (const s of state.sambas) {
+          if (!s.letra && s.id && state.lyricsMap[s.id]) {
+            s.letra = state.lyricsMap[s.id];
+          }
+        }
+      }
+      applyFiltersAndRecompute();
+    }
   }
 
   function refreshYearSelect() {
@@ -403,8 +460,10 @@
     if (state.year) parts.push(`Ano ${state.year}`);
     if (state.grupo) parts.push(state.grupo);
     if (state.resultado) parts.push(resLabels[state.resultado] || state.resultado);
+    const minY = state.meta?.min_year || 1932;
+    const maxY = state.meta?.max_year || 2026;
     $("activeSliceBadge").innerHTML = isOverall
-      ? "Recorte ativo: <strong>Overall (1932–2026)</strong>"
+      ? `Recorte ativo: <strong>Overall (${minY}–${maxY})</strong>`
       : `Recorte ativo: <strong>${escapeHtml(parts.join(" · "))}</strong>`;
 
     if (!state.lyricsLoaded) {
@@ -984,12 +1043,164 @@
   }
 
   // ---------------- TAB: INÍCIO (EDITORIAL FRONT PAGE) ----------------
+  function renderInicioTabSp(container, db, meta) {
+    const sambas = Array.isArray(db?.sambas) ? db.sambas : [];
+    const ge2026 = sambas.filter((s) => s.year === 2026 && s.grupo === "Grupo Especial");
+    const champ2026 = ge2026.find((s) => s.is_campea) || ge2026.find((s) => s.posicao === 1) || ge2026[0];
+    const champLogo = champ2026 ? (window.SCHOOL_LOGOS?.[champ2026.school_slug] || "") : "";
+
+    const titlesMap = new Map();
+    for (const s of sambas) {
+      if (s.grupo === "Grupo Especial" && s.is_campea && s.year >= 1968 && s.year <= 2026) {
+        const cur = titlesMap.get(s.school_slug) || { slug: s.school_slug, school: s.school, titles: 0, lastYear: 0 };
+        cur.titles += 1;
+        if (s.year > cur.lastYear) cur.lastYear = s.year;
+        titlesMap.set(s.school_slug, cur);
+      }
+    }
+    const topChamps = Array.from(titlesMap.values())
+      .sort((a, b) => b.titles - a.titles || b.lastYear - a.lastYear)
+      .slice(0, 8);
+    const maxTitles = Math.max(1, topChamps[0]?.titles || 15);
+    const topRows = topChamps.map((c, idx) => `<tr>
+      <td class="col-rank">${idx + 1}</td>
+      <td><button type="button" class="entity-link" data-open-school="${escapeHtml(c.slug)}">${escapeHtml(c.school)}</button></td>
+      <td>
+        <div class="fc-prob-bar-wrap">
+          <div class="bar-track"><div class="bar-fill" style="width:${Math.round((c.titles / maxTitles) * 100)}%"></div></div>
+          <strong>${c.titles}</strong>
+        </div>
+      </td>
+      <td class="col-num">${c.lastYear}</td>
+    </tr>`).join("");
+
+    const withLetra = meta.with_letra || sambas.filter((s) => s.word_count > 0).length;
+    const withNotas = meta.with_notas_quesitos || sambas.filter((s) => s.notas_quesitos).length;
+
+    container.innerHTML = `
+      <section class="front-mast">
+        <div>
+          <h1 class="front-headline">O arquivo vivo do Anhembi em dados, letras e apurações.</h1>
+          <p class="front-deck">De ${meta.min_year || 1949} a ${meta.max_year || 2027}: ${formatNum(meta.total_sambas || sambas.length)} desfiles paulistanos (${formatNum(meta.total_escolas_samba || 212)} escolas de samba), ${formatNum(withLetra)} letras, ${formatNum(withNotas)} mapas de notas por quesito e fichas técnicas completas.</p>
+        </div>
+      </section>
+
+      <section class="front-lead-grid">
+        <article class="front-spotlight">
+          <div>
+            <div class="front-spotlight-head">
+              <span class="front-spotlight-model">Atual Campeã · Carnaval SP 2026</span>
+              <span class="pct-sub" style="margin-left:0;">Grupo Especial · Liga-SP</span>
+            </div>
+            <div class="front-spotlight-school-row">
+              ${champLogo ? `<span class="school-logo-frame" style="width:52px;height:52px;"><img class="school-logo-img" src="${escapeHtml(champLogo)}" alt="Escudo ${escapeHtml(champ2026?.school || "")}" decoding="async"></span>` : ""}
+              <div>
+                <h2 class="front-spotlight-school">
+                  <button type="button" class="entity-link" style="color:inherit;font-size:inherit;font-family:inherit;" data-open-school="${escapeHtml(champ2026?.school_slug || "mocidade-alegre")}">${escapeHtml(champ2026?.school || "Mocidade Alegre")}</button>
+                </h2>
+                <p class="front-spotlight-enredo">${escapeHtml(champ2026?.enredo || "Enredo campeão do Grupo Especial de São Paulo 2026")}</p>
+              </div>
+            </div>
+          </div>
+          <div class="front-spotlight-metrics">
+            <div class="front-metric-cell is-primary">
+              <span>Desfiles SP</span>
+              <strong>${formatNum(meta.total_sambas || sambas.length)}</strong>
+            </div>
+            <div class="front-metric-cell">
+              <span>Com Letra</span>
+              <strong>${formatNum(withLetra)}</strong>
+            </div>
+            <div class="front-metric-cell">
+              <span>Mapas de Notas GE</span>
+              <strong>${formatNum(withNotas)}</strong>
+            </div>
+          </div>
+          <div class="front-actions">
+            <button type="button" class="btn-primary" data-open-season="2026">Ver Apuração 2026 →</button>
+            <button type="button" class="btn-secondary" data-goto="enredos">Explorar Enredos</button>
+            <button type="button" class="btn-secondary" data-goto="rankings">Rankings SP</button>
+            <button type="button" class="btn-secondary" id="btnFrontRandomEnredo">Desfile aleatório</button>
+          </div>
+        </article>
+
+        <article class="data-panel">
+          <header class="panel-header">
+            <div>
+              <h2>Maiores Campeãs — Grupo Especial SP (1968–2026)</h2>
+              <p class="panel-desc">Títulos oficiais auditados na era oficializada pela prefeitura e Liga-SP.</p>
+            </div>
+            <button type="button" class="btn-link" data-goto="rankings">Rankings completos →</button>
+          </header>
+          <div class="table-scroll">
+            <table class="freq-table">
+              <thead>
+                <tr>
+                  <th class="col-rank">#</th>
+                  <th>Escola</th>
+                  <th>Títulos</th>
+                  <th class="col-num">Último</th>
+                </tr>
+              </thead>
+              <tbody>${topRows}</tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="front-index-grid" aria-label="Editorias de São Paulo">
+        <div class="front-index-col">
+          <div>
+            <h3>Perfis &amp; Escolas</h3>
+            <p>Histórico completo das ${formatNum(meta.total_escolas_samba || 212)} escolas de samba paulistanas, fichas técnicas, mestres de bateria e carnavalescos.</p>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn-link" data-goto="profiles">Explorar perfis de SP →</button>
+          </div>
+        </div>
+        <div class="front-index-col">
+          <div>
+            <h3>Apurações, Quesitos &amp; Mitos</h3>
+            <p>Leitura dos envelopes do Anhembi (2004–2026), onde se decide o título nos 9 quesitos e fact-check estatístico dos mitos paulistanos.</p>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn-link" data-open-season="2026">Apuração 2026 →</button>
+            <button type="button" class="btn-link" data-open-quesitos>Raio-X dos Quesitos →</button>
+            <button type="button" class="btn-link" data-goto="mitos">Mitos do Anhembi →</button>
+          </div>
+        </div>
+        <div class="front-index-col">
+          <div>
+            <h3>Enredos, Rankings &amp; Palavras</h3>
+            <p>Classificação temática de ${formatNum(meta.total_sambas || sambas.length)} desfiles paulistanos, análise lexical e acervo de letras (1949–2027).</p>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn-link" data-goto="enredos">Enredos →</button>
+            <button type="button" class="btn-link" data-goto="rankings">Rankings →</button>
+            <button type="button" class="btn-link" data-goto="palavras">Palavras &amp; Letras →</button>
+          </div>
+        </div>
+      </section>
+    `;
+
+    container.querySelectorAll("[data-goto]").forEach((btn) => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.goto));
+    });
+    container.querySelector("#btnFrontRandomEnredo")?.addEventListener("click", () => {
+      openRandomEnredo();
+    });
+  }
+
   function renderInicioTab() {
     const container = $("tab-inicio");
     if (!container) return;
     const fc = window.FORECAST_2027;
     const db = window.SAMBAS_DB;
     const meta = db?.meta || {};
+    if (state.circuit === "sp" || !fc) {
+      renderInicioTabSp(container, db, meta);
+      return;
+    }
     const schools2027 = fc && Array.isArray(fc.schools)
       ? fc.schools.slice().sort((a, b) => a.rank_projetado - b.rank_projetado)
       : [];
@@ -1234,6 +1445,8 @@
       if (window.SAMBAS_PROFILES) {
         window.SAMBAS_PROFILES.renderTab();
       }
+    } else if (state.activeTab === "method") {
+      renderMethodForCircuit(window.PASSARELA_CIRCUITS?.getActive?.() || "rj");
     } else if (state.activeTab === "rankings") {
       if (window.SAMBAS_RANKINGS) {
         window.SAMBAS_RANKINGS.renderTab();
@@ -1451,6 +1664,12 @@
           if (s.estandarte_escola) estParts.push("Melhor Escola");
           if (s.estandarte_samba) estParts.push("Melhor Samba");
           fichaItems.push(["Estandarte de Ouro", estParts.join(" + ")]);
+        } else if (s.premio_escola || s.premio_samba || s.premios_total) {
+          const pParts = [];
+          if (s.premio_escola) pParts.push("Melhor Escola");
+          if (s.premio_samba) pParts.push("Melhor Samba");
+          if (!pParts.length && s.premios_total) pParts.push(`${s.premios_total}× prêmio(s)`);
+          fichaItems.push(["Prêmio da Crítica SP", pParts.join(" + ")]);
         }
 
         const fichaHtml = fichaItems.length
@@ -2037,6 +2256,48 @@
     }
   }
 
+  let originalRjMethodHtml = null;
+  function renderMethodForCircuit(target) {
+    const el = $("tab-method");
+    if (!el) return;
+    if (originalRjMethodHtml === null) {
+      originalRjMethodHtml = el.innerHTML;
+    }
+    if (target === "sp") {
+      el.innerHTML = `
+        <header class="tem-hero">
+          <div class="tem-hero-text">
+            <span class="tem-kicker">Metodologia &amp; Fontes · São Paulo</span>
+            <h2>Como o acervo de São Paulo foi construído</h2>
+            <p>A base paulistana reúne <strong>5.101 desfiles (1949–2027)</strong> de 212 escolas de samba e blocos, cruzando registros históricos da SASP, mapas de notas da Wikipédia/Liga-SP e classificação temática pelo motor lexical do Passarela.</p>
+          </div>
+        </header>
+        <div class="dual-panels" style="margin-top:16px;">
+          <article class="data-panel pad-panel">
+            <h2>Fontes de Dados (SP)</h2>
+            <ul class="method-list">
+              <li><strong>Histórico de desfiles (1949–2027):</strong> SASP Carnaval Paulistano (5.101 registros entre Grupo Especial, Acesso 1, Acesso 2, UESP/Bairros e Blocos).</li>
+              <li><strong>Notas oficiais por quesito:</strong> 254 mapas completos extraídos de apurações oficiais (2004–2014, 2017–2020 e 2022–2026) no Grupo Especial.</li>
+              <li><strong>Letras &amp; sinopses:</strong> 3.003 letras reais e 1.596 sinopses limpas, além de 2.700 áudios MP3 catalogados.</li>
+              <li><strong>Identidade visual:</strong> 119 pavilhões oficiais mapeados via Liga-SP / SASP.</li>
+              <li><strong>Crítica:</strong> 97 registros de Prêmios da Crítica SP (Melhor Escola e Melhor Samba-Enredo).</li>
+            </ul>
+          </article>
+          <article class="data-panel pad-panel">
+            <h2>Auditoria &amp; Classificação Temática</h2>
+            <ul class="method-list">
+              <li><strong>Auditoria automática:</strong> Validação contra campeãs históricas (1968–2026) com 0 falhas críticas (<code>PASS=15 · FAIL=0</code>).</li>
+              <li><strong>Escopo editorial:</strong> Não há previsão estatística 2027 nem simulador de envelopes para SP — apenas dados históricos e temáticos reais.</li>
+              <li><strong>Enredos:</strong> Os 5.101 registros são classificados nas mesmas 9 categorias temáticas e dupla camada religiosa (estrito × amplo) utilizadas no acervo do Rio de Janeiro.</li>
+            </ul>
+          </article>
+        </div>
+      `;
+    } else if (originalRjMethodHtml !== null) {
+      el.innerHTML = originalRjMethodHtml;
+    }
+  }
+
   window.SAMBAS_APP = {
     getState: () => state,
     openWordDrawer,
@@ -2062,9 +2323,16 @@
       applyFiltersAndRecompute();
     },
     switchTab,
+    rehydrateForCircuit,
+    renderMethodForCircuit,
+    updateNavInkBar,
   };
 
   document.addEventListener("DOMContentLoaded", () => {
+    const methodEl = $("tab-method");
+    if (methodEl && originalRjMethodHtml === null) {
+      originalRjMethodHtml = methodEl.innerHTML;
+    }
     if (!initData()) return;
     bindEvents();
     if (window.SAMBAS_ROUTER?.init) {

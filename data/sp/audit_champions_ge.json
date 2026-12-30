@@ -1,0 +1,199 @@
+{
+  "description": "Tabela-verdade oficial das campeãs da 1ª divisão (Grupo Especial) do Carnaval de São Paulo (1968–2026).",
+  "source": "https://pt.wikipedia.org/wiki/Lista_de_campe%C3%A3s_do_carnaval_de_S%C3%A3o_Paulo",
+  "champions_by_year": {
+    "1968": [
+      "nene-de-vila-matilde"
+    ],
+    "1969": [
+      "nene-de-vila-matilde"
+    ],
+    "1970": [
+      "nene-de-vila-matilde"
+    ],
+    "1971": [
+      "mocidade-alegre"
+    ],
+    "1972": [
+      "mocidade-alegre"
+    ],
+    "1973": [
+      "mocidade-alegre"
+    ],
+    "1974": [
+      "camisa-verde-e-branco"
+    ],
+    "1975": [
+      "camisa-verde-e-branco"
+    ],
+    "1976": [
+      "camisa-verde-e-branco"
+    ],
+    "1977": [
+      "camisa-verde-e-branco"
+    ],
+    "1978": [
+      "vai-vai"
+    ],
+    "1979": [
+      "camisa-verde-e-branco"
+    ],
+    "1980": [
+      "mocidade-alegre"
+    ],
+    "1981": [
+      "vai-vai"
+    ],
+    "1982": [
+      "vai-vai"
+    ],
+    "1983": [
+      "rosas-de-ouro"
+    ],
+    "1984": [
+      "rosas-de-ouro"
+    ],
+    "1985": [
+      "nene-de-vila-matilde"
+    ],
+    "1986": [
+      "vai-vai"
+    ],
+    "1987": [
+      "vai-vai"
+    ],
+    "1988": [
+      "vai-vai"
+    ],
+    "1989": [
+      "camisa-verde-e-branco"
+    ],
+    "1990": [
+      "camisa-verde-e-branco",
+      "rosas-de-ouro"
+    ],
+    "1991": [
+      "camisa-verde-e-branco",
+      "rosas-de-ouro"
+    ],
+    "1992": [
+      "rosas-de-ouro"
+    ],
+    "1993": [
+      "camisa-verde-e-branco",
+      "vai-vai"
+    ],
+    "1994": [
+      "rosas-de-ouro"
+    ],
+    "1995": [
+      "gavioes-da-fiel"
+    ],
+    "1996": [
+      "vai-vai"
+    ],
+    "1997": [
+      "x-9-paulistana"
+    ],
+    "1998": [
+      "vai-vai"
+    ],
+    "1999": [
+      "gavioes-da-fiel",
+      "vai-vai"
+    ],
+    "2000": [
+      "vai-vai",
+      "x-9-paulistana"
+    ],
+    "2001": [
+      "nene-de-vila-matilde",
+      "vai-vai"
+    ],
+    "2002": [
+      "gavioes-da-fiel"
+    ],
+    "2003": [
+      "gavioes-da-fiel"
+    ],
+    "2004": [
+      "mocidade-alegre"
+    ],
+    "2005": [
+      "imperio-de-casa-verde"
+    ],
+    "2006": [
+      "imperio-de-casa-verde"
+    ],
+    "2007": [
+      "mocidade-alegre"
+    ],
+    "2008": [
+      "vai-vai"
+    ],
+    "2009": [
+      "mocidade-alegre"
+    ],
+    "2010": [
+      "rosas-de-ouro"
+    ],
+    "2011": [
+      "vai-vai"
+    ],
+    "2012": [
+      "mocidade-alegre"
+    ],
+    "2013": [
+      "mocidade-alegre"
+    ],
+    "2014": [
+      "mocidade-alegre"
+    ],
+    "2015": [
+      "vai-vai"
+    ],
+    "2016": [
+      "imperio-de-casa-verde"
+    ],
+    "2017": [
+      "academicos-do-tatuape"
+    ],
+    "2018": [
+      "academicos-do-tatuape"
+    ],
+    "2019": [
+      "mancha-verde"
+    ],
+    "2020": [
+      "aguia-de-ouro"
+    ],
+    "2022": [
+      "mancha-verde"
+    ],
+    "2023": [
+      "mocidade-alegre"
+    ],
+    "2024": [
+      "mocidade-alegre"
+    ],
+    "2025": [
+      "rosas-de-ouro"
+    ],
+    "2026": [
+      "mocidade-alegre"
+    ]
+  },
+  "totals_expected": {
+    "vai-vai": 15,
+    "mocidade-alegre": 13,
+    "camisa-verde-e-branco": 9,
+    "rosas-de-ouro": 8,
+    "nene-de-vila-matilde": 5,
+    "gavioes-da-fiel": 4,
+    "imperio-de-casa-verde": 3,
+    "x-9-paulistana": 2,
+    "academicos-do-tatuape": 2,
+    "mancha-verde": 2,
+    "aguia-de-ouro": 1
+  }
+}

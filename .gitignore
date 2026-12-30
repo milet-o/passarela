@@ -2,6 +2,11 @@
 scraper_cache/
 data/sambas.json
 data/sambas.csv
+data/sp/sambas.json
+data/sp/sambas.csv
+data/sp/enredos_tematica.json
+data/sp/enredos_tematica.csv
+videos/
 
 # Python
 **/__pycache__/
