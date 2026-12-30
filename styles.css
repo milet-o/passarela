@@ -9492,3 +9492,107 @@ html[data-theme="dark"] .guia-agenda-item.is-done {
   color: #141414;
   border-color: #ffffff;
 }
+
+/* Modal pré-visualizador de Card PNG */
+.share-preview-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(12, 12, 14, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.share-preview-backdrop.hidden {
+  display: none;
+}
+
+.share-preview-modal {
+  width: 100%;
+  max-width: 960px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.share-preview-head,
+.share-preview-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  background: var(--surface-alt);
+}
+
+.share-preview-head {
+  border-bottom: 1px solid var(--border);
+}
+
+.share-preview-foot {
+  border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.share-preview-titles {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.share-preview-titles strong {
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.share-preview-filename {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.share-preview-close {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.share-preview-close:hover {
+  background: var(--surface-hover);
+}
+
+.share-preview-body {
+  padding: 16px 20px;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.share-preview-img {
+  width: 100%;
+  height: auto;
+  max-height: 68vh;
+  object-fit: contain;
+  display: block;
+  border-radius: 6px;
+}
+
+.share-preview-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
