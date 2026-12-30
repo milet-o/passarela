@@ -2014,7 +2014,13 @@
   function bindEvents() {
     const brandBtn = $("brandHomeBtn");
     if (brandBtn) {
-      brandBtn.addEventListener("click", () => switchTab("inicio"));
+      brandBtn.addEventListener("click", () => {
+        if (window.PASSARELA_CIRCUITS?.getActive?.() === "parintins") {
+          window.PASSARELA_PARINTINS?.switchTab?.("inicio");
+          return;
+        }
+        switchTab("inicio");
+      });
     }
 
     $("btnOverall").addEventListener("click", () => {

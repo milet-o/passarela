@@ -298,16 +298,17 @@
     ctx.fillStyle = "rgba(242, 183, 5, 0.45)";
     ctx.fillRect(0, h - 64, w, 1.5);
 
+    const brandTxt = finalTag === "FESTIVAL DE PARINTINS" ? "bumbódromo" : "passarela";
     ctx.font = "900 30px 'Playfair Display', serif";
     ctx.fillStyle = "#faf7f2";
-    ctx.fillText("passarela", 48, h - 22);
-    const pw = ctx.measureText("passarela").width;
+    ctx.fillText(brandTxt, 48, h - 22);
+    const pw = ctx.measureText(brandTxt).width;
     ctx.fillStyle = "#f2b705";
     ctx.fillText(".", 48 + pw, h - 22);
 
     ctx.fillStyle = "#b8b4aa";
     ctx.font = "500 17px 'Source Sans 3', sans-serif";
-    ctx.fillText("passareladados.vercel.app", 206, h - 24);
+    ctx.fillText("passareladados.vercel.app", 48 + pw + 26, h - 24);
 
     ctx.textAlign = "right";
     ctx.fillStyle = "#d4d4d8";

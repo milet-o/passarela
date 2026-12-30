@@ -4,18 +4,21 @@
   const CIRCUITS = ["rj", "sp", "parintins"];
   const CIRCUIT_META = {
     rj: {
+      brand: "passarela",
       subtitle: "O carnaval carioca em números, palavras e previsão.",
       footer: "passarela. · Acervo histórico e análise estatística do carnaval carioca",
       searchPlaceholder: "Buscar escola, pessoa, enredo, ano ou verso…",
     },
     sp: {
+      brand: "passarela",
       subtitle: "O carnaval paulistano em números, letras e apurações.",
       footer: "passarela. · Acervo histórico e análise estatística do carnaval paulistano",
       searchPlaceholder: "Buscar escola de SP, carnavalesco, enredo ou ano…",
     },
     parintins: {
+      brand: "bumbódromo",
       subtitle: "O Festival de Parintins em números, toadas e 21 itens.",
-      footer: "passarela. · Acervo histórico e análise estatística do Festival de Parintins",
+      footer: "bumbódromo. · Acervo histórico e análise estatística do Festival de Parintins",
       searchPlaceholder: "Buscar toada, integrante, tema ou ano em Parintins…",
     },
   };
@@ -103,6 +106,8 @@
     const meta = CIRCUIT_META[target] || CIRCUIT_META.rj;
     document.documentElement.dataset.circuit = target;
 
+    const brandNameEl = document.getElementById("brandNameText");
+    if (brandNameEl) brandNameEl.textContent = meta.brand || "passarela";
     const sub = document.getElementById("siteSubtitle");
     if (sub) sub.textContent = meta.subtitle;
     const foot = document.getElementById("siteFooterCopy");
@@ -172,7 +177,7 @@
       if (!opts.skipUrlSync && window.SAMBAS_ROUTER?.syncPath) {
         const path = pTab === "inicio" ? "/parintins" : `/parintins/${pTab}`;
         window.SAMBAS_ROUTER.syncPath(path, {
-          title: "Parintins · passarela.",
+          title: "bumbódromo. · Parintins",
           desc: "O Festival Folclórico de Parintins em números, toadas e 21 itens.",
         });
       }

@@ -9435,3 +9435,60 @@ html[data-theme="dark"] .guia-agenda-item.is-done {
     gap: 4px;
   }
 }
+
+/* Seletor Neutro / Garantido / Caprichoso no banner de Parintins */
+.hpav-par-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.hpav-par-switcher.hidden,
+.hpav-btn-ghost.hidden {
+  display: none;
+}
+
+.hpav-par-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(15, 23, 42, 0.42);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.hpav-par-btn::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: #22c55e;
+}
+
+.hpav-par-btn[data-par-boi="garantido"]::before {
+  background: #ef4444;
+}
+
+.hpav-par-btn[data-par-boi="caprichoso"]::before {
+  background: #3b82f6;
+}
+
+.hpav-par-btn:hover {
+  background: rgba(15, 23, 42, 0.65);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.hpav-par-btn.active {
+  background: #ffffff;
+  color: #141414;
+  border-color: #ffffff;
+}

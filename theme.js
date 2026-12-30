@@ -59,15 +59,48 @@
   ];
 
   const MOSAIC_PARINTINS = [
-    { name: "Boi Garantido", slug: "garantido", founded: 1913, meta: "Fundado em 1913 · 29 vitórias incontestes + 1 empate (2000)", c1: "#C8102E", c2: "#FFFFFF" },
-    { name: "Boi Caprichoso", slug: "caprichoso", founded: 1913, meta: "Fundado em 1913 · 26 vitórias incontestes + 1 empate (2000)", c1: "#0B4EA2", c2: "#18181B" },
+    {
+      name: "Ilha Tupinambarana · Bumbódromo",
+      slug: "neutro",
+      badge: "Festival de Parintins · Modo Neutro (Verde da Mata)",
+      meta: "Em Parintins, azul e vermelho nunca se misturam — comece no verde da floresta e escolha seu boi.",
+      c1: "#15803D",
+      c2: "#F2B705",
+    },
+    {
+      name: "Boi Garantido",
+      slug: "garantido",
+      founded: 1913,
+      badge: "Boi Garantido · Coração da Baixa do São José",
+      meta: "Fundado em 1913 · 29 vitórias incontestes + 1 empate (2000)",
+      c1: "#C8102E",
+      c2: "#FFFFFF",
+    },
+    {
+      name: "Boi Caprichoso",
+      slug: "caprichoso",
+      founded: 1913,
+      badge: "Boi Caprichoso · Estrela da Palmares",
+      meta: "Fundado em 1913 · 26 vitórias incontestes + 1 empate (2000)",
+      c1: "#0B4EA2",
+      c2: "#18181B",
+    },
   ];
+
+  function readSavedParintinsIdx() {
+    try {
+      const v = localStorage.getItem("passarela-parintins-boi");
+      if (v === "garantido") return 1;
+      if (v === "caprichoso") return 2;
+    } catch (e) {}
+    return 0; // Verde da Mata (neutro) por padrão
+  }
 
   let currentCircuit = "rj";
   const dailyIdxByCircuit = {
     rj: Math.floor(Math.random() * MOSAIC_SCHOOLS_RJ.length),
     sp: Math.floor(Math.random() * MOSAIC_SCHOOLS_SP.length),
-    parintins: Math.floor(Math.random() * MOSAIC_PARINTINS.length),
+    parintins: readSavedParintinsIdx(),
   };
   let schoolOverride = null; // { c1, c2 } when viewing a specific school or enredo
 
@@ -140,32 +173,52 @@
       const title = homePav.querySelector(".home-pavilhao-title");
       const meta = homePav.querySelector(".home-pavilhao-meta");
       const shuffleBtn = homePav.querySelector("#hpavShuffleBtn");
+      const parSwitcher = homePav.querySelector(".hpav-par-switcher");
       const openBtn = homePav.querySelector("[data-hpav-open]");
       const svgWrap = homePav.querySelector(".home-pavilhao-svg");
 
       if (currentCircuit === "parintins") {
-        if (badge) badge.textContent = "Boi do Dia · Festival de Parintins";
+        document.documentElement.dataset.parBoi = daily.slug;
+        if (badge) badge.textContent = daily.badge;
         if (title) title.textContent = daily.name;
         if (meta) meta.textContent = daily.meta;
-        if (shuffleBtn) shuffleBtn.textContent = "Trocar boi";
+        if (shuffleBtn) shuffleBtn.classList.add("hidden");
+        if (parSwitcher) {
+          parSwitcher.classList.remove("hidden");
+          parSwitcher.querySelectorAll("[data-par-boi]").forEach((b) => {
+            const isAct = b.dataset.parBoi === daily.slug;
+            b.classList.toggle("active", isAct);
+            b.setAttribute("aria-pressed", String(isAct));
+          });
+        }
         if (openBtn) {
           openBtn.textContent = "Ver apuração 2026";
           openBtn.dataset.hpavOpen = daily.slug;
         }
       } else if (currentCircuit === "sp") {
+        delete document.documentElement.dataset.parBoi;
         if (badge) badge.textContent = "Pavilhão do Dia · Carnaval de São Paulo";
         if (title) title.textContent = daily.name;
         if (meta) meta.textContent = `Fundada em ${daily.founded} · ${daily.titlesGE} título(s) no Grupo Especial SP`;
-        if (shuffleBtn) shuffleBtn.textContent = "Trocar escola";
+        if (shuffleBtn) {
+          shuffleBtn.classList.remove("hidden");
+          shuffleBtn.textContent = "Trocar escola";
+        }
+        if (parSwitcher) parSwitcher.classList.add("hidden");
         if (openBtn) {
           openBtn.textContent = "Ver perfil";
           openBtn.dataset.hpavOpen = daily.slug;
         }
       } else {
+        delete document.documentElement.dataset.parBoi;
         if (badge) badge.textContent = "Pavilhão do Dia · muda a cada visita";
         if (title) title.textContent = daily.name;
         if (meta) meta.textContent = `Fundada em ${daily.founded} · ${daily.titlesGE} título(s) no Grupo Especial`;
-        if (shuffleBtn) shuffleBtn.textContent = "Trocar escola";
+        if (shuffleBtn) {
+          shuffleBtn.classList.remove("hidden");
+          shuffleBtn.textContent = "Trocar escola";
+        }
+        if (parSwitcher) parSwitcher.classList.add("hidden");
         if (openBtn) {
           openBtn.textContent = "Ver perfil";
           openBtn.dataset.hpavOpen = daily.slug;
@@ -215,11 +268,22 @@
           <p class="home-pavilhao-meta"></p>
         </div>
         <div class="home-pavilhao-actions">
+          <div class="hpav-par-switcher hidden" role="group" aria-label="Escolher cor do Festival de Parintins">
+            <button type="button" class="hpav-par-btn" data-par-boi="neutro" aria-pressed="true">Neutro</button>
+            <button type="button" class="hpav-par-btn" data-par-boi="garantido" aria-pressed="false">Garantido</button>
+            <button type="button" class="hpav-par-btn" data-par-boi="caprichoso" aria-pressed="false">Caprichoso</button>
+          </div>
           <button type="button" class="hpav-btn-ghost" id="hpavShuffleBtn">Trocar escola</button>
           <button type="button" class="hpav-btn-solid" data-hpav-open="">Ver perfil</button>
         </div>
       `;
       mainEl.insertBefore(hp, mainEl.firstChild);
+
+      hp.querySelectorAll("[data-par-boi]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setParintinsBoi(btn.dataset.parBoi);
+        });
+      });
 
       hp.querySelector("#hpavShuffleBtn")?.addEventListener("click", () => {
         const pool = getActivePool();
@@ -297,10 +361,25 @@
     applyColorMode(getColorMode() === "dark" ? "light" : "dark", true);
   }
 
+  function setParintinsBoi(slug) {
+    const idx = slug === "garantido" ? 1 : slug === "caprichoso" ? 2 : 0;
+    const normSlug = idx === 1 ? "garantido" : idx === 2 ? "caprichoso" : "neutro";
+    dailyIdxByCircuit.parintins = idx;
+    try {
+      localStorage.setItem("passarela-parintins-boi", normSlug);
+    } catch (e) {}
+    if (currentCircuit === "parintins") {
+      applyThemeForTab(getActiveTab());
+    }
+  }
+
   function setCircuit(circuit) {
     if (!circuit || !dailyIdxByCircuit.hasOwnProperty(circuit)) return;
     currentCircuit = circuit;
     schoolOverride = null;
+    if (circuit === "parintins") {
+      dailyIdxByCircuit.parintins = readSavedParintinsIdx();
+    }
     rebuildFooterMosaic();
     applyThemeForTab(getActiveTab());
   }
@@ -324,6 +403,7 @@
     setColorMode: (mode) => applyColorMode(mode, true),
     toggleColorMode,
     setCircuit,
+    setParintinsBoi,
     setSchoolOverride: (c1, c2) => {
       if (!c1) {
         schoolOverride = null;
