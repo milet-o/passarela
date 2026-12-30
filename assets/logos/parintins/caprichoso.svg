@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Boi Caprichoso">
+  <circle cx="60" cy="60" r="56" fill="#1d4ed8" stroke="#e2e8f0" stroke-width="3"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+  <polygon points="60,22 69.5,48.5 97.5,49.5 75.2,66.5 83.2,93.5 60,77.5 36.8,93.5 44.8,66.5 22.5,49.5 50.5,48.5" fill="#ffffff"/>
+</svg>

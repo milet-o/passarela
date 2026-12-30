@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Boi Garantido">
+  <circle cx="60" cy="60" r="56" fill="#c8102e" stroke="#f2b705" stroke-width="3"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+  <path d="M60 88 C60 88 30 68 30 47 C30 35 39 28 49 28 C55 28 58.5 31.5 60 35 C61.5 31.5 65 28 71 28 C81 28 90 35 90 47 C90 68 60 88 60 88 Z" fill="#ffffff"/>
+</svg>

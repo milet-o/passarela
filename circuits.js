@@ -56,7 +56,7 @@
     spPromise = Promise.all([
       loadScript("/data/sp/sambas.js?v=20261230c"),
       loadScript("/data/sp/enredos_tematica.js?v=20261230c"),
-      fetch("/data/sp/school_logos.json?v=20261230c").then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+      fetch("/data/sp/school_logos.json?v=20261230e").then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
     ])
       .then(([, , logos]) => {
         spCache = {

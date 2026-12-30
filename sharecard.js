@@ -279,7 +279,19 @@
     return bw;
   }
 
-  function drawEditorialFooter(ctx, w, h, rightTag = "CARNAVAL CARIOCA") {
+  function getCircuitTag() {
+    const c = window.PASSARELA_CIRCUITS?.getActive?.() || "rj";
+    if (c === "sp") return "CARNAVAL PAULISTANO";
+    if (c === "parintins") return "FESTIVAL DE PARINTINS";
+    return "CARNAVAL CARIOCA";
+  }
+
+  function isSpActive() {
+    return window.PASSARELA_CIRCUITS?.getActive?.() === "sp";
+  }
+
+  function drawEditorialFooter(ctx, w, h, rightTag = "") {
+    const finalTag = rightTag || getCircuitTag();
     ctx.save();
     ctx.fillStyle = "rgba(8, 8, 12, 0.86)";
     ctx.fillRect(0, h - 64, w, 64);
@@ -300,7 +312,7 @@
     ctx.textAlign = "right";
     ctx.fillStyle = "#d4d4d8";
     ctx.font = "700 13px 'Source Sans 3', sans-serif";
-    ctx.fillText(String(rightTag).toUpperCase(), w - 48, h - 25);
+    ctx.fillText(String(finalTag).toUpperCase(), w - 48, h - 25);
     ctx.restore();
   }
 
@@ -321,7 +333,7 @@
     const c1 = sc.theme?.primary || "#c8102e";
     const c2 = sc.theme?.secondary || "#ffffff";
     const [bgImg, logoImg] = await Promise.all([
-      loadImg("assets/viradouro-spotlight.jpg"),
+      isSpActive() ? Promise.resolve(null) : loadImg("assets/viradouro-spotlight.jpg"),
       loadImg(getSchoolLogoUrl(sc.slug)),
     ]);
 
@@ -660,7 +672,8 @@
 
     ctx.fillStyle = "#d4d4d8";
     ctx.font = "700 15px 'Source Sans 3', sans-serif";
-    ctx.fillText(`MITOS DA SAPUCAÍ · ${String(myth.periodLabel || "ERA SAMBÓDROMO").toUpperCase()}`, 56 + bw + 18, 76);
+    const mythPrefix = isSpActive() ? "MITOS DO ANHEMBI" : "MITOS DA SAPUCAÍ";
+    ctx.fillText(`${mythPrefix} · ${String(myth.periodLabel || (isSpActive() ? "ERA ANHEMBI" : "ERA SAMBÓDROMO")).toUpperCase()}`, 56 + bw + 18, 76);
 
     ctx.fillStyle = "#faf7f2";
     ctx.font = "900 46px 'Playfair Display', serif";
@@ -905,6 +918,78 @@
     triggerDownload(c, "passarela_meu_palpite_2027.png");
   }
 
+  // ---------------- 9. FESTIVAL DE PARINTINS [NOVO] ----------------
+  async function downloadParintinsCard(edicao) {
+    if (!edicao) return;
+    await ensureFonts();
+    const champ = String(edicao.campeao || "").toLowerCase();
+    const isGar = champ.includes("garantido");
+    const isCap = champ.includes("caprichoso");
+    const c1 = isGar ? "#c8102e" : isCap ? "#1d4ed8" : "#b45309";
+    const c2 = isGar ? "#f2b705" : isCap ? "#e2e8f0" : "#faf7f2";
+    const [garImg, capImg] = await Promise.all([
+      loadImg("assets/logos/parintins/garantido.svg"),
+      loadImg("assets/logos/parintins/caprichoso.svg"),
+    ]);
+
+    const c = document.createElement("canvas");
+    c.width = 1200;
+    c.height = 675;
+    const ctx = c.getContext("2d");
+
+    drawEditorialBackdrop(ctx, c.width, c.height, c1, c2, null);
+    drawBadgeTag(ctx, 56, 52, `${edicao.edicao ? edicao.edicao + "º " : ""}Festival de Parintins · ${edicao.ano}`, c1);
+
+    ctx.fillStyle = "#faf7f2";
+    ctx.font = "900 46px 'Playfair Display', serif";
+    const champTxt = isGar ? "Campeão: Boi Garantido" : isCap ? "Campeão: Boi Caprichoso" : champ === "empate" ? "Empate Oficial" : `Edição ${edicao.ano}`;
+    ctx.fillText(champTxt, 56, 148, 1080);
+
+    const gPts = edicao.bois?.garantido?.pontos_total;
+    const cPts = edicao.bois?.caprichoso?.pontos_total;
+    const fmtScore = (v) => (v == null || Number.isNaN(Number(v)) ? "—" : Number(v).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }));
+
+    const drawBoiBox = (x, title, score, tema, img, color, ring) => {
+      ctx.save();
+      ctx.fillStyle = "rgba(255,255,255,0.06)";
+      ctx.strokeStyle = rgba(color, 0.7);
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.roundRect(x, 200, 524, 310, 14);
+      ctx.fill();
+      ctx.stroke();
+
+      if (img) {
+        drawCircularImage(ctx, img, x + 76, 276, 44, color, color, ring);
+      }
+
+      ctx.fillStyle = "#d4d4d8";
+      ctx.font = "700 18px 'Source Sans 3', sans-serif";
+      ctx.fillText(title.toUpperCase(), x + 140, 258);
+
+      ctx.fillStyle = "#faf7f2";
+      ctx.font = "800 58px 'Barlow Condensed', sans-serif";
+      ctx.fillText(fmtScore(score), x + 140, 312);
+
+      ctx.fillStyle = "#e4e4e7";
+      ctx.font = "600 22px 'Playfair Display', serif";
+      drawWrappedText(ctx, tema || "Tema não catalogado", x + 32, 378, 460, 29, 3);
+      ctx.restore();
+    };
+
+    drawBoiBox(56, "Boi Garantido", gPts, edicao.bois?.garantido?.tema, garImg, "#c8102e", "#f2b705");
+    drawBoiBox(620, "Boi Caprichoso", cPts, edicao.bois?.caprichoso?.tema, capImg, "#1d4ed8", "#e2e8f0");
+
+    if (edicao.margem_pontos != null) {
+      ctx.fillStyle = "#d4d4d8";
+      ctx.font = "600 19px 'Source Sans 3', sans-serif";
+      ctx.fillText(`Diferença final: ${fmtScore(edicao.margem_pontos)} pt  ·  Bumbódromo de Parintins`, 56, 560);
+    }
+
+    drawEditorialFooter(ctx, c.width, c.height, "FESTIVAL DE PARINTINS");
+    triggerDownload(c, `passarela_parintins_${edicao.ano}.png`);
+  }
+
   window.SAMBAS_SHARECARD = {
     downloadSchoolCard,
     downloadPersonCard,
@@ -914,5 +999,6 @@
     downloadForecastCard,
     downloadEnredoCard,
     downloadPalpiteCard,
+    downloadParintinsCard,
   };
 })();

@@ -169,12 +169,12 @@
             <div class="par-duel-bar-wrap">
               <div class="par-duel-numbers">
                 <div class="par-duel-side">
-                  <span style="font-size:0.82rem;color:var(--ink-muted);font-weight:600;">Boi Garantido</span>
+                  <span style="display:inline-flex;align-items:center;gap:6px;font-size:0.82rem;color:var(--ink-muted);font-weight:600;"><img src="assets/logos/parintins/garantido.svg" alt="" width="22" height="22" style="border-radius:50%;flex-shrink:0;">Boi Garantido</span>
                   <span class="par-duel-score is-gar">${gWins}</span>
                 </div>
                 <div style="text-align:center;font-size:0.78rem;color:var(--ink-faint);font-family:var(--font-mono);">${ties} empate<br>2 controversos</div>
                 <div class="par-duel-side is-right">
-                  <span style="font-size:0.82rem;color:var(--ink-muted);font-weight:600;">Boi Caprichoso</span>
+                  <span style="display:inline-flex;align-items:center;gap:6px;font-size:0.82rem;color:var(--ink-muted);font-weight:600;">Boi Caprichoso<img src="assets/logos/parintins/caprichoso.svg" alt="" width="22" height="22" style="border-radius:50%;flex-shrink:0;"></span>
                   <span class="par-duel-score is-cap">${cWins}</span>
                 </div>
               </div>
@@ -198,6 +198,7 @@
             <button type="button" class="btn-primary" data-par-goto="apuracoes">Ver Apuração 2026 (21 itens) →</button>
             <button type="button" class="btn-secondary" data-par-goto="toadas">Explorar Toadas</button>
             <button type="button" class="btn-secondary" data-par-goto="elenco">Elenco &amp; Itens</button>
+            ${latest ? `<button type="button" class="btn-secondary" data-par-share-year="${latest.ano}">Baixar Card PNG</button>` : ""}
           </div>
         </article>
 
@@ -366,10 +367,11 @@
             <h1>Apuração &amp; 21 Itens — Festival de Parintins ${cur.ano}</h1>
             <p class="panel-desc">${cur.edicao ? cur.edicao + "ª edição · " : ""}Granularidade disponível: <span class="par-badge">${esc(GRAN_LABELS[cur.granularidade_notas] || cur.granularidade_notas)}</span></p>
           </div>
-          <div class="par-controls-row" style="margin-bottom:0;">
+          <div class="par-controls-row" style="margin-bottom:0;display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <select id="parYearSel" aria-label="Selecionar ano do festival">
               ${eds.map((e) => `<option value="${e.ano}" ${e.ano === cur.ano ? "selected" : ""}>${e.ano}${e.edicao ? ` (${e.edicao}º)` : ""}</option>`).join("")}
             </select>
+            <button type="button" class="btn-secondary btn-sm" data-par-share-year="${cur.ano}">Baixar Card PNG</button>
           </div>
         </header>
         <div class="par-chip-row">
@@ -377,12 +379,12 @@
         </div>
         <div class="par-grid-2">
           <div class="par-block-card">
-            <div style="display:flex;justify-content:space-between;align-items:center;">${boiBadge("garantido")}<strong style="font-family:var(--font-display);font-size:1.4rem;color:var(--crimson);">${g.pontos_total != null ? fmtDec(g.pontos_total, 1) : "—"}</strong></div>
+            <div style="display:flex;justify-content:space-between;align-items:center;"><span style="display:inline-flex;align-items:center;gap:8px;"><img src="assets/logos/parintins/garantido.svg" alt="Boi Garantido" width="28" height="28" style="border-radius:50%;flex-shrink:0;">${boiBadge("garantido")}</span><strong style="font-family:var(--font-display);font-size:1.4rem;color:var(--crimson);">${g.pontos_total != null ? fmtDec(g.pontos_total, 1) : "—"}</strong></div>
             <h4 style="margin-top:8px;">${esc(g.tema || "Tema não catalogado")}</h4>
             ${g.subtemas?.length ? `<p class="panel-desc" style="margin:0;">${esc(g.subtemas.join(" · "))}</p>` : ""}
           </div>
           <div class="par-block-card">
-            <div style="display:flex;justify-content:space-between;align-items:center;">${boiBadge("caprichoso")}<strong style="font-family:var(--font-display);font-size:1.4rem;color:var(--cyan);">${c.pontos_total != null ? fmtDec(c.pontos_total, 1) : "—"}</strong></div>
+            <div style="display:flex;justify-content:space-between;align-items:center;"><span style="display:inline-flex;align-items:center;gap:8px;"><img src="assets/logos/parintins/caprichoso.svg" alt="Boi Caprichoso" width="28" height="28" style="border-radius:50%;flex-shrink:0;">${boiBadge("caprichoso")}</span><strong style="font-family:var(--font-display);font-size:1.4rem;color:var(--cyan);">${c.pontos_total != null ? fmtDec(c.pontos_total, 1) : "—"}</strong></div>
             <h4 style="margin-top:8px;">${esc(c.tema || "Tema não catalogado")}</h4>
             ${c.subtemas?.length ? `<p class="panel-desc" style="margin:0;">${esc(c.subtemas.join(" · "))}</p>` : ""}
           </div>
@@ -735,6 +737,15 @@
     root.dataset.parBound = "1";
 
     root.addEventListener("click", (e) => {
+      const shareYr = e.target.closest("[data-par-share-year]");
+      if (shareYr) {
+        const y = Number(shareYr.dataset.parShareYear);
+        const ed = (getDb()?.edicoes || []).find((x) => x.ano === y);
+        if (ed && window.SAMBAS_SHARECARD?.downloadParintinsCard) {
+          window.SAMBAS_SHARECARD.downloadParintinsCard(ed);
+        }
+        return;
+      }
       const go = e.target.closest("[data-par-goto]");
       if (go) {
         switchTab(go.dataset.parGoto);

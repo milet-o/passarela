@@ -97,6 +97,66 @@ const STATIC_META = {
     title: "Metodologia · passarela.",
     desc: "Regras de coleta, classificação temática, suavização Bayesiana e validação do modelo de previsão.",
   },
+  "/sp": {
+    title: "passarela. SP · O carnaval paulistano em números, letras e apurações",
+    desc: "Acervo de 5.101 desfiles (1949–2027), 212 escolas de samba, 254 mapas oficiais de notas e classificação temática de São Paulo.",
+  },
+  "/sp/enredos": {
+    title: "Enredos de São Paulo (1949–2027) · passarela.",
+    desc: "Classificação temática dos 5.101 enredos do carnaval paulistano em 9 categorias e dupla camada religiosa.",
+  },
+  "/sp/rankings": {
+    title: "Rankings Históricos de SP · passarela.",
+    desc: "Rankings filtráveis de escolas, carnavalescos, intérpretes e mestres de bateria do carnaval paulistano (1949–2026).",
+  },
+  "/sp/apuracoes": {
+    title: "Apurações & Temporadas de SP · passarela.",
+    desc: "Classificação oficial, notas por quesito e prêmios da crítica do carnaval paulistano (1949–2026).",
+  },
+  "/sp/mitos": {
+    title: "Mitos do Anhembi · passarela.",
+    desc: "Fact-check estatístico dos maiores dogmas do carnaval de São Paulo com base em dados históricos.",
+  },
+  "/sp/perfis": {
+    title: "Perfis de Escolas & Integrantes de SP · passarela.",
+    desc: "Histórico, pavilhões, notas e elencos das escolas de samba de São Paulo (1949–2027).",
+  },
+  "/sp/palavras": {
+    title: "Palavras & Letras de SP · passarela.",
+    desc: "Frequência lexical e acervo de letras do carnaval paulistano (1949–2026).",
+  },
+  "/sp/metodologia": {
+    title: "Metodologia SP · passarela.",
+    desc: "Fontes SASP, mapas de notas, auditoria e classificação temática da base paulistana.",
+  },
+  "/parintins": {
+    title: "passarela. Parintins · O Festival de Parintins em números, toadas e 21 itens",
+    desc: "Placar histórico Garantido × Caprichoso (1966–2026), apuração completa dos 21 itens, 1.274 toadas e elenco.",
+  },
+  "/parintins/apuracoes": {
+    title: "Apurações & 21 Itens · Parintins · passarela.",
+    desc: "Notas oficiais por noite e matriz dos 21 itens do Festival Folclórico de Parintins.",
+  },
+  "/parintins/elenco": {
+    title: "Elenco & Itens Individuais · Parintins · passarela.",
+    desc: "Histórico de levantadores, cunhã-porangas, pajés, sinhazinhas, amos e apresentadores de Garantido e Caprichoso.",
+  },
+  "/parintins/toadas": {
+    title: "Toadas & Léxico Amazônico · Parintins · passarela.",
+    desc: "1.274 toadas catalogadas de Boi Garantido e Boi Caprichoso com análise de campos semânticos amazônicos.",
+  },
+  "/parintins/temas": {
+    title: "Temas Históricos · Parintins · passarela.",
+    desc: "Evolução dos temas oficiais de Garantido e Caprichoso no Bumbódromo (1966–2026).",
+  },
+  "/parintins/mitos": {
+    title: "Mitos do Bumbódromo · Parintins · passarela.",
+    desc: "Fact-check estatístico das disputas entre Garantido e Caprichoso no Festival de Parintins.",
+  },
+  "/parintins/metodologia": {
+    title: "Metodologia Parintins · passarela.",
+    desc: "Fontes, granularidade das notas e auditoria do acervo de Parintins.",
+  },
 };
 
 module.exports = async function handler(req, res) {
@@ -113,6 +173,30 @@ module.exports = async function handler(req, res) {
   if (STATIC_META[cleanPath]) {
     title = STATIC_META[cleanPath].title;
     desc = STATIC_META[cleanPath].desc;
+  } else if (cleanPath.startsWith("/sp/escola/")) {
+    const slug = cleanPath.slice("/sp/escola/".length).split("/")[0];
+    const displayName = titleCaseSlug(slug);
+    title = `${displayName} · Perfil & Histórico (SP) · passarela.`;
+    desc = `Títulos, notas por quesito, enredos e histórico de ${displayName} no Carnaval Paulistano.`;
+  } else if (cleanPath.startsWith("/sp/ano/")) {
+    const yr = cleanPath.split("/").pop();
+    title = `Carnaval de SP ${yr} · Apuração & Enredos · passarela.`;
+    desc = `Classificação oficial, notas por quesito e enredos do Carnaval Paulistano de ${yr}.`;
+  } else if (cleanPath.startsWith("/sp/enredo/")) {
+    const slug = cleanPath.slice("/sp/enredo/".length).split("/")[0];
+    const m = slug.match(/^(.+?)-(\d{4})(?:-(.+))?$/);
+    if (m) {
+      const schoolName = titleCaseSlug(m[1]);
+      const yr = m[2];
+      const enrTitle = m[3] ? titleCaseSlug(m[3]) : `Enredo ${yr}`;
+      title = `${enrTitle} (${schoolName} SP ${yr}) · passarela.`;
+      desc = `Letra, classificação temática e histórico de ${enrTitle} (${schoolName}, Carnaval Paulistano ${yr}).`;
+    }
+  } else if (cleanPath.startsWith("/sp/integrante/") || cleanPath.startsWith("/sp/pessoa/")) {
+    const slug = cleanPath.replace(/^\/sp\/(?:integrante|pessoa)\//, "").split("/")[0];
+    const displayName = titleCaseSlug(slug);
+    title = `${displayName} · Perfil SP no passarela.`;
+    desc = `Histórico de desfiles, títulos e passagens por escolas de São Paulo de ${displayName}.`;
   } else if (cleanPath.startsWith("/integrante/") || cleanPath.startsWith("/pessoa/")) {
     const slug = cleanPath.replace(/^\/(?:integrante|pessoa)\//, "").split("/")[0];
     const key = slug.replace(/-/g, " ").toLowerCase().trim();

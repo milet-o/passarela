@@ -2295,6 +2295,7 @@
       `;
     } else if (originalRjMethodHtml !== null) {
       el.innerHTML = originalRjMethodHtml;
+      renderMethodStats();
     }
   }
 

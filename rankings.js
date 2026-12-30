@@ -837,7 +837,7 @@
           </div>
           <div class="filter-field">
             <label for="rkSearch">Buscar nome ou escola</label>
-            <input type="search" id="rkSearch" value="${esc(rkState.query)}" placeholder="Ex.: Wander, Paulo Barros, Viradouro…" autocomplete="off">
+            <input type="search" id="rkSearch" value="${esc(rkState.query)}" placeholder="${sp ? "Ex.: Mocidade Alegre, Vai-Vai, Gaviões…" : "Ex.: Wander, Paulo Barros, Viradouro…"}" autocomplete="off">
           </div>
         </div>
         <div class="rk-filters-foot">
